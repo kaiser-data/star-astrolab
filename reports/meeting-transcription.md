@@ -1,8 +1,8 @@
 # Meeting Transcription & Conversation Analysis — Field Guide
 
-> Derived from **kaiser-data**'s 2,925 starred repos (snapshot `2026-11-23T16:50:13.482Z`), cross-referenced with the repo-similarity graph (2,925 nodes / 9,737 edges, 45 communities).
+> Derived from **kaiser-data**'s 2,963 starred repos (snapshot `2026-11-30T17:51:18.224Z`), cross-referenced with the repo-similarity graph (2,963 nodes / 9,855 edges, 44 communities).
 >
-> Generated 2026-11-23 by `scripts/reports/meeting_transcription.py` (regenerate any time — no API cost).
+> Generated 2026-11-30 by `scripts/reports/meeting_transcription.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/meeting-transcription-top-tools.svg)
 
@@ -25,7 +25,7 @@
 
 ## Executive summary
 
-- **32 transcription/analysis projects** in your stars (**490,490★** combined), organized along the meeting pipeline:
+- **32 transcription/analysis projects** in your stars (**492,926★** combined), organized along the meeting pipeline:
   - **Meeting assistant (end-to-end)** (7): `meetily`, `screenpipe`, `vibe`, `ecoute`, `Scriberr`, `noScribe`, `transcriptionstream`
   - **ASR engine / model** (14): `whisper`, `whisper.cpp`, `faster-whisper`, `FunASR`, `Speech`, `kaldi`, `vosk-api`, `speechbrain`, `moonshine`, `espnet`, `SenseVoice`, `audio.cpp`, `distil-whisper`, `delayed-streams-modeling`
   - **Diarization & alignment** (4): `whisperX`, `pyannote-audio`, `whisper-diarization`, `diart`
@@ -54,37 +54,37 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [openai/whisper](https://github.com/openai/whisper) | ASR engine / model | Python | MIT | 113,430 (▲636) | Mature | 35 | slowing | 2mo ago | 4.2y | 1 |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | ASR engine / model | C++ | MIT | 55,445 (▲203) | Classic | 99 | very active | 0d ago | 4.2y | 60 |
-| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Meeting assistant (end-to-end) | Rust | MIT | 32,986 (▲247) | Hot | 70 | very active | 9d ago | 1.9y | 5 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | ASR engine / model | Python | MIT | 26,961 (▲166) | Classic | 59 | active | 11d ago | 3.8y | 10 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Diarization & alignment | Python | BSD-2-Clause | 25,621 (▲249) | Classic | 67 | active | 2d ago | 4.0y | 4 |
-| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Meeting assistant (end-to-end) | Rust | NOASSERTION | 22,514 (▲121) | Mature | 85 | very active | 2d ago | 2.4y | 9 |
-| [modelscope/FunASR](https://github.com/modelscope/FunASR) | ASR engine / model | Python | MIT | 21,106 (▲62) | Classic | 80 | very active | 0d ago | 4.0y | 12 |
-| [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) | ASR engine / model | Python | Apache-2.0 | 18,782 (▲23) | Classic | 85 | very active | 0d ago | 7.3y | 22 |
-| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Streaming / live capture | C++ | Apache-2.0 | 16,166 (▲181) | Classic | 87 | very active | 0d ago | 4.2y | 35 |
-| [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi) | ASR engine / model | Shell | NOASSERTION | 15,517 (▲2) | Abandoned | 9 | stale | 1.2y ago | 11.6y | 0 |
-| [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | ASR engine / model | Jupyter Notebook | Apache-2.0 | 15,282 (▲16) | Mature | 42 | active | 1mo ago | 7.2y | 1 |
-| [speechbrain/speechbrain](https://github.com/speechbrain/speechbrain) | ASR engine / model | Python | Apache-2.0 | 11,950 (▲10) | Classic | 73 | active | 1mo ago | 6.6y | 15 |
-| [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | ASR engine / model | C++ | NOASSERTION | 11,586 (▲62) | Mature | 67 | active | 13d ago | 2.1y | 1 |
-| [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | Diarization & alignment | Jupyter Notebook | MIT | 10,836 (▲32) | Classic | 67 | active | 4d ago | 10.7y | 7 |
-| [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | Streaming / live capture | Python | MIT | 10,748 (▲73) | Classic | 65 | very active | 0d ago | 6.0y | 8 |
-| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Streaming / live capture | Python | Apache-2.0 | 10,263 (▲12) | Classic | 69 | very active | 12d ago | 3.2y | 6 |
-| [espnet/espnet](https://github.com/espnet/espnet) | ASR engine / model | Python | Apache-2.0 | 10,022 (▲4) | Classic | 84 | very active | 0d ago | 9.0y | 14 |
-| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | ASR engine / model | C | MIT | 9,808 (▲44) | Mature | 64 | active | 1mo ago | 2.4y | 3 |
-| [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) | Meeting assistant (end-to-end) | TypeScript | MIT | 8,212 (▲97) | Mature | 78 | very active | 3d ago | 2.9y | 1 |
-| [SevaSk/ecoute](https://github.com/SevaSk/ecoute) | Meeting assistant (end-to-end) | Python | MIT | 6,025 (▼5) | Declining | 15 | stale | 7mo ago | 3.6y | 0 |
+| [openai/whisper](https://github.com/openai/whisper) | ASR engine / model | Python | MIT | 113,831 (▲401) | Mature | 27 | slowing | 3mo ago | 4.2y | 0 |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | ASR engine / model | C++ | MIT | 55,702 (▲257) | Classic | 99 | very active | 0d ago | 4.2y | 54 |
+| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Meeting assistant (end-to-end) | Rust | MIT | 33,155 (▲169) | Hot | 70 | very active | 16d ago | 1.9y | 5 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | ASR engine / model | Python | MIT | 27,127 (▲166) | Classic | 59 | active | 5d ago | 3.8y | 10 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Diarization & alignment | Python | BSD-2-Clause | 26,299 (▲678) | Classic | 66 | active | 9d ago | 4.0y | 4 |
+| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Meeting assistant (end-to-end) | Rust | NOASSERTION | 22,609 (▲95) | Mature | 80 | very active | 0d ago | 2.4y | 4 |
+| [modelscope/FunASR](https://github.com/modelscope/FunASR) | ASR engine / model | Python | MIT | 21,177 (▲71) | Classic | 80 | very active | 0d ago | 4.0y | 13 |
+| [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) | ASR engine / model | Python | Apache-2.0 | 18,798 (▲16) | Classic | 85 | very active | 0d ago | 7.3y | 17 |
+| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Streaming / live capture | C++ | Apache-2.0 | 16,337 (▲171) | Classic | 97 | very active | 0d ago | 4.3y | 44 |
+| [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi) | ASR engine / model | Shell | NOASSERTION | 15,519 (▲2) | Abandoned | 9 | stale | 1.2y ago | 11.6y | 0 |
+| [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | ASR engine / model | Jupyter Notebook | Apache-2.0 | 15,300 (▲18) | Mature | 46 | active | 0d ago | 7.2y | 2 |
+| [speechbrain/speechbrain](https://github.com/speechbrain/speechbrain) | ASR engine / model | Python | Apache-2.0 | 11,959 (▲9) | Classic | 69 | active | 5d ago | 6.6y | 10 |
+| [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | ASR engine / model | C++ | NOASSERTION | 11,635 (▲49) | Mature | 66 | active | 20d ago | 2.2y | 1 |
+| [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | Diarization & alignment | Jupyter Notebook | MIT | 10,857 (▲21) | Classic | 67 | active | 6d ago | 10.7y | 7 |
+| [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | Streaming / live capture | Python | MIT | 10,800 (▲52) | Classic | 65 | very active | 4d ago | 6.0y | 9 |
+| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Streaming / live capture | Python | Apache-2.0 | 10,264 (▲1) | Classic | 67 | very active | 19d ago | 3.3y | 6 |
+| [espnet/espnet](https://github.com/espnet/espnet) | ASR engine / model | Python | Apache-2.0 | 10,028 (▲6) | Classic | 80 | very active | 0d ago | 9.0y | 6 |
+| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | ASR engine / model | C | MIT | 9,842 (▲34) | Mature | 61 | slowing | 2mo ago | 2.4y | 3 |
+| [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) | Meeting assistant (end-to-end) | TypeScript | MIT | 8,285 (▲73) | Mature | 77 | very active | 10d ago | 2.9y | 1 |
+| [SevaSk/ecoute](https://github.com/SevaSk/ecoute) | Meeting assistant (end-to-end) | Python | MIT | 6,022 (▼3) | Declining | 14 | stale | 7mo ago | 3.6y | 0 |
 | [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | Diarization & alignment | Jupyter Notebook | BSD-2-Clause | 5,676 | Mature | 30 | slowing | 3mo ago | 3.8y | 0 |
-| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | ASR engine / model | C++ | NOASSERTION | 4,419 (▲129) | Hot | 80 | very active | 0d ago | 5mo | 22 |
-| [collabora/WhisperLive](https://github.com/collabora/WhisperLive) | Streaming / live capture | Python | MIT | 4,362 (▲1) | Classic | 72 | very active | 3d ago | 3.6y | 10 |
-| [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) | ASR engine / model | Python | MIT | 4,116 (▼2) | Abandoned | 4 | stale | 1.9y ago | 3.1y | 0 |
-| [speaches-ai/speaches](https://github.com/speaches-ai/speaches) | Transcription server / API | Python | MIT | 3,778 (▲11) | Mature | 39 | active | 0d ago | 2.5y | 0 |
-| [ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice) | Transcription server / API | Python | MIT | 3,368 (▼1) | Mature | 59 | very active | 1d ago | 4.2y | 1 |
-| [rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr) | Meeting assistant (end-to-end) | Go | MIT | 3,162 (▲12) | Mature | 40 | slowing | 2mo ago | 2.1y | 1 |
-| [kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) | ASR engine / model | Python | Apache-2.0 | 3,056 (▲4) | Declining | 12 | stale | 10mo ago | 1.4y | 0 |
-| [kaixxx/noScribe](https://github.com/kaixxx/noScribe) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 2,262 (▲14) | Classic | 67 | very active | 14d ago | 3.5y | 5 |
-| [juanmc2005/diart](https://github.com/juanmc2005/diart) | Diarization & alignment | Python | MIT | 2,045 (▼2) | Mature | 24 | slowing | 5mo ago | 5.3y | 0 |
-| [transcriptionstream/transcriptionstream](https://github.com/transcriptionstream/transcriptionstream) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 950 (▲3) | Declining | 13 | stale | 10mo ago | 3.0y | 0 |
+| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | ASR engine / model | C++ | NOASSERTION | 4,522 (▲103) | Hot | 80 | very active | 0d ago | 5mo | 15 |
+| [collabora/WhisperLive](https://github.com/collabora/WhisperLive) | Streaming / live capture | Python | MIT | 4,369 (▲7) | Classic | 77 | very active | 0d ago | 3.6y | 10 |
+| [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) | ASR engine / model | Python | MIT | 4,116 | Abandoned | 4 | stale | 1.9y ago | 3.1y | 0 |
+| [speaches-ai/speaches](https://github.com/speaches-ai/speaches) | Transcription server / API | Python | MIT | 3,793 (▲15) | Mature | 39 | active | 0d ago | 2.5y | 0 |
+| [ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice) | Transcription server / API | Python | MIT | 3,374 (▲6) | Mature | 68 | very active | 1d ago | 4.2y | 1 |
+| [rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr) | Meeting assistant (end-to-end) | Go | MIT | 3,171 (▲9) | Mature | 39 | slowing | 2mo ago | 2.2y | 1 |
+| [kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) | ASR engine / model | Python | Apache-2.0 | 3,058 (▲2) | Declining | 11 | stale | 10mo ago | 1.5y | 0 |
+| [kaixxx/noScribe](https://github.com/kaixxx/noScribe) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 2,269 (▲7) | Classic | 68 | very active | 0d ago | 3.6y | 6 |
+| [juanmc2005/diart](https://github.com/juanmc2005/diart) | Diarization & alignment | Python | MIT | 2,046 (▲1) | Mature | 24 | slowing | 5mo ago | 5.3y | 0 |
+| [transcriptionstream/transcriptionstream](https://github.com/transcriptionstream/transcriptionstream) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 950 | Declining | 13 | stale | 10mo ago | 3.0y | 0 |
 | [DrDroidLab/voicesummary](https://github.com/DrDroidLab/voicesummary) | Transcript analysis | Python | MIT | 36 | Declining | 2 | stale | 1.1y ago | 1.3y | 0 |
 
 ## By category
@@ -93,22 +93,22 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 _The bundled pipeline — capture, transcribe, diarize, summarize in one app. Pick one of these if you want a product, not a project._
 
-- **[Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)** · 32,986★ · Rust · Hot  
+- **[Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)** · 33,155★ · Rust · Hot  
   Privacy-first local meeting notetaker (macOS/Win) — live Parakeet/Whisper transcription, speaker diarization, Ollama summaries; 100% on-device.  
   <sub>topics: meeting-minutes, meeting-notes, llm, mac, windows, rust, whisper, whisper-cpp</sub>
-- **[screenpipe/screenpipe](https://github.com/screenpipe/screenpipe)** · 22,514★ · Rust · Mature  
+- **[screenpipe/screenpipe](https://github.com/screenpipe/screenpipe)** · 22,609★ · Rust · Mature  
   24/7 local screen + mic capture with transcription — a rolling, searchable record of everything said on your machine.  
   <sub>topics: ai, computer-vision, llm, machine-learning, multimodal, agents, agi, audio-recording</sub>
-- **[thewh1teagle/vibe](https://github.com/thewh1teagle/vibe)** · 8,212★ · TypeScript · Mature  
+- **[thewh1teagle/vibe](https://github.com/thewh1teagle/vibe)** · 8,285★ · TypeScript · Mature  
   Polished cross-platform desktop app for offline transcription (Whisper) with batch, subtitles, and diarization.  
   <sub>topics: ai, cross-platform, desktop, openai, rust, transcribe, whisper</sub>
-- **[SevaSk/ecoute](https://github.com/SevaSk/ecoute)** · 6,025★ · Python · Declining  
+- **[SevaSk/ecoute](https://github.com/SevaSk/ecoute)** · 6,022★ · Python · Declining  
   Live meeting listener — real-time transcription of mic + speaker audio with GPT-suggested responses as the call happens.  
   <sub>topics: gpt-35-turbo, whisper-ai, windows</sub>
-- **[rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr)** · 3,162★ · Go · Mature  
+- **[rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr)** · 3,171★ · Go · Mature  
   Self-hosted (Docker) team transcription service — upload recordings, get diarized transcripts + optional local-LLM summaries.  
   <sub>topics: ai, audio, transcript, transcription</sub>
-- **[kaixxx/noScribe](https://github.com/kaixxx/noScribe)** · 2,262★ · Python · Classic  
+- **[kaixxx/noScribe](https://github.com/kaixxx/noScribe)** · 2,269★ · Python · Classic  
   Transcription built for qualitative researchers — diarized interview transcripts with an editor designed for coding/analysis.  
   <sub>topics: audio-transcription, interview, pyannote, qualitative-research, transcription, faster-whisper</sub>
 - **[transcriptionstream/transcriptionstream](https://github.com/transcriptionstream/transcriptionstream)** · 950★ · Python · Declining  
@@ -119,46 +119,46 @@ _The bundled pipeline — capture, transcribe, diarize, summarize in one app. Pi
 
 _The transcribers. Raw word-error-rate is near-parity at the top; choose by deployment target (CPU/GPU/edge), language coverage, and streaming support._
 
-- **[openai/whisper](https://github.com/openai/whisper)** · 113,430★ · Python · Mature  
+- **[openai/whisper](https://github.com/openai/whisper)** · 113,831★ · Python · Mature  
   The reference open ASR model — robust multilingual transcription; the baseline every meeting tool builds on.  
   <sub>topics: —</sub>
-- **[ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)** · 55,445★ · C++ · Classic  
+- **[ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)** · 55,702★ · C++ · Classic  
   C/C++ Whisper — runs on CPU/edge with no Python; powers many of the desktop meeting apps above.  
   <sub>topics: openai, speech-to-text, transformer, whisper, inference, speech-recognition</sub>
-- **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** · 26,961★ · Python · Classic  
+- **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** · 27,127★ · Python · Classic  
   CTranslate2 Whisper — ~4× faster, lower memory; the production server-side transcription default.  
   <sub>topics: deep-learning, inference, quantization, speech-recognition, speech-to-text, transformer, whisper, openai</sub>
-- **[modelscope/FunASR](https://github.com/modelscope/FunASR)** · 21,106★ · Python · Classic  
+- **[modelscope/FunASR](https://github.com/modelscope/FunASR)** · 21,177★ · Python · Classic  
   Alibaba's production ASR toolkit — streaming + offline models with punctuation, timestamps, and speaker labels (Paraformer).  
   <sub>topics: pytorch, speech-recognition, paraformer, punctuation, speaker-diarization, voice-activity-detection, asr, multilingual-asr</sub>
-- **[NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech)** · 18,782★ · Python · Classic  
+- **[NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech)** · 18,798★ · Python · Classic  
   NVIDIA's speech stack — Parakeet (fastest open ASR) and Canary (top of the Open ASR leaderboard) live here, plus diarization recipes.  
   <sub>topics: machine-translation, speaker-recognition, asr, tts, generative-ai, deeplearning, neural-networks, speaker-diariazation</sub>
-- **[kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi)** · 15,517★ · Shell · Abandoned  
+- **[kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi)** · 15,519★ · Shell · Abandoned  
   The classic ASR research toolkit — the foundation Vosk and a generation of speech systems were built on.  
   <sub>topics: kaldi, c-plus-plus, cuda, shell, speech-recognition, speech-to-text, speaker-verification, speaker-id</sub>
-- **[alphacep/vosk-api](https://github.com/alphacep/vosk-api)** · 15,282★ · Jupyter Notebook · Mature  
+- **[alphacep/vosk-api](https://github.com/alphacep/vosk-api)** · 15,300★ · Jupyter Notebook · Mature  
   Offline ASR for 20+ languages with tiny (~50MB) models — bindings for ~10 languages; runs on a Raspberry Pi.  
   <sub>topics: speech-recognition, asr, voice-recognition, speech-to-text, android, ios, raspberry-pi, deep-learning</sub>
-- **[speechbrain/speechbrain](https://github.com/speechbrain/speechbrain)** · 11,950★ · Python · Classic  
+- **[speechbrain/speechbrain](https://github.com/speechbrain/speechbrain)** · 11,959★ · Python · Classic  
   PyTorch conversational-AI toolkit — ASR, speaker ID, diarization, enhancement; strong for custom pipelines.  
   <sub>topics: speech-recognition, speech-toolkit, speaker-recognition, speech-to-text, speech-enhancement, speech-separation, audio, audio-processing</sub>
-- **[moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine)** · 11,586★ · C++ · Mature  
+- **[moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine)** · 11,635★ · C++ · Mature  
   Edge-first ASR beating Whisper at 5–15× speed on short segments — built for live, on-device captioning.  
   <sub>topics: intent-recognition, stt, tts, voice, voice-recognition</sub>
-- **[espnet/espnet](https://github.com/espnet/espnet)** · 10,022★ · Python · Classic  
+- **[espnet/espnet](https://github.com/espnet/espnet)** · 10,028★ · Python · Classic  
   End-to-end speech toolkit (ASR/TTS/translation/diarization) — research breadth across 100+ recipes.  
   <sub>topics: deep-learning, end-to-end, chainer, pytorch, kaldi, speech-recognition, speech-synthesis, speech-translation</sub>
-- **[QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice)** · 9,808★ · C · Mature  
+- **[QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice)** · 9,842★ · C · Mature  
   Multilingual ASR with emotion recognition and audio-event detection — transcription plus conversational tone signals.  
   <sub>topics: asr, speech-recognition, speech-to-text, cross-lingual, pytorch, speech-emotion-recognition, multilingual, audio-analysis</sub>
-- **[0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)** · 4,419★ · C++ · Hot  
+- **[0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)** · 4,522★ · C++ · Hot  
   Pure C++ ggml engine for audio models — STT, TTS and VAD in one runtime; whisper.cpp's design applied to the wider audio-model zoo.  
   <sub>topics: ai, amd-gpu, apple-silicon, asr, audio, cpp, edge-ai, ggml</sub>
 - **[huggingface/distil-whisper](https://github.com/huggingface/distil-whisper)** · 4,116★ · Python · Abandoned  
   Distilled Whisper — ~6× faster, 49% smaller, within ~1% WER; batch-transcribe long meetings cheaply.  
   <sub>topics: audio, speech-recognition, whisper</sub>
-- **[kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling)** · 3,056★ · Python · Declining  
+- **[kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling)** · 3,058★ · Python · Declining  
   Kyutai's streaming STT — word-level timestamps over live streams with seconds-level latency.  
   <sub>topics: —</sub>
 
@@ -166,16 +166,16 @@ _The transcribers. Raw word-error-rate is near-parity at the top; choose by depl
 
 _Who said what, when — the part that turns a wall of text into an analyzable conversation. Hardest stage, fewest options, pyannote underneath most._
 
-- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** · 25,621★ · Python · Classic  
+- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** · 26,299★ · Python · Classic  
   Whisper + forced alignment (word-level timestamps) + pyannote diarization — the best single pipeline for 'who said what, when'.  
   <sub>topics: asr, speech, speech-recognition, speech-to-text, whisper</sub>
-- **[pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio)** · 10,836★ · Jupyter Notebook · Classic  
+- **[pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio)** · 10,857★ · Jupyter Notebook · Classic  
   THE open speaker-diarization toolkit — state-of-the-art pipelines for 'who spoke when'; the de-facto standard.  
   <sub>topics: pytorch, speech-processing, speaker-diarization, speech-activity-detection, speaker-change-detection, speaker-embedding, voice-activity-detection, pretrained-models</sub>
 - **[MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization)** · 5,676★ · Jupyter Notebook · Mature  
   Ready-made faster-whisper + NeMo MSDD diarization pipeline — speaker-labeled transcripts with one command.  
   <sub>topics: asr, speaker-diarization, speech, speech-recognition, speech-to-text, whisper</sub>
-- **[juanmc2005/diart](https://github.com/juanmc2005/diart)** · 2,045★ · Python · Mature  
+- **[juanmc2005/diart](https://github.com/juanmc2005/diart)** · 2,046★ · Python · Mature  
   Real-time speaker diarization — streaming 'who is speaking now' for live meeting monitoring.  
   <sub>topics: speaker-diarization, streaming-audio, real-time, speaker-embedding, deep-learning, transcription, voice-activity-detection</sub>
 
@@ -183,16 +183,16 @@ _Who said what, when — the part that turns a wall of text into an analyzable c
 
 _Live transcription needs VAD, chunking, and endpointing — these own the real-time path._
 
-- **[k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** · 16,166★ · C++ · Classic  
+- **[k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** · 16,337★ · C++ · Classic  
   On-device streaming ASR + diarization + VAD via ONNX — 10 languages of bindings, runs from RPi to server, no internet.  
   <sub>topics: asr, onnx, windows, linux, macos, cpp, android, ios</sub>
-- **[snakers4/silero-vad](https://github.com/snakers4/silero-vad)** · 10,748★ · Python · Classic  
+- **[snakers4/silero-vad](https://github.com/snakers4/silero-vad)** · 10,800★ · Python · Classic  
   The standard pre-trained voice-activity detector — <1ms per chunk; gates every serious live pipeline.  
   <sub>topics: voice-detection, voice-recognition, voice-commands, pytorch, onnx, voice-activity-detection, voice-control, onnx-runtime</sub>
-- **[KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)** · 10,263★ · Python · Classic  
+- **[KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)** · 10,264★ · Python · Classic  
   Low-latency streaming STT with built-in VAD and wake-word — the easiest way to wire live mic → text.  
   <sub>topics: python, realtime, speech-to-text</sub>
-- **[collabora/WhisperLive](https://github.com/collabora/WhisperLive)** · 4,362★ · Python · Classic  
+- **[collabora/WhisperLive](https://github.com/collabora/WhisperLive)** · 4,369★ · Python · Classic  
   Whisper as a real-time websocket server — stream mic/RTSP audio in, live transcript out.  
   <sub>topics: dictation, obs, openai, text-to-speech, translation, voice-recognition, whisper, tensorrt</sub>
 
@@ -200,10 +200,10 @@ _Live transcription needs VAD, chunking, and endpointing — these own the real-
 
 _Self-hosted OpenAI-compatible endpoints — point any Whisper-API client at your own box._
 
-- **[speaches-ai/speaches](https://github.com/speaches-ai/speaches)** · 3,778★ · Python · Mature  
+- **[speaches-ai/speaches](https://github.com/speaches-ai/speaches)** · 3,793★ · Python · Mature  
   OpenAI-compatible STT/TTS server on faster-whisper — drop-in self-hosted replacement for the Whisper API.  
   <sub>topics: docker, docker-compose, faster-whisper, openai-api, openai-whisper-translation, whisper, whisper-ai, openai-whisper</sub>
-- **[ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice)** · 3,368★ · Python · Mature  
+- **[ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice)** · 3,374★ · Python · Mature  
   Dockerized Whisper ASR webservice — the long-standing self-hosted transcription endpoint.  
   <sub>topics: automatic-speech-recognition, speech-recognition, speech-to-text, openai-whisper, docker, asr, speech</sub>
 
@@ -238,44 +238,41 @@ mic/system audio → silero-vad → WhisperLive or RealtimeSTT (streaming ASR)
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 32 tools span **11 of the graph's 45 communities**.
+**Community clustering.** These 32 tools span **12 of the graph's 44 communities**.
 
-- **Community 6** (16): `kaixxx/noScribe`, `transcriptionstream/transcriptionstream`, `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `kyutai-labs/delayed-streams-modeling`, `alphacep/vosk-api`, `kaldi-asr/kaldi`, `speechbrain/speechbrain`, `0xShug0/audio.cpp`, `pyannote/pyannote-audio`, `m-bain/whisperX`, `MahmoudAshraf97/whisper-diarization`, `juanmc2005/diart`, `snakers4/silero-vad`, `speaches-ai/speaches`, `ahmetoner/whisper-asr-webservice`
-- **Community 5** (3): `Zackriya-Solutions/meetily`, `SevaSk/ecoute`, `k2-fsa/sherpa-onnx`
-- **Community 28** (3): `openai/whisper`, `KoljaB/RealtimeSTT`, `collabora/WhisperLive`
-- **Community 11** (2): `thewh1teagle/vibe`, `NVIDIA-NeMo/Speech`
-- **Community 4** (2): `moonshine-ai/moonshine`, `QwenAudio/SenseVoice`
+- **Community 17** (20): `SevaSk/ecoute`, `kaixxx/noScribe`, `transcriptionstream/transcriptionstream`, `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `modelscope/FunASR`, `kyutai-labs/delayed-streams-modeling`, `alphacep/vosk-api`, `kaldi-asr/kaldi`, `speechbrain/speechbrain`, `0xShug0/audio.cpp`, `pyannote/pyannote-audio`, `m-bain/whisperX`, `MahmoudAshraf97/whisper-diarization`, `juanmc2005/diart`, `KoljaB/RealtimeSTT`, `collabora/WhisperLive`, `snakers4/silero-vad`, `speaches-ai/speaches`, `ahmetoner/whisper-asr-webservice`
+- **Community 8** (2): `thewh1teagle/vibe`, `openai/whisper`
 
-**Centrality (PageRank in the full 2,925-repo graph)** — most 'hub-like' transcription tools in your ecosystem:
+**Centrality (PageRank in the full 2,963-repo graph)** — most 'hub-like' transcription tools in your ecosystem:
 
 - `m-bain/whisperX` — PageRank 0.0009
-- `ggml-org/whisper.cpp` — PageRank 0.0007
-- `MahmoudAshraf97/whisper-diarization` — PageRank 0.0007
+- `ggml-org/whisper.cpp` — PageRank 0.0006
+- `MahmoudAshraf97/whisper-diarization` — PageRank 0.0006
 - `KoljaB/RealtimeSTT` — PageRank 0.0005
-- `modelscope/FunASR` — PageRank 0.0004
+- `modelscope/FunASR` — PageRank 0.0005
 - `ahmetoner/whisper-asr-webservice` — PageRank 0.0004
-- `openai/whisper` — PageRank 0.0004
-- `huggingface/distil-whisper` — PageRank 0.0004
 - `SYSTRAN/faster-whisper` — PageRank 0.0004
-- `speechbrain/speechbrain` — PageRank 0.0003
+- `speechbrain/speechbrain` — PageRank 0.0004
+- `huggingface/distil-whisper` — PageRank 0.0003
+- `espnet/espnet` — PageRank 0.0003
 
 **Direct links between these tools** (top similarity edges where both endpoints are in this report):
 
 - `MahmoudAshraf97/whisper-diarization` ⇄ `m-bain/whisperX` (w=0.833) — topics: asr, speech, speech-recognition, speech-to-text
-- `ggml-org/whisper.cpp` ⇄ `SYSTRAN/faster-whisper` (w=0.750) — topics: openai, speech-to-text, transformer, whisper
+- `ggml-org/whisper.cpp` ⇄ `SYSTRAN/faster-whisper` (w=0.782) — topics: openai, speech-to-text, transformer, whisper; authors: JuergenFleiss
 - `ahmetoner/whisper-asr-webservice` ⇄ `m-bain/whisperX` (w=0.550) — topics: speech-recognition, speech-to-text, asr, speech
 - `ahmetoner/whisper-asr-webservice` ⇄ `MahmoudAshraf97/whisper-diarization` (w=0.444) — topics: speech-recognition, speech-to-text, asr, speech
-- `QwenAudio/SenseVoice` ⇄ `modelscope/FunASR` (w=0.393) — topics: asr, speech-recognition, speech-to-text, pytorch; authors: LauraGPT
+- `QwenAudio/SenseVoice` ⇄ `modelscope/FunASR` (w=0.383) — topics: asr, speech-recognition, speech-to-text, pytorch; authors: LauraGPT
+- `modelscope/FunASR` ⇄ `espnet/espnet` (w=0.376) — topics: pytorch, speech-recognition, speaker-diarization; authors: nurlanmnn, Cassian433
 - `m-bain/whisperX` ⇄ `SYSTRAN/faster-whisper` (w=0.350) — topics: speech-recognition, speech-to-text, whisper
+- `speechbrain/speechbrain` ⇄ `m-bain/whisperX` (w=0.340) — topics: speech-recognition, speech-to-text, asr; authors: li-lizhe
 - `collabora/WhisperLive` ⇄ `KoljaB/RealtimeSTT` (w=0.336) — authors: ANDROIDHASSAN, abaichuan1017
-- `speechbrain/speechbrain` ⇄ `m-bain/whisperX` (w=0.297) — topics: speech-recognition, speech-to-text, asr; authors: li-lizhe
-- `pyannote/pyannote-audio` ⇄ `snakers4/silero-vad` (w=0.293) — topics: pytorch, speech-processing, voice-activity-detection; authors: MohammadHijjawi97
+- `pyannote/pyannote-audio` ⇄ `speechbrain/speechbrain` (w=0.317) — topics: pytorch, speech-processing, speaker-diarization, speaker-recognition; authors: Kayvan-Zahiri
+- `modelscope/FunASR` ⇄ `snakers4/silero-vad` (w=0.317) — topics: pytorch, voice-activity-detection; authors: ANDROIDHASSAN, MohammadHijjawi97
 - `speechbrain/speechbrain` ⇄ `espnet/espnet` (w=0.291) — topics: speech-recognition, speech-enhancement, speech-separation, spoken-language-understanding
-- `pyannote/pyannote-audio` ⇄ `speechbrain/speechbrain` (w=0.288) — topics: pytorch, speech-processing, speaker-diarization, speaker-recognition; authors: Kayvan-Zahiri
-- `pyannote/pyannote-audio` ⇄ `openai/whisper` (w=0.286) — authors: Kayvan-Zahiri
+- `pyannote/pyannote-audio` ⇄ `snakers4/silero-vad` (w=0.283) — topics: pytorch, speech-processing, voice-activity-detection; authors: MohammadHijjawi97
+- `speechbrain/speechbrain` ⇄ `SYSTRAN/faster-whisper` (w=0.275) — topics: speech-recognition, speech-to-text, deep-learning; authors: sungbin1015
 - `kaldi-asr/kaldi` ⇄ `m-bain/whisperX` (w=0.273) — topics: speech-recognition, speech-to-text, speech
-- `speechbrain/speechbrain` ⇄ `SYSTRAN/faster-whisper` (w=0.253) — topics: speech-recognition, speech-to-text, deep-learning; authors: sungbin1015
-- `MahmoudAshraf97/whisper-diarization` ⇄ `kaldi-asr/kaldi` (w=0.250) — topics: speech, speech-recognition, speech-to-text
 - …and 17 more.
 
 ## Maintenance & risk signal
@@ -284,47 +281,47 @@ Bus factor = commit concentration (1 = single-maintainer risk). Several of the d
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| ggml-org/whisper.cpp | 99 | Classic | very active | 14 | 12% | 46 |
-| k2-fsa/sherpa-onnx | 87 | Classic | very active | 3 | 44% | 199 |
-| screenpipe/screenpipe | 85 | Mature | very active | 2 | 46% | 505 |
-| NVIDIA-NeMo/Speech | 85 | Classic | very active | 2 | 44% | 87 |
-| espnet/espnet | 84 | Classic | very active | 2 | 26% | 65 |
-| modelscope/FunASR | 80 | Classic | very active | 1 | 76% | 90 |
-| 0xShug0/audio.cpp | 80 | Hot | very active | 1 | 61% | 27 |
-| thewh1teagle/vibe | 78 | Mature | very active | 1 | 100% | 116 |
-| speechbrain/speechbrain | 73 | Classic | active | 4 | 21% | 17 |
-| collabora/WhisperLive | 72 | Classic | very active | 2 | 49% | 21 |
+| ggml-org/whisper.cpp | 99 | Classic | very active | 12 | 10% | 47 |
+| k2-fsa/sherpa-onnx | 97 | Classic | very active | 5 | 35% | 199 |
+| NVIDIA-NeMo/Speech | 85 | Classic | very active | 2 | 49% | 87 |
+| screenpipe/screenpipe | 80 | Mature | very active | 1 | 76% | 512 |
+| modelscope/FunASR | 80 | Classic | very active | 1 | 75% | 90 |
+| espnet/espnet | 80 | Classic | very active | 1 | 93% | 66 |
+| 0xShug0/audio.cpp | 80 | Hot | very active | 1 | 55% | 27 |
+| thewh1teagle/vibe | 77 | Mature | very active | 1 | 100% | 116 |
+| collabora/WhisperLive | 77 | Classic | very active | 3 | 21% | 22 |
 | Zackriya-Solutions/meetily | 70 | Hot | very active | 1 | 65% | 13 |
-| KoljaB/RealtimeSTT | 69 | Classic | very active | 1 | 80% | 48 |
-| kaixxx/noScribe | 67 | Classic | very active | 1 | 72% | 9 |
-| moonshine-ai/moonshine | 67 | Mature | active | 1 | 100% | 24 |
+| speechbrain/speechbrain | 69 | Classic | active | 3 | 21% | 17 |
+| kaixxx/noScribe | 68 | Classic | very active | 1 | 73% | 9 |
+| ahmetoner/whisper-asr-webservice | 68 | Mature | very active | 1 | 100% | 30 |
 | pyannote/pyannote-audio | 67 | Classic | active | 1 | 54% | 20 |
-| m-bain/whisperX | 67 | Classic | active | 1 | 50% | 44 |
-| snakers4/silero-vad | 65 | Classic | very active | 1 | 66% | 15 |
-| QwenAudio/SenseVoice | 64 | Mature | active | 1 | 88% | 7 |
+| KoljaB/RealtimeSTT | 67 | Classic | very active | 1 | 76% | 48 |
+| moonshine-ai/moonshine | 66 | Mature | active | 1 | 100% | 24 |
+| m-bain/whisperX | 66 | Classic | active | 1 | 50% | 44 |
+| snakers4/silero-vad | 65 | Classic | very active | 1 | 59% | 15 |
+| QwenAudio/SenseVoice | 61 | Mature | slowing | 1 | 78% | 7 |
 | SYSTRAN/faster-whisper | 59 | Classic | active | 2 | 38% | 21 |
-| ahmetoner/whisper-asr-webservice | 59 | Mature | very active | 1 | 100% | 28 |
-| alphacep/vosk-api | 42 | Mature | active | 1 | 100% | 20 |
-| rishikanthc/Scriberr | 40 | Mature | slowing | 1 | 100% | 16 |
+| alphacep/vosk-api | 46 | Mature | active | 1 | 75% | 20 |
+| rishikanthc/Scriberr | 39 | Mature | slowing | 1 | 100% | 16 |
 | speaches-ai/speaches | 39 | Mature | active | 0 | 0% | 9 |
-| openai/whisper | 35 | Mature | slowing | 1 | 100% | 13 |
 | MahmoudAshraf97/whisper-diarization | 30 | Mature | slowing | 0 | 0% | 0 |
+| openai/whisper | 27 | Mature | slowing | 0 | 0% | 13 |
 | juanmc2005/diart | 24 | Mature | slowing | 0 | 0% | 13 |
-| SevaSk/ecoute | 15 | Declining | stale | 0 | 0% | 0 |
+| SevaSk/ecoute | 14 | Declining | stale | 0 | 0% | 0 |
 | transcriptionstream/transcriptionstream | 13 | Declining | stale | 0 | 0% | 0 |
-| kyutai-labs/delayed-streams-modeling | 12 | Declining | stale | 0 | 0% | 0 |
+| kyutai-labs/delayed-streams-modeling | 11 | Declining | stale | 0 | 0% | 0 |
 | kaldi-asr/kaldi | 9 | Abandoned | stale | 0 | 0% | 0 |
 | huggingface/distil-whisper | 4 | Abandoned | stale | 0 | 0% | 0 |
 | DrDroidLab/voicesummary | 2 | Declining | stale | 0 | 0% | 2 |
 
 ## Adjacent (deliberately not listed here)
 
-- **pipecat-ai/pipecat** (17,397★) — realtime voice-*agent* framework — building bots that talk, not transcribing meetings (see voice-agents report)
-- **livekit/agents** (15,315★) — voice-agent framework with transcription as a component — see voice-agents report
-- **TEN-framework/ten-framework** (11,242★) — conversational voice-AI agent framework — see voice-agents report
-- **Macoron/whisper.unity** (763★) — whisper.cpp in Unity — game/XR captioning, not meetings
+- **pipecat-ai/pipecat** (17,534★) — realtime voice-*agent* framework — building bots that talk, not transcribing meetings (see voice-agents report)
+- **livekit/agents** (15,413★) — voice-agent framework with transcription as a component — see voice-agents report
+- **TEN-framework/ten-framework** (11,250★) — conversational voice-AI agent framework — see voice-agents report
+- **Macoron/whisper.unity** (762★) — whisper.cpp in Unity — game/XR captioning, not meetings
 - **kaiser-data/claude-code-langfuse-tracing** (3★) — transcript observability for *Claude Code sessions*, not audio conversations
-- **coqui-ai/TTS** (46,270★) — text-to-*speech* — the other direction; see voice-agents report
+- **coqui-ai/TTS** (46,288★) — text-to-*speech* — the other direction; see voice-agents report
 
 ## Methodology & caveats
 
@@ -333,4 +330,4 @@ Bus factor = commit concentration (1 = single-maintainer risk). Several of the d
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity.
 
-<sub>Tools covered: 32 · Snapshot: 2026-11-23T16:50:13.482Z</sub>
+<sub>Tools covered: 32 · Snapshot: 2026-11-30T17:51:18.224Z</sub>

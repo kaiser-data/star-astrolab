@@ -3,9 +3,9 @@
   "title": "AI Agent Orchestration \u2014 Landscape Report",
   "file": "agent-orchestration.md",
   "category": "AI / Agents",
-  "summary": "37 agent-orchestration tools (1,586,476\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
+  "summary": "37 agent-orchestration tools (1,593,491\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
   "tool_count": 37,
-  "total_stars": 1586476,
+  "total_stars": 1593491,
   "categories": {
     "Code-first": 15,
     "Visual": 4,
@@ -16,27 +16,27 @@
   "top_tools": [
     {
       "name": "n8n-io/n8n",
-      "stars": 211911
+      "stars": 212601
     },
     {
       "name": "langgenius/dify",
-      "stars": 161747
+      "stars": 162167
     },
     {
       "name": "langflow-ai/langflow",
-      "stars": 156880
+      "stars": 157037
     },
     {
       "name": "TauricResearch/TradingAgents",
-      "stars": 123575
+      "stars": 124208
     },
     {
       "name": "bytedance/deer-flow",
-      "stars": 85675
+      "stars": 86000
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/agent_orchestration.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

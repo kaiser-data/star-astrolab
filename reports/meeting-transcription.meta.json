@@ -3,9 +3,9 @@
   "title": "Meeting Transcription & Conversation Analysis \u2014 Field Guide",
   "file": "meeting-transcription.md",
   "category": "AI / Voice",
-  "summary": "32 meeting-transcription & conversation-analysis projects (490,490\u2605) across the pipeline: end-to-end notetakers, ASR engines, diarization, live streaming, servers, and transcript analytics \u2014 with a verdict per use case.",
+  "summary": "32 meeting-transcription & conversation-analysis projects (492,926\u2605) across the pipeline: end-to-end notetakers, ASR engines, diarization, live streaming, servers, and transcript analytics \u2014 with a verdict per use case.",
   "tool_count": 32,
-  "total_stars": 490490,
+  "total_stars": 492926,
   "categories": {
     "Meeting assistant (end-to-end)": 7,
     "ASR engine / model": 14,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "openai/whisper",
-      "stars": 113430
+      "stars": 113831
     },
     {
       "name": "ggml-org/whisper.cpp",
-      "stars": 55445
+      "stars": 55702
     },
     {
       "name": "Zackriya-Solutions/meetily",
-      "stars": 32986
+      "stars": 33155
     },
     {
       "name": "SYSTRAN/faster-whisper",
-      "stars": 26961
+      "stars": 27127
     },
     {
       "name": "m-bain/whisperX",
-      "stars": 25621
+      "stars": 26299
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/meeting_transcription.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

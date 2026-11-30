@@ -5,7 +5,7 @@
   "category": "AI / Infrastructure",
   "summary": "Which inference engine to run on a Jetson Orin Nano 8GB, argued against first-party measurements (36.8 tok/s at 0.8B, 14.3 at 4.7B): llama.cpp is the answer, TensorRT-LLM does not target this SKU, the datacenter tier is the wrong machine class \u2014 and the three biggest throughput levers are not engine swaps at all. Covers 26 engines in the dataset plus 3 missing (18,455\u2605).",
   "tool_count": 26,
-  "total_stars": 993026,
+  "total_stars": 997055,
   "categories": {
     "Edge-viable LLM runtime": 7,
     "NVIDIA / Jetson path": 4,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "ollama/ollama",
-      "stars": 187903
+      "stars": 188628
     },
     {
       "name": "ggml-org/llama.cpp",
-      "stars": 136160
+      "stars": 136752
     },
     {
       "name": "vllm-project/vllm",
-      "stars": 97409
+      "stars": 97910
     },
     {
       "name": "nomic-ai/gpt4all",
-      "stars": 77330
+      "stars": 77335
     },
     {
       "name": "ggml-org/whisper.cpp",
-      "stars": 55445
+      "stars": 55702
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/jetson_inference.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

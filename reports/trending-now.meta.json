@@ -3,75 +3,75 @@
   "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
   "file": "trending-now.md",
   "category": "AI / Trends",
-  "summary": "Measured star momentum across 29 data vintages: the 7-day movers, relative breakouts, sustained climbers, 41 new entrants, and what has gone flat.",
-  "tool_count": 109,
-  "total_stars": 7733705,
+  "summary": "Measured star momentum across 30 data vintages: the 7-day movers, relative breakouts, sustained climbers, 44 new entrants, and what has gone flat.",
+  "tool_count": 111,
+  "total_stars": 7865465,
   "categories": {
-    "Risers": 2097,
-    "Breakouts": 1951,
-    "New entrants": 41,
-    "Cooling": 129
+    "Risers": 2142,
+    "Breakouts": 2007,
+    "New entrants": 44,
+    "Cooling": 134
   },
   "top_tools": [
     {
-      "name": "morluto/rea",
-      "stars": 475184
-    },
-    {
       "name": "stablyai/orca",
-      "stars": 134148
+      "stars": 146986
     },
     {
-      "name": "storytold/craft-anything",
-      "stars": 41902
+      "name": "morluto/rea",
+      "stars": 484469
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 213567
     },
     {
       "name": "obra/superpowers",
-      "stars": 324803
+      "stars": 330541
     },
     {
-      "name": "mattpocock/skills",
-      "stars": 331154
+      "name": "HKUDS/CLI-Anything",
+      "stars": 68670
     }
   ],
   "chart_top_series": [
     {
-      "name": "morluto/rea",
-      "value": 11932
-    },
-    {
       "name": "stablyai/orca",
-      "value": 7748
+      "value": 12838
     },
     {
-      "name": "storytold/craft-anything",
-      "value": 7486
-    },
-    {
-      "name": "obra/superpowers",
-      "value": 6434
-    },
-    {
-      "name": "mattpocock/skills",
-      "value": 5496
-    },
-    {
-      "name": "DietrichGebert/ponytail",
-      "value": 5496
+      "name": "morluto/rea",
+      "value": 9285
     },
     {
       "name": "firecrawl/firecrawl",
-      "value": 5392
+      "value": 5941
     },
     {
-      "name": "debpalash/VoiceStudio",
-      "value": 5311
+      "name": "obra/superpowers",
+      "value": 5738
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "value": 5312
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "value": 5256
+    },
+    {
+      "name": "mattpocock/skills",
+      "value": 5066
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "value": 4721
     }
   ],
   "chart_top_title": "Biggest star gains (7d)",
   "chart_cat_title": "Repos by movement type",
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/trending_now.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

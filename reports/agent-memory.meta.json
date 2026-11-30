@@ -3,9 +3,9 @@
   "title": "Agent Memory & Conversational Knowledge Graphs",
   "file": "agent-memory.md",
   "category": "AI / RAG",
-  "summary": "37 agent-memory and conversational-knowledge-graph tools (824,808\u2605): graph-native vs vector-first memory, the stores underneath, chat connectors and meeting capture \u2014 plus a primitive-coverage matrix of which chat signals each tool actually consumes, and a ranked analysis of the ones nobody consumes at all.",
+  "summary": "37 agent-memory and conversational-knowledge-graph tools (829,577\u2605): graph-native vs vector-first memory, the stores underneath, chat connectors and meeting capture \u2014 plus a primitive-coverage matrix of which chat signals each tool actually consumes, and a ranked analysis of the ones nobody consumes at all.",
   "tool_count": 37,
-  "total_stars": 824808,
+  "total_stars": 829577,
   "categories": {
     "Graph-native memory": 7,
     "Vector-first memory": 9,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "mem0ai/mem0",
-      "stars": 69376
+      "stars": 69722
     },
     {
       "name": "vectorize-io/hindsight",
-      "stars": 62863
+      "stars": 64257
     },
     {
       "name": "MemPalace/mempalace",
-      "stars": 60672
+      "stars": 60764
     },
     {
       "name": "milvus-io/milvus",
-      "stars": 46725
+      "stars": 46766
     },
     {
       "name": "HKUDS/LightRAG",
-      "stars": 40834
+      "stars": 40958
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/agent_memory.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

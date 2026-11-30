@@ -1,8 +1,8 @@
 # Token-Savings & Context-Efficiency Tooling
 
-> Derived from **kaiser-data**'s 2,925 starred repos (snapshot `2026-11-23T16:50:13.482Z`), cross-referenced with the repo-similarity graph (2,925 nodes / 9,737 edges, 45 communities).
+> Derived from **kaiser-data**'s 2,963 starred repos (snapshot `2026-11-30T17:51:18.224Z`), cross-referenced with the repo-similarity graph (2,963 nodes / 9,855 edges, 44 communities).
 >
-> Generated 2026-11-23 by `scripts/reports/token_savings.py` (regenerate any time — no API cost).
+> Generated 2026-11-30 by `scripts/reports/token_savings.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/token-savings-top-tools.svg)
 
@@ -13,7 +13,7 @@
 
 ## Executive summary
 
-- **14 token-savings tools** in your stars (**531,816★**), organized by workload:
+- **14 token-savings tools** in your stars (**536,865★**), organized by workload:
   - **Coding agents & codebases** (7): `caveman`, `rtk`, `codegraph`, `context-mode`, `codeburn`, `semble`, `lean-ctx`
   - **Generation & structured prompting** (1): `toon`
   - **Retrieval, RAG & documents** (3): `DeepSeek-OCR`, `dbhub`, `blockify-agentic-data-optimization`
@@ -22,7 +22,7 @@
   - **Methodology / cross-cutting** (1): `Context-Engineering`
 - **Your collection skews hard to coding** — 7 of 14 tools. The big coding sink is *reading the codebase*, so the highest-leverage picks index/search code (`semble`, `codegraph`) or tame tool output (`context-mode`).
 - **Different workload, different layer:** generation savings live in the *prompt/format* (`toon`); retrieval savings in *what you fetch* (`dbhub`, `blockify`); long agents in *session memory* (`claude-mem`); and model-level compression (`llm-compressor`) is a separate concern entirely (cheaper inference, not fewer prompt tokens).
-- **The one integration-free win:** `rtk` (a CLI proxy) claims 60–90% with no per-agent setup — and it's the most-starred here (87,576★).
+- **The one integration-free win:** `rtk` (a CLI proxy) claims 60–90% with no per-agent setup — and it's the most-starred here (88,313★).
 - **Measure first:** `codeburn` shows where tokens actually go before you optimize.
 
 ## Comparison by workload
@@ -31,45 +31,45 @@
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 122,357 (▲1,708) | 79 | very active | Prompt-style skill | ~65% |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 87,576 (▲847) | 75 | very active | Wire-level proxy | 60–90% on dev cmds |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 78,497 (▲767) | 79 | very active | Code index/graph | ~70% |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 34,416 (▲248) | 80 | very active | Tool-output sandbox | 98% on tool output |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 11,893 (▲58) | 79 | very active | Measurement / observability | — (measures) |
-| [MinishLab/semble](https://github.com/MinishLab/semble) | 6,477 (▲45) | 71 | very active | Semantic code search | ~98% vs grep+read |
-| [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | 3,959 (▲4) | 80 | very active | Context layer | qualitative |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 123,913 (▲1,556) | 79 | very active | Prompt-style skill | ~65% |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,313 (▲737) | 75 | very active | Wire-level proxy | 60–90% on dev cmds |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,251 (▲754) | 79 | very active | Code index/graph | ~70% |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 34,627 (▲211) | 80 | very active | Tool-output sandbox | 98% on tool output |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 11,949 (▲56) | 79 | very active | Measurement / observability | — (measures) |
+| [MinishLab/semble](https://github.com/MinishLab/semble) | 6,505 (▲28) | 72 | very active | Semantic code search | ~98% vs grep+read |
+| [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | 3,968 (▲9) | 80 | very active | Context layer | qualitative |
 
 ### Generation & structured prompting
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [toon-format/toon](https://github.com/toon-format/toon) | 25,652 (▲18) | 73 | very active | Compact data format | ~30–50% on structured data |
+| [toon-format/toon](https://github.com/toon-format/toon) | 25,676 (▲24) | 74 | very active | Compact data format | ~30–50% on structured data |
 
 ### Retrieval, RAG & documents
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | 24,188 (▲17) | 6 | stale | Optical context compression | research |
-| [bytebase/dbhub](https://github.com/bytebase/dbhub) | 3,955 (▲95) | 80 | very active | Token-efficient DB access | qualitative |
-| [iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization) | 316 (▲1) | 17 | stale | Data optimization (RAG) | qualitative |
+| [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | 24,201 (▲13) | 6 | stale | Optical context compression | research |
+| [bytebase/dbhub](https://github.com/bytebase/dbhub) | 4,026 (▲71) | 79 | very active | Token-efficient DB access | qualitative |
+| [iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization) | 321 (▲5) | 16 | stale | Data optimization (RAG) | qualitative |
 
 ### Long-running agents & memory
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 119,258 (▲1,706) | 85 | very active | Session compression | qualitative |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 120,825 (▲1,567) | 90 | very active | Session compression | qualitative |
 
 ### Model & inference level
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 3,986 (▲16) | 89 | very active | Model weight compression | n/a (inference, not prompt) |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 4,001 (▲15) | 89 | very active | Model weight compression | n/a (inference, not prompt) |
 
 ### Methodology / cross-cutting
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | 9,286 (▲4) | 16 | stale | Methodology / guide | — (educational) |
+| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | 9,289 (▲3) | 15 | stale | Methodology / guide | — (educational) |
 
 ## Details
 
@@ -77,25 +77,25 @@
 
 _Claude Code, Codex, Cursor, OpenCode, Hermes — the biggest token sink for most users, dominated by reading/searching source and tool output._
 
-- **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** · 122,357★ · Go · Hot · health 79 · _Prompt-style skill_ · **~65%**  
+- **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** · 123,913★ · Go · Hot · health 79 · _Prompt-style skill_ · **~65%**  
   Claude Code skill that trims tokens by emitting terse 'caveman' output — cheap to try, trades readability.  
   <sub>topics: ai, anthropic, caveman, claude, claude-code, llm</sub>
-- **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · 87,576★ · Rust · Hot · health 75 · _Wire-level proxy_ · **60–90% on dev cmds**  
+- **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · 88,313★ · Rust · Hot · health 75 · _Wire-level proxy_ · **60–90% on dev cmds**  
   CLI proxy that intercepts common dev commands; integration-free 'install once, save everywhere'.  
   <sub>topics: agentic-coding, ai-coding, anthropic, claude-code, cli, command-line-tool</sub>
-- **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · 78,497★ · TypeScript · Hot · health 79 · _Code index/graph_ · **~70%**  
+- **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · 79,251★ · TypeScript · Hot · health 79 · _Code index/graph_ · **~70%**  
   Pre-indexed code knowledge graph for Claude Code/Codex/Cursor/OpenCode/Hermes — query instead of read.  
   <sub>topics: —</sub>
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · 34,416★ · JavaScript · Rising · health 80 · _Tool-output sandbox_ · **98% on tool output**  
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · 34,627★ · JavaScript · Rising · health 80 · _Tool-output sandbox_ · **98% on tool output**  
   Sandboxes/truncates tool output in the context window; 15 platforms.  
   <sub>topics: claude, claude-code, claude-code-plugins, mcp, skills, codex</sub>
-- **[getagentseal/codeburn](https://github.com/getagentseal/codeburn)** · 11,893★ · TypeScript · Hot · health 79 · _Measurement / observability_ · **— (measures)**  
+- **[getagentseal/codeburn](https://github.com/getagentseal/codeburn)** · 11,949★ · TypeScript · Hot · health 79 · _Measurement / observability_ · **— (measures)**  
   TUI dashboard showing where your Claude Code/Codex/Cursor tokens go. Measure before you optimize.  
   <sub>topics: ai-coding, claude-code, cli, codex, cost-tracking, developer-tools</sub>
-- **[MinishLab/semble](https://github.com/MinishLab/semble)** · 6,477★ · Python · Hot · health 71 · _Semantic code search_ · **~98% vs grep+read**  
+- **[MinishLab/semble](https://github.com/MinishLab/semble)** · 6,505★ · Python · Hot · health 72 · _Semantic code search_ · **~98% vs grep+read**  
   Fast, accurate code search for agents — replaces the grep+read pattern that dominates coding context.  
   <sub>topics: agents, code-search, embeddings, mcp, mcp-server, model-context-protocol</sub>
-- **[yvgude/lean-ctx](https://github.com/yvgude/lean-ctx)** · 3,959★ · Rust · Hot · health 80 · _Context layer_ · **qualitative**  
+- **[yvgude/lean-ctx](https://github.com/yvgude/lean-ctx)** · 3,968★ · Rust · Hot · health 80 · _Context layer_ · **qualitative**  
   Cognitive context layer: 51+ MCP tools, multiple read modes, surgical reads (also in the MCP report).  
   <sub>topics: ai, cursor, llm, mcp, rust, agentic-coding</sub>
 
@@ -103,7 +103,7 @@ _Claude Code, Codex, Cursor, OpenCode, Hermes — the biggest token sink for mos
 
 _When you feed data into prompts or ask for structured output — savings come from a tighter serialization format._
 
-- **[toon-format/toon](https://github.com/toon-format/toon)** · 25,652★ · TypeScript · Hot · health 73 · _Compact data format_ · **~30–50% on structured data**  
+- **[toon-format/toon](https://github.com/toon-format/toon)** · 25,676★ · TypeScript · Hot · health 74 · _Compact data format_ · **~30–50% on structured data**  
   Token-Oriented Object Notation — schema-aware, human-readable replacement for JSON when you feed data into prompts or ask for structured output. Cross-cutting, but lives at the generation/prompt layer.  
   <sub>topics: data-format, llm, serialization, tokenization</sub>
 
@@ -111,13 +111,13 @@ _When you feed data into prompts or ask for structured output — savings come f
 
 _When tokens go to fetched context — keep what you retrieve small and dense._
 
-- **[deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR)** · 24,188★ · Python · Declining · health 6 · _Optical context compression_ · **research**  
+- **[deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR)** · 24,201★ · Python · Declining · health 6 · _Optical context compression_ · **research**  
   'Contexts Optical Compression' — renders document context to images to fit more in window; low health & stale.  
   <sub>topics: —</sub>
-- **[bytebase/dbhub](https://github.com/bytebase/dbhub)** · 3,955★ · TypeScript · Hot · health 80 · _Token-efficient DB access_ · **qualitative**  
+- **[bytebase/dbhub](https://github.com/bytebase/dbhub)** · 4,026★ · TypeScript · Hot · health 79 · _Token-efficient DB access_ · **qualitative**  
   Zero-dependency, token-efficient database MCP server (Postgres/MySQL/SQL Server/…) — keeps query results lean.  
   <sub>topics: ai, claude, database, mcp, mcp-server, claude-ai</sub>
-- **[iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization)** · 316★ · Python · Declining · health 17 · _Data optimization (RAG)_ · **qualitative**  
+- **[iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization)** · 321★ · Python · Declining · health 16 · _Data optimization (RAG)_ · **qualitative**  
   Replaces naive chunking with dense 'blocks' so retrieved context is smaller; declining/low health.  
   <sub>topics: —</sub>
 
@@ -125,7 +125,7 @@ _When tokens go to fetched context — keep what you retrieve small and dense._
 
 _Multi-session work where re-sending history is the cost — compress and persist instead._
 
-- **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · 119,258★ · TypeScript · Hot · health 85 · _Session compression_ · **qualitative**  
+- **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · 120,825★ · TypeScript · Hot · health 90 · _Session compression_ · **qualitative**  
   Compresses & persists session context across runs so long projects don't re-pay for history (also in the Memory report).  
   <sub>topics: ai, ai-agents, ai-memory, anthropic, artificial-intelligence, claude</sub>
 
@@ -133,7 +133,7 @@ _Multi-session work where re-sending history is the cost — compress and persis
 
 _A different layer: shrink the *model* for cheaper inference (doesn't reduce your prompt tokens)._
 
-- **[vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor)** · 3,986★ · Python · Mature · health 89 · _Model weight compression_ · **n/a (inference, not prompt)**  
+- **[vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor)** · 4,001★ · Python · Mature · health 89 · _Model weight compression_ · **n/a (inference, not prompt)**  
   Compresses model *weights* for cheaper/faster inference — a different layer than prompt-token savings; included for contrast.  
   <sub>topics: compression, quantization</sub>
 
@@ -141,7 +141,7 @@ _A different layer: shrink the *model* for cheaper inference (doesn't reduce you
 
 _Principles that apply across every workload above._
 
-- **[jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** · 9,286★ · Python · Declining · health 16 · _Methodology / guide_ · **— (educational)**  
+- **[jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** · 9,289★ · Python · Declining · health 15 · _Methodology / guide_ · **— (educational)**  
   A guide to filling the context window with just the right info — concepts that apply to every workload above; stale.  
   <sub>topics: —</sub>
 
@@ -162,7 +162,7 @@ Because they hit different layers, a strong setup combines several:
 ## Recommendations
 
 **For coding agents (most people):**
-1. `rtk-ai/rtk` — best general, integration-free reduction (60–90%, 87,576★, health 75).
+1. `rtk-ai/rtk` — best general, integration-free reduction (60–90%, 88,313★, health 75).
 2. `MinishLab/semble` (sharpest claim) or `colbymchenry/codegraph` (most adopted) — kill the read-the-codebase cost.
 3. `mksglu/context-mode` — pair on top to tame tool output.
 
@@ -177,33 +177,33 @@ Low health and/or stale — verify before relying on:
 | Tool | Workload | Health | Lifecycle | Last push |
 |---|---|---|---|---|
 | [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | Retrieval, RAG & documents | 6 | Declining | 10mo ago |
-| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | Methodology / cross-cutting | 16 | Declining | 8mo ago |
-| [iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization) | Retrieval, RAG & documents | 17 | Declining | 7mo ago |
+| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | Methodology / cross-cutting | 15 | Declining | 9mo ago |
+| [iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization) | Retrieval, RAG & documents | 16 | Declining | 7mo ago |
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 14 tools span **8 of the graph's 45 communities** — token-savings is a cross-cutting concern, not a single cluster.
+**Community clustering.** These 14 tools span **10 of the graph's 44 communities** — token-savings is a cross-cutting concern, not a single cluster.
 
-- **Community 13** (3): `rtk-ai/rtk`, `getagentseal/codeburn`, `yvgude/lean-ctx`
-- **Community 21** (2): `colbymchenry/codegraph`, `mksglu/context-mode`
-- **Community 24** (2): `MinishLab/semble`, `bytebase/dbhub`
-- **Community 22** (2): `toon-format/toon`, `thedotmack/claude-mem`
-- **Community 2** (2): `iternal-technologies-partners/blockify-agentic-data-optimization`, `jasontang-ai/Context-Engineering`
+- **Community 25** (2): `rtk-ai/rtk`, `yvgude/lean-ctx`
+- **Community 20** (2): `colbymchenry/codegraph`, `mksglu/context-mode`
+- **Community 14** (2): `bytebase/dbhub`, `thedotmack/claude-mem`
+- **Community 0** (2): `iternal-technologies-partners/blockify-agentic-data-optimization`, `jasontang-ai/Context-Engineering`
 
 **Centrality (PageRank in the full 1,071-repo graph):**
 
-- `mksglu/context-mode` — PageRank 0.0007
+- `mksglu/context-mode` — PageRank 0.0008
 - `yvgude/lean-ctx` — PageRank 0.0005
-- `vllm-project/llm-compressor` — PageRank 0.0004
-- `getagentseal/codeburn` — PageRank 0.0004
 - `bytebase/dbhub` — PageRank 0.0004
-- `rtk-ai/rtk` — PageRank 0.0003
+- `vllm-project/llm-compressor` — PageRank 0.0004
+- `getagentseal/codeburn` — PageRank 0.0003
 - `JuliusBrussee/caveman` — PageRank 0.0003
+- `rtk-ai/rtk` — PageRank 0.0003
 - `deepseek-ai/DeepSeek-OCR` — PageRank 0.0003
 
 **Direct links between these tools** (similarity edges where both endpoints are in this report):
 
-- `yvgude/lean-ctx` ⇄ `rtk-ai/rtk` (w=0.435) — topics: llm, rust, agentic-coding, claude-code; authors: dependabot[bot]
+- `yvgude/lean-ctx` ⇄ `rtk-ai/rtk` (w=0.414) — topics: llm, rust, agentic-coding, claude-code; authors: dependabot[bot]
+- `thedotmack/claude-mem` ⇄ `bytebase/dbhub` (w=0.226) — topics: ai, claude, claude-code, sqlite; authors: claude
 
 ## Methodology & caveats
 
@@ -212,4 +212,4 @@ Low health and/or stale — verify before relying on:
 - **% savings are vendor-claimed**, measured on the projects' own workloads — not verified here. Real savings depend heavily on *your* usage pattern.
 - **Metrics** (health, lifecycle, days_since_push) are precomputed at snapshot time and may lag GitHub. Re-run after a fresh `classified.json` to refresh.
 
-<sub>Tools covered: 14 across 6 workloads · Snapshot: 2026-11-23T16:50:13.482Z</sub>
+<sub>Tools covered: 14 across 6 workloads · Snapshot: 2026-11-30T17:51:18.224Z</sub>

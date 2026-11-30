@@ -1,8 +1,8 @@
 # The AI Engineer's Stack — What's Fundamental, Must-Have, and Trending
 
-> Derived from **kaiser-data**'s 2,925 starred repos (snapshot `2026-11-23T16:50:13.482Z`), cross-referenced with the repo-similarity graph (2,925 nodes / 9,737 edges, 45 communities) and the 2026 AI-engineering landscape.
+> Derived from **kaiser-data**'s 2,963 starred repos (snapshot `2026-11-30T17:51:18.224Z`), cross-referenced with the repo-similarity graph (2,963 nodes / 9,855 edges, 44 communities) and the 2026 AI-engineering landscape.
 >
-> Generated 2026-11-23 by `scripts/reports/ai_engineer_stack.py` (regenerate any time — no API cost).
+> Generated 2026-11-30 by `scripts/reports/ai_engineer_stack.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/ai-engineer-stack-top-tools.svg)
 
@@ -21,129 +21,129 @@ In 2026 the **model layer is commoditizing** — model differences matter less e
 
 **Bedrock you must understand.** Long-lived base libraries and learning resources. Tools change; these don't. If you can't explain these, you're assembling black boxes.
 
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** · 169,373★ · _Base & training_  
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** · 169,433★ · _Base & training_  
   The model-definition framework — the de-facto way to load/run almost any open model. Know it cold.
-- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** · 136,160★ · _Inference & serving_  
+- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** · 136,752★ · _Inference & serving_  
   Inference in C/C++ — the primitive behind on-device/edge LLMs; teaches you what quantization actually costs.
-- **[microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)** · 124,074★ · _Learning_  
+- **[microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)** · 124,602★ · _Learning_  
   21-lesson on-ramp to building with generative AI — the gentle starting point.
-- **[openai/whisper](https://github.com/openai/whisper)** · 113,430★ · _Voice & multimodal_  
+- **[openai/whisper](https://github.com/openai/whisper)** · 113,831★ · _Voice & multimodal_  
   The reference open ASR model — the baseline for any speech-in pipeline.
-- **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** · 108,908★ · _Learning_  
+- **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** · 109,343★ · _Learning_  
   Build a GPT in PyTorch step by step — the single best way to actually understand what you're orchestrating.
-- **[mlabonne/llm-course](https://github.com/mlabonne/llm-course)** · 85,189★ · _Learning_  
+- **[mlabonne/llm-course](https://github.com/mlabonne/llm-course)** · 85,351★ · _Learning_  
   Roadmap + notebooks from fundamentals to deployment — the structured curriculum.
-- **[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)** · 80,313★ · _Learning_  
+- **[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)** · 80,472★ · _Learning_  
   The canonical prompt-engineering reference — still load-bearing in an agentic world.
-- **[labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations)** · 67,788★ · _Learning_  
+- **[labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations)** · 67,813★ · _Learning_  
   60+ annotated paper implementations — read the architectures, don't just import them.
-- **[deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed)** · 43,354★ · _Base & training_  
+- **[deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed)** · 43,378★ · _Base & training_  
   Training-optimization library (ZeRO, offload) — how large models actually get trained on real hardware.
-- **[facebookresearch/faiss](https://github.com/facebookresearch/faiss)** · 41,887★ · _Vector store_  
+- **[facebookresearch/faiss](https://github.com/facebookresearch/faiss)** · 41,983★ · _Vector store_  
   The original similarity-search library — the math under every vector DB; understand it before reaching for one.
-- **[karpathy/llm.c](https://github.com/karpathy/llm.c)** · 31,529★ · _Learning_  
+- **[karpathy/llm.c](https://github.com/karpathy/llm.c)** · 31,591★ · _Learning_  
   LLM training in raw C/CUDA — strips away the framework to show the actual compute.
-- **[Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning)** · 31,467★ · _Base & training_  
+- **[Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning)** · 31,480★ · _Base & training_  
   Structured PyTorch training — the bridge between research code and reproducible training runs.
-- **[NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)** · 30,516★ · _RAG & retrieval_  
+- **[NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)** · 30,583★ · _RAG & retrieval_  
   A catalog of advanced RAG techniques with code — the reference when naive RAG isn't enough.
 
 ### Must-have (20)
 
 **Your default production toolkit.** The repos you reach for on basically every project — the boring, load-bearing choices. Master integration, not novelty.
 
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · 207,626★ · _Data & ingestion_  
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · 213,567★ · _Data & ingestion_  
   Search/scrape/crawl the web into LLM-ready data — the ingestion default for RAG & agents.
-- **[ollama/ollama](https://github.com/ollama/ollama)** · 187,903★ · _Inference & serving_  
+- **[ollama/ollama](https://github.com/ollama/ollama)** · 188,628★ · _Inference & serving_  
   One command to run open models locally — the dev-loop and prototyping default.
-- **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** · 149,958★ · _Orchestration & agents_  
+- **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** · 150,190★ · _Orchestration & agents_  
   The most-deployed agent/LLM framework — the lingua franca; you'll read code that uses it even if you don't.
-- **[vllm-project/vllm](https://github.com/vllm-project/vllm)** · 97,409★ · _Inference & serving_  
+- **[vllm-project/vllm](https://github.com/vllm-project/vllm)** · 97,910★ · _Inference & serving_  
   High-throughput serving engine (PagedAttention) — the production answer for self-hosting at scale.
-- **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** · 94,593★ · _RAG & retrieval_  
+- **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** · 94,955★ · _RAG & retrieval_  
   Batteries-included RAG engine with deep document understanding — RAG as a deployable product.
-- **[unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)** · 87,718★ · _Data & ingestion_  
+- **[unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)** · 88,177★ · _Data & ingestion_  
   LLM-friendly open crawler/scraper — self-hosted ingestion when you don't want an API.
-- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** · 80,066★ · _Fine-tuning_  
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** · 80,548★ · _Fine-tuning_  
   2× faster, lower-memory LoRA/QLoRA fine-tuning — the practical fine-tuning default.
-- **[hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory)** · 76,242★ · _Fine-tuning_  
+- **[hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory)** · 76,330★ · _Fine-tuning_  
   Unified fine-tuning UI/CLI for 100+ models — the no-code-ish path to a tuned model.
-- **[BerriAI/litellm](https://github.com/BerriAI/litellm)** · 63,771★ · _Inference & serving_  
+- **[BerriAI/litellm](https://github.com/BerriAI/litellm)** · 64,181★ · _Inference & serving_  
   OpenAI-compatible gateway to 100+ LLMs — swap/route/budget models from one endpoint. Non-negotiable glue.
-- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** · 61,201★ · _Orchestration & agents_  
+- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** · 61,386★ · _Orchestration & agents_  
   Role-playing multi-agent orchestration — the popular 'team of agents' framework.
-- **[run-llama/llama_index](https://github.com/run-llama/llama_index)** · 52,987★ · _RAG & retrieval_  
+- **[run-llama/llama_index](https://github.com/run-llama/llama_index)** · 53,084★ · _RAG & retrieval_  
   The leading data/RAG framework — connectors, indexing, query engines; the RAG default alongside LangChain.
-- **[mudler/LocalAI](https://github.com/mudler/LocalAI)** · 50,513★ · _Inference & serving_  
+- **[mudler/LocalAI](https://github.com/mudler/LocalAI)** · 50,628★ · _Inference & serving_  
   OpenAI-compatible local engine (LLM/vision/voice) — self-host the whole API surface.
-- **[milvus-io/milvus](https://github.com/milvus-io/milvus)** · 46,725★ · _Vector store_  
+- **[milvus-io/milvus](https://github.com/milvus-io/milvus)** · 46,766★ · _Vector store_  
   Cloud-native vector DB built for massive scale — when you outgrow a single box.
-- **[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)** · 45,310★ · _Orchestration & agents_  
+- **[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)** · 45,621★ · _Orchestration & agents_  
   Explicit graphs over implicit chains — the 2026 standard for *production-grade* agent control flow.
-- **[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)** · 39,194★ · _Orchestration & agents_  
+- **[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)** · 39,320★ · _Orchestration & agents_  
   Program — don't prompt — LLMs; compile prompts against metrics. The antidote to prompt-spaghetti.
-- **[sgl-project/sglang](https://github.com/sgl-project/sglang)** · 38,983★ · _Inference & serving_  
+- **[sgl-project/sglang](https://github.com/sgl-project/sglang)** · 39,220★ · _Inference & serving_  
   Fast serving with structured-output + prefix-cache wins — vLLM's main rival; learn both.
-- **[langfuse/langfuse](https://github.com/langfuse/langfuse)** · 37,754★ · _Eval & observability_  
+- **[langfuse/langfuse](https://github.com/langfuse/langfuse)** · 38,017★ · _Eval & observability_  
   Open-source LLM tracing/evals/prompts — you can't ship what you can't see (you run this).
-- **[qdrant/qdrant](https://github.com/qdrant/qdrant)** · 35,675★ · _Vector store_  
+- **[qdrant/qdrant](https://github.com/qdrant/qdrant)** · 35,792★ · _Vector store_  
   High-performance Rust vector DB — the popular standalone choice; great filtering.
-- **[huggingface/smolagents](https://github.com/huggingface/smolagents)** · 30,500★ · _Orchestration & agents_  
+- **[huggingface/smolagents](https://github.com/huggingface/smolagents)** · 30,598★ · _Orchestration & agents_  
   Barebones code-writing agents — the minimal mental model of what an agent loop *is*.
-- **[chroma-core/chroma](https://github.com/chroma-core/chroma)** · 29,733★ · _Vector store_  
+- **[chroma-core/chroma](https://github.com/chroma-core/chroma)** · 29,807★ · _Vector store_  
   The 'just works' embedded vector store — fastest path from zero to a working RAG.
 
 ### Trending (24)
 
 **Where the energy is right now (2026).** Fast-moving, high-upside, often unstable. Learn these to stay current and to find differentiated things to build.
 
-- **[obra/superpowers](https://github.com/obra/superpowers)** · 324,803★ · _Coding agents & MCP_  
+- **[obra/superpowers](https://github.com/obra/superpowers)** · 330,541★ · _Coding agents & MCP_  
   The headline agentic-skills framework — the most-starred repo in this whole set.
-- **[anthropics/skills](https://github.com/anthropics/skills)** · 199,342★ · _Coding agents & MCP_  
+- **[anthropics/skills](https://github.com/anthropics/skills)** · 202,694★ · _Coding agents & MCP_  
   Agent Skills — on-demand capability that's displacing always-on prompt bloat.
-- **[anthropics/claude-code](https://github.com/anthropics/claude-code)** · 156,795★ · _Coding agents & MCP_  
+- **[anthropics/claude-code](https://github.com/anthropics/claude-code)** · 157,615★ · _Coding agents & MCP_  
   The agentic coding CLI — the flagship of the coding-agent wave (full ecosystem in the cc-setups report).
-- **[github/spec-kit](https://github.com/github/spec-kit)** · 151,130★ · _Coding agents & MCP_  
+- **[github/spec-kit](https://github.com/github/spec-kit)** · 153,098★ · _Coding agents & MCP_  
   Spec-driven development toolkit — the 'write the spec, let the agent build' workflow.
-- **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** · 123,575★ · _Orchestration & agents_  
+- **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** · 124,208★ · _Orchestration & agents_  
   Multi-agent trading framework — the template for *vertical* agent systems with real domain logic.
-- **[browser-use/browser-use](https://github.com/browser-use/browser-use)** · 121,843★ · _Orchestration & agents_  
+- **[browser-use/browser-use](https://github.com/browser-use/browser-use)** · 122,404★ · _Orchestration & agents_  
   Let agents drive real browsers — the computer-use frontier; high promise, still flaky.
-- **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** · 109,023★ · _Coding agents & MCP_  
+- **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** · 109,432★ · _Coding agents & MCP_  
   Gemini's terminal agent — the third major CLI harness; useful for model-shopping.
-- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** · 98,418★ · _Coding agents & MCP_  
+- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** · 98,666★ · _Coding agents & MCP_  
   The community MCP index — discovery for the fastest-growing integration ecosystem.
-- **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** · 94,149★ · _Coding agents & MCP_  
+- **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** · 94,620★ · _Coding agents & MCP_  
   Open autonomous software-engineering agent — the OSS face of the SWE-agent race.
-- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** · 92,190★ · _Coding agents & MCP_  
+- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** · 92,377★ · _Coding agents & MCP_  
   Reference MCP servers — MCP is the emerging standard for wiring tools/data into any agent.
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** · 85,675★ · _Orchestration & agents_  
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** · 86,000★ · _Orchestration & agents_  
   Long-horizon research+code SuperAgent — the 'deep research' pattern as a harness.
-- **[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · 75,547★ · _Coding agents & MCP_  
+- **[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · 76,068★ · _Coding agents & MCP_  
   Lighter-weight spec-driven development — agree on a change spec with the agent before it writes code.
-- **[mem0ai/mem0](https://github.com/mem0ai/mem0)** · 69,376★ · _Memory_  
+- **[mem0ai/mem0](https://github.com/mem0ai/mem0)** · 69,722★ · _Memory_  
   Universal memory layer for agents — the most-adopted bet on the unsolved memory problem.
-- **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** · 60,672★ · _Memory_  
+- **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** · 60,764★ · _Memory_  
   Best-benchmarked open memory system — a strong contender in a still-open race.
-- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 53,568★ · _Orchestration & agents_  
+- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 54,764★ · _Orchestration & agents_  
   Browser-automation CLI for agents — the lighter, scriptable take on web agents.
-- **[Aider-AI/aider](https://github.com/Aider-AI/aider)** · 50,228★ · _Coding agents & MCP_  
+- **[Aider-AI/aider](https://github.com/Aider-AI/aider)** · 50,321★ · _Coding agents & MCP_  
   AI pair-programming in the terminal with tight git integration — a beloved daily driver.
-- **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43,268★ · _Orchestration & agents_  
+- **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43,342★ · _Orchestration & agents_  
   Build/run/manage agent platforms — a fast-rising full-stack agent framework.
-- **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** · 40,834★ · _RAG & retrieval_  
+- **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** · 40,958★ · _RAG & retrieval_  
   Graph-augmented RAG that's simple and fast — the practical face of 'RAG beyond chunks'.
-- **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** · 40,761★ · _RAG & retrieval_  
+- **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** · 40,847★ · _RAG & retrieval_  
   Vectorless, reasoning-based retrieval — a bet that reasoning can replace embeddings.
-- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · 40,058★ · _Coding agents & MCP_  
+- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · 40,347★ · _Coding agents & MCP_  
   Playwright as an MCP server — reliable, structured web control for agents.
-- **[google/langextract](https://github.com/google/langextract)** · 39,351★ · _Data & ingestion_  
+- **[google/langextract](https://github.com/google/langextract)** · 39,410★ · _Data & ingestion_  
   Structured extraction from unstructured text — turning documents into typed data.
-- **[microsoft/graphrag](https://github.com/microsoft/graphrag)** · 36,727★ · _RAG & retrieval_  
+- **[microsoft/graphrag](https://github.com/microsoft/graphrag)** · 36,786★ · _RAG & retrieval_  
   Graph-based RAG — structure-aware retrieval for global/whole-corpus questions.
-- **[comet-ml/opik](https://github.com/comet-ml/opik)** · 23,491★ · _Eval & observability_  
+- **[comet-ml/opik](https://github.com/comet-ml/opik)** · 23,530★ · _Eval & observability_  
   Eval-first LLM/agent observability — measuring agents, not just logging them.
-- **[Arize-ai/phoenix](https://github.com/Arize-ai/phoenix)** · 12,384★ · _Eval & observability_  
+- **[Arize-ai/phoenix](https://github.com/Arize-ai/phoenix)** · 12,490★ · _Eval & observability_  
   OpenTelemetry-based AI observability & eval — standards-based tracing for agents.
 
 ## What's solved vs. what's still frontier
@@ -187,21 +187,21 @@ Ranked by a momentum signal (Hot/Rising lifecycle + recent age + 90-day commit v
 
 | Repo | Tier | ★ Stars | Age | 90d commits | Last push | Momentum |
 |---|---|---|---|---|---|---|
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Trending | 60,672 | 7mo | 805 | 0d ago | 7 |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Trending | 53,568 | 10mo | 231 | 0d ago | 7 |
-| [github/spec-kit](https://github.com/github/spec-kit) | Trending | 151,130 | 1.3y | 620 | 0d ago | 5 |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Trending | 109,023 | 1.6y | 253 | 1d ago | 5 |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Trending | 98,418 | 2.0y | 4488 | 0d ago | 5 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Trending | 85,675 | 1.6y | 1955 | 0d ago | 5 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Trending | 75,547 | 1.3y | 266 | 0d ago | 5 |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Trending | 40,761 | 1.6y | 216 | 2d ago | 5 |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Trending | 40,058 | 1.7y | 64 | 5d ago | 5 |
-| [google/langextract](https://github.com/google/langextract) | Trending | 39,351 | 1.4y | 37 | 0d ago | 4 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Must-have | 207,626 | 2.6y | 779 | 0d ago | 2 |
-| [ollama/ollama](https://github.com/ollama/ollama) | Must-have | 187,903 | 3.4y | 343 | 1d ago | 2 |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | Fundamental | 169,373 | 8.1y | 1224 | 0d ago | 2 |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Trending | 156,795 | 1.8y | 372 | 0d ago | 2 |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Must-have | 149,958 | 4.1y | 600 | 0d ago | 2 |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Trending | 60,764 | 8mo | 755 | 3d ago | 7 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Trending | 54,764 | 10mo | 251 | 4d ago | 7 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Trending | 157,615 | 1.8y | 445 | 0d ago | 5 |
+| [github/spec-kit](https://github.com/github/spec-kit) | Trending | 153,098 | 1.3y | 630 | 0d ago | 5 |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Trending | 109,432 | 1.6y | 257 | 1d ago | 5 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Trending | 86,000 | 1.6y | 2027 | 0d ago | 5 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Trending | 76,068 | 1.3y | 267 | 0d ago | 5 |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Trending | 40,847 | 1.7y | 199 | 0d ago | 5 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Trending | 40,347 | 1.7y | 60 | 0d ago | 5 |
+| [google/langextract](https://github.com/google/langextract) | Trending | 39,410 | 1.4y | 52 | 1d ago | 5 |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | Must-have | 30,598 | 2.0y | 30 | 0d ago | 4 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Must-have | 213,567 | 2.6y | 809 | 0d ago | 2 |
+| [ollama/ollama](https://github.com/ollama/ollama) | Must-have | 188,628 | 3.4y | 324 | 1d ago | 2 |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | Fundamental | 169,433 | 8.1y | 1285 | 0d ago | 2 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Must-have | 150,190 | 4.1y | 609 | 0d ago | 2 |
 
 ## Projects to build (with the repos)
 
@@ -225,89 +225,89 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Repo | Tier | Layer | Lang | ★ Stars | Lifecycle | Health | Activity | Last push | Age |
 |---|---|---|---|---|---|---|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | Trending | Coding agents & MCP | Shell | 324,803 (▲6,434) | Mature | 62 | active | 20d ago | 1.1y |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Must-have | Data & ingestion | TypeScript | 207,626 (▲5,392) | Mature | 89 | very active | 0d ago | 2.6y |
-| [anthropics/skills](https://github.com/anthropics/skills) | Trending | Coding agents & MCP | Python | 199,342 (▲3,622) | Mature | 49 | active | 7d ago | 1.2y |
-| [ollama/ollama](https://github.com/ollama/ollama) | Must-have | Inference & serving | Go | 187,903 (▲695) | Classic | 83 | very active | 1d ago | 3.4y |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | Fundamental | Base & training | Python | 169,373 (▲350) | Classic | 100 | very active | 0d ago | 8.1y |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Trending | Coding agents & MCP | TypeScript | 156,795 (▲924) | Mature | 79 | very active | 0d ago | 1.8y |
-| [github/spec-kit](https://github.com/github/spec-kit) | Trending | Coding agents & MCP | Python | 151,130 (▲1,084) | Hot | 84 | very active | 0d ago | 1.3y |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Must-have | Orchestration & agents | Python | 149,958 (▲313) | Classic | 89 | very active | 0d ago | 4.1y |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | Fundamental | Inference & serving | C++ | 136,160 (▲891) | Classic | 99 | very active | 0d ago | 3.7y |
-| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Fundamental | Learning | Jupyter Notebook | 124,074 (▲408) | Classic | 70 | very active | 5d ago | 3.4y |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Trending | Orchestration & agents | Python | 123,575 (▲769) | Mature | 78 | very active | 7d ago | 1.9y |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Trending | Orchestration & agents | Python | 121,843 (▲650) | Mature | 79 | very active | 2d ago | 2.1y |
-| [openai/whisper](https://github.com/openai/whisper) | Fundamental | Voice & multimodal | Python | 113,430 (▲636) | Mature | 35 | slowing | 2mo ago | 4.2y |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Trending | Coding agents & MCP | TypeScript | 109,023 (▲157) | Hot | 95 | very active | 1d ago | 1.6y |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Fundamental | Learning | Jupyter Notebook | 108,908 (▲405) | Classic | 63 | very active | 1d ago | 3.3y |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Trending | Coding agents & MCP | — | 98,418 (▲659) | Hot | 60 | very active | 0d ago | 2.0y |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | Must-have | Inference & serving | Python | 97,409 (▲381) | Classic | 99 | very active | 0d ago | 3.8y |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Must-have | RAG & retrieval | Go | 94,593 (▲349) | Mature | 99 | very active | 0d ago | 3.0y |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | Trending | Coding agents & MCP | TypeScript | 94,149 (▲567) | Mature | 84 | very active | 0d ago | 2.7y |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | Trending | Coding agents & MCP | TypeScript | 92,190 (▲149) | Mature | 80 | very active | 4d ago | 2.0y |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Must-have | Data & ingestion | Python | 87,718 (▲284) | Mature | 79 | very active | 0d ago | 2.5y |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Trending | Orchestration & agents | Python | 85,675 (▲280) | Hot | 89 | very active | 0d ago | 1.6y |
-| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | Fundamental | Learning | — | 85,189 (▲64) | Declining | 9 | stale | 9mo ago | 3.4y |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Fundamental | Learning | MDX | 80,313 (▲192) | Declining | 11 | stale | 8mo ago | 3.9y |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Must-have | Fine-tuning | Python | 80,066 (▲465) | Mature | 80 | very active | 0d ago | 3.0y |
-| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Must-have | Fine-tuning | Python | 76,242 (▲175) | Classic | 77 | very active | 0d ago | 3.5y |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Trending | Coding agents & MCP | TypeScript | 75,547 (▲579) | Hot | 78 | very active | 0d ago | 1.3y |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Trending | Memory | Python | 69,376 (▲314) | Classic | 89 | very active | 0d ago | 3.4y |
-| [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Fundamental | Learning | Python | 67,788 (▲34) | Mature | 46 | active | 21d ago | 6.3y |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | Must-have | Inference & serving | Python | 63,771 (▲428) | Classic | 99 | very active | 0d ago | 3.3y |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Must-have | Orchestration & agents | Python | 61,201 (▲213) | Classic | 93 | very active | 0d ago | 3.1y |
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Trending | Memory | Python | 60,672 (▲96) | Hot | 76 | very active | 0d ago | 7mo |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Trending | Orchestration & agents | Rust | 53,568 (▲1,699) | Hot | 83 | very active | 0d ago | 10mo |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | Must-have | RAG & retrieval | Python | 52,987 (▲66) | Classic | 96 | very active | 4d ago | 4.1y |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | Must-have | Inference & serving | Go | 50,513 (▲121) | Classic | 79 | very active | 0d ago | 3.7y |
-| [Aider-AI/aider](https://github.com/Aider-AI/aider) | Trending | Coding agents & MCP | Python | 50,228 (▲87) | Declining | 21 | stale | 6mo ago | 3.5y |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | Must-have | Vector store | Go | 46,725 (▲51) | Classic | 99 | very active | 0d ago | 7.2y |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | Must-have | Orchestration & agents | Python | 45,310 (▲286) | Classic | 78 | very active | 2d ago | 3.3y |
-| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | Fundamental | Base & training | Python | 43,354 (▲23) | Classic | 97 | very active | 0d ago | 6.8y |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | Trending | Orchestration & agents | Python | 43,268 (▲61) | Classic | 97 | very active | 0d ago | 4.6y |
-| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | Fundamental | Vector store | C++ | 41,887 (▲157) | Classic | 94 | very active | 0d ago | 9.8y |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Trending | RAG & retrieval | Python | 40,834 (▲115) | Mature | 79 | very active | 0d ago | 2.1y |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Trending | RAG & retrieval | Python | 40,761 (▲309) | Hot | 76 | very active | 2d ago | 1.6y |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Trending | Coding agents & MCP | TypeScript | 40,058 (▲326) | Hot | 81 | very active | 5d ago | 1.7y |
-| [google/langextract](https://github.com/google/langextract) | Trending | Data & ingestion | Python | 39,351 (▲29) | Hot | 70 | very active | 0d ago | 1.4y |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | Must-have | Orchestration & agents | Python | 39,194 (▲103) | Classic | 78 | very active | 2d ago | 3.9y |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | Must-have | Inference & serving | Python | 38,983 (▲41) | Mature | 99 | very active | 0d ago | 2.9y |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Must-have | Eval & observability | TypeScript | 37,754 (▲265) | Classic | 94 | very active | 0d ago | 3.5y |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Trending | RAG & retrieval | Python | 36,727 (▲71) | Mature | 66 | active | 0d ago | 2.7y |
-| [qdrant/qdrant](https://github.com/qdrant/qdrant) | Must-have | Vector store | Rust | 35,675 (▲83) | Classic | 88 | very active | 0d ago | 6.5y |
-| [karpathy/llm.c](https://github.com/karpathy/llm.c) | Fundamental | Learning | Cuda | 31,529 (▲39) | Abandoned | 4 | stale | 1.4y ago | 2.6y |
-| [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Fundamental | Base & training | Python | 31,467 (▲17) | Classic | 69 | active | 0d ago | 7.7y |
-| [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | Fundamental | RAG & retrieval | Jupyter Notebook | 30,516 (▲136) | Mature | 60 | very active | 22d ago | 2.4y |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | Must-have | Orchestration & agents | Python | 30,500 (▲110) | Mature | 68 | very active | 0d ago | 2.0y |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | Must-have | Vector store | Rust | 29,733 (▲38) | Classic | 79 | very active | 3d ago | 4.1y |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | Trending | Eval & observability | Java | 23,491 (▲49) | Classic | 94 | very active | 0d ago | 3.5y |
-| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Trending | Eval & observability | Python | 12,384 (▲70) | Classic | 83 | very active | 0d ago | 4.0y |
+| [obra/superpowers](https://github.com/obra/superpowers) | Trending | Coding agents & MCP | Shell | 330,541 (▲5,738) | Mature | 64 | active | 3d ago | 1.1y |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Must-have | Data & ingestion | TypeScript | 213,567 (▲5,941) | Mature | 79 | very active | 0d ago | 2.6y |
+| [anthropics/skills](https://github.com/anthropics/skills) | Trending | Coding agents & MCP | Python | 202,694 (▲3,352) | Mature | 48 | active | 14d ago | 1.2y |
+| [ollama/ollama](https://github.com/ollama/ollama) | Must-have | Inference & serving | Go | 188,628 (▲725) | Classic | 83 | very active | 1d ago | 3.4y |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | Fundamental | Base & training | Python | 169,433 (▲60) | Classic | 100 | very active | 0d ago | 8.1y |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Trending | Coding agents & MCP | TypeScript | 157,615 (▲820) | Hot | 79 | very active | 0d ago | 1.8y |
+| [github/spec-kit](https://github.com/github/spec-kit) | Trending | Coding agents & MCP | Python | 153,098 (▲1,968) | Hot | 89 | very active | 0d ago | 1.3y |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Must-have | Orchestration & agents | Python | 150,190 (▲232) | Classic | 84 | very active | 0d ago | 4.1y |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | Fundamental | Inference & serving | C++ | 136,752 (▲592) | Classic | 99 | very active | 0d ago | 3.7y |
+| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Fundamental | Learning | Jupyter Notebook | 124,602 (▲528) | Classic | 70 | very active | 5d ago | 3.5y |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Trending | Orchestration & agents | TypeScript | 124,208 (▲633) | Mature | 79 | very active | 5d ago | 1.9y |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | Trending | Orchestration & agents | Python | 122,404 (▲561) | Mature | 79 | very active | 0d ago | 2.1y |
+| [openai/whisper](https://github.com/openai/whisper) | Fundamental | Voice & multimodal | Python | 113,831 (▲401) | Mature | 27 | slowing | 3mo ago | 4.2y |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Trending | Coding agents & MCP | TypeScript | 109,432 (▲409) | Hot | 95 | very active | 1d ago | 1.6y |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Fundamental | Learning | Jupyter Notebook | 109,343 (▲435) | Classic | 63 | very active | 4d ago | 3.4y |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Trending | Coding agents & MCP | — | 98,666 (▲248) | Mature | 60 | very active | 0d ago | 2.0y |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | Must-have | Inference & serving | Python | 97,910 (▲501) | Classic | 98 | very active | 0d ago | 3.8y |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Must-have | RAG & retrieval | Go | 94,955 (▲362) | Mature | 99 | very active | 0d ago | 3.0y |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | Trending | Coding agents & MCP | TypeScript | 94,620 (▲471) | Mature | 89 | very active | 0d ago | 2.7y |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | Trending | Coding agents & MCP | TypeScript | 92,377 (▲187) | Mature | 80 | very active | 0d ago | 2.0y |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Must-have | Data & ingestion | Python | 88,177 (▲459) | Mature | 79 | very active | 0d ago | 2.6y |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Trending | Orchestration & agents | Python | 86,000 (▲325) | Hot | 89 | very active | 0d ago | 1.6y |
+| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | Fundamental | Learning | — | 85,351 (▲162) | Declining | 8 | stale | 9mo ago | 3.5y |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Must-have | Fine-tuning | Python | 80,548 (▲482) | Classic | 80 | very active | 0d ago | 3.0y |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Fundamental | Learning | MDX | 80,472 (▲159) | Declining | 11 | stale | 8mo ago | 4.0y |
+| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Must-have | Fine-tuning | Python | 76,330 (▲88) | Classic | 82 | very active | 2d ago | 3.5y |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Trending | Coding agents & MCP | TypeScript | 76,068 (▲521) | Hot | 78 | very active | 0d ago | 1.3y |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Trending | Memory | Python | 69,722 (▲346) | Classic | 89 | very active | 3d ago | 3.4y |
+| [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Fundamental | Learning | Python | 67,813 (▲25) | Mature | 46 | active | 28d ago | 6.3y |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | Must-have | Inference & serving | Python | 64,181 (▲410) | Classic | 84 | very active | 0d ago | 3.4y |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Must-have | Orchestration & agents | Python | 61,386 (▲185) | Classic | 89 | very active | 0d ago | 3.1y |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Trending | Memory | Python | 60,764 (▲92) | Hot | 76 | very active | 3d ago | 8mo |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Trending | Orchestration & agents | Rust | 54,764 (▲1,196) | Hot | 83 | very active | 4d ago | 10mo |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | Must-have | RAG & retrieval | Python | 53,084 (▲97) | Classic | 95 | very active | 4d ago | 4.1y |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | Must-have | Inference & serving | Go | 50,628 (▲115) | Classic | 79 | very active | 0d ago | 3.7y |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | Trending | Coding agents & MCP | Python | 50,321 (▲93) | Declining | 21 | stale | 6mo ago | 3.6y |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | Must-have | Vector store | Go | 46,766 (▲41) | Classic | 99 | very active | 0d ago | 7.2y |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | Must-have | Orchestration & agents | Python | 45,621 (▲311) | Classic | 78 | very active | 0d ago | 3.3y |
+| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | Fundamental | Base & training | Python | 43,378 (▲24) | Classic | 96 | very active | 1d ago | 6.9y |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | Trending | Orchestration & agents | Python | 43,342 (▲74) | Classic | 77 | very active | 0d ago | 4.6y |
+| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | Fundamental | Vector store | C++ | 41,983 (▲96) | Classic | 94 | very active | 0d ago | 9.8y |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Trending | RAG & retrieval | Python | 40,958 (▲124) | Mature | 79 | very active | 0d ago | 2.2y |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Trending | RAG & retrieval | Python | 40,847 (▲86) | Hot | 76 | very active | 0d ago | 1.7y |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Trending | Coding agents & MCP | TypeScript | 40,347 (▲289) | Hot | 81 | very active | 0d ago | 1.7y |
+| [google/langextract](https://github.com/google/langextract) | Trending | Data & ingestion | Python | 39,410 (▲59) | Hot | 71 | very active | 1d ago | 1.4y |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | Must-have | Orchestration & agents | Python | 39,320 (▲126) | Classic | 78 | very active | 1d ago | 3.9y |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | Must-have | Inference & serving | Python | 39,220 (▲237) | Mature | 99 | very active | 0d ago | 2.9y |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Must-have | Eval & observability | TypeScript | 38,017 (▲263) | Classic | 94 | very active | 0d ago | 3.5y |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Trending | RAG & retrieval | Python | 36,786 (▲59) | Mature | 67 | active | 0d ago | 2.7y |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | Must-have | Vector store | Rust | 35,792 (▲117) | Classic | 88 | very active | 0d ago | 6.5y |
+| [karpathy/llm.c](https://github.com/karpathy/llm.c) | Fundamental | Learning | Cuda | 31,591 (▲62) | Abandoned | 4 | stale | 1.4y ago | 2.6y |
+| [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Fundamental | Base & training | Python | 31,480 (▲13) | Classic | 89 | very active | 0d ago | 7.7y |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | Must-have | Orchestration & agents | Python | 30,598 (▲98) | Hot | 74 | very active | 0d ago | 2.0y |
+| [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | Fundamental | RAG & retrieval | Jupyter Notebook | 30,583 (▲67) | Mature | 58 | very active | 29d ago | 2.4y |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | Must-have | Vector store | Rust | 29,807 (▲74) | Classic | 79 | very active | 3d ago | 4.2y |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | Trending | Eval & observability | Java | 23,530 (▲39) | Classic | 94 | very active | 0d ago | 3.6y |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Trending | Eval & observability | Python | 12,490 (▲106) | Classic | 88 | very active | 0d ago | 4.1y |
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 57 repos span **20 of the graph's 45 communities** — the AI-engineering stack is genuinely cross-cutting, not one tidy neighborhood.
+**Community clustering.** These 57 repos span **20 of the graph's 44 communities** — the AI-engineering stack is genuinely cross-cutting, not one tidy neighborhood.
 
-- **Community 30** (9): `firecrawl/firecrawl`, `infiniflow/ragflow`, `OpenHands/OpenHands`, `unclecode/crawl4ai`, `MemPalace/mempalace`, `milvus-io/milvus`, `VectifyAI/PageIndex`, `qdrant/qdrant`, `NirDiamant/RAG_Techniques`
-- **Community 11** (8): `langchain-ai/langchain`, `dair-ai/Prompt-Engineering-Guide`, `Fission-AI/OpenSpec`, `mem0ai/mem0`, `crewAIInc/crewAI`, `langchain-ai/langgraph`, `agno-agi/agno`, `chroma-core/chroma`
-- **Community 28** (6): `openai/whisper`, `rasbt/LLMs-from-scratch`, `labmlai/annotated_deep_learning_paper_implementations`, `deepspeedai/DeepSpeed`, `facebookresearch/faiss`, `Lightning-AI/pytorch-lightning`
-- **Community 31** (5): `ollama/ollama`, `huggingface/transformers`, `unslothai/unsloth`, `hiyouga/LlamaFactory`, `huggingface/smolagents`
-- **Community 35** (5): `TauricResearch/TradingAgents`, `vllm-project/vllm`, `bytedance/deer-flow`, `run-llama/llama_index`, `sgl-project/sglang`
-- **Community 8** (4): `BerriAI/litellm`, `langfuse/langfuse`, `comet-ml/opik`, `Arize-ai/phoenix`
-- **Community 9** (3): `microsoft/generative-ai-for-beginners`, `microsoft/playwright-mcp`, `microsoft/graphrag`
-- **Community 24** (3): `github/spec-kit`, `google-gemini/gemini-cli`, `punkpeye/awesome-mcp-servers`
+- **Community 8** (11): `langchain-ai/langchain`, `openai/whisper`, `dair-ai/Prompt-Engineering-Guide`, `mem0ai/mem0`, `BerriAI/litellm`, `MemPalace/mempalace`, `Aider-AI/aider`, `langchain-ai/langgraph`, `langfuse/langfuse`, `comet-ml/opik`
+- **Community 15** (5): `ollama/ollama`, `huggingface/transformers`, `unslothai/unsloth`, `hiyouga/LlamaFactory`, `huggingface/smolagents`
+- **Community 19** (5): `obra/superpowers`, `browser-use/browser-use`, `crewAIInc/crewAI`, `agno-agi/agno`, `chroma-core/chroma`
+- **Community 11** (4): `rasbt/LLMs-from-scratch`, `deepspeedai/DeepSpeed`, `facebookresearch/faiss`, `Lightning-AI/pytorch-lightning`
+- **Community 17** (3): `ggml-org/llama.cpp`, `TauricResearch/TradingAgents`, `mlabonne/llm-course`
+- **Community 10** (3): `github/spec-kit`, `Fission-AI/OpenSpec`, `labmlai/annotated_deep_learning_paper_implementations`
+- **Community 35** (3): `infiniflow/ragflow`, `VectifyAI/PageIndex`, `NirDiamant/RAG_Techniques`
+- **Community 5** (3): `microsoft/generative-ai-for-beginners`, `microsoft/playwright-mcp`, `microsoft/graphrag`
 
-**Centrality (PageRank in the full 2,925-repo graph)** — the most 'hub-like' AI-eng repos in your stars (good signal for *foundational*):
+**Centrality (PageRank in the full 2,963-repo graph)** — the most 'hub-like' AI-eng repos in your stars (good signal for *foundational*):
 
-- `Lightning-AI/pytorch-lightning` — PageRank 0.0013 (Fundamental)
+- `Lightning-AI/pytorch-lightning` — PageRank 0.0015 (Fundamental)
 - `langchain-ai/langchain` — PageRank 0.0011 (Must-have)
-- `punkpeye/awesome-mcp-servers` — PageRank 0.0011 (Trending)
-- `microsoft/generative-ai-for-beginners` — PageRank 0.0010 (Fundamental)
+- `punkpeye/awesome-mcp-servers` — PageRank 0.0010 (Trending)
 - `langchain-ai/langgraph` — PageRank 0.0010 (Must-have)
-- `agno-agi/agno` — PageRank 0.0009 (Trending)
+- `NirDiamant/RAG_Techniques` — PageRank 0.0009 (Fundamental)
+- `microsoft/generative-ai-for-beginners` — PageRank 0.0008 (Fundamental)
+- `MemPalace/mempalace` — PageRank 0.0008 (Trending)
 - `VectifyAI/PageIndex` — PageRank 0.0008 (Trending)
-- `MemPalace/mempalace` — PageRank 0.0007 (Trending)
-- `NirDiamant/RAG_Techniques` — PageRank 0.0007 (Fundamental)
-- `microsoft/playwright-mcp` — PageRank 0.0007 (Trending)
+- `agno-agi/agno` — PageRank 0.0008 (Trending)
+- `microsoft/graphrag` — PageRank 0.0007 (Trending)
 
 ## Maintenance & risk signal
 
@@ -315,71 +315,71 @@ Bus factor = commit concentration (1 = single-maintainer risk). For *production*
 
 | Repo | Tier | Health | Lifecycle | Activity | Bus factor | Top-author share |
 |---|---|---|---|---|---|---|
-| huggingface/transformers | Fundamental | 100 | Classic | very active | 5 | 16% |
-| ggml-org/llama.cpp | Fundamental | 99 | Classic | very active | 7 | 19% |
-| vllm-project/vllm | Must-have | 99 | Classic | very active | 19 | 7% |
-| sgl-project/sglang | Must-have | 99 | Mature | very active | 8 | 18% |
-| BerriAI/litellm | Must-have | 99 | Classic | very active | 6 | 16% |
-| milvus-io/milvus | Must-have | 99 | Classic | very active | 8 | 11% |
-| infiniflow/ragflow | Must-have | 99 | Mature | very active | 8 | 9% |
-| deepspeedai/DeepSpeed | Fundamental | 97 | Classic | very active | 6 | 15% |
-| agno-agi/agno | Trending | 97 | Classic | very active | 5 | 15% |
-| run-llama/llama_index | Must-have | 96 | Classic | very active | 6 | 19% |
+| huggingface/transformers | Fundamental | 100 | Classic | very active | 9 | 14% |
+| ggml-org/llama.cpp | Fundamental | 99 | Classic | very active | 11 | 12% |
+| sgl-project/sglang | Must-have | 99 | Mature | very active | 10 | 11% |
+| milvus-io/milvus | Must-have | 99 | Classic | very active | 7 | 10% |
+| infiniflow/ragflow | Must-have | 99 | Mature | very active | 7 | 11% |
+| vllm-project/vllm | Must-have | 98 | Classic | very active | 24 | 4% |
+| deepspeedai/DeepSpeed | Fundamental | 96 | Classic | very active | 7 | 14% |
+| run-llama/llama_index | Must-have | 95 | Classic | very active | 5 | 15% |
 | google-gemini/gemini-cli | Trending | 95 | Hot | very active | 4 | 16% |
-| facebookresearch/faiss | Fundamental | 94 | Classic | very active | 4 | 18% |
-| langfuse/langfuse | Must-have | 94 | Classic | very active | 4 | 19% |
-| comet-ml/opik | Trending | 94 | Classic | very active | 4 | 19% |
-| crewAIInc/crewAI | Must-have | 93 | Classic | very active | 4 | 21% |
-| langchain-ai/langchain | Must-have | 89 | Classic | very active | 3 | 24% |
-| firecrawl/firecrawl | Must-have | 89 | Mature | very active | 4 | 28% |
-| mem0ai/mem0 | Trending | 89 | Classic | very active | 4 | 26% |
-| bytedance/deer-flow | Trending | 89 | Hot | very active | 11 | 10% |
+| facebookresearch/faiss | Fundamental | 94 | Classic | very active | 4 | 19% |
+| langfuse/langfuse | Must-have | 94 | Classic | very active | 4 | 22% |
+| comet-ml/opik | Trending | 94 | Classic | very active | 4 | 22% |
+| Lightning-AI/pytorch-lightning | Fundamental | 89 | Classic | very active | 9 | 11% |
+| crewAIInc/crewAI | Must-have | 89 | Classic | very active | 3 | 26% |
+| github/spec-kit | Trending | 89 | Hot | very active | 3 | 26% |
+| OpenHands/OpenHands | Trending | 89 | Mature | very active | 3 | 30% |
+| mem0ai/mem0 | Trending | 89 | Classic | very active | 4 | 22% |
+| bytedance/deer-flow | Trending | 89 | Hot | very active | 9 | 10% |
 | qdrant/qdrant | Must-have | 88 | Classic | very active | 3 | 26% |
-| github/spec-kit | Trending | 84 | Hot | very active | 2 | 30% |
-| OpenHands/OpenHands | Trending | 84 | Mature | very active | 2 | 43% |
-| ollama/ollama | Must-have | 83 | Classic | very active | 2 | 47% |
-| vercel-labs/agent-browser | Trending | 83 | Hot | very active | 2 | 40% |
-| Arize-ai/phoenix | Trending | 83 | Classic | very active | 2 | 28% |
-| microsoft/playwright-mcp | Trending | 81 | Hot | very active | 2 | 33% |
-| unslothai/unsloth | Must-have | 80 | Mature | very active | 1 | 57% |
-| modelcontextprotocol/servers | Trending | 80 | Mature | very active | 1 | 95% |
-| mudler/LocalAI | Must-have | 79 | Classic | very active | 1 | 58% |
-| chroma-core/chroma | Must-have | 79 | Classic | very active | 2 | 30% |
+| Arize-ai/phoenix | Trending | 88 | Classic | very active | 3 | 30% |
+| langchain-ai/langchain | Must-have | 84 | Classic | very active | 2 | 37% |
+| BerriAI/litellm | Must-have | 84 | Classic | very active | 2 | 38% |
+| ollama/ollama | Must-have | 83 | Classic | very active | 2 | 46% |
+| vercel-labs/agent-browser | Trending | 83 | Hot | very active | 2 | 48% |
+| hiyouga/LlamaFactory | Must-have | 82 | Classic | very active | 5 | 20% |
+| microsoft/playwright-mcp | Trending | 81 | Hot | very active | 2 | 28% |
+| unslothai/unsloth | Must-have | 80 | Classic | very active | 1 | 64% |
+| modelcontextprotocol/servers | Trending | 80 | Mature | very active | 1 | 98% |
+| mudler/LocalAI | Must-have | 79 | Classic | very active | 1 | 74% |
+| chroma-core/chroma | Must-have | 79 | Classic | very active | 2 | 34% |
+| firecrawl/firecrawl | Must-have | 79 | Mature | very active | 2 | 49% |
 | unclecode/crawl4ai | Must-have | 79 | Mature | very active | 1 | 57% |
-| anthropics/claude-code | Trending | 79 | Mature | very active | 1 | 99% |
-| browser-use/browser-use | Trending | 79 | Mature | very active | 1 | 63% |
-| HKUDS/LightRAG | Trending | 79 | Mature | very active | 1 | 88% |
+| anthropics/claude-code | Trending | 79 | Hot | very active | 1 | 97% |
+| browser-use/browser-use | Trending | 79 | Mature | very active | 1 | 57% |
+| HKUDS/LightRAG | Trending | 79 | Mature | very active | 1 | 99% |
+| TauricResearch/TradingAgents | Trending | 79 | Mature | very active | 1 | 96% |
 | langchain-ai/langgraph | Must-have | 78 | Classic | very active | 1 | 50% |
-| stanfordnlp/dspy | Must-have | 78 | Classic | very active | 1 | 77% |
-| Fission-AI/OpenSpec | Trending | 78 | Hot | very active | 1 | 55% |
-| TauricResearch/TradingAgents | Trending | 78 | Mature | very active | 1 | 96% |
-| hiyouga/LlamaFactory | Must-have | 77 | Classic | very active | 4 | 21% |
-| MemPalace/mempalace | Trending | 76 | Hot | very active | 1 | 90% |
-| VectifyAI/PageIndex | Trending | 76 | Hot | very active | 1 | 54% |
+| stanfordnlp/dspy | Must-have | 78 | Classic | very active | 1 | 79% |
+| Fission-AI/OpenSpec | Trending | 78 | Hot | very active | 1 | 54% |
+| agno-agi/agno | Trending | 77 | Classic | very active | 1 | 62% |
+| MemPalace/mempalace | Trending | 76 | Hot | very active | 1 | 76% |
+| VectifyAI/PageIndex | Trending | 76 | Hot | very active | 1 | 58% |
+| huggingface/smolagents | Must-have | 74 | Hot | very active | 4 | 20% |
+| google/langextract | Trending | 71 | Hot | very active | 1 | 79% |
 | microsoft/generative-ai-for-beginners | Fundamental | 70 | Classic | very active | 2 | 47% |
-| google/langextract | Trending | 70 | Hot | very active | 1 | 70% |
-| Lightning-AI/pytorch-lightning | Fundamental | 69 | Classic | active | 2 | 41% |
-| huggingface/smolagents | Must-have | 68 | Mature | very active | 3 | 26% |
-| microsoft/graphrag | Trending | 66 | Mature | active | 1 | 63% |
-| rasbt/LLMs-from-scratch | Fundamental | 63 | Classic | very active | 2 | 48% |
-| obra/superpowers | Trending | 62 | Mature | active | 1 | 100% |
-| NirDiamant/RAG_Techniques | Fundamental | 60 | Mature | very active | 1 | 88% |
-| punkpeye/awesome-mcp-servers | Trending | 60 | Hot | very active | 1 | 96% |
-| anthropics/skills | Trending | 49 | Mature | active | 2 | 33% |
+| microsoft/graphrag | Trending | 67 | Mature | active | 1 | 56% |
+| obra/superpowers | Trending | 64 | Mature | active | 1 | 100% |
+| rasbt/LLMs-from-scratch | Fundamental | 63 | Classic | very active | 2 | 44% |
+| punkpeye/awesome-mcp-servers | Trending | 60 | Mature | very active | 1 | 85% |
+| NirDiamant/RAG_Techniques | Fundamental | 58 | Mature | very active | 1 | 100% |
+| anthropics/skills | Trending | 48 | Mature | active | 2 | 33% |
 | labmlai/annotated_deep_learning_paper_implementations | Fundamental | 46 | Mature | active | 1 | 80% |
-| openai/whisper | Fundamental | 35 | Mature | slowing | 1 | 100% |
+| openai/whisper | Fundamental | 27 | Mature | slowing | 0 | 0% |
 | Aider-AI/aider | Trending | 21 | Declining | stale | 0 | 0% |
 | dair-ai/Prompt-Engineering-Guide | Fundamental | 11 | Declining | stale | 0 | 0% |
-| mlabonne/llm-course | Fundamental | 9 | Declining | stale | 0 | 0% |
+| mlabonne/llm-course | Fundamental | 8 | Declining | stale | 0 | 0% |
 | karpathy/llm.c | Fundamental | 4 | Abandoned | stale | 0 | 0% |
 
 ## Adjacent (deliberately not in the core list)
 
-- **Comfy-Org/ComfyUI** (148,264★) — image/diffusion tooling — a different (creative) AI discipline, out of scope here
-- **PaddlePaddle/PaddleOCR** (93,073★) — OCR engine — a data-ingestion building block, folded into 'Data & ingestion'
-- **n8n-io/n8n** (211,911★) — workflow automation — orchestrates agents but isn't core AI-eng tooling (see agent-orchestration report)
+- **Comfy-Org/ComfyUI** (149,351★) — image/diffusion tooling — a different (creative) AI discipline, out of scope here
+- **PaddlePaddle/PaddleOCR** (93,506★) — OCR engine — a data-ingestion building block, folded into 'Data & ingestion'
+- **n8n-io/n8n** (212,601★) — workflow automation — orchestrates agents but isn't core AI-eng tooling (see agent-orchestration report)
 - **microsoft/autogen** — multi-agent framework — slipping in activity; crewAI/langgraph lead the must-have slot now
-- **nomic-ai/gpt4all** (77,330★) — local-LLM app — superseded for most by ollama; kept off the must-have list
+- **nomic-ai/gpt4all** (77,335★) — local-LLM app — superseded for most by ollama; kept off the must-have list
 
 ## Methodology & caveats
 
@@ -388,4 +388,4 @@ Bus factor = commit concentration (1 = single-maintainer risk). For *production*
 - **Selection** favors recognizable, broadly-applicable AI-engineering tooling. The coding-agent/harness ecosystem and voice stack are summarized here but detailed in the Claude-Code-setups and voice-agents reports respectively.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Repos covered: 57 · Snapshot: 2026-11-23T16:50:13.482Z</sub>
+<sub>Repos covered: 57 · Snapshot: 2026-11-30T17:51:18.224Z</sub>

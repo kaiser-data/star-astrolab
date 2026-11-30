@@ -3,9 +3,9 @@
   "title": "MCP (Model Context Protocol) Tooling \u2014 Landscape Report",
   "file": "mcp-tooling.md",
   "category": "AI / MCP",
-  "summary": "39 MCP projects (619,272\u2605): SDKs/frameworks, clients, gateways, and 25 domain servers (browser, DB, dev-tools, code-intel, docs, game engines) \u2014 incl. official GitHub/Microsoft/Google servers.",
+  "summary": "39 MCP projects (622,915\u2605): SDKs/frameworks, clients, gateways, and 25 domain servers (browser, DB, dev-tools, code-intel, docs, game engines) \u2014 incl. official GitHub/Microsoft/Google servers.",
   "tool_count": 39,
-  "total_stars": 619272,
+  "total_stars": 622915,
   "categories": {
     "SDK/framework": 5,
     "Client/host": 3,
@@ -16,27 +16,27 @@
   "top_tools": [
     {
       "name": "punkpeye/awesome-mcp-servers",
-      "stars": 98418
+      "stars": 98666
     },
     {
       "name": "modelcontextprotocol/servers",
-      "stars": 92190
+      "stars": 92377
     },
     {
       "name": "upstash/context7",
-      "stars": 65334
+      "stars": 65692
     },
     {
       "name": "microsoft/playwright-mcp",
-      "stars": 40058
+      "stars": 40347
     },
     {
       "name": "github/github-mcp-server",
-      "stars": 34692
+      "stars": 34866
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/mcp_tooling.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

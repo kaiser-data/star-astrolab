@@ -3,12 +3,12 @@
   "title": "RAG (Retrieval-Augmented Generation) Tooling \u2014 Landscape Report",
   "file": "rag-tooling.md",
   "category": "AI / RAG",
-  "summary": "32 RAG tools (769,202\u2605) across the pipeline: frameworks/engines, vector DBs, ingestion/chunking, embeddings/rerankers, and novel retrieval approaches.",
-  "tool_count": 32,
-  "total_stars": 769202,
+  "summary": "31 RAG tools (766,429\u2605) across the pipeline: frameworks/engines, vector DBs, ingestion/chunking, embeddings/rerankers, and novel retrieval approaches.",
+  "tool_count": 31,
+  "total_stars": 766429,
   "categories": {
     "RAG framework / engine": 11,
-    "Vector DB / search": 11,
+    "Vector DB / search": 10,
     "Ingestion / parsing / chunking": 4,
     "Embeddings / rerankers": 3,
     "Novel retrieval approach": 3
@@ -16,27 +16,27 @@
   "top_tools": [
     {
       "name": "infiniflow/ragflow",
-      "stars": 94593
+      "stars": 94955
     },
     {
       "name": "PaddlePaddle/PaddleOCR",
-      "stars": 93073
+      "stars": 93506
     },
     {
       "name": "run-llama/llama_index",
-      "stars": 52987
+      "stars": 53084
     },
     {
       "name": "milvus-io/milvus",
-      "stars": 46725
+      "stars": 46766
     },
     {
       "name": "facebookresearch/faiss",
-      "stars": 41887
+      "stars": 41983
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/rag_tooling.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

@@ -12,18 +12,18 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <rect x="0.5" y="0.5" width="679" height="179" rx="8" class="srf"/>
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">zeroclaw-labs/zeroclaw</text>
-<path d="M244,40 h25.2 q4,0 4,4 v10 q0,4 -4,4 h-25.2 z" class="bar"/>
-<text x="279.2" y="49.0" class="val" dominant-baseline="central">33,589</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">NousResearch/hermes-agent</text>
-<path d="M244,67 h227.3 q4,0 4,4 v10 q0,4 -4,4 h-227.3 z" class="bar"/>
-<text x="481.3" y="76.0" class="val" dominant-baseline="central">265,607</text>
-<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">openclaw/openclaw</text>
-<path d="M244,94 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="103.0" class="val" dominant-baseline="central">395,087</text>
+<path d="M244,40 h25.3 q4,0 4,4 v10 q0,4 -4,4 h-25.3 z" class="bar"/>
+<text x="279.3" y="49.0" class="val" dominant-baseline="central">33,652</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">openclaw/openclaw</text>
+<path d="M244,67 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
+<text x="594.0" y="76.0" class="val" dominant-baseline="central">395,475</text>
+<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">NousResearch/hermes-agent</text>
+<path d="M244,94 h228.4 q4,0 4,4 v10 q0,4 -4,4 h-228.4 z" class="bar"/>
+<text x="482.4" y="103.0" class="val" dominant-baseline="central">267,214</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">ultraworkers/claw-code</text>
-<path d="M244,121 h165.6 q4,0 4,4 v10 q0,4 -4,4 h-165.6 z" class="bar"/>
-<text x="419.6" y="130.0" class="val" dominant-baseline="central">194,730</text>
+<path d="M244,121 h165.4 q4,0 4,4 v10 q0,4 -4,4 h-165.4 z" class="bar"/>
+<text x="419.4" y="130.0" class="val" dominant-baseline="central">194,692</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">code-yeongyu/oh-my-openagent</text>
-<path d="M244,148 h57.9 q4,0 4,4 v10 q0,4 -4,4 h-57.9 z" class="bar"/>
-<text x="311.9" y="157.0" class="val" dominant-baseline="central">71,080</text>
+<path d="M244,148 h58.0 q4,0 4,4 v10 q0,4 -4,4 h-58.0 z" class="bar"/>
+<text x="312.0" y="157.0" class="val" dominant-baseline="central">71,229</text>
 </svg>

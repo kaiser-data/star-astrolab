@@ -30,6 +30,6 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <path d="M244,175 h133.6 q4,0 4,4 v10 q0,4 -4,4 h-133.6 z" class="bar"/>
 <text x="387.6" y="184.0" class="val" dominant-baseline="central">4</text>
 <text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">Music &amp; sound</text>
-<path d="M244,202 h99.2 q4,0 4,4 v10 q0,4 -4,4 h-99.2 z" class="bar"/>
-<text x="353.2" y="211.0" class="val" dominant-baseline="central">3</text>
+<path d="M244,202 h64.8 q4,0 4,4 v10 q0,4 -4,4 h-64.8 z" class="bar"/>
+<text x="318.8" y="211.0" class="val" dominant-baseline="central">2</text>
 </svg>

@@ -3,9 +3,9 @@
   "title": "Harness Engineering \u2014 Ten Methods That Make an Agent Harness Good",
   "file": "harness-engineering.md",
   "category": "AI / Agents",
-  "summary": "Ten evidence-backed methods for building a good agent harness \u2014 minimal loops, small instruction budgets, context engineering, lean tools, external verification, state on disk, sub-agent isolation, guards, durable runs, and harness evals \u2014 mapped to 48 repos (1,982,115\u2605).",
+  "summary": "Ten evidence-backed methods for building a good agent harness \u2014 minimal loops, small instruction budgets, context engineering, lean tools, external verification, state on disk, sub-agent isolation, guards, durable runs, and harness evals \u2014 mapped to 48 repos (2,006,980\u2605).",
   "tool_count": 48,
-  "total_stars": 1982115,
+  "total_stars": 2006980,
   "categories": {
     "1. Minimal loop first": 5,
     "2. Small instruction budget": 4,
@@ -21,27 +21,27 @@
   "top_tools": [
     {
       "name": "obra/superpowers",
-      "stars": 324803
+      "stars": 330541
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
-      "stars": 235273
+      "stars": 237457
     },
     {
       "name": "anthropics/skills",
-      "stars": 199342
+      "stars": 202694
     },
     {
       "name": "github/spec-kit",
-      "stars": 151130
+      "stars": 153098
     },
     {
       "name": "earendil-works/pi",
-      "stars": 123495
+      "stars": 124882
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/harness_engineering.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

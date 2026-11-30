@@ -3,9 +3,9 @@
   "title": "Agent Skills \u2014 How to Write, Measure, Slim Down and Secure Them",
   "file": "agent-skills.md",
   "category": "AI / Agents",
-  "summary": "32 repos (2,386,581\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
+  "summary": "32 repos (2,431,433\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
   "tool_count": 32,
-  "total_stars": 2386581,
+  "total_stars": 2431433,
   "categories": {
     "Author & capture": 5,
     "Evaluate & benchmark": 4,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "mattpocock/skills",
-      "stars": 331154
+      "stars": 336220
     },
     {
       "name": "obra/superpowers",
-      "stars": 324803
+      "stars": 330541
     },
     {
       "name": "affaan-m/ECC",
-      "stars": 309385
+      "stars": 313468
     },
     {
       "name": "anthropics/skills",
-      "stars": 199342
+      "stars": 202694
     },
     {
       "name": "DietrichGebert/ponytail",
-      "stars": 197371
+      "stars": 202092
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/agent_skills.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

@@ -3,47 +3,47 @@
   "title": "Local vs High-Infra AI Stack \u2014 A Deployment-Tier Comparison",
   "file": "local-vs-infra-stack.md",
   "category": "AI / Infrastructure",
-  "summary": "40 stack tools (1,903,296\u2605) mapped to every layer (runtime, serving, gateway, vector store, fine-tuning, agents, observability) and tagged by deployment tier \u2014 16 local / 16 both / 8 high-infra \u2014 with two ready-to-use reference stacks.",
-  "tool_count": 40,
-  "total_stars": 1903296,
+  "summary": "39 stack tools (1,904,662\u2605) mapped to every layer (runtime, serving, gateway, vector store, fine-tuning, agents, observability) and tagged by deployment tier \u2014 16 local / 15 both / 8 high-infra \u2014 with two ready-to-use reference stacks.",
+  "tool_count": 39,
+  "total_stars": 1904662,
   "categories": {
     "Inference runtime": 12,
     "Scaling / serving infra": 2,
     "Model gateway & UI": 5,
-    "Vector store": 11,
+    "Vector store": 10,
     "Fine-tuning": 3,
     "Agent framework": 4,
     "Observability & eval": 3
   },
   "tiers": {
     "local": 16,
-    "both": 16,
+    "both": 15,
     "infra": 8
   },
   "top_tools": [
     {
       "name": "ollama/ollama",
-      "stars": 187903
+      "stars": 188628
     },
     {
       "name": "huggingface/transformers",
-      "stars": 169373
+      "stars": 169433
     },
     {
       "name": "open-webui/open-webui",
-      "stars": 159345
+      "stars": 159885
     },
     {
       "name": "ggml-org/llama.cpp",
-      "stars": 136160
+      "stars": 136752
     },
     {
       "name": "vllm-project/vllm",
-      "stars": 97409
+      "stars": 97910
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/local_vs_infra_stack.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

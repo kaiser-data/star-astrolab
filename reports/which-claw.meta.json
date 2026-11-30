@@ -5,7 +5,7 @@
   "category": "AI / Comparison",
   "summary": "Decision report ranking 13 standalone OpenClaw-family claws (incl. functional ones like Hermes) on a transparent composite (health, adoption, resilience, maturity, momentum). Winner: zeroclaw \u2014 robust across 6 weight profiles. Adds weight-sensitivity, Pareto-dominance & graph analysis, plus a per-claw 'where each shines' table.",
   "tool_count": 13,
-  "total_stars": 1153899,
+  "total_stars": 1156396,
   "categories": {
     "General assistant": 8,
     "Secure runtime": 3,
@@ -14,27 +14,27 @@
   "top_tools": [
     {
       "name": "zeroclaw-labs/zeroclaw",
-      "stars": 33589
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "stars": 265607
+      "stars": 33652
     },
     {
       "name": "openclaw/openclaw",
-      "stars": 395087
+      "stars": 395475
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "stars": 267214
     },
     {
       "name": "ultraworkers/claw-code",
-      "stars": 194730
+      "stars": 194692
     },
     {
       "name": "code-yeongyu/oh-my-openagent",
-      "stars": 71080
+      "stars": 71229
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/which_claw.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

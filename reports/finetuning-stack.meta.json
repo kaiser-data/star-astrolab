@@ -3,9 +3,9 @@
   "title": "Fine-Tuning & Post-Training Stack \u2014 Which Trainer for Which Task",
   "file": "finetuning-stack.md",
   "category": "AI / Engineering",
-  "summary": "25 fine-tuning & post-training tools (808,388\u2605) compared and ranked per task: full-stack trainers, PEFT/alignment libraries, agent RL (GRPO), learn-by-building repos, on-device tuning, and the adapter-serving layer \u2014 with 2026 benchmark-backed task rankings.",
+  "summary": "25 fine-tuning & post-training tools (810,733\u2605) compared and ranked per task: full-stack trainers, PEFT/alignment libraries, agent RL (GRPO), learn-by-building repos, on-device tuning, and the adapter-serving layer \u2014 with 2026 benchmark-backed task rankings.",
   "tool_count": 25,
-  "total_stars": 808388,
+  "total_stars": 810733,
   "categories": {
     "Full-stack fine-tuning framework": 6,
     "PEFT & alignment library": 2,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "huggingface/transformers",
-      "stars": 169373
+      "stars": 169433
     },
     {
       "name": "rasbt/LLMs-from-scratch",
-      "stars": 108908
+      "stars": 109343
     },
     {
       "name": "unslothai/unsloth",
-      "stars": 80066
+      "stars": 80548
     },
     {
       "name": "hiyouga/LlamaFactory",
-      "stars": 76242
+      "stars": 76330
     },
     {
       "name": "labmlai/annotated_deep_learning_paper_implementations",
-      "stars": 67788
+      "stars": 67813
     }
   ],
-  "snapshot": "2026-11-23T16:50:13.482Z",
-  "generated": "2026-11-23",
+  "snapshot": "2026-11-30T17:51:18.224Z",
+  "generated": "2026-11-30",
   "generator": "scripts/reports/finetuning_stack.py",
-  "created": "2026-11-22"
+  "created": "2026-11-23"
 }

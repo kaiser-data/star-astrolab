@@ -20,7 +20,7 @@ function HealthBar({ score }) {
       <div className="flex-1 h-2 bg-gray-700 rounded-full overflow-hidden">
         <div style={{ width: `${pct}%`, backgroundColor: color }} className="h-full" />
       </div>
-      <span className="text-xs text-gray-300 w-8 text-right">{score}</span>
+      <span className="text-xs text-gray-300 w-14 text-right">{score}/100</span>
     </div>
   );
 }
@@ -52,6 +52,22 @@ function findNeighbors(nodes, links, nodeId, limit = 8) {
 export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
   const { nodes = [], links = [] } = useGraph();
   const [compareTarget, setCompareTarget] = React.useState('');
+  const closeRef = React.useRef(null);
+
+  // Behave like a dialog: focus moves in when it opens, Escape closes it, and
+  // focus goes back to whatever opened it (the project card, a map star…).
+  React.useEffect(() => {
+    if (!repoFullName) return undefined;
+    const opener = document.activeElement;
+    closeRef.current?.focus();
+    const onKey = (e) => { if (e.key === 'Escape') onClose?.(); };
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      if (opener instanceof HTMLElement && opener.isConnected && opener !== document.body) opener.focus({ preventScroll: true });
+    };
+  }, [repoFullName, onClose]);
+
   if (!repoFullName) return null;
 
   const attrs = nodes.find(n => n.full_name === repoFullName);
@@ -63,11 +79,12 @@ export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
   const otherRepoNames = nodes.filter(n => n.full_name !== repoFullName).map(n => n.full_name).sort();
 
   return (
-    <div className="layer fixed inset-y-0 right-0 w-full md:w-[600px] bg-gray-900 border-l border-gray-700 shadow-2xl overflow-y-auto overscroll-contain z-50">
+    <div role="dialog" aria-modal="false" aria-labelledby="repo-detail-title" className="layer fixed inset-y-0 right-0 w-full md:w-[600px] bg-gray-900 border-l border-gray-700 shadow-2xl overflow-y-auto overscroll-contain z-50">
       <div className="sticky top-0 bg-gray-900 border-b border-gray-800 p-4 flex items-start justify-between gap-3">
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2 flex-wrap">
             <a
+              id="repo-detail-title"
               href={attrs.url || `https://github.com/${attrs.full_name}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -80,17 +97,23 @@ export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
           <div className="text-sm text-gray-400 mt-1 line-clamp-2">{attrs.description}</div>
           {attrs.one_liner && <div className="text-sm text-gray-200 mt-2 italic">{attrs.one_liner}</div>}
         </div>
-        <button onClick={onClose} className="text-gray-400 hover:text-white text-2xl leading-none">×</button>
+        <button ref={closeRef} onClick={onClose} aria-label="Close project details" title="Close (Esc)" className="text-gray-400 hover:text-white text-2xl leading-none px-1 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400"><span aria-hidden="true">×</span></button>
       </div>
 
       <div className="p-4 space-y-5">
         <div>
           <div className="text-xs uppercase tracking-wider text-gray-500 mb-1">Health</div>
           <HealthBar score={attrs.health_score} />
+          <p className="text-xs text-gray-500 mt-1.5 leading-relaxed">
+            A score from 0 to 100, built from five things: how recently the code changed (up to 30),
+            how many people share the work (25), how much changed in the last three months (20),
+            releases in the past year (15) and the share of reported issues that got closed (10).
+            It says how alive a project is, not how good it is.
+          </p>
         </div>
 
         <div className="grid grid-cols-3 gap-2">
-          <MetricCell label="Stars" hint="Votes of trust from developers" value={attrs.stars?.toLocaleString()} />
+          <MetricCell label="Stars" hint="How many developers bookmarked it on GitHub: a sign of attention, not of upkeep" value={attrs.stars?.toLocaleString()} />
           <MetricCell label="Age" hint="Years since the project began" value={`${Math.round(attrs.age_days / 365 * 10) / 10}y`} />
           <MetricCell label="Last update" hint="Days since someone last changed the code (last push)" value={`${attrs.days_since_push}d ago`} />
           <MetricCell label="Changes, 3 mo" hint="Code changes saved in the last 90 days (commits)" value={attrs.commits_90d?.toLocaleString()} />

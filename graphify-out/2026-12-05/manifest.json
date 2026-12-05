@@ -30,77 +30,77 @@
     "semantic_hash": ""
   },
   "public/reports/index.json": {
-    "mtime": 1796447484.089117,
-    "ast_hash": "cbec5d0a3cf693ff4bb3b264b7f108db",
+    "mtime": 1796448192.8366044,
+    "ast_hash": "50914283525724a81f749e43089b5405",
     "semantic_hash": ""
   },
   "reports/agent-orchestration.meta.json": {
-    "mtime": 1796447483.3776796,
+    "mtime": 1796448192.1120112,
     "ast_hash": "2911171e2c82c5a4e829ef58504b27c2",
     "semantic_hash": ""
   },
   "reports/blockchain-claws.meta.json": {
-    "mtime": 1796447483.5299842,
+    "mtime": 1796448192.2631614,
     "ast_hash": "882e7e3fcf29f4b9f88c6b2d2c095788",
     "semantic_hash": ""
   },
   "reports/blockchain-essentials.meta.json": {
-    "mtime": 1796447483.5475228,
+    "mtime": 1796448192.2829118,
     "ast_hash": "83e8b28eae5d671cecefd38c1c44d012",
     "semantic_hash": ""
   },
   "reports/claude-code-setups.meta.json": {
-    "mtime": 1796447483.599261,
+    "mtime": 1796448192.391345,
     "ast_hash": "c3eac103b3e032ba880de6016681a927",
     "semantic_hash": ""
   },
   "reports/hermes-vs-openclaw.meta.json": {
-    "mtime": 1796447483.78964,
+    "mtime": 1796448192.5472724,
     "ast_hash": "d74866c8c01db5dd2f2e09f1abf7b7b3",
     "semantic_hash": ""
   },
   "reports/llm-evaluation-tooling.meta.json": {
-    "mtime": 1796447483.8285782,
+    "mtime": 1796448192.5869057,
     "ast_hash": "d2cb6321660d60a9c44d67fa2dd55596",
     "semantic_hash": ""
   },
   "reports/local-vs-infra-stack.meta.json": {
-    "mtime": 1796447483.845356,
+    "mtime": 1796448192.603202,
     "ast_hash": "548f0eefab1b355feb305047b141406d",
     "semantic_hash": ""
   },
   "reports/mcp-tooling.meta.json": {
-    "mtime": 1796447483.860193,
+    "mtime": 1796448192.6172442,
     "ast_hash": "d2e4e98ff746376ebca7708d37b92279",
     "semantic_hash": ""
   },
   "reports/meeting-transcription.meta.json": {
-    "mtime": 1796447483.8782866,
+    "mtime": 1796448192.635359,
     "ast_hash": "789bb7e0541c85d848da8b40f11bbc87",
     "semantic_hash": ""
   },
   "reports/memory-frameworks-for-llm-agents.meta.json": {
-    "mtime": 1796447483.8920755,
+    "mtime": 1796448192.6485384,
     "ast_hash": "a2233757d8533f8f4d7b06114e94ca67",
     "semantic_hash": ""
   },
   "reports/openclaw-ecosystem.meta.json": {
-    "mtime": 1796447483.9466734,
+    "mtime": 1796448192.6803062,
     "ast_hash": "5148df4e70015051dba1de643580943f",
     "semantic_hash": ""
   },
   "reports/rag-tooling.meta.json": {
-    "mtime": 1796447483.9628303,
+    "mtime": 1796448192.6940444,
     "ast_hash": "61cc4205f785576d4542fff77549281a",
     "semantic_hash": ""
   },
   "reports/voice-agents.meta.json": {
-    "mtime": 1796447484.0615795,
+    "mtime": 1796448192.8066883,
     "ast_hash": "e1e3781e6ed17e5decdd58a2138f313c",
     "semantic_hash": ""
   },
   "reports/which-claw.meta.json": {
-    "mtime": 1796447484.0771065,
+    "mtime": 1796448192.8224044,
     "ast_hash": "fd47321e262866768afab2b7744db08a",
     "semantic_hash": ""
   },
@@ -150,8 +150,8 @@
     "semantic_hash": ""
   },
   "scripts/reports/build_index.py": {
-    "mtime": 1796447414.8880098,
-    "ast_hash": "6367322d17c624b33650d0674a357923",
+    "mtime": 1796448131.6827323,
+    "ast_hash": "fc958b86f21378e558d5b712d2a5aa09",
     "semantic_hash": ""
   },
   "scripts/reports/claude_code_setups.py": {
@@ -340,132 +340,132 @@
     "semantic_hash": ""
   },
   "public/reports/agent-orchestration.md": {
-    "mtime": 1796447483.3783252,
+    "mtime": 1796448192.1126146,
     "ast_hash": "c405eb51f366605aa7bb93921aa9f185",
     "semantic_hash": ""
   },
   "public/reports/blockchain-claws.md": {
-    "mtime": 1796447483.5306697,
+    "mtime": 1796448192.263704,
     "ast_hash": "d48c3ce0573a8ed42a0dddce83f15ae0",
     "semantic_hash": ""
   },
   "public/reports/blockchain-essentials.md": {
-    "mtime": 1796447483.5482168,
+    "mtime": 1796448192.2838707,
     "ast_hash": "abffec3e43feab161b9d7297d761525c",
     "semantic_hash": ""
   },
   "public/reports/claude-code-setups.md": {
-    "mtime": 1796447483.6013143,
+    "mtime": 1796448192.3920264,
     "ast_hash": "e3ba3e263d062c33f1fd47b9f1a44ad6",
     "semantic_hash": ""
   },
   "public/reports/hermes-vs-openclaw.md": {
-    "mtime": 1796447483.790074,
+    "mtime": 1796448192.5478399,
     "ast_hash": "560c7d83114381ccb682396caad164e1",
     "semantic_hash": ""
   },
   "public/reports/llm-evaluation-tooling.md": {
-    "mtime": 1796447483.8292935,
+    "mtime": 1796448192.5875156,
     "ast_hash": "9fc53681a8a1936c400956f43dd3c28a",
     "semantic_hash": ""
   },
   "public/reports/local-vs-infra-stack.md": {
-    "mtime": 1796447483.8460972,
+    "mtime": 1796448192.6037912,
     "ast_hash": "47ca76227a3199c5fd1eba972b849f9c",
     "semantic_hash": ""
   },
   "public/reports/mcp-tooling.md": {
-    "mtime": 1796447483.8613005,
+    "mtime": 1796448192.6181867,
     "ast_hash": "a64bed14b2c400842cad5956cd829139",
     "semantic_hash": ""
   },
   "public/reports/meeting-transcription.md": {
-    "mtime": 1796447483.8790636,
+    "mtime": 1796448192.6360216,
     "ast_hash": "af66f2dcf604d158cca28f18e04ad737",
     "semantic_hash": ""
   },
   "public/reports/memory-frameworks-for-llm-agents.md": {
-    "mtime": 1796447483.892688,
+    "mtime": 1796448192.6490662,
     "ast_hash": "ca4246a3494280fbe8518087e127e735",
     "semantic_hash": ""
   },
   "public/reports/openclaw-ecosystem.md": {
-    "mtime": 1796447483.9480932,
+    "mtime": 1796448192.681201,
     "ast_hash": "4c5c1988623e3240f5641fbdde0eae1f",
     "semantic_hash": ""
   },
   "public/reports/rag-tooling.md": {
-    "mtime": 1796447483.9635975,
+    "mtime": 1796448192.6946642,
     "ast_hash": "63bfa6fca45206b035c78d122345520c",
     "semantic_hash": ""
   },
   "public/reports/voice-agents.md": {
-    "mtime": 1796447484.0622654,
+    "mtime": 1796448192.8076046,
     "ast_hash": "268a1ad5fa4684469b72a06c5ab651a1",
     "semantic_hash": ""
   },
   "public/reports/which-claw.md": {
-    "mtime": 1796447484.0777,
+    "mtime": 1796448192.8230255,
     "ast_hash": "1712e3f74cee1f4d71dfa6589551d3a6",
     "semantic_hash": ""
   },
   "reports/agent-orchestration.md": {
-    "mtime": 1796447483.3781755,
+    "mtime": 1796448192.1124706,
     "ast_hash": "c405eb51f366605aa7bb93921aa9f185",
     "semantic_hash": ""
   },
   "reports/blockchain-claws.md": {
-    "mtime": 1796447483.530411,
+    "mtime": 1796448192.2635448,
     "ast_hash": "d48c3ce0573a8ed42a0dddce83f15ae0",
     "semantic_hash": ""
   },
   "reports/blockchain-essentials.md": {
-    "mtime": 1796447483.54801,
+    "mtime": 1796448192.2833238,
     "ast_hash": "abffec3e43feab161b9d7297d761525c",
     "semantic_hash": ""
   },
   "reports/claude-code-setups.md": {
-    "mtime": 1796447483.5999184,
+    "mtime": 1796448192.3918796,
     "ast_hash": "e3ba3e263d062c33f1fd47b9f1a44ad6",
     "semantic_hash": ""
   },
   "reports/hermes-vs-openclaw.md": {
-    "mtime": 1796447483.7899241,
+    "mtime": 1796448192.5476851,
     "ast_hash": "560c7d83114381ccb682396caad164e1",
     "semantic_hash": ""
   },
   "reports/llm-evaluation-tooling.md": {
-    "mtime": 1796447483.829012,
+    "mtime": 1796448192.5873547,
     "ast_hash": "9fc53681a8a1936c400956f43dd3c28a",
     "semantic_hash": ""
   },
   "reports/local-vs-infra-stack.md": {
-    "mtime": 1796447483.845783,
+    "mtime": 1796448192.6036508,
     "ast_hash": "47ca76227a3199c5fd1eba972b849f9c",
     "semantic_hash": ""
   },
   "reports/mcp-tooling.md": {
-    "mtime": 1796447483.8606758,
+    "mtime": 1796448192.617767,
     "ast_hash": "a64bed14b2c400842cad5956cd829139",
     "semantic_hash": ""
   },
   "reports/meeting-transcription.md": {
-    "mtime": 1796447483.878753,
+    "mtime": 1796448192.6358736,
     "ast_hash": "af66f2dcf604d158cca28f18e04ad737",
     "semantic_hash": ""
   },
   "reports/memory-frameworks-for-llm-agents.md": {
-    "mtime": 1796447483.8925252,
+    "mtime": 1796448192.64893,
     "ast_hash": "ca4246a3494280fbe8518087e127e735",
     "semantic_hash": ""
   },
   "reports/openclaw-ecosystem.md": {
-    "mtime": 1796447483.9472556,
+    "mtime": 1796448192.6808372,
     "ast_hash": "4c5c1988623e3240f5641fbdde0eae1f",
     "semantic_hash": ""
   },
   "reports/rag-tooling.md": {
-    "mtime": 1796447483.963404,
+    "mtime": 1796448192.6945152,
     "ast_hash": "63bfa6fca45206b035c78d122345520c",
     "semantic_hash": ""
   },
@@ -480,17 +480,17 @@
     "semantic_hash": ""
   },
   "reports/voice-agents.md": {
-    "mtime": 1796447484.0620937,
+    "mtime": 1796448192.8073537,
     "ast_hash": "268a1ad5fa4684469b72a06c5ab651a1",
     "semantic_hash": ""
   },
   "reports/which-claw.md": {
-    "mtime": 1796447484.0775447,
+    "mtime": 1796448192.822869,
     "ast_hash": "1712e3f74cee1f4d71dfa6589551d3a6",
     "semantic_hash": ""
   },
   "reports/ai-engineer-stack.meta.json": {
-    "mtime": 1796447483.5136743,
+    "mtime": 1796448192.2486148,
     "ast_hash": "ae4e3e593bd2036c75ba348b569b1b2b",
     "semantic_hash": ""
   },
@@ -500,12 +500,12 @@
     "semantic_hash": ""
   },
   "public/reports/ai-engineer-stack.md": {
-    "mtime": 1796447483.5143917,
+    "mtime": 1796448192.2495084,
     "ast_hash": "648274cabc18387eb4629bb90b45c993",
     "semantic_hash": ""
   },
   "reports/ai-engineer-stack.md": {
-    "mtime": 1796447483.514237,
+    "mtime": 1796448192.2491386,
     "ast_hash": "648274cabc18387eb4629bb90b45c993",
     "semantic_hash": ""
   },
@@ -535,322 +535,322 @@
     "semantic_hash": ""
   },
   ".github/workflows/refresh-data.yml": {
-    "mtime": 1796447225.8984368,
-    "ast_hash": "6a41e4de54868cd97d1daa63a8f24bac",
+    "mtime": 1796447602.1805837,
+    "ast_hash": "2aa96446699840d5e9624ac2915bb1f0",
     "semantic_hash": ""
   },
   "public/reports/assets/agent-orchestration-categories.svg": {
-    "mtime": 1796447483.3778818,
+    "mtime": 1796448192.1121957,
     "ast_hash": "fc0351c9d5087c5ea49ff5aa7b17ebd7",
     "semantic_hash": ""
   },
   "public/reports/assets/agent-orchestration-top-tools.svg": {
-    "mtime": 1796447483.3777914,
+    "mtime": 1796448192.1121097,
     "ast_hash": "5c625075b0bf29eb823115263a14d62f",
     "semantic_hash": ""
   },
   "public/reports/assets/ai-engineer-stack-categories.svg": {
-    "mtime": 1796447483.5139325,
+    "mtime": 1796448192.2488313,
     "ast_hash": "bc9f42cee0bc73805654011e53387627",
     "semantic_hash": ""
   },
   "public/reports/assets/ai-engineer-stack-top-tools.svg": {
-    "mtime": 1796447483.5138497,
+    "mtime": 1796448192.248739,
     "ast_hash": "8c35f5ebebd87b5cb8e3e1228401c01f",
     "semantic_hash": ""
   },
   "public/reports/assets/blockchain-claws-categories.svg": {
-    "mtime": 1796447483.5302255,
+    "mtime": 1796448192.2633867,
     "ast_hash": "52169ab66e77e19aee2f86359ceeb904",
     "semantic_hash": ""
   },
   "public/reports/assets/blockchain-claws-top-tools.svg": {
-    "mtime": 1796447483.5301123,
+    "mtime": 1796448192.2632809,
     "ast_hash": "e9a4b6dde66cabe470e9ec1d71d81b3b",
     "semantic_hash": ""
   },
   "public/reports/assets/blockchain-essentials-categories.svg": {
-    "mtime": 1796447483.5478153,
+    "mtime": 1796448192.283147,
     "ast_hash": "612f41c250adc7f68b1f25e31edefd39",
     "semantic_hash": ""
   },
   "public/reports/assets/blockchain-essentials-top-tools.svg": {
-    "mtime": 1796447483.5476751,
+    "mtime": 1796448192.2830274,
     "ast_hash": "b0ba0dbc71c7676fec515d60ee108e7d",
     "semantic_hash": ""
   },
   "public/reports/assets/claude-code-setups-categories.svg": {
-    "mtime": 1796447483.599554,
+    "mtime": 1796448192.3915627,
     "ast_hash": "89ec5f2d70f012e5497961b41b1f7c07",
     "semantic_hash": ""
   },
   "public/reports/assets/claude-code-setups-top-tools.svg": {
-    "mtime": 1796447483.5994344,
+    "mtime": 1796448192.391461,
     "ast_hash": "805d581ff0b2fd46cdba972939f53bb3",
     "semantic_hash": ""
   },
   "public/reports/assets/hermes-vs-openclaw-top-tools.svg": {
-    "mtime": 1796447483.7897484,
+    "mtime": 1796448192.54748,
     "ast_hash": "c5900168070e02c924ff8474efc7534d",
     "semantic_hash": ""
   },
   "public/reports/assets/llm-evaluation-tooling-categories.svg": {
-    "mtime": 1796447483.8287985,
+    "mtime": 1796448192.5871305,
     "ast_hash": "64c6400e657b978cba7503e58ff1bb25",
     "semantic_hash": ""
   },
   "public/reports/assets/llm-evaluation-tooling-top-tools.svg": {
-    "mtime": 1796447483.8287017,
+    "mtime": 1796448192.5870373,
     "ast_hash": "19888bd938c4d84351f99bf86e48583c",
     "semantic_hash": ""
   },
   "public/reports/assets/local-vs-infra-stack-categories.svg": {
-    "mtime": 1796447483.8455505,
+    "mtime": 1796448192.603419,
     "ast_hash": "5a1a46087068b51e665ed22028e7be6a",
     "semantic_hash": ""
   },
   "public/reports/assets/local-vs-infra-stack-top-tools.svg": {
-    "mtime": 1796447483.8454618,
+    "mtime": 1796448192.6033177,
     "ast_hash": "22368955fa33924c53b62eae4bc91c9d",
     "semantic_hash": ""
   },
   "public/reports/assets/mcp-tooling-categories.svg": {
-    "mtime": 1796447483.8604276,
+    "mtime": 1796448192.6174934,
     "ast_hash": "119220acca19cdc7c3c7dcab86e08de2",
     "semantic_hash": ""
   },
   "public/reports/assets/mcp-tooling-top-tools.svg": {
-    "mtime": 1796447483.8603323,
+    "mtime": 1796448192.6173832,
     "ast_hash": "c6a209e6b26675d0fcef5dc4e82c5040",
     "semantic_hash": ""
   },
   "public/reports/assets/meeting-transcription-categories.svg": {
-    "mtime": 1796447483.8785079,
+    "mtime": 1796448192.6356194,
     "ast_hash": "983ff44f0f1963611b65d341a5cfb9a5",
     "semantic_hash": ""
   },
   "public/reports/assets/meeting-transcription-top-tools.svg": {
-    "mtime": 1796447483.8784094,
+    "mtime": 1796448192.635509,
     "ast_hash": "b3961e64796c0b3154c00d92b96605b2",
     "semantic_hash": ""
   },
   "public/reports/assets/memory-frameworks-for-llm-agents-categories.svg": {
-    "mtime": 1796447483.892307,
+    "mtime": 1796448192.6487484,
     "ast_hash": "17d5de7f43011d14c27ce540df14c917",
     "semantic_hash": ""
   },
   "public/reports/assets/memory-frameworks-for-llm-agents-top-tools.svg": {
-    "mtime": 1796447483.8922129,
+    "mtime": 1796448192.6486528,
     "ast_hash": "ec008984b9447afdeba7688789059799",
     "semantic_hash": ""
   },
   "public/reports/assets/openclaw-ecosystem-categories.svg": {
-    "mtime": 1796447483.9469883,
+    "mtime": 1796448192.6805263,
     "ast_hash": "59018591e74d620ffbff605984cbac3d",
     "semantic_hash": ""
   },
   "public/reports/assets/openclaw-ecosystem-top-tools.svg": {
-    "mtime": 1796447483.9468668,
+    "mtime": 1796448192.6804233,
     "ast_hash": "a84d8c860e6e593ecd1c5127509aef44",
     "semantic_hash": ""
   },
   "public/reports/assets/rag-tooling-categories.svg": {
-    "mtime": 1796447483.9631195,
+    "mtime": 1796448192.694262,
     "ast_hash": "111119b436d1da0aea2897ee50b633fd",
     "semantic_hash": ""
   },
   "public/reports/assets/rag-tooling-top-tools.svg": {
-    "mtime": 1796447483.9629815,
+    "mtime": 1796448192.694163,
     "ast_hash": "2e5bccbb54f28be011a4a07f6199fba0",
     "semantic_hash": ""
   },
   "public/reports/assets/token-savings-categories.svg": {
-    "mtime": 1796447483.9789612,
+    "mtime": 1796448192.7248976,
     "ast_hash": "f24d7352ddfcd1fde22206886290c8be",
     "semantic_hash": ""
   },
   "public/reports/assets/token-savings-top-tools.svg": {
-    "mtime": 1796447483.9788418,
+    "mtime": 1796448192.7247903,
     "ast_hash": "26d492122d9ce75a962a647dd9006139",
     "semantic_hash": ""
   },
   "public/reports/assets/voice-agents-categories.svg": {
-    "mtime": 1796447484.0618396,
+    "mtime": 1796448192.807106,
     "ast_hash": "e33893b85329bd03cb506e6750fa0cd5",
     "semantic_hash": ""
   },
   "public/reports/assets/voice-agents-top-tools.svg": {
-    "mtime": 1796447484.061728,
+    "mtime": 1796448192.8068135,
     "ast_hash": "ad528df513e48dc57dc99c0e078f30bf",
     "semantic_hash": ""
   },
   "public/reports/assets/which-claw-categories.svg": {
-    "mtime": 1796447484.077323,
+    "mtime": 1796448192.8226578,
     "ast_hash": "484157034559666a9df7c9c07802e54b",
     "semantic_hash": ""
   },
   "public/reports/assets/which-claw-top-tools.svg": {
-    "mtime": 1796447484.0772314,
+    "mtime": 1796448192.8225455,
     "ast_hash": "bfe092c824af15af1387193d84c08ccd",
     "semantic_hash": ""
   },
   "reports/assets/agent-orchestration-categories.svg": {
-    "mtime": 1796447483.3778818,
+    "mtime": 1796448192.1121957,
     "ast_hash": "fc0351c9d5087c5ea49ff5aa7b17ebd7",
     "semantic_hash": ""
   },
   "reports/assets/agent-orchestration-top-tools.svg": {
-    "mtime": 1796447483.3777914,
+    "mtime": 1796448192.1121097,
     "ast_hash": "5c625075b0bf29eb823115263a14d62f",
     "semantic_hash": ""
   },
   "reports/assets/ai-engineer-stack-categories.svg": {
-    "mtime": 1796447483.5139325,
+    "mtime": 1796448192.2488313,
     "ast_hash": "bc9f42cee0bc73805654011e53387627",
     "semantic_hash": ""
   },
   "reports/assets/ai-engineer-stack-top-tools.svg": {
-    "mtime": 1796447483.5138497,
+    "mtime": 1796448192.248739,
     "ast_hash": "8c35f5ebebd87b5cb8e3e1228401c01f",
     "semantic_hash": ""
   },
   "reports/assets/blockchain-claws-categories.svg": {
-    "mtime": 1796447483.5302255,
+    "mtime": 1796448192.2633867,
     "ast_hash": "52169ab66e77e19aee2f86359ceeb904",
     "semantic_hash": ""
   },
   "reports/assets/blockchain-claws-top-tools.svg": {
-    "mtime": 1796447483.5301123,
+    "mtime": 1796448192.2632809,
     "ast_hash": "e9a4b6dde66cabe470e9ec1d71d81b3b",
     "semantic_hash": ""
   },
   "reports/assets/blockchain-essentials-categories.svg": {
-    "mtime": 1796447483.5478153,
+    "mtime": 1796448192.283147,
     "ast_hash": "612f41c250adc7f68b1f25e31edefd39",
     "semantic_hash": ""
   },
   "reports/assets/blockchain-essentials-top-tools.svg": {
-    "mtime": 1796447483.5476751,
+    "mtime": 1796448192.2830274,
     "ast_hash": "b0ba0dbc71c7676fec515d60ee108e7d",
     "semantic_hash": ""
   },
   "reports/assets/claude-code-setups-categories.svg": {
-    "mtime": 1796447483.599554,
+    "mtime": 1796448192.3915627,
     "ast_hash": "89ec5f2d70f012e5497961b41b1f7c07",
     "semantic_hash": ""
   },
   "reports/assets/claude-code-setups-top-tools.svg": {
-    "mtime": 1796447483.5994344,
+    "mtime": 1796448192.391461,
     "ast_hash": "805d581ff0b2fd46cdba972939f53bb3",
     "semantic_hash": ""
   },
   "reports/assets/hermes-vs-openclaw-top-tools.svg": {
-    "mtime": 1796447483.7897484,
+    "mtime": 1796448192.54748,
     "ast_hash": "c5900168070e02c924ff8474efc7534d",
     "semantic_hash": ""
   },
   "reports/assets/llm-evaluation-tooling-categories.svg": {
-    "mtime": 1796447483.8287985,
+    "mtime": 1796448192.5871305,
     "ast_hash": "64c6400e657b978cba7503e58ff1bb25",
     "semantic_hash": ""
   },
   "reports/assets/llm-evaluation-tooling-top-tools.svg": {
-    "mtime": 1796447483.8287017,
+    "mtime": 1796448192.5870373,
     "ast_hash": "19888bd938c4d84351f99bf86e48583c",
     "semantic_hash": ""
   },
   "reports/assets/local-vs-infra-stack-categories.svg": {
-    "mtime": 1796447483.8455505,
+    "mtime": 1796448192.603419,
     "ast_hash": "5a1a46087068b51e665ed22028e7be6a",
     "semantic_hash": ""
   },
   "reports/assets/local-vs-infra-stack-top-tools.svg": {
-    "mtime": 1796447483.8454618,
+    "mtime": 1796448192.6033177,
     "ast_hash": "22368955fa33924c53b62eae4bc91c9d",
     "semantic_hash": ""
   },
   "reports/assets/mcp-tooling-categories.svg": {
-    "mtime": 1796447483.8604276,
+    "mtime": 1796448192.6174934,
     "ast_hash": "119220acca19cdc7c3c7dcab86e08de2",
     "semantic_hash": ""
   },
   "reports/assets/mcp-tooling-top-tools.svg": {
-    "mtime": 1796447483.8603323,
+    "mtime": 1796448192.6173832,
     "ast_hash": "c6a209e6b26675d0fcef5dc4e82c5040",
     "semantic_hash": ""
   },
   "reports/assets/meeting-transcription-categories.svg": {
-    "mtime": 1796447483.8785079,
+    "mtime": 1796448192.6356194,
     "ast_hash": "983ff44f0f1963611b65d341a5cfb9a5",
     "semantic_hash": ""
   },
   "reports/assets/meeting-transcription-top-tools.svg": {
-    "mtime": 1796447483.8784094,
+    "mtime": 1796448192.635509,
     "ast_hash": "b3961e64796c0b3154c00d92b96605b2",
     "semantic_hash": ""
   },
   "reports/assets/memory-frameworks-for-llm-agents-categories.svg": {
-    "mtime": 1796447483.892307,
+    "mtime": 1796448192.6487484,
     "ast_hash": "17d5de7f43011d14c27ce540df14c917",
     "semantic_hash": ""
   },
   "reports/assets/memory-frameworks-for-llm-agents-top-tools.svg": {
-    "mtime": 1796447483.8922129,
+    "mtime": 1796448192.6486528,
     "ast_hash": "ec008984b9447afdeba7688789059799",
     "semantic_hash": ""
   },
   "reports/assets/openclaw-ecosystem-categories.svg": {
-    "mtime": 1796447483.9469883,
+    "mtime": 1796448192.6805263,
     "ast_hash": "59018591e74d620ffbff605984cbac3d",
     "semantic_hash": ""
   },
   "reports/assets/openclaw-ecosystem-top-tools.svg": {
-    "mtime": 1796447483.9468668,
+    "mtime": 1796448192.6804233,
     "ast_hash": "a84d8c860e6e593ecd1c5127509aef44",
     "semantic_hash": ""
   },
   "reports/assets/rag-tooling-categories.svg": {
-    "mtime": 1796447483.9631195,
+    "mtime": 1796448192.694262,
     "ast_hash": "111119b436d1da0aea2897ee50b633fd",
     "semantic_hash": ""
   },
   "reports/assets/rag-tooling-top-tools.svg": {
-    "mtime": 1796447483.9629815,
+    "mtime": 1796448192.694163,
     "ast_hash": "2e5bccbb54f28be011a4a07f6199fba0",
     "semantic_hash": ""
   },
   "reports/assets/token-savings-categories.svg": {
-    "mtime": 1796447483.9789612,
+    "mtime": 1796448192.7248976,
     "ast_hash": "f24d7352ddfcd1fde22206886290c8be",
     "semantic_hash": ""
   },
   "reports/assets/token-savings-top-tools.svg": {
-    "mtime": 1796447483.9788418,
+    "mtime": 1796448192.7247903,
     "ast_hash": "26d492122d9ce75a962a647dd9006139",
     "semantic_hash": ""
   },
   "reports/assets/voice-agents-categories.svg": {
-    "mtime": 1796447484.0618396,
+    "mtime": 1796448192.807106,
     "ast_hash": "e33893b85329bd03cb506e6750fa0cd5",
     "semantic_hash": ""
   },
   "reports/assets/voice-agents-top-tools.svg": {
-    "mtime": 1796447484.061728,
+    "mtime": 1796448192.8068135,
     "ast_hash": "ad528df513e48dc57dc99c0e078f30bf",
     "semantic_hash": ""
   },
   "reports/assets/which-claw-categories.svg": {
-    "mtime": 1796447484.077323,
+    "mtime": 1796448192.8226578,
     "ast_hash": "484157034559666a9df7c9c07802e54b",
     "semantic_hash": ""
   },
   "reports/assets/which-claw-top-tools.svg": {
-    "mtime": 1796447484.0772314,
+    "mtime": 1796448192.8225455,
     "ast_hash": "bfe092c824af15af1387193d84c08ccd",
     "semantic_hash": ""
   },
   "reports/notebooklm-stack.meta.json": {
-    "mtime": 1796447483.9110081,
+    "mtime": 1796448192.6664104,
     "ast_hash": "429bf69260cfbb536d4dc941d5f4a507",
     "semantic_hash": ""
   },
@@ -865,37 +865,37 @@
     "semantic_hash": ""
   },
   "public/reports/notebooklm-stack.md": {
-    "mtime": 1796447483.9118178,
+    "mtime": 1796448192.6670382,
     "ast_hash": "5cb7f4fec548576f4d21e5fb316a3c34",
     "semantic_hash": ""
   },
   "reports/notebooklm-stack.md": {
-    "mtime": 1796447483.9115376,
+    "mtime": 1796448192.6668963,
     "ast_hash": "5cb7f4fec548576f4d21e5fb316a3c34",
     "semantic_hash": ""
   },
   "public/reports/assets/notebooklm-stack-categories.svg": {
-    "mtime": 1796447483.9112437,
+    "mtime": 1796448192.6666336,
     "ast_hash": "0419e31f575127532908f88d48c6025e",
     "semantic_hash": ""
   },
   "public/reports/assets/notebooklm-stack-top-tools.svg": {
-    "mtime": 1796447483.911134,
+    "mtime": 1796448192.666529,
     "ast_hash": "b654cd11638fddd82c6e4265b900d0b8",
     "semantic_hash": ""
   },
   "reports/assets/notebooklm-stack-categories.svg": {
-    "mtime": 1796447483.9112437,
+    "mtime": 1796448192.6666336,
     "ast_hash": "0419e31f575127532908f88d48c6025e",
     "semantic_hash": ""
   },
   "reports/assets/notebooklm-stack-top-tools.svg": {
-    "mtime": 1796447483.911134,
+    "mtime": 1796448192.666529,
     "ast_hash": "b654cd11638fddd82c6e4265b900d0b8",
     "semantic_hash": ""
   },
   "reports/agent-harnesses.meta.json": {
-    "mtime": 1796447483.3396428,
+    "mtime": 1796448192.078382,
     "ast_hash": "0d161dc3f748a4e1d8103e3d5ae0c547",
     "semantic_hash": ""
   },
@@ -905,42 +905,42 @@
     "semantic_hash": ""
   },
   "public/reports/agent-harnesses.md": {
-    "mtime": 1796447483.340291,
+    "mtime": 1796448192.079059,
     "ast_hash": "ef15184943a55166459007518e26e130",
     "semantic_hash": ""
   },
   "reports/agent-harnesses.md": {
-    "mtime": 1796447483.3401358,
+    "mtime": 1796448192.0789003,
     "ast_hash": "ef15184943a55166459007518e26e130",
     "semantic_hash": ""
   },
   "public/reports/assets/agent-harnesses-categories.svg": {
-    "mtime": 1796447483.3398688,
+    "mtime": 1796448192.0786192,
     "ast_hash": "2b132e86c83c33c0505977c53dd2f7e1",
     "semantic_hash": ""
   },
   "public/reports/assets/agent-harnesses-top-tools.svg": {
-    "mtime": 1796447483.3397663,
+    "mtime": 1796448192.0785158,
     "ast_hash": "f64e34160154e8ae1d98e82166a236fc",
     "semantic_hash": ""
   },
   "reports/assets/agent-harnesses-categories.svg": {
-    "mtime": 1796447483.3398688,
+    "mtime": 1796448192.0786192,
     "ast_hash": "2b132e86c83c33c0505977c53dd2f7e1",
     "semantic_hash": ""
   },
   "reports/assets/agent-harnesses-top-tools.svg": {
-    "mtime": 1796447483.3397663,
+    "mtime": 1796448192.0785158,
     "ast_hash": "f64e34160154e8ae1d98e82166a236fc",
     "semantic_hash": ""
   },
   "reports/ai-coding-tuis.meta.json": {
-    "mtime": 1796447483.4952533,
+    "mtime": 1796448192.2313118,
     "ast_hash": "f197c53f14a78dafed18a0943be8ce0b",
     "semantic_hash": ""
   },
   "reports/document-extraction.meta.json": {
-    "mtime": 1796447483.7277923,
+    "mtime": 1796448192.486509,
     "ast_hash": "80c7d183d5b7a9ab42e7b1a754923d04",
     "semantic_hash": ""
   },
@@ -955,67 +955,67 @@
     "semantic_hash": ""
   },
   "public/reports/ai-coding-tuis.md": {
-    "mtime": 1796447483.495931,
+    "mtime": 1796448192.232005,
     "ast_hash": "9697135538d4dd47e787afa5b0584829",
     "semantic_hash": ""
   },
   "public/reports/document-extraction.md": {
-    "mtime": 1796447483.7284505,
+    "mtime": 1796448192.487176,
     "ast_hash": "41a184154fab56a144e094899d226a2a",
     "semantic_hash": ""
   },
   "reports/ai-coding-tuis.md": {
-    "mtime": 1796447483.4957674,
+    "mtime": 1796448192.2318335,
     "ast_hash": "9697135538d4dd47e787afa5b0584829",
     "semantic_hash": ""
   },
   "reports/document-extraction.md": {
-    "mtime": 1796447483.728285,
+    "mtime": 1796448192.4870095,
     "ast_hash": "41a184154fab56a144e094899d226a2a",
     "semantic_hash": ""
   },
   "public/reports/assets/ai-coding-tuis-categories.svg": {
-    "mtime": 1796447483.4954917,
+    "mtime": 1796448192.2315388,
     "ast_hash": "8fad248ae727d1e02c5ad410aad86f8e",
     "semantic_hash": ""
   },
   "public/reports/assets/ai-coding-tuis-top-tools.svg": {
-    "mtime": 1796447483.495395,
+    "mtime": 1796448192.2314348,
     "ast_hash": "73377a842779513e57be7366d81682dd",
     "semantic_hash": ""
   },
   "public/reports/assets/document-extraction-categories.svg": {
-    "mtime": 1796447483.7280304,
+    "mtime": 1796448192.4867458,
     "ast_hash": "297c2aac8f24de68758be6c17d662a71",
     "semantic_hash": ""
   },
   "public/reports/assets/document-extraction-top-tools.svg": {
-    "mtime": 1796447483.7279298,
+    "mtime": 1796448192.4866405,
     "ast_hash": "33cf1e92d214a5c1c058681816ecc6e8",
     "semantic_hash": ""
   },
   "reports/assets/ai-coding-tuis-categories.svg": {
-    "mtime": 1796447483.4954917,
+    "mtime": 1796448192.2315388,
     "ast_hash": "8fad248ae727d1e02c5ad410aad86f8e",
     "semantic_hash": ""
   },
   "reports/assets/ai-coding-tuis-top-tools.svg": {
-    "mtime": 1796447483.495395,
+    "mtime": 1796448192.2314348,
     "ast_hash": "73377a842779513e57be7366d81682dd",
     "semantic_hash": ""
   },
   "reports/assets/document-extraction-categories.svg": {
-    "mtime": 1796447483.7280304,
+    "mtime": 1796448192.4867458,
     "ast_hash": "297c2aac8f24de68758be6c17d662a71",
     "semantic_hash": ""
   },
   "reports/assets/document-extraction-top-tools.svg": {
-    "mtime": 1796447483.7279298,
+    "mtime": 1796448192.4866405,
     "ast_hash": "33cf1e92d214a5c1c058681816ecc6e8",
     "semantic_hash": ""
   },
   "reports/finetuning-stack.meta.json": {
-    "mtime": 1796447483.7495623,
+    "mtime": 1796448192.5078514,
     "ast_hash": "eb757bd01378d01df52c539fb6388de4",
     "semantic_hash": ""
   },
@@ -1025,37 +1025,37 @@
     "semantic_hash": ""
   },
   "public/reports/finetuning-stack.md": {
-    "mtime": 1796447483.7502549,
+    "mtime": 1796448192.508475,
     "ast_hash": "3694304ee2474f76806f0981c3571f37",
     "semantic_hash": ""
   },
   "reports/finetuning-stack.md": {
-    "mtime": 1796447483.7500787,
+    "mtime": 1796448192.5083237,
     "ast_hash": "3694304ee2474f76806f0981c3571f37",
     "semantic_hash": ""
   },
   "public/reports/assets/finetuning-stack-categories.svg": {
-    "mtime": 1796447483.749797,
+    "mtime": 1796448192.5080864,
     "ast_hash": "caa0b25ec4a1cac5be6873ecc956333a",
     "semantic_hash": ""
   },
   "public/reports/assets/finetuning-stack-top-tools.svg": {
-    "mtime": 1796447483.7496872,
+    "mtime": 1796448192.507978,
     "ast_hash": "c8c9690d51816e75c4f243a85d1d5944",
     "semantic_hash": ""
   },
   "reports/assets/finetuning-stack-categories.svg": {
-    "mtime": 1796447483.749797,
+    "mtime": 1796448192.5080864,
     "ast_hash": "caa0b25ec4a1cac5be6873ecc956333a",
     "semantic_hash": ""
   },
   "reports/assets/finetuning-stack-top-tools.svg": {
-    "mtime": 1796447483.7496872,
+    "mtime": 1796448192.507978,
     "ast_hash": "c8c9690d51816e75c4f243a85d1d5944",
     "semantic_hash": ""
   },
   "reports/trending-now.meta.json": {
-    "mtime": 1796447484.007447,
+    "mtime": 1796448192.7473686,
     "ast_hash": "1364366ae14c1f0fe80b2c176a318d93",
     "semantic_hash": ""
   },
@@ -1065,37 +1065,37 @@
     "semantic_hash": ""
   },
   "public/reports/trending-now.md": {
-    "mtime": 1796447484.0087209,
+    "mtime": 1796448192.7482283,
     "ast_hash": "d151e288249c344c532c6131e392af66",
     "semantic_hash": ""
   },
   "reports/trending-now.md": {
-    "mtime": 1796447484.0080018,
+    "mtime": 1796448192.747908,
     "ast_hash": "d151e288249c344c532c6131e392af66",
     "semantic_hash": ""
   },
   "public/reports/assets/trending-now-categories.svg": {
-    "mtime": 1796447484.0076766,
+    "mtime": 1796448192.7475924,
     "ast_hash": "d1fb70ed94352e54370cdcd590e4d186",
     "semantic_hash": ""
   },
   "public/reports/assets/trending-now-top-tools.svg": {
-    "mtime": 1796447484.0075762,
+    "mtime": 1796448192.7474966,
     "ast_hash": "fd2b521f6ac58c56af6cc5b11c2d4611",
     "semantic_hash": ""
   },
   "reports/assets/trending-now-categories.svg": {
-    "mtime": 1796447484.0076766,
+    "mtime": 1796448192.7475924,
     "ast_hash": "d1fb70ed94352e54370cdcd590e4d186",
     "semantic_hash": ""
   },
   "reports/assets/trending-now-top-tools.svg": {
-    "mtime": 1796447484.0075762,
+    "mtime": 1796448192.7474966,
     "ast_hash": "fd2b521f6ac58c56af6cc5b11c2d4611",
     "semantic_hash": ""
   },
   "reports/charting-stack.meta.json": {
-    "mtime": 1796447483.57909,
+    "mtime": 1796448192.375377,
     "ast_hash": "076c8c2e2fce0476324e5bf9b38c68a2",
     "semantic_hash": ""
   },
@@ -1105,37 +1105,37 @@
     "semantic_hash": ""
   },
   "public/reports/charting-stack.md": {
-    "mtime": 1796447483.5806332,
+    "mtime": 1796448192.37656,
     "ast_hash": "aaafd3ada9f2377047a8e4d3994c0523",
     "semantic_hash": ""
   },
   "reports/charting-stack.md": {
-    "mtime": 1796447483.579935,
+    "mtime": 1796448192.3760266,
     "ast_hash": "aaafd3ada9f2377047a8e4d3994c0523",
     "semantic_hash": ""
   },
   "public/reports/assets/charting-stack-categories.svg": {
-    "mtime": 1796447483.5793893,
+    "mtime": 1796448192.3755932,
     "ast_hash": "ce8593776f841f6e53eaa06bbb2e478a",
     "semantic_hash": ""
   },
   "public/reports/assets/charting-stack-top-tools.svg": {
-    "mtime": 1796447483.579262,
+    "mtime": 1796448192.3754892,
     "ast_hash": "b30e9c2502a6483a0028c56ec5139363",
     "semantic_hash": ""
   },
   "reports/assets/charting-stack-categories.svg": {
-    "mtime": 1796447483.5793893,
+    "mtime": 1796448192.3755932,
     "ast_hash": "ce8593776f841f6e53eaa06bbb2e478a",
     "semantic_hash": ""
   },
   "reports/assets/charting-stack-top-tools.svg": {
-    "mtime": 1796447483.579262,
+    "mtime": 1796448192.3754892,
     "ast_hash": "b30e9c2502a6483a0028c56ec5139363",
     "semantic_hash": ""
   },
   "reports/agent-memory.meta.json": {
-    "mtime": 1796447483.3594623,
+    "mtime": 1796448192.0971148,
     "ast_hash": "527ad88b317c9bb15718c9c4489bfdf0",
     "semantic_hash": ""
   },
@@ -1180,12 +1180,12 @@
     "semantic_hash": ""
   },
   "public/reports/agent-memory.md": {
-    "mtime": 1796447483.3612316,
+    "mtime": 1796448192.0978615,
     "ast_hash": "c0bd7972eec9d067148da7bc43d43b3e",
     "semantic_hash": ""
   },
   "reports/agent-memory.md": {
-    "mtime": 1796447483.3600926,
+    "mtime": 1796448192.0976875,
     "ast_hash": "c0bd7972eec9d067148da7bc43d43b3e",
     "semantic_hash": ""
   },
@@ -1235,12 +1235,12 @@
     "semantic_hash": ""
   },
   "public/reports/assets/agent-memory-categories.svg": {
-    "mtime": 1796447483.359679,
+    "mtime": 1796448192.097311,
     "ast_hash": "ac3d33ee830a49330b6a2d6a35e615e2",
     "semantic_hash": ""
   },
   "public/reports/assets/agent-memory-top-tools.svg": {
-    "mtime": 1796447483.3595824,
+    "mtime": 1796448192.0972195,
     "ast_hash": "7d9f47d1347f2838def3c114d9c92250",
     "semantic_hash": ""
   },
@@ -1285,17 +1285,17 @@
     "semantic_hash": ""
   },
   "reports/assets/agent-memory-categories.svg": {
-    "mtime": 1796447483.359679,
+    "mtime": 1796448192.097311,
     "ast_hash": "ac3d33ee830a49330b6a2d6a35e615e2",
     "semantic_hash": ""
   },
   "reports/assets/agent-memory-top-tools.svg": {
-    "mtime": 1796447483.3595824,
+    "mtime": 1796448192.0972195,
     "ast_hash": "7d9f47d1347f2838def3c114d9c92250",
     "semantic_hash": ""
   },
   "reports/agentic-terminals.meta.json": {
-    "mtime": 1796447483.4735274,
+    "mtime": 1796448192.207277,
     "ast_hash": "df45c5d87c8a0de9c97961033650b915",
     "semantic_hash": ""
   },
@@ -1305,37 +1305,37 @@
     "semantic_hash": ""
   },
   "public/reports/agentic-terminals.md": {
-    "mtime": 1796447483.4744723,
+    "mtime": 1796448192.208367,
     "ast_hash": "b258b37fd3549b7b5781d5b77ca53fa5",
     "semantic_hash": ""
   },
   "reports/agentic-terminals.md": {
-    "mtime": 1796447483.4741542,
+    "mtime": 1796448192.20797,
     "ast_hash": "b258b37fd3549b7b5781d5b77ca53fa5",
     "semantic_hash": ""
   },
   "public/reports/assets/agentic-terminals-categories.svg": {
-    "mtime": 1796447483.4737828,
+    "mtime": 1796448192.2075295,
     "ast_hash": "be1dac5b66c1e906d49af9f9e54ee864",
     "semantic_hash": ""
   },
   "public/reports/assets/agentic-terminals-top-tools.svg": {
-    "mtime": 1796447483.4736679,
+    "mtime": 1796448192.2074049,
     "ast_hash": "6b90c4b50b2d0eaa4db65dedc4da2382",
     "semantic_hash": ""
   },
   "reports/assets/agentic-terminals-categories.svg": {
-    "mtime": 1796447483.4737828,
+    "mtime": 1796448192.2075295,
     "ast_hash": "be1dac5b66c1e906d49af9f9e54ee864",
     "semantic_hash": ""
   },
   "reports/assets/agentic-terminals-top-tools.svg": {
-    "mtime": 1796447483.4736679,
+    "mtime": 1796448192.2074049,
     "ast_hash": "6b90c4b50b2d0eaa4db65dedc4da2382",
     "semantic_hash": ""
   },
   "reports/jetson-inference-engines.meta.json": {
-    "mtime": 1796447483.814006,
+    "mtime": 1796448192.572207,
     "ast_hash": "e9675af70fdf7f65ae084da88087480a",
     "semantic_hash": ""
   },
@@ -1345,57 +1345,57 @@
     "semantic_hash": ""
   },
   "public/reports/jetson-inference-engines.md": {
-    "mtime": 1796447483.8147357,
+    "mtime": 1796448192.5728583,
     "ast_hash": "2e9405b659840ec4e93047785713b08b",
     "semantic_hash": ""
   },
   "reports/jetson-inference-engines.md": {
-    "mtime": 1796447483.8145545,
+    "mtime": 1796448192.5726936,
     "ast_hash": "2e9405b659840ec4e93047785713b08b",
     "semantic_hash": ""
   },
   "public/reports/assets/jetson-inference-engines-categories.svg": {
-    "mtime": 1796447483.8142815,
+    "mtime": 1796448192.572433,
     "ast_hash": "dbeb2cd07a7175fe189a90d6fd3d461e",
     "semantic_hash": ""
   },
   "public/reports/assets/jetson-inference-engines-top-tools.svg": {
-    "mtime": 1796447483.8141797,
+    "mtime": 1796448192.5723305,
     "ast_hash": "81435315913c84d1eb458791e75078fa",
     "semantic_hash": ""
   },
   "reports/assets/jetson-inference-engines-categories.svg": {
-    "mtime": 1796447483.8142815,
+    "mtime": 1796448192.572433,
     "ast_hash": "dbeb2cd07a7175fe189a90d6fd3d461e",
     "semantic_hash": ""
   },
   "reports/assets/jetson-inference-engines-top-tools.svg": {
-    "mtime": 1796447483.8141797,
+    "mtime": 1796448192.5723305,
     "ast_hash": "81435315913c84d1eb458791e75078fa",
     "semantic_hash": ""
   },
   "prompts/rag-eval-harness.meta.json": {
-    "mtime": 1796447485.6266341,
+    "mtime": 1796448194.4279058,
     "ast_hash": "86740c3a501b96c286ea5dc37567c630",
     "semantic_hash": ""
   },
   "prompts/stump-base.meta.json": {
-    "mtime": 1796447484.8846028,
+    "mtime": 1796448193.6902049,
     "ast_hash": "3bd3df4ce527bdf418bf10b770d20661",
     "semantic_hash": ""
   },
   "prompts/trading-dashboard.meta.json": {
-    "mtime": 1796447485.3588712,
+    "mtime": 1796448194.1809797,
     "ast_hash": "671a0b5013f8543815e29b2bbe8ea2c1",
     "semantic_hash": ""
   },
   "public/prompts/index.json": {
-    "mtime": 1796447484.0903018,
+    "mtime": 1796448192.8375478,
     "ast_hash": "335e2ff2382d8c430e9e813757be47a0",
     "semantic_hash": ""
   },
   "reports/3d-printing-stack.meta.json": {
-    "mtime": 1796447483.3115215,
+    "mtime": 1796448192.056354,
     "ast_hash": "714d37c3f3f2f5eedb731df55a295e68",
     "semantic_hash": ""
   },
@@ -1635,67 +1635,67 @@
     "semantic_hash": ""
   },
   "prompts/rag-eval-harness.md": {
-    "mtime": 1796447485.6261654,
+    "mtime": 1796448194.4272296,
     "ast_hash": "93eb27596678730da1a35f8d66e165b0",
     "semantic_hash": ""
   },
   "prompts/stump-base.md": {
-    "mtime": 1796447484.884119,
+    "mtime": 1796448193.6895933,
     "ast_hash": "d507648b86b6ce47e9a66e194e4a0445",
     "semantic_hash": ""
   },
   "prompts/trading-dashboard.md": {
-    "mtime": 1796447485.358423,
+    "mtime": 1796448194.1805844,
     "ast_hash": "eee4aad0b2922f4bed9e9554f374fa19",
     "semantic_hash": ""
   },
   "public/prompts/rag-eval-harness.md": {
-    "mtime": 1796447484.0897832,
+    "mtime": 1796448192.8370564,
     "ast_hash": "93eb27596678730da1a35f8d66e165b0",
     "semantic_hash": ""
   },
   "public/prompts/stump-base.md": {
-    "mtime": 1796447484.0899503,
+    "mtime": 1796448192.8372002,
     "ast_hash": "d507648b86b6ce47e9a66e194e4a0445",
     "semantic_hash": ""
   },
   "public/prompts/trading-dashboard.md": {
-    "mtime": 1796447484.0900788,
+    "mtime": 1796448192.8373406,
     "ast_hash": "eee4aad0b2922f4bed9e9554f374fa19",
     "semantic_hash": ""
   },
   "public/reports/3d-printing-stack.md": {
-    "mtime": 1796447483.3130422,
+    "mtime": 1796448192.0576406,
     "ast_hash": "54722fc4a73fa82bad21d0f1a34dddc3",
     "semantic_hash": ""
   },
   "reports/3d-printing-stack.md": {
-    "mtime": 1796447483.3125918,
+    "mtime": 1796448192.0571754,
     "ast_hash": "54722fc4a73fa82bad21d0f1a34dddc3",
     "semantic_hash": ""
   },
   "public/reports/assets/3d-printing-stack-categories.svg": {
-    "mtime": 1796447483.3117943,
+    "mtime": 1796448192.056664,
     "ast_hash": "1e0372e174b11daa19027626d4f7f511",
     "semantic_hash": ""
   },
   "public/reports/assets/3d-printing-stack-top-tools.svg": {
-    "mtime": 1796447483.3116782,
+    "mtime": 1796448192.0565376,
     "ast_hash": "dd040ff990ed431f37e192998ea80f03",
     "semantic_hash": ""
   },
   "reports/assets/3d-printing-stack-categories.svg": {
-    "mtime": 1796447483.3117943,
+    "mtime": 1796448192.056664,
     "ast_hash": "1e0372e174b11daa19027626d4f7f511",
     "semantic_hash": ""
   },
   "reports/assets/3d-printing-stack-top-tools.svg": {
-    "mtime": 1796447483.3116782,
+    "mtime": 1796448192.0565376,
     "ast_hash": "dd040ff990ed431f37e192998ea80f03",
     "semantic_hash": ""
   },
   "reports/decision-classifiers.meta.json": {
-    "mtime": 1796447483.7053087,
+    "mtime": 1796448192.4661136,
     "ast_hash": "027a46807ba15a1d68b74bf6cce8fbf4",
     "semantic_hash": ""
   },
@@ -1705,32 +1705,32 @@
     "semantic_hash": ""
   },
   "public/reports/decision-classifiers.md": {
-    "mtime": 1796447483.706291,
+    "mtime": 1796448192.4667845,
     "ast_hash": "871e5bc17a6603997e43a03df505685a",
     "semantic_hash": ""
   },
   "reports/decision-classifiers.md": {
-    "mtime": 1796447483.7059186,
+    "mtime": 1796448192.4666297,
     "ast_hash": "871e5bc17a6603997e43a03df505685a",
     "semantic_hash": ""
   },
   "public/reports/assets/decision-classifiers-categories.svg": {
-    "mtime": 1796447483.7055748,
+    "mtime": 1796448192.4663582,
     "ast_hash": "765e5304a4cbab8a7d453978c8d06ef9",
     "semantic_hash": ""
   },
   "public/reports/assets/decision-classifiers-top-tools.svg": {
-    "mtime": 1796447483.7054524,
+    "mtime": 1796448192.4662468,
     "ast_hash": "b84ddfe3e365004aa0a3d04cb8c0bef8",
     "semantic_hash": ""
   },
   "reports/assets/decision-classifiers-categories.svg": {
-    "mtime": 1796447483.7055748,
+    "mtime": 1796448192.4663582,
     "ast_hash": "765e5304a4cbab8a7d453978c8d06ef9",
     "semantic_hash": ""
   },
   "reports/assets/decision-classifiers-top-tools.svg": {
-    "mtime": 1796447483.7054524,
+    "mtime": 1796448192.4662468,
     "ast_hash": "b84ddfe3e365004aa0a3d04cb8c0bef8",
     "semantic_hash": ""
   },
@@ -1755,7 +1755,7 @@
     "semantic_hash": ""
   },
   "reports/harness-engineering.meta.json": {
-    "mtime": 1796447483.7764375,
+    "mtime": 1796448192.534063,
     "ast_hash": "964d373191536b1882990ce62e4caef4",
     "semantic_hash": ""
   },
@@ -1765,7 +1765,7 @@
     "semantic_hash": ""
   },
   "public/reports/harness-engineering.md": {
-    "mtime": 1796447483.7772124,
+    "mtime": 1796448192.534947,
     "ast_hash": "62721f39b482fe2e2a5da461e8c6a08d",
     "semantic_hash": ""
   },
@@ -1775,27 +1775,27 @@
     "semantic_hash": ""
   },
   "reports/harness-engineering.md": {
-    "mtime": 1796447483.7770412,
+    "mtime": 1796448192.5346339,
     "ast_hash": "62721f39b482fe2e2a5da461e8c6a08d",
     "semantic_hash": ""
   },
   "public/reports/assets/harness-engineering-categories.svg": {
-    "mtime": 1796447483.7766778,
+    "mtime": 1796448192.534312,
     "ast_hash": "75d83ebc554294d5868de5cc3cff0aeb",
     "semantic_hash": ""
   },
   "public/reports/assets/harness-engineering-top-tools.svg": {
-    "mtime": 1796447483.7765665,
+    "mtime": 1796448192.5341923,
     "ast_hash": "9097634c310224385cf82c5568ca4c25",
     "semantic_hash": ""
   },
   "reports/assets/harness-engineering-categories.svg": {
-    "mtime": 1796447483.7766778,
+    "mtime": 1796448192.534312,
     "ast_hash": "75d83ebc554294d5868de5cc3cff0aeb",
     "semantic_hash": ""
   },
   "reports/assets/harness-engineering-top-tools.svg": {
-    "mtime": 1796447483.7765665,
+    "mtime": 1796448192.5341923,
     "ast_hash": "9097634c310224385cf82c5568ca4c25",
     "semantic_hash": ""
   },
@@ -1820,12 +1820,12 @@
     "semantic_hash": ""
   },
   "reports/agent-skills.meta.json": {
-    "mtime": 1796447483.4503038,
+    "mtime": 1796448192.1801486,
     "ast_hash": "b9573750f5e48172397de5e163a749dd",
     "semantic_hash": ""
   },
   "reports/video-creation.meta.json": {
-    "mtime": 1796447484.042362,
+    "mtime": 1796448192.7884417,
     "ast_hash": "270d48cb570f4dc4b29a236c34e29601",
     "semantic_hash": ""
   },
@@ -1885,12 +1885,12 @@
     "semantic_hash": ""
   },
   "public/reports/agent-skills.md": {
-    "mtime": 1796447483.4510396,
+    "mtime": 1796448192.1808174,
     "ast_hash": "48b55398b0b659b037f92fb63bd228c7",
     "semantic_hash": ""
   },
   "public/reports/video-creation.md": {
-    "mtime": 1796447484.0436132,
+    "mtime": 1796448192.7892003,
     "ast_hash": "15cf1f5b2d1c89d3e8caff56efc53df3",
     "semantic_hash": ""
   },
@@ -1900,12 +1900,12 @@
     "semantic_hash": ""
   },
   "reports/agent-skills.md": {
-    "mtime": 1796447483.4508595,
+    "mtime": 1796448192.1806638,
     "ast_hash": "48b55398b0b659b037f92fb63bd228c7",
     "semantic_hash": ""
   },
   "reports/video-creation.md": {
-    "mtime": 1796447484.0430267,
+    "mtime": 1796448192.7890282,
     "ast_hash": "15cf1f5b2d1c89d3e8caff56efc53df3",
     "semantic_hash": ""
   },
@@ -1935,47 +1935,47 @@
     "semantic_hash": ""
   },
   "public/reports/assets/agent-skills-categories.svg": {
-    "mtime": 1796447483.4505632,
+    "mtime": 1796448192.1803904,
     "ast_hash": "46ccf24cc17e8778999260eead7a6f3d",
     "semantic_hash": ""
   },
   "public/reports/assets/agent-skills-top-tools.svg": {
-    "mtime": 1796447483.4504488,
+    "mtime": 1796448192.1802886,
     "ast_hash": "cd6d09bbe2d5e8cd636784fd8074f25a",
     "semantic_hash": ""
   },
   "public/reports/assets/video-creation-categories.svg": {
-    "mtime": 1796447484.0426598,
+    "mtime": 1796448192.7886984,
     "ast_hash": "241129039b19a80d4b64130fdbb711b7",
     "semantic_hash": ""
   },
   "public/reports/assets/video-creation-top-tools.svg": {
-    "mtime": 1796447484.042527,
+    "mtime": 1796448192.7885854,
     "ast_hash": "4a3c5aad7dff0d251a322550a9e6871c",
     "semantic_hash": ""
   },
   "reports/assets/agent-skills-categories.svg": {
-    "mtime": 1796447483.4505632,
+    "mtime": 1796448192.1803904,
     "ast_hash": "46ccf24cc17e8778999260eead7a6f3d",
     "semantic_hash": ""
   },
   "reports/assets/agent-skills-top-tools.svg": {
-    "mtime": 1796447483.4504488,
+    "mtime": 1796448192.1802886,
     "ast_hash": "cd6d09bbe2d5e8cd636784fd8074f25a",
     "semantic_hash": ""
   },
   "reports/assets/video-creation-categories.svg": {
-    "mtime": 1796447484.0426598,
+    "mtime": 1796448192.7886984,
     "ast_hash": "241129039b19a80d4b64130fdbb711b7",
     "semantic_hash": ""
   },
   "reports/assets/video-creation-top-tools.svg": {
-    "mtime": 1796447484.042527,
+    "mtime": 1796448192.7885854,
     "ast_hash": "4a3c5aad7dff0d251a322550a9e6871c",
     "semantic_hash": ""
   },
   "reports/data-anonymization.meta.json": {
-    "mtime": 1796447483.6762917,
+    "mtime": 1796448192.437363,
     "ast_hash": "cdf8d34b9d45343067ec9b23072aa21d",
     "semantic_hash": ""
   },
@@ -1985,73 +1985,113 @@
     "semantic_hash": ""
   },
   "public/reports/data-anonymization.md": {
-    "mtime": 1796447483.6769984,
+    "mtime": 1796448192.4382656,
     "ast_hash": "54ea81527e62470d469a61641e14e2a6",
     "semantic_hash": ""
   },
   "reports/data-anonymization.md": {
-    "mtime": 1796447483.676824,
+    "mtime": 1796448192.4378715,
     "ast_hash": "54ea81527e62470d469a61641e14e2a6",
     "semantic_hash": ""
   },
   "public/reports/assets/data-anonymization-categories.svg": {
-    "mtime": 1796447483.6765373,
+    "mtime": 1796448192.4376082,
     "ast_hash": "939c0c131f0a0c1f114723c0dfd6c265",
     "semantic_hash": ""
   },
   "public/reports/assets/data-anonymization-top-tools.svg": {
-    "mtime": 1796447483.6764343,
+    "mtime": 1796448192.4374998,
     "ast_hash": "966212572606c4ab84c6071a7bef9a18",
     "semantic_hash": ""
   },
   "reports/assets/data-anonymization-categories.svg": {
-    "mtime": 1796447483.6765373,
+    "mtime": 1796448192.4376082,
     "ast_hash": "939c0c131f0a0c1f114723c0dfd6c265",
     "semantic_hash": ""
   },
   "reports/assets/data-anonymization-top-tools.svg": {
-    "mtime": 1796447483.6764343,
+    "mtime": 1796448192.4374998,
     "ast_hash": "966212572606c4ab84c6071a7bef9a18",
     "semantic_hash": ""
   },
   "reports/browser-automation.meta.json": {
-    "mtime": 1796447483.56069,
+    "mtime": 1796448192.3595371,
     "ast_hash": "b1cd59ba784e460b3dafdb4480c1e587",
     "semantic_hash": ""
   },
   "scripts/reports/browser_automation.py": {
-    "mtime": 1796447424.9092999,
+    "mtime": 1796447602.2080219,
     "ast_hash": "f3361e9f011c2106646bda065574cfc3",
     "semantic_hash": ""
   },
   "public/reports/browser-automation.md": {
-    "mtime": 1796447483.5614984,
+    "mtime": 1796448192.360188,
     "ast_hash": "caeda7979ad172a926f605fbfe85326f",
     "semantic_hash": ""
   },
   "reports/browser-automation.md": {
-    "mtime": 1796447483.5613093,
+    "mtime": 1796448192.3600407,
     "ast_hash": "caeda7979ad172a926f605fbfe85326f",
     "semantic_hash": ""
   },
   "public/reports/assets/browser-automation-categories.svg": {
-    "mtime": 1796447483.5610173,
+    "mtime": 1796448192.359765,
     "ast_hash": "86ad755d12724ec2cbf7cc0054577319",
     "semantic_hash": ""
   },
   "public/reports/assets/browser-automation-top-tools.svg": {
-    "mtime": 1796447483.5608523,
+    "mtime": 1796448192.3596587,
     "ast_hash": "3602fca471e62810bf90844bc2ec8701",
     "semantic_hash": ""
   },
   "reports/assets/browser-automation-categories.svg": {
-    "mtime": 1796447483.5610173,
+    "mtime": 1796448192.359765,
     "ast_hash": "86ad755d12724ec2cbf7cc0054577319",
     "semantic_hash": ""
   },
   "reports/assets/browser-automation-top-tools.svg": {
-    "mtime": 1796447483.5608523,
+    "mtime": 1796448192.3596587,
     "ast_hash": "3602fca471e62810bf90844bc2ec8701",
+    "semantic_hash": ""
+  },
+  "reports/security-for-builders.meta.json": {
+    "mtime": 1796448192.7077653,
+    "ast_hash": "558a855dd129e77e398d751fc96f888c",
+    "semantic_hash": ""
+  },
+  "scripts/reports/security_for_builders.py": {
+    "mtime": 1796448142.9039798,
+    "ast_hash": "f48be614778a3e84a542efdc0c29c47c",
+    "semantic_hash": ""
+  },
+  "public/reports/security-for-builders.md": {
+    "mtime": 1796448192.708655,
+    "ast_hash": "d05f568c86327427bbc54886b00e2159",
+    "semantic_hash": ""
+  },
+  "reports/security-for-builders.md": {
+    "mtime": 1796448192.708467,
+    "ast_hash": "d05f568c86327427bbc54886b00e2159",
+    "semantic_hash": ""
+  },
+  "public/reports/assets/security-for-builders-categories.svg": {
+    "mtime": 1796448192.7080255,
+    "ast_hash": "c61adff5f215530a3e7f53a05bbd6292",
+    "semantic_hash": ""
+  },
+  "public/reports/assets/security-for-builders-top-tools.svg": {
+    "mtime": 1796448192.7079022,
+    "ast_hash": "ac43900e3315f2d3feaf8c051b1762ec",
+    "semantic_hash": ""
+  },
+  "reports/assets/security-for-builders-categories.svg": {
+    "mtime": 1796448192.7080255,
+    "ast_hash": "c61adff5f215530a3e7f53a05bbd6292",
+    "semantic_hash": ""
+  },
+  "reports/assets/security-for-builders-top-tools.svg": {
+    "mtime": 1796448192.7079022,
+    "ast_hash": "ac43900e3315f2d3feaf8c051b1762ec",
     "semantic_hash": ""
   }
 }

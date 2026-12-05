@@ -63,6 +63,7 @@ GENERATORS = [
     "data_anonymization.py",
     "browser_automation.py",
     "security_for_builders.py",
+    "knowledge_graphs.py",
 ]
 
 def run_generators():

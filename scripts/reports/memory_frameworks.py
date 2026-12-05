@@ -16,7 +16,8 @@ import json
 import os
 from datetime import datetime, timezone
 
-from lib import fmt_stars, CLASSIFIED, GRAPH, fmt_int, days_to_human, activity_label, make_node_for
+from lib import (
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data, index_maps)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "reports/memory-frameworks-for-llm-agents.md")
@@ -65,14 +66,9 @@ SUBSTRATE = {
 }
 
 # ---- Load data ---------------------------------------------------------------
-with open(CLASSIFIED) as f:
-    cl = json.load(f)
-with open(GRAPH) as f:
-    gr = json.load(f)
+cl, gr = load_data()
 
-by_name = {r["full_name"]: r for r in cl["repos"]}
-nodes_by_id = {n["id"]: n for n in gr["nodes"]}
-name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
+by_name, nodes_by_id, name_to_nodeid = index_maps(cl, gr)
 
 # Build adjacency for edges among our selected set
 sel_names = list(TAXONOMY.keys())

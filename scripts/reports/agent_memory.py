@@ -28,12 +28,12 @@ Output:
 
 Run: python3 scripts/reports/agent_memory.py
 """
-import json
 import os
 from datetime import datetime, timezone
 
-from lib import (fmt_stars, CLASSIFIED, GRAPH, fmt_int, days_to_human,
-                 activity_label, make_node_for, retired_rows)
+from lib import (
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, warn_missing)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "agent-memory"
@@ -326,14 +326,9 @@ COMPETITORS = [
 ]
 
 # ---- Load --------------------------------------------------------------------
-with open(CLASSIFIED) as f:
-    cl = json.load(f)
-with open(GRAPH) as f:
-    gr = json.load(f)
+cl, gr = load_data()
 
-by_name = {r["full_name"]: r for r in cl["repos"]}
-nodes_by_id = {n["id"]: n for n in gr["nodes"]}
-name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
+by_name, nodes_by_id, name_to_nodeid = index_maps(cl, gr)
 
 sel_names = list(TAXONOMY.keys())
 sel_node_ids = {name_to_nodeid[n] for n in sel_names if n in name_to_nodeid}
@@ -953,16 +948,13 @@ meta = {
     "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     "generator": "scripts/reports/agent_memory.py",
 }
-with open(META_OUT, "w") as f:
-    json.dump(meta, f, indent=2)
+write_meta(META_OUT, meta)
 
 print(f"Wrote {OUT}")
 print(f"Wrote {META_OUT}")
 print(f"  tools: {len(present)} / {len(sel_names)} curated")
 print(f"  matrix rows: {len(matrix_rows)}")
-missing = [n for n in sel_names if n not in by_name]
-if missing:
-    print("  WARNING missing:", missing)
+missing = warn_missing(sel_names, by_name)
 missing_adj = [n for n, _ in ADJACENT if n not in by_name]
 if missing_adj:
     print("  WARNING adjacent missing:", missing_adj)

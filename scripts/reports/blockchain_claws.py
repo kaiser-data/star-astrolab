@@ -21,7 +21,7 @@ import json
 import os
 from datetime import datetime, timezone
 
-from lib import fmt_stars, CLASSIFIED, GRAPH, fmt_int, days_to_human, activity_label
+from lib import fmt_stars, CLASSIFIED, fmt_int, days_to_human, activity_label, write_meta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "blockchain-claws"
@@ -254,8 +254,7 @@ meta = {
     "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     "generator": "scripts/reports/blockchain_claws.py",
 }
-with open(META_OUT, "w") as f:
-    json.dump(meta, f, indent=2)
+write_meta(META_OUT, meta)
 
 print(f"Wrote {OUT}")
 print(f"Wrote {META_OUT}")

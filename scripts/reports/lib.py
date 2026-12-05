@@ -30,6 +30,41 @@ def load_data():
     return cl, gr
 
 
+def index_maps(cl, gr):
+    """(by_name, nodes_by_id, name_to_nodeid) — the three lookups every report builds."""
+    by_name = {r["full_name"]: r for r in cl["repos"]}
+    nodes_by_id = {n["id"]: n for n in gr["nodes"]}
+    name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
+    return by_name, nodes_by_id, name_to_nodeid
+
+
+def write_meta(path, meta):
+    """Write a report's sidecar meta (consumed by build_index.py)."""
+    with open(path, "w") as f:
+        json.dump(meta, f, indent=2)
+
+
+def warn_missing(sel_names, by_name):
+    """Print the curation-drift line build_index.py collects.
+
+    A curated name that no longer resolves was renamed upstream, archived (and
+    so dropped by sample.mjs) or unstarred. Returns the missing names.
+    """
+    missing = [n for n in sel_names if n not in by_name]
+    if missing:
+        print("  WARNING missing:", missing)
+    return missing
+
+
+def md_cell(text):
+    """Make free text (e.g. a repo description) safe inside a markdown table cell.
+
+    A raw `|` splits the row and a newline ends it; both come from upstream
+    descriptions we don't control.
+    """
+    return str(text).replace("\r", " ").replace("\n", " ").replace("|", "\\|")
+
+
 def make_node_for(nodes_by_id, name_to_nodeid):
     """Build the node_for(full_name) lookup used in graph-analysis sections."""
     def node_for(name):

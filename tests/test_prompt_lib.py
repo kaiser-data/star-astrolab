@@ -3,7 +3,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts", "prompts"))
 
-from promptlib import PROMPT_SECTION, inject_prompt_links, render_stack_table, resolve_stack  # noqa: E402
+from promptlib import PROMPT_SECTION, brief_with_warning, inject_prompt_links, render_stack_table, resolve_stack  # noqa: E402
 
 REPO_A = {"full_name": "fogleman/sdf", "stars": 2001, "health_score": 4, "lifecycle_stage": "Abandoned"}
 REPO_B = {"full_name": "mikedh/trimesh", "stars": 3678, "health_score": 74, "lifecycle_stage": "Classic"}
@@ -62,3 +62,13 @@ def test_inject_prompt_links_noop_on_empty_list(tmp_path):
     md.write_text("# Title\n\nbody\n")
     assert inject_prompt_links(str(md), []) is False
     assert PROMPT_SECTION not in md.read_text()
+
+
+def test_brief_unchanged_when_nothing_missing():
+    assert brief_with_warning("Build X.", []) == "Build X."
+
+
+def test_brief_carries_missing_tool_warning():
+    out = brief_with_warning("Build X.", ["acme/gone"])
+    assert out.startswith("> Note: `acme/gone`")
+    assert out.endswith("Build X.")

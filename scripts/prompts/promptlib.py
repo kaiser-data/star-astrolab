@@ -121,3 +121,20 @@ def inject_prompt_links(md_path, prompts):
     with open(md_path, "w") as f:
         f.write(updated)
     return True
+
+
+def brief_with_warning(brief, missing):
+    """The brief as the app's "Copy prompt" button copies it.
+
+    When a stack repo has left the dataset (archived, renamed, unstarred), the
+    rendered markdown warns the reader, but the copied brief used to recommend
+    the tool unchanged. Prefix the same warning so it travels with the copy.
+    Unchanged when nothing is missing.
+    """
+    if not missing:
+        return brief
+    names = ", ".join(f"`{m}`" for m in missing)
+    return (f"> Note: {names} is no longer in the curated dataset (archived, renamed or "
+            f"unstarred). Check it is still maintained before using it, or pick an "
+            f"alternative.\n\n{brief}")
+

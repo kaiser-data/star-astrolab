@@ -28,8 +28,9 @@ import json
 import os
 from datetime import date, datetime, timezone
 
-from lib import (CLASSIFIED, GRAPH, SNAPSHOT_DIR, activity_label, days_to_human,
-                 fmt_int, make_node_for)
+from lib import (
+    SNAPSHOT_DIR, activity_label, days_to_human, fmt_int, make_node_for, load_data,
+    index_maps, write_meta, md_cell)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "trending-now"
@@ -123,14 +124,9 @@ THEMES = [
 ]
 
 # ---- Load --------------------------------------------------------------------
-with open(CLASSIFIED) as f:
-    cl = json.load(f)
-with open(GRAPH) as f:
-    gr = json.load(f)
+cl, gr = load_data()
 
-by_name = {r["full_name"]: r for r in cl["repos"]}
-nodes_by_id = {n["id"]: n for n in gr["nodes"]}
-name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
+by_name, nodes_by_id, name_to_nodeid = index_maps(cl, gr)
 node_for = make_node_for(nodes_by_id, name_to_nodeid)
 
 snap_files = sorted(f for f in os.listdir(SNAPSHOT_DIR) if f.endswith(".json"))
@@ -250,7 +246,7 @@ def row_meta(name):
         # Descriptions come straight from GitHub and some contain a literal "|"
         # (e.g. airbnb/visx: "🐯 visx | visualization components"), which splits
         # the markdown row into an extra cell. Escape it.
-        (r.get("description") or "").strip().replace("|", "\\|"),
+        md_cell((r.get("description") or "").strip()),
     )
 
 
@@ -551,8 +547,7 @@ meta = {
     "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     "generator": "scripts/reports/trending_now.py",
 }
-with open(META_OUT, "w") as f:
-    json.dump(meta, f, indent=2)
+write_meta(META_OUT, meta)
 
 print(f"Wrote {OUT}")
 print(f"Wrote {META_OUT}")

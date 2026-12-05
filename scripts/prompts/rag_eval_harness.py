@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, "scripts", "reports"))
 
-from promptlib import CLASSIFIED, render_stack_table, resolve_stack  # noqa: E402
+from promptlib import CLASSIFIED, brief_with_warning, render_stack_table, resolve_stack  # noqa: E402
 
 SLUG = "rag-eval-harness"
 TITLE = "Retrieval-evaluation harness"
@@ -241,7 +241,8 @@ def main():
              "health": r.get("health_score"), "lifecycle": r.get("lifecycle_stage")}
             for s, n, r in resolved
         ],
-        "brief": BRIEF,
+        "brief": brief_with_warning(BRIEF, missing),
+        "missing": missing,
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "generator": f"scripts/prompts/{os.path.basename(__file__)}",
     }

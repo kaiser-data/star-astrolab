@@ -7,6 +7,7 @@ import RepoDetail from './RepoDetail';
 import AllRepos from './AllRepos';
 import HealthHistogram from './HealthHistogram';
 import RiskQuadrant from './RiskQuadrant';
+import { hasWebGL, NoWebGLNotice, GraphErrorBoundary } from './NoWebGL';
 
 // Lazy: both pull in react-force-graph-3d + three (~1.36 MB chunk).
 // Loaded only when the user actually opens the Map or Topics tab.
@@ -348,6 +349,7 @@ function LabContent() {
   const selected = params.get('repo');
   const compareA = params.get('a');
   const compareB = params.get('b');
+  const [webgl] = useState(hasWebGL);
 
   const setTab = useCallback((next) => {
     setParams((prev) => {
@@ -414,16 +416,27 @@ function LabContent() {
       {tab === 'insights' && <InsightFeed onSelect={select} />}
       {tab === 'risk' && <RiskQuadrant onSelect={select} />}
       {tab === 'all' && <AllRepos onSelect={select} />}
-      {tab === 'map' && (
-        <Suspense fallback={<GraphTabFallback label="map" />}>
-          <MapView onSelectNode={(n) => select(n ? n.full_name : null)} focusedRepoName={selected} />
-        </Suspense>
-      )}
-      {tab === 'topics' && (
-        <Suspense fallback={<GraphTabFallback label="topic graph" />}>
-          <TopicMap onSelect={select} />
-        </Suspense>
-      )}
+      {(tab === 'map' || tab === 'topics') && (() => {
+        const what = tab === 'map' ? 'map' : 'topic graph';
+        // Without WebGL, say so and put the searchable list right here, so a
+        // visitor arriving from "Enter the map" can still find and open a project.
+        const fallback = (
+          <>
+            <NoWebGLNotice what={what} onGo={setTab} />
+            <AllRepos onSelect={select} />
+          </>
+        );
+        if (!webgl) return fallback;
+        return (
+          <GraphErrorBoundary key={tab} fallback={fallback}>
+            <Suspense fallback={<GraphTabFallback label={what} />}>
+              {tab === 'map'
+                ? <MapView onSelectNode={(n) => select(n ? n.full_name : null)} focusedRepoName={selected} />
+                : <TopicMap onSelect={select} />}
+            </Suspense>
+          </GraphErrorBoundary>
+        );
+      })()}
       {tab === 'compare' && <Comparator initialA={compareA} initialB={compareB} />}
       {tab === 'reports' && (
         <Suspense fallback={<TabFallback label="reports" />}>
@@ -446,10 +459,10 @@ export default function LabApp() {
     <div className="min-h-screen text-white py-5 md:py-8 px-4">
       <div className="max-w-[1920px] mx-auto">
         <div className="mb-4 md:mb-6">
-          <div className="hidden sm:block font-mono text-[11px] tracking-[0.35em] uppercase text-blue-400">The best free software, mapped like a night sky</div>
+          <div className="hidden sm:block font-mono text-[11px] tracking-[0.35em] uppercase text-blue-400">One developer's collection, mapped like a night sky</div>
           <h1 className="text-3xl md:text-5xl text-white sm:mt-2">The Lab</h1>
           <p className="font-display italic text-blue-300 text-base md:text-lg mt-1">Don't rebuild what already shines. Build on it.</p>
-          <p className="hidden sm:block text-gray-400 text-sm mt-1">Every project here is free software someone trusted enough to star. See how they connect, which are thriving, and which one to reach for.</p>
+          <p className="hidden sm:block text-gray-400 text-sm mt-1">Every project here is free software one developer starred and kept. See how they connect, which are thriving, and which one to reach for.</p>
         </div>
         <GraphProvider>
           <LabContent />

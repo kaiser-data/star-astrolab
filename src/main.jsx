@@ -36,10 +36,31 @@ function Footer() {
   )
 }
 
+// Last line of defence: an error anywhere below would otherwise unmount the
+// whole root, nav and footer included, and leave a blank page.
+class PageErrorBoundary extends React.Component {
+  constructor(props) { super(props); this.state = { failed: false } }
+  static getDerivedStateFromError() { return { failed: true } }
+  componentDidCatch(err) { console.error('[astrolab] page error:', err) }
+  render() {
+    if (!this.state.failed) return this.props.children
+    return (
+      <div className="min-h-[60vh] flex items-center justify-center px-4 text-center">
+        <div>
+          <p className="text-white text-lg mb-2">Something on this page failed to load.</p>
+          <p className="text-gray-400 text-sm mb-5">The project list usually still works.</p>
+          <a href="/lab?tab=all" className="px-4 py-2 bg-white hover:bg-gray-200 rounded-md text-sm font-medium text-black">Browse projects</a>
+        </div>
+      </div>
+    )
+  }
+}
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>
       <NavBar />
+      <PageErrorBoundary>
       <Routes>
         <Route path="/" element={<Navigate to="/lab?tab=map" replace />} />
         <Route path="/lab/*" element={
@@ -48,6 +69,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
           </Suspense>
         } />
       </Routes>
+      </PageErrorBoundary>
       <Footer />
     </BrowserRouter>
   </React.StrictMode>,

@@ -105,7 +105,7 @@ function siteMeta() {
       REPORTS: fmt(index.reports.length),
       REPORT_CATEGORIES: fmt(new Set(index.reports.map((r) => r.category)).size),
       DATA_DATE: String(graph.computed_at ?? '').slice(0, 10) || 'the latest refresh',
-      DESCRIPTION: `${fmt(nodes)} hand-picked free software projects, mapped like a night sky: `
+      DESCRIPTION: `One developer's collection of ${fmt(nodes)} free software projects, mapped like a night sky: `
         + `see which tools belong together, which are thriving, and which to build on. `
         + `With ${index.reports.length} plain-language guides and an AI you can ask.`,
     }

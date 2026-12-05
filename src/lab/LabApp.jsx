@@ -353,6 +353,7 @@ function LabContent() {
     setParams((prev) => {
       const p = new URLSearchParams(prev);
       p.set('tab', next);
+      if (next !== 'reports') p.delete('report');
       return p;
     });
   }, [setParams]);

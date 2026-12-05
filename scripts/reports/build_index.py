@@ -64,6 +64,7 @@ GENERATORS = [
     "browser_automation.py",
     "security_for_builders.py",
     "knowledge_graphs.py",
+    "ship_and_operate.py",
 ]
 
 def run_generators():

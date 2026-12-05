@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="234" viewBox="0 0 680 234" role="img" aria-label="Tools per category">
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.srf{fill:#fbf9f3;stroke:#e2dccd}.ttl{fill:#0b0b0b;font-size:13.5px;font-weight:600}
+.lbl{fill:#52514e;font-size:11.5px}.val{fill:#0b0b0b;font-size:11.5px;font-weight:600}
+.bar{fill:#a8831f}
+@media(prefers-color-scheme:dark){
+.srf{fill:#131826;stroke:#2a3145}.ttl{fill:#f2eee4}
+.lbl{fill:#a9a69c}.val{fill:#f2eee4}.bar{fill:#d9b04a}
+}
+</style>
+<rect x="0.5" y="0.5" width="679" height="233" rx="8" class="srf"/>
+<text x="14" y="25" class="ttl">Tools per category</text>
+<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Observability</text>
+<path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">9</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Containers &amp; local dev</text>
+<path d="M244,67 h187.1 q4,0 4,4 v10 q0,4 -4,4 h-187.1 z" class="bar"/>
+<text x="441.1" y="76.0" class="val" dominant-baseline="central">5</text>
+<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">Kubernetes &amp; GitOps</text>
+<path d="M244,94 h187.1 q4,0 4,4 v10 q0,4 -4,4 h-187.1 z" class="bar"/>
+<text x="441.1" y="103.0" class="val" dominant-baseline="central">5</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">CI, IaC &amp; dependency upkeep</text>
+<path d="M244,121 h187.1 q4,0 4,4 v10 q0,4 -4,4 h-187.1 z" class="bar"/>
+<text x="441.1" y="130.0" class="val" dominant-baseline="central">5</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">Serving &amp; server management</text>
+<path d="M244,148 h187.1 q4,0 4,4 v10 q0,4 -4,4 h-187.1 z" class="bar"/>
+<text x="441.1" y="157.0" class="val" dominant-baseline="central">5</text>
+<text x="236" y="184.0" class="lbl" text-anchor="end" dominant-baseline="central">Product analytics</text>
+<path d="M244,175 h72.4 q4,0 4,4 v10 q0,4 -4,4 h-72.4 z" class="bar"/>
+<text x="326.4" y="184.0" class="val" dominant-baseline="central">2</text>
+<text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">AI for operations</text>
+<path d="M244,202 h72.4 q4,0 4,4 v10 q0,4 -4,4 h-72.4 z" class="bar"/>
+<text x="326.4" y="211.0" class="val" dominant-baseline="central">2</text>
+</svg>

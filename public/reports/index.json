@@ -84,13 +84,13 @@
       "title": "AI Agent Orchestration \u2014 Landscape Report",
       "file": "agent-orchestration.md",
       "category": "AI / Agents",
-      "summary": "62 agent-orchestration tools (2,127,020\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
-      "tool_count": 62,
-      "total_stars": 2127020,
+      "summary": "64 agent-orchestration tools (2,137,870\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
+      "tool_count": 64,
+      "total_stars": 2137870,
       "categories": {
         "Code-first": 21,
         "Visual": 4,
-        "Coding-agent": 22,
+        "Coding-agent": 24,
         "Agent OS": 2,
         "Infra": 7
       },
@@ -352,17 +352,17 @@
       "title": "How the Best Videos Are Made \u2014 The Open Video-Creation Stack",
       "file": "video-creation.md",
       "category": "AI / Apps",
-      "summary": "45 open tools (1,751,656\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
-      "tool_count": 45,
-      "total_stars": 1751656,
+      "summary": "48 open tools (1,783,414\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
+      "tool_count": 48,
+      "total_stars": 1783414,
       "categories": {
         "Real footage": 4,
         "Generated b-roll": 9,
         "Narration (TTS)": 11,
         "Music & sound": 3,
         "Listening & QA": 4,
-        "Edit & render": 8,
-        "Agentic pipeline": 6
+        "Edit & render": 9,
+        "Agentic pipeline": 8
       },
       "top_tools": [
         {
@@ -624,9 +624,9 @@
       "title": "LLM-Driven 3D Modelling for 3D Printing \u2014 Landscape Report",
       "file": "3d-printing-stack.md",
       "category": "Engineering",
-      "summary": "33 tools (391,632\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
-      "tool_count": 33,
-      "total_stars": 391632,
+      "summary": "35 tools (404,344\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
+      "tool_count": 35,
+      "total_stars": 404344,
       "categories": {
         "Code-CAD authoring": 6,
         "Parametric component library": 3,
@@ -634,7 +634,7 @@
         "Generative 3D (image\u2192mesh)": 6,
         "Mesh validation & repair": 7,
         "Print prep & slicing": 4,
-        "Agent bridge / viewer": 4
+        "Agent bridge / viewer": 6
       },
       "top_tools": [
         {
@@ -668,11 +668,11 @@
       "title": "Meeting Transcription & Conversation Analysis \u2014 Field Guide",
       "file": "meeting-transcription.md",
       "category": "AI / Voice",
-      "summary": "33 meeting-transcription & conversation-analysis projects (497,199\u2605) across the pipeline: end-to-end notetakers, ASR engines, diarization, live streaming, servers, and transcript analytics \u2014 with a verdict per use case.",
-      "tool_count": 33,
-      "total_stars": 497199,
+      "summary": "34 meeting-transcription & conversation-analysis projects (501,409\u2605) across the pipeline: end-to-end notetakers, ASR engines, diarization, live streaming, servers, and transcript analytics \u2014 with a verdict per use case.",
+      "tool_count": 34,
+      "total_stars": 501409,
       "categories": {
-        "Meeting assistant (end-to-end)": 8,
+        "Meeting assistant (end-to-end)": 9,
         "ASR engine / model": 14,
         "Diarization & alignment": 4,
         "Streaming / live capture": 4,
@@ -705,6 +705,92 @@
       "generated": "2026-12-05",
       "generator": "scripts/reports/meeting_transcription.py",
       "created": "2026-06-12"
+    },
+    {
+      "slug": "agent-skills",
+      "title": "Agent Skills \u2014 How to Write, Measure, Slim Down and Secure Them",
+      "file": "agent-skills.md",
+      "category": "AI / Agents",
+      "summary": "33 repos (2,454,630\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
+      "tool_count": 33,
+      "total_stars": 2454630,
+      "categories": {
+        "Author & capture": 5,
+        "Evaluate & benchmark": 4,
+        "Optimize context cost": 3,
+        "Quality-gate exemplars": 8,
+        "Self-improving skills": 4,
+        "Discover & distribute": 6,
+        "Vet & secure": 3
+      },
+      "top_tools": [
+        {
+          "name": "mattpocock/skills",
+          "stars": 338588
+        },
+        {
+          "name": "obra/superpowers",
+          "stars": 332240
+        },
+        {
+          "name": "affaan-m/ECC",
+          "stars": 315919
+        },
+        {
+          "name": "DietrichGebert/ponytail",
+          "stars": 204296
+        },
+        {
+          "name": "anthropics/skills",
+          "stars": 204033
+        }
+      ],
+      "snapshot": "2026-12-05T03:05:18.795Z",
+      "generated": "2026-12-05",
+      "generator": "scripts/reports/agent_skills.py",
+      "created": "2026-11-18"
+    },
+    {
+      "slug": "ai-coding-tuis",
+      "title": "Terminal AI Coding Agents (TUIs) \u2014 Best Picks, Advantages & Disadvantages",
+      "file": "ai-coding-tuis.md",
+      "category": "AI / Comparison",
+      "summary": "33 terminal AI coding tools (1,559,286\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
+      "tool_count": 33,
+      "total_stars": 1559286,
+      "categories": {
+        "Terminal coding agent": 14,
+        "Session / token ops": 8,
+        "Safety / isolation": 4,
+        "Multi-CLI glue": 5,
+        "TUI building blocks": 2
+      },
+      "top_tools": [
+        {
+          "name": "anomalyco/opencode",
+          "stars": 230877
+        },
+        {
+          "name": "farion1231/cc-switch",
+          "stars": 158992
+        },
+        {
+          "name": "anthropics/claude-code",
+          "stars": 158140
+        },
+        {
+          "name": "openai/codex",
+          "stars": 137256
+        },
+        {
+          "name": "earendil-works/pi",
+          "stars": 125475
+        }
+      ],
+      "snapshot": "2026-12-05T03:05:18.795Z",
+      "generated": "2026-12-05",
+      "generator": "scripts/reports/ai_coding_tuis.py",
+      "created": "2026-07-19"
     },
     {
       "slug": "notebooklm-stack",
@@ -749,92 +835,6 @@
       "snapshot": "2026-12-05T03:05:18.795Z",
       "generated": "2026-12-05",
       "generator": "scripts/reports/notebooklm_stack.py",
-      "created": "2026-07-19"
-    },
-    {
-      "slug": "agent-skills",
-      "title": "Agent Skills \u2014 How to Write, Measure, Slim Down and Secure Them",
-      "file": "agent-skills.md",
-      "category": "AI / Agents",
-      "summary": "32 repos (2,453,978\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
-      "tool_count": 32,
-      "total_stars": 2453978,
-      "categories": {
-        "Author & capture": 5,
-        "Evaluate & benchmark": 4,
-        "Optimize context cost": 3,
-        "Quality-gate exemplars": 7,
-        "Self-improving skills": 4,
-        "Discover & distribute": 6,
-        "Vet & secure": 3
-      },
-      "top_tools": [
-        {
-          "name": "mattpocock/skills",
-          "stars": 338588
-        },
-        {
-          "name": "obra/superpowers",
-          "stars": 332240
-        },
-        {
-          "name": "affaan-m/ECC",
-          "stars": 315919
-        },
-        {
-          "name": "DietrichGebert/ponytail",
-          "stars": 204296
-        },
-        {
-          "name": "anthropics/skills",
-          "stars": 204033
-        }
-      ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
-      "generator": "scripts/reports/agent_skills.py",
-      "created": "2026-11-18"
-    },
-    {
-      "slug": "ai-coding-tuis",
-      "title": "Terminal AI Coding Agents (TUIs) \u2014 Best Picks, Advantages & Disadvantages",
-      "file": "ai-coding-tuis.md",
-      "category": "AI / Comparison",
-      "summary": "32 terminal AI coding tools (1,513,530\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
-      "tool_count": 32,
-      "total_stars": 1513530,
-      "categories": {
-        "Terminal coding agent": 14,
-        "Session / token ops": 7,
-        "Safety / isolation": 4,
-        "Multi-CLI glue": 5,
-        "TUI building blocks": 2
-      },
-      "top_tools": [
-        {
-          "name": "anomalyco/opencode",
-          "stars": 230877
-        },
-        {
-          "name": "farion1231/cc-switch",
-          "stars": 158992
-        },
-        {
-          "name": "anthropics/claude-code",
-          "stars": 158140
-        },
-        {
-          "name": "openai/codex",
-          "stars": 137256
-        },
-        {
-          "name": "earendil-works/pi",
-          "stars": 125475
-        }
-      ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
-      "generator": "scripts/reports/ai_coding_tuis.py",
       "created": "2026-07-19"
     },
     {

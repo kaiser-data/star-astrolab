@@ -72,6 +72,9 @@ TAXONOMY = {
     # TUI building blocks
     "charmbracelet/bubbletea": ("TUI building blocks", "The Go TUI framework — the substrate under crush and much of the modern terminal-app wave."),
     "charmbracelet/bubbles": ("TUI building blocks", "Ready-made TUI components for Bubble Tea."),
+
+    # ===== Rising stars starred 2026-12-04 =====
+    "yetone/magpie": ("Session / token ops", "Pools the plans you already pay for (Claude, ChatGPT, Copilot, GLM, Kimi…) and exposes them to any agent CLI — one gateway, many subscriptions."),
 }
 
 # Adjacent but deliberately excluded (kept honest in the report)

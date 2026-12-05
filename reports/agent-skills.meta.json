@@ -3,14 +3,14 @@
   "title": "Agent Skills \u2014 How to Write, Measure, Slim Down and Secure Them",
   "file": "agent-skills.md",
   "category": "AI / Agents",
-  "summary": "32 repos (2,453,978\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
-  "tool_count": 32,
-  "total_stars": 2453978,
+  "summary": "33 repos (2,454,630\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
+  "tool_count": 33,
+  "total_stars": 2454630,
   "categories": {
     "Author & capture": 5,
     "Evaluate & benchmark": 4,
     "Optimize context cost": 3,
-    "Quality-gate exemplars": 7,
+    "Quality-gate exemplars": 8,
     "Self-improving skills": 4,
     "Discover & distribute": 6,
     "Vet & secure": 3

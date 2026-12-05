@@ -76,6 +76,9 @@ TAXONOMY = {
 
     # Transcript analysis — after the words land
     "DrDroidLab/voicesummary": ("Transcript analysis", "Open AI database for voice/call transcripts — extraction, labelling, classification, and call analytics."),
+
+    # ===== Rising stars starred 2026-12-04 =====
+    "FrigadeHQ/yogurt": ("Meeting assistant (end-to-end)", "Private meeting notes that stay on your computer — no meeting bot, local llama.cpp, Mac/Windows/Linux. An open Granola alternative."),
 }
 
 # Adjacent but deliberately excluded (kept honest in the report)

@@ -11,14 +11,14 @@
 
 ## Executive summary
 
-- **45 video-making tools** in your stars (**1,751,656★** combined), arranged along the way a film is made:
+- **48 video-making tools** in your stars (**1,783,414★** combined), arranged along the way a film is made:
   - **Real footage** (4): `scrcpy`, `playwright`, `gitlogue`, `reelbird`
   - **Generated b-roll** (9): `ComfyUI`, `diffusers`, `Wan2.2`, `WanGP`, `LTX-2`, `seedance-2.0`, `FastVideo`, `LightX2V`, `LTX-Desktop`
   - **Narration (TTS)** (11): `VoiceStudio`, `voicebox`, `VibeVoice`, `VoxCPM`, `fish-speech`, `chatterbox`, `index-tts`, `F5-TTS`, `Qwen3-TTS`, `pocket-tts`, `mlx-audio`
   - **Music & sound** (3): `ACE-Step-1.5`, `heartlib`, `openverse`
   - **Listening & QA** (4): `faster-whisper`, `whisperX`, `claude-video`, `earshot`
-  - **Edit & render** (8): `OpenCut`, `hyperframes`, `remotion`, `anime`, `manim`, `motion`, `filmcraft`, `Math-To-Manim`
-  - **Agentic pipeline** (6): `MoneyPrinterTurbo`, `OpenMontage`, `ViMax`, `openshorts`, `dramaclaw`, `herk-edit-kit`
+  - **Edit & render** (9): `OpenCut`, `hyperframes`, `remotion`, `anime`, `manim`, `motion`, `filmcraft`, `raea`, `Math-To-Manim`
+  - **Agentic pipeline** (8): `MoneyPrinterTurbo`, `OpenMontage`, `lemo-opuscar`, `ViMax`, `openshorts`, `dramaclaw`, `herk-edit-kit`, `lumreels`
 - **A good video is mostly not generated.** The best results here came from real screen footage of the product, a calm voice, music written to the finished cut and a mix checked on a phone. Generated video only adds mood between the true parts.
 - **Every stage now has a strong open option you can run yourself**: `LTX-2` and `Wan2.2` for b-roll, `VoxCPM` and `Qwen3-TTS` for the voice, `ACE-Step-1.5` for the score, `remotion` for the edit.
 - **New this month: tools that listen.** `earshot` gives an agent ears: it can tell whether the music's beat matches the cuts and whether the mix will hold up. Until now only a person could check that.
@@ -78,6 +78,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Narration (TTS) | Python | MIT | 28,435 (▲177) | Declining | 36 | active | 1mo ago | 1.6y | 1 |
 | [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Listening & QA | Python | MIT | 27,218 (▲91) | Classic | 59 | active | 9d ago | 3.8y | 10 |
 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | Listening & QA | Python | BSD-2-Clause | 26,464 (▲165) | Classic | 66 | active | 14d ago | 4.0y | 4 |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Agentic pipeline | JavaScript | NOASSERTION | 25,520 | Hot | 76 | very active | 9d ago | 2mo | 8 |
 | [index-tts/index-tts](https://github.com/index-tts/index-tts) | Narration (TTS) | Python | NOASSERTION | 25,393 (▲36) | Mature | 49 | slowing | 2mo ago | 1.8y | 6 |
 | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | Listening & QA | Python | MIT | 22,612 (▲368) | Rising | 57 | slowing | 2mo ago | 7mo | 1 |
 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | Edit & render | Rust | Apache-2.0 | 19,448 (▲163) | Hot | 74 | very active | 2d ago | 2mo | 8 |
@@ -94,6 +95,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | Narration (TTS) | Python | MIT | 8,376 (▲19) | Mature | 78 | very active | 4d ago | 2.0y | 16 |
 | [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) | Agentic pipeline | Python | NOASSERTION | 7,198 (▼65) | Hot | 77 | very active | 2d ago | 8mo | 7 |
 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Listening & QA | Python | MIT | 6,403 (▲265) | Rising | 74 | very active | 13d ago | 1mo | 1 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Edit & render | TypeScript | NOASSERTION | 5,711 | Rising | 80 | very active | 0d ago | 1mo | 1 |
 | [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) | Real footage | Rust | ISC | 5,299 (▲7) | Hot | 75 | very active | 5d ago | 1.1y | 3 |
 | [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | Generated b-roll | Python | Apache-2.0 | 4,870 (▲6) | Mature | 73 | very active | 2d ago | 2.1y | 32 |
 | [HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib) | Music & sound | Python | Apache-2.0 | 3,847 (▲9) | Rising | 47 | very active | 16d ago | 10mo | 4 |
@@ -102,6 +104,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | Generated b-roll | Python | Apache-2.0 | 3,055 (▲15) | Hot | 70 | very active | 3d ago | 1.7y | 18 |
 | [Lightricks/LTX-Desktop](https://github.com/Lightricks/LTX-Desktop) | Generated b-roll | Python | Apache-2.0 | 2,391 (▲22) | Mature | 62 | active | 12d ago | 9mo | 3 |
 | [WordPress/openverse](https://github.com/WordPress/openverse) | Music & sound | Python | MIT | 938 (▲44) | Classic | 82 | very active | 3d ago | 5.6y | 17 |
+| [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | Agentic pipeline | JavaScript | NOASSERTION | 527 | Rising | 55 | very active | 2d ago | 7d | 1 |
 | [btahir/reelbird](https://github.com/btahir/reelbird) | Real footage | Swift | MIT | 54 (▲2) | Rising | 75 | very active | 3d ago | 1mo | 1 |
 
 ## Task rankings — which tool for which job
@@ -285,6 +288,9 @@ _Where the film is assembled. Code-based editors make every change re-runnable i
 - **[storytold/filmcraft](https://github.com/storytold/filmcraft)** · 19,448★ · Rust · Hot  
   Open non-linear video editor written in Rust — a timeline when you want hands-on cutting.  
   <sub>topics: art, rust, video, video-editing, video-editor, video-processing</sub>
+- **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** · 5,711★ · TypeScript · Rising  
+  Render Anything Engine: the agent writes videos, motion graphics and 3D scenes as React/TypeScript, rendered on your own GPU. Remotion-like, agent-first.  
+  <sub>topics: agent-skills, bevy, claude-code, game-engine, gpu, motion-graphics, react, rust</sub>
 - **[HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)** · 3,090★ · Python · Hot  
   Turns a prompt or image into manim scenes and study notes.  
   <sub>topics: —</sub>
@@ -299,6 +305,9 @@ _Brief-to-film systems. Fast for drafts and shorts; none of them checks that wha
 - **[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** · 85,355★ · Python · Hot  
   Agentic video production system: 12 pipelines from brief to finished film.  
   <sub>topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg</sub>
+- **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** · 25,520★ · JavaScript · Hot  
+  99 film styles made in code for Claude Code — each a style prompt plus a demo film made entirely in code. Pick a look, then let the agent build the film.  
+  <sub>topics: ai-agents, ai-video, animation, canvas, claude, claude-code, creative-coding, ffmpeg</sub>
 - **[HKUDS/ViMax](https://github.com/HKUDS/ViMax)** · 13,105★ · Python · Mature  
   Director, screenwriter and producer agents around a video generator.  
   <sub>topics: agentic-aigc, video-generation</sub>
@@ -311,6 +320,9 @@ _Brief-to-film systems. Fast for drafts and shorts; none of them checks that wha
 - **[nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** · 3,362★ · HTML · Rising  
   Edit reels and YouTube Shorts from Claude Code or Codex.  
   <sub>topics: claude-code, codex, hyperframes, motion-graphics, reels, video-editing, herk-edit-kit, nate-herk</sub>
+- **[lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)** · 527★ · JavaScript · Rising  
+  Text to 9:16 vertical video in 100+ styles: the AI codes each scene (HTML/SVG/WebGL), adds music and voice, renders MP4. Ships an MCP server.  
+  <sub>topics: ai-agents, claude, mcp, reels, short-video, text-to-video, video-generation, vietnamese</sub>
 
 ## Spotlight: giving the agent ears
 
@@ -323,22 +335,24 @@ Until recently an agent making a film could check the picture (screenshots, cont
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 45 tools span **20 of the graph's 48 communities** — video making borrows from many neighbourhoods of the collection.
+**Community clustering.** These 48 tools span **20 of the graph's 48 communities** — video making borrows from many neighbourhoods of the collection.
 
 - **Community 29** (8): `hao-ai-lab/FastVideo`, `fishaudio/fish-speech`, `SWivid/F5-TTS`, `kyutai-labs/pocket-tts`, `Neywa-Labs/mlx-audio`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `OpenMontageInc/OpenMontage`
+- **Community 8** (6): `heygen-com/hyperframes`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `nateherkai/herk-edit-kit`, `shinyobjectz/raea`, `lemomo-ai/lemo-opuscar`
 - **Community 14** (4): `microsoft/playwright`, `microsoft/VibeVoice`, `HeartMuLa/heartlib`, `OpenCut-app/OpenCut`
 - **Community 0** (4): `Emily2040/seedance-2.0`, `resemble-ai/chatterbox`, `ACE-Music/ACE-Step-1.5`, `bradautomates/claude-video`
-- **Community 8** (4): `heygen-com/hyperframes`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `nateherkai/herk-edit-kit`
 - **Community 24** (3): `Lightricks/LTX-2`, `Lightricks/LTX-Desktop`, `deepbeepmeep/WanGP`
 - **Community 23** (3): `Comfy-Org/ComfyUI`, `OpenBMB/VoxCPM`, `index-tts/index-tts`
 - **Community 11** (2): `Wan-Video/Wan2.2`, `HKUDS/ViMax`
 - **Community 20** (2): `jamiepine/voicebox`, `debpalash/VoiceStudio`
 - **Community 6** (2): `WordPress/openverse`, `ManimCommunity/manim`
+- **Community 9** (2): `Leonxlnx/earshot`, `lumtekvn/lumreels`
 - **Community 26** (2): `remotion-dev/remotion`, `dramaclaw/dramaclaw`
 - **Community 15** (2): `HarleyCoops/Math-To-Manim`, `motiondivision/motion`
 
 **Centrality (PageRank in the full 3,017-repo graph)** — the most connected video tools in your collection:
 
+- `shinyobjectz/raea` — PageRank 0.0017
 - `m-bain/whisperX` — PageRank 0.0009
 - `motiondivision/motion` — PageRank 0.0009
 - `storytold/filmcraft` — PageRank 0.0008
@@ -347,8 +361,7 @@ Until recently an agent making a film could check the picture (screenshots, cont
 - `HKUDS/ViMax` — PageRank 0.0006
 - `Lightricks/LTX-2` — PageRank 0.0006
 - `Emily2040/seedance-2.0` — PageRank 0.0005
-- `huggingface/diffusers` — PageRank 0.0005
-- `Leonxlnx/earshot` — PageRank 0.0005
+- `lumtekvn/lumreels` — PageRank 0.0005
 
 **Direct links between video tools** (top similarity edges where both endpoints are in this report):
 
@@ -359,15 +372,15 @@ Until recently an agent making a film could check the picture (screenshots, cont
 - `m-bain/whisperX` ⇄ `SYSTRAN/faster-whisper` (w=0.350) — topics: speech-recognition, speech-to-text, whisper
 - `SWivid/F5-TTS` ⇄ `fishaudio/fish-speech` (w=0.300) — authors: li-lizhe
 - `fishaudio/fish-speech` ⇄ `m-bain/whisperX` (w=0.272) — authors: li-lizhe
+- `shinyobjectz/raea` ⇄ `heygen-com/hyperframes` (w=0.269) — topics: agent-skills, claude-code, motion-graphics, typescript
 - `WordPress/openverse` ⇄ `ManimCommunity/manim` (w=0.250) — topics: python, hacktoberfest
 - `jamiepine/voicebox` ⇄ `debpalash/VoiceStudio` (w=0.224) — topics: ai, voice-ai, cuda, mlx
 - `Neywa-Labs/mlx-audio` ⇄ `m-bain/whisperX` (w=0.217) — topics: speech-recognition, speech-to-text
+- `lemomo-ai/lemo-opuscar` ⇄ `heygen-com/hyperframes` (w=0.212) — topics: ai-agents, ai-video, animation, claude-code
 - `Lightricks/LTX-2` ⇄ `deepbeepmeep/WanGP` (w=0.193) — topics: generative-ai, ltx-2
 - `hao-ai-lab/FastVideo` ⇄ `ModelTC/LightX2V` (w=0.193) — topics: diffusion-models, video-generation
 - `Lightricks/LTX-Desktop` ⇄ `deepbeepmeep/WanGP` (w=0.183) — topics: generative-ai, ltx-2
-- `dramaclaw/dramaclaw` ⇄ `Wan-Video/Wan2.2` (w=0.155) — topics: aigc, video-generation
-- `ModelTC/LightX2V` ⇄ `deepbeepmeep/WanGP` (w=0.145) — topics: ltx-video, hunyuan-video
-- …and 2 more.
+- …and 4 more.
 
 ## Maintenance & risk signal
 
@@ -383,10 +396,12 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | Comfy-Org/ComfyUI | 80 | Classic | very active | 2 | 43% | 168 |
 | debpalash/VoiceStudio | 80 | Hot | very active | 1 | 91% | 64 |
 | remotion-dev/remotion | 80 | Classic | very active | 1 | 59% | 707 |
+| shinyobjectz/raea | 80 | Rising | very active | 1 | 100% | 42 |
 | Neywa-Labs/mlx-audio | 78 | Mature | very active | 1 | 73% | 48 |
 | heygen-com/hyperframes | 78 | Hot | very active | 1 | 71% | 700 |
 | dramaclaw/dramaclaw | 77 | Hot | very active | 1 | 71% | 32 |
 | HarleyCoops/Math-To-Manim | 76 | Hot | very active | 1 | 80% | 6 |
+| lemomo-ai/lemo-opuscar | 76 | Hot | very active | 1 | 87% | 6 |
 | btahir/reelbird | 75 | Rising | very active | 1 | 100% | 11 |
 | unhappychoice/gitlogue | 75 | Hot | very active | 1 | 63% | 18 |
 | jamiepine/voicebox | 75 | Hot | very active | 1 | 92% | 29 |
@@ -410,6 +425,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | OpenMontageInc/OpenMontage | 59 | Hot | very active | 1 | 68% | 0 |
 | Emily2040/seedance-2.0 | 57 | Rising | slowing | 1 | 100% | 2 |
 | bradautomates/claude-video | 57 | Rising | slowing | 1 | 100% | 8 |
+| lumtekvn/lumreels | 55 | Rising | very active | 1 | 100% | 2 |
 | ACE-Music/ACE-Step-1.5 | 51 | Declining | active | 0 | 0% | 13 |
 | index-tts/index-tts | 49 | Mature | slowing | 2 | 25% | 3 |
 | HeartMuLa/heartlib | 47 | Rising | very active | 1 | 83% | 0 |
@@ -445,4 +461,4 @@ Watch items: `ViMax` and `OpenCut` read *Declining* as tools (not models) — ch
 - **Craft rules and timings** come from our own productions (Astrolab promo, 2026-11): Modal run logs, ffmpeg `ebur128` loudness measurements and `earshot` reports. ACE-Step 1.5 benchmark claims are vendor-reported ([paper](https://arxiv.org/abs/2602.00744)).
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. Model numbers and licences are frozen text — re-check them when a major model ships.
 
-<sub>Tools covered: 45 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 48 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

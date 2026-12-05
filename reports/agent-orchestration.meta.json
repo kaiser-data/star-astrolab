@@ -3,13 +3,13 @@
   "title": "AI Agent Orchestration \u2014 Landscape Report",
   "file": "agent-orchestration.md",
   "category": "AI / Agents",
-  "summary": "62 agent-orchestration tools (2,127,020\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
-  "tool_count": 62,
-  "total_stars": 2127020,
+  "summary": "64 agent-orchestration tools (2,137,870\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
+  "tool_count": 64,
+  "total_stars": 2137870,
   "categories": {
     "Code-first": 21,
     "Visual": 4,
-    "Coding-agent": 22,
+    "Coding-agent": 24,
     "Agent OS": 2,
     "Infra": 7
   },

@@ -3220,7 +3220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_reports_agent_orchestration",
-      "community": 107,
+      "community": 86,
       "norm_label": "agent_orchestration.py"
     },
     {
@@ -3230,7 +3230,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "scripts_reports_agent_orchestration_approach_of",
-      "community": 107,
+      "community": 86,
       "norm_label": "approach_of()"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L234",
       "_origin": "ast",
       "id": "scripts_reports_agent_orchestration_comp_table",
-      "community": 107,
+      "community": 86,
       "norm_label": "comp_table()"
     },
     {
@@ -3480,117 +3480,117 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_reports_build_index",
-      "community": 142,
+      "community": 9,
       "norm_label": "build_index.py"
     },
     {
       "label": "run_generators()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L67",
+      "source_location": "L68",
       "_origin": "ast",
       "id": "scripts_reports_build_index_run_generators",
-      "community": 142,
+      "community": 9,
       "norm_label": "run_generators()"
     },
     {
       "label": "created_date()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "_origin": "ast",
       "id": "scripts_reports_build_index_created_date",
-      "community": 142,
+      "community": 9,
       "norm_label": "created_date()"
     },
     {
       "label": "make_charts()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L134",
+      "source_location": "L135",
       "_origin": "ast",
       "id": "scripts_reports_build_index_make_charts",
-      "community": 142,
+      "community": 9,
       "norm_label": "make_charts()"
     },
     {
       "label": "_remove_stale_chart()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L169",
+      "source_location": "L170",
       "_origin": "ast",
       "id": "scripts_reports_build_index_remove_stale_chart",
-      "community": 142,
+      "community": 9,
       "norm_label": "_remove_stale_chart()"
     },
     {
       "label": "inject_charts()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L184",
+      "source_location": "L185",
       "_origin": "ast",
       "id": "scripts_reports_build_index_inject_charts",
-      "community": 142,
+      "community": 9,
       "norm_label": "inject_charts()"
     },
     {
       "label": "build()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L218",
+      "source_location": "L219",
       "_origin": "ast",
       "id": "scripts_reports_build_index_build",
-      "community": 142,
+      "community": 9,
       "norm_label": "build()"
     },
     {
       "label": "Run every generator, then report the ones that failed and the ones that drifted.",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L68",
+      "source_location": "L69",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_68",
-      "community": 142,
+      "id": "scripts_reports_build_index_rationale_69",
+      "community": 9,
       "norm_label": "run every generator, then report the ones that failed and the ones that drifted."
     },
     {
       "label": "First git commit date (YYYY-MM-DD) of a report's markdown.      `generated` is b",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L117",
+      "source_location": "L118",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_117",
-      "community": 142,
+      "id": "scripts_reports_build_index_rationale_118",
+      "community": 9,
       "norm_label": "first git commit date (yyyy-mm-dd) of a report's markdown.      `generated` is b"
     },
     {
       "label": "Render at-a-glance SVGs from a report's meta. Returns md image lines.      Chart",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L135",
+      "source_location": "L136",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_135",
-      "community": 142,
+      "id": "scripts_reports_build_index_rationale_136",
+      "community": 9,
       "norm_label": "render at-a-glance svgs from a report's meta. returns md image lines.      chart"
     },
     {
       "label": "Delete a chart this run no longer qualifies for, here and in public/.      Other",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L170",
+      "source_location": "L171",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_170",
-      "community": 142,
+      "id": "scripts_reports_build_index_rationale_171",
+      "community": 9,
       "norm_label": "delete a chart this run no longer qualifies for, here and in public/.      other"
     },
     {
       "label": "Insert chart images after the intro blockquote of a generated report.",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L185",
+      "source_location": "L186",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_185",
-      "community": 142,
+      "id": "scripts_reports_build_index_rationale_186",
+      "community": 9,
       "norm_label": "insert chart images after the intro blockquote of a generated report."
     },
     {
@@ -3860,7 +3860,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "scripts_reports_lib_index_maps",
-      "community": 32,
+      "community": 146,
       "norm_label": "index_maps()"
     },
     {
@@ -3880,7 +3880,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "scripts_reports_lib_warn_missing",
-      "community": 32,
+      "community": 148,
       "norm_label": "warn_missing()"
     },
     {
@@ -3980,7 +3980,7 @@
       "source_location": "L205",
       "_origin": "ast",
       "id": "scripts_reports_lib_retired_rows",
-      "community": 32,
+      "community": 147,
       "norm_label": "retired_rows()"
     },
     {
@@ -4000,7 +4000,7 @@
       "source_location": "L254",
       "_origin": "ast",
       "id": "scripts_reports_lib_activity_label",
-      "community": 107,
+      "community": 86,
       "norm_label": "activity_label()"
     },
     {
@@ -4030,7 +4030,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "scripts_reports_lib_rationale_34",
-      "community": 32,
+      "community": 146,
       "norm_label": "(by_name, nodes_by_id, name_to_nodeid) \u2014 the three lookups every report builds."
     },
     {
@@ -4050,7 +4050,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "scripts_reports_lib_rationale_48",
-      "community": 32,
+      "community": 148,
       "norm_label": "print the curation-drift line build_index.py collects.      a curated name that"
     },
     {
@@ -4130,7 +4130,7 @@
       "source_location": "L206",
       "_origin": "ast",
       "id": "scripts_reports_lib_rationale_206",
-      "community": 32,
+      "community": 147,
       "norm_label": "markdown for curated entries that have left the dataset.      `sample.mjs` drops"
     },
     {
@@ -4322,6 +4322,36 @@
       "id": "scripts_reports_render_html_rationale_69",
       "community": 92,
       "norm_label": "inline an svg file, stripped of its xml prolog."
+    },
+    {
+      "label": "security_for_builders.py",
+      "file_type": "code",
+      "source_file": "scripts/reports/security_for_builders.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_reports_security_for_builders",
+      "community": 145,
+      "norm_label": "security_for_builders.py"
+    },
+    {
+      "label": "short()",
+      "file_type": "code",
+      "source_file": "scripts/reports/security_for_builders.py",
+      "source_location": "L187",
+      "_origin": "ast",
+      "id": "scripts_reports_security_for_builders_short",
+      "community": 145,
+      "norm_label": "short()"
+    },
+    {
+      "label": "by_stars()",
+      "file_type": "code",
+      "source_file": "scripts/reports/security_for_builders.py",
+      "source_location": "L191",
+      "_origin": "ast",
+      "id": "scripts_reports_security_for_builders_by_stars",
+      "community": 145,
+      "norm_label": "by_stars()"
     },
     {
       "label": "snapshot.py",
@@ -15014,6 +15044,206 @@
       "norm_label": "retired from the scored set"
     },
     {
+      "label": "security-for-builders.md",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders",
+      "community": 142,
+      "norm_label": "security-for-builders.md"
+    },
+    {
+      "label": "Security for Builders & Their AI Agents \u2014 Landscape & Task Rankings",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "community": 142,
+      "norm_label": "security for builders & their ai agents \u2014 landscape & task rankings"
+    },
+    {
+      "label": "Executive summary",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_executive_summary",
+      "community": 142,
+      "norm_label": "executive summary"
+    },
+    {
+      "label": "The layers at a glance",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_the_layers_at_a_glance",
+      "community": 142,
+      "norm_label": "the layers at a glance"
+    },
+    {
+      "label": "Master comparison",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_master_comparison",
+      "community": 142,
+      "norm_label": "master comparison"
+    },
+    {
+      "label": "Task rankings: which tool for which job",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_task_rankings_which_tool_for_which_job",
+      "community": 142,
+      "norm_label": "task rankings: which tool for which job"
+    },
+    {
+      "label": "By layer",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L104",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_by_layer",
+      "community": 142,
+      "norm_label": "by layer"
+    },
+    {
+      "label": "Code & dependency scanning",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_code_dependency_scanning",
+      "community": 142,
+      "norm_label": "code & dependency scanning"
+    },
+    {
+      "label": "Secrets & credentials",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L123",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_secrets_credentials",
+      "community": 142,
+      "norm_label": "secrets & credentials"
+    },
+    {
+      "label": "AI pentesting & security review",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L143",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_ai_pentesting_security_review",
+      "community": 142,
+      "norm_label": "ai pentesting & security review"
+    },
+    {
+      "label": "LLM red-teaming & guardrails",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L172",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_llm_red_teaming_guardrails",
+      "community": 142,
+      "norm_label": "llm red-teaming & guardrails"
+    },
+    {
+      "label": "Agent & skill supply chain",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L198",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_agent_skill_supply_chain",
+      "community": 142,
+      "norm_label": "agent & skill supply chain"
+    },
+    {
+      "label": "Cloud & fleet posture",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L218",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_cloud_fleet_posture",
+      "community": 142,
+      "norm_label": "cloud & fleet posture"
+    },
+    {
+      "label": "Access & network",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L235",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_access_network",
+      "community": 142,
+      "norm_label": "access & network"
+    },
+    {
+      "label": "Spotlight: your AI agent is part of the attack surface",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L252",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_spotlight_your_ai_agent_is_part_of_the_attack_surface",
+      "community": 142,
+      "norm_label": "spotlight: your ai agent is part of the attack surface"
+    },
+    {
+      "label": "Graph analysis: how they relate",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L261",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_graph_analysis_how_they_relate",
+      "community": 142,
+      "norm_label": "graph analysis: how they relate"
+    },
+    {
+      "label": "Maintenance & risk signal",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L309",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_maintenance_risk_signal",
+      "community": 142,
+      "norm_label": "maintenance & risk signal"
+    },
+    {
+      "label": "Which one should you use?",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L355",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_which_one_should_you_use",
+      "community": 142,
+      "norm_label": "which one should you use?"
+    },
+    {
+      "label": "Adjacent (deliberately not listed)",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L364",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_adjacent_deliberately_not_listed",
+      "community": 142,
+      "norm_label": "adjacent (deliberately not listed)"
+    },
+    {
+      "label": "Methodology & caveats",
+      "file_type": "document",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L373",
+      "_origin": "ast",
+      "id": "public_reports_security_for_builders_methodology_caveats",
+      "community": 142,
+      "norm_label": "methodology & caveats"
+    },
+    {
       "label": "trending-now.md",
       "file_type": "document",
       "source_file": "public/reports/trending-now.md",
@@ -21584,6 +21814,206 @@
       "norm_label": "biggest themes worth your attention"
     },
     {
+      "label": "security-for-builders.md",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "reports_security_for_builders",
+      "community": 144,
+      "norm_label": "security-for-builders.md"
+    },
+    {
+      "label": "Security for Builders & Their AI Agents \u2014 Landscape & Task Rankings",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "community": 144,
+      "norm_label": "security for builders & their ai agents \u2014 landscape & task rankings"
+    },
+    {
+      "label": "Executive summary",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_executive_summary",
+      "community": 144,
+      "norm_label": "executive summary"
+    },
+    {
+      "label": "The layers at a glance",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_the_layers_at_a_glance",
+      "community": 144,
+      "norm_label": "the layers at a glance"
+    },
+    {
+      "label": "Master comparison",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_master_comparison",
+      "community": 144,
+      "norm_label": "master comparison"
+    },
+    {
+      "label": "Task rankings: which tool for which job",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_task_rankings_which_tool_for_which_job",
+      "community": 144,
+      "norm_label": "task rankings: which tool for which job"
+    },
+    {
+      "label": "By layer",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L104",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_by_layer",
+      "community": 144,
+      "norm_label": "by layer"
+    },
+    {
+      "label": "Code & dependency scanning",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_code_dependency_scanning",
+      "community": 144,
+      "norm_label": "code & dependency scanning"
+    },
+    {
+      "label": "Secrets & credentials",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L123",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_secrets_credentials",
+      "community": 144,
+      "norm_label": "secrets & credentials"
+    },
+    {
+      "label": "AI pentesting & security review",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L143",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_ai_pentesting_security_review",
+      "community": 144,
+      "norm_label": "ai pentesting & security review"
+    },
+    {
+      "label": "LLM red-teaming & guardrails",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L172",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_llm_red_teaming_guardrails",
+      "community": 144,
+      "norm_label": "llm red-teaming & guardrails"
+    },
+    {
+      "label": "Agent & skill supply chain",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L198",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_agent_skill_supply_chain",
+      "community": 144,
+      "norm_label": "agent & skill supply chain"
+    },
+    {
+      "label": "Cloud & fleet posture",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L218",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_cloud_fleet_posture",
+      "community": 144,
+      "norm_label": "cloud & fleet posture"
+    },
+    {
+      "label": "Access & network",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L235",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_access_network",
+      "community": 144,
+      "norm_label": "access & network"
+    },
+    {
+      "label": "Spotlight: your AI agent is part of the attack surface",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L252",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_spotlight_your_ai_agent_is_part_of_the_attack_surface",
+      "community": 144,
+      "norm_label": "spotlight: your ai agent is part of the attack surface"
+    },
+    {
+      "label": "Graph analysis: how they relate",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L261",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_graph_analysis_how_they_relate",
+      "community": 144,
+      "norm_label": "graph analysis: how they relate"
+    },
+    {
+      "label": "Maintenance & risk signal",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L309",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_maintenance_risk_signal",
+      "community": 144,
+      "norm_label": "maintenance & risk signal"
+    },
+    {
+      "label": "Which one should you use?",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L355",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_which_one_should_you_use",
+      "community": 144,
+      "norm_label": "which one should you use?"
+    },
+    {
+      "label": "Adjacent (deliberately not listed)",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L364",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_adjacent_deliberately_not_listed",
+      "community": 144,
+      "norm_label": "adjacent (deliberately not listed)"
+    },
+    {
+      "label": "Methodology & caveats",
+      "file_type": "document",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L373",
+      "_origin": "ast",
+      "id": "reports_security_for_builders_methodology_caveats",
+      "community": 144,
+      "norm_label": "methodology & caveats"
+    },
+    {
       "label": "trending-now.md",
       "file_type": "document",
       "source_file": "reports/trending-now.md",
@@ -26205,17 +26635,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/reports/build_index.py",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "scripts_reports_build_index",
-      "target": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_build_prompts_index",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/prompts/build_prompts.py",
@@ -26223,6 +26642,17 @@
       "weight": 1.0,
       "source": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_rationale_104",
       "target": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_build_prompts_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/build_index.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "scripts_reports_build_index",
+      "target": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_rationale_37",
       "confidence_score": 1.0
     },
     {
@@ -27083,7 +27513,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L218",
+      "source_location": "L219",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_build",
@@ -27093,7 +27523,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L116",
+      "source_location": "L117",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_created_date",
@@ -27103,7 +27533,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L184",
+      "source_location": "L185",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_inject_charts",
@@ -27113,7 +27543,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L134",
+      "source_location": "L135",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_make_charts",
@@ -27123,7 +27553,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L169",
+      "source_location": "L170",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_remove_stale_chart",
@@ -27133,7 +27563,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L67",
+      "source_location": "L68",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_run_generators",
@@ -27143,9 +27573,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L68",
+      "source_location": "L69",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_68",
+      "source": "scripts_reports_build_index_rationale_69",
       "target": "scripts_reports_build_index_run_generators",
       "confidence_score": 1.0
     },
@@ -27154,7 +27584,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L231",
+      "source_location": "L232",
       "weight": 1.0,
       "source": "scripts_reports_build_index_build",
       "target": "scripts_reports_build_index_created_date",
@@ -27164,9 +27594,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L117",
+      "source_location": "L118",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_117",
+      "source": "scripts_reports_build_index_rationale_118",
       "target": "scripts_reports_build_index_created_date",
       "confidence_score": 1.0
     },
@@ -27175,7 +27605,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L240",
+      "source_location": "L241",
       "weight": 1.0,
       "source": "scripts_reports_build_index_build",
       "target": "scripts_reports_build_index_make_charts",
@@ -27186,7 +27616,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L154",
+      "source_location": "L155",
       "weight": 1.0,
       "source": "scripts_reports_build_index_make_charts",
       "target": "scripts_reports_build_index_remove_stale_chart",
@@ -27198,7 +27628,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L148",
+      "source_location": "L149",
       "weight": 1.0,
       "source": "scripts_reports_build_index_make_charts",
       "target": "scripts_reports_lib_svg_hbar"
@@ -27207,9 +27637,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L135",
+      "source_location": "L136",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_135",
+      "source": "scripts_reports_build_index_rationale_136",
       "target": "scripts_reports_build_index_make_charts",
       "confidence_score": 1.0
     },
@@ -27217,9 +27647,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L170",
+      "source_location": "L171",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_170",
+      "source": "scripts_reports_build_index_rationale_171",
       "target": "scripts_reports_build_index_remove_stale_chart",
       "confidence_score": 1.0
     },
@@ -27228,7 +27658,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L240",
+      "source_location": "L241",
       "weight": 1.0,
       "source": "scripts_reports_build_index_build",
       "target": "scripts_reports_build_index_inject_charts",
@@ -27238,9 +27668,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L185",
+      "source_location": "L186",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_185",
+      "source": "scripts_reports_build_index_rationale_186",
       "target": "scripts_reports_build_index_inject_charts",
       "confidence_score": 1.0
     },
@@ -27788,6 +28218,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/security_for_builders.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "scripts_reports_security_for_builders",
+      "target": "scripts_reports_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "scripts/reports/trending_now.py",
       "source_location": "L31",
       "weight": 1.0,
@@ -28190,6 +28631,26 @@
       "weight": 1.0,
       "source": "scripts_reports_render_html_main",
       "target": "scripts_reports_render_html_convert",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/security_for_builders.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "scripts_reports_security_for_builders",
+      "target": "scripts_reports_security_for_builders_by_stars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/security_for_builders.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "scripts_reports_security_for_builders",
+      "target": "scripts_reports_security_for_builders_short",
       "confidence_score": 1.0
     },
     {
@@ -39155,6 +39616,196 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders",
+      "target": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_adjacent_deliberately_not_listed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_by_layer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_executive_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_graph_analysis_how_they_relate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L309",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_maintenance_risk_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_master_comparison",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L373",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_methodology_caveats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L252",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_spotlight_your_ai_agent_is_part_of_the_attack_surface",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_task_rankings_which_tool_for_which_job",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_the_layers_at_a_glance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L355",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "public_reports_security_for_builders_which_one_should_you_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_access_network",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L198",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_agent_skill_supply_chain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_ai_pentesting_security_review",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_cloud_fleet_posture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_code_dependency_scanning",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_llm_red_teaming_guardrails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/security-for-builders.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "public_reports_security_for_builders_by_layer",
+      "target": "public_reports_security_for_builders_secrets_credentials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "public/reports/trending-now.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -45385,6 +46036,196 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "reports_security_for_builders",
+      "target": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_adjacent_deliberately_not_listed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_by_layer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_executive_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_graph_analysis_how_they_relate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L309",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_maintenance_risk_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_master_comparison",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L373",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_methodology_caveats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L252",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_spotlight_your_ai_agent_is_part_of_the_attack_surface",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_task_rankings_which_tool_for_which_job",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_the_layers_at_a_glance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L355",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_security_for_builders_their_ai_agents_landscape_task_rankings",
+      "target": "reports_security_for_builders_which_one_should_you_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_access_network",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L198",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_agent_skill_supply_chain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_ai_pentesting_security_review",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_cloud_fleet_posture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_code_dependency_scanning",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_llm_red_teaming_guardrails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/security-for-builders.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "reports_security_for_builders_by_layer",
+      "target": "reports_security_for_builders_secrets_credentials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "reports/trending-now.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -46074,5 +46915,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dd6366ca01b589f78782d20fcb6f067926e9a9c4"
+  "built_at_commit": "0216213093d1424cb02d1609a1a9eff971de66e0"
 }

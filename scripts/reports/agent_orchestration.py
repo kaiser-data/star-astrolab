@@ -43,6 +43,16 @@ RETIRED = {
         "Archived upstream; last in the dataset 2026-08-11. Build AI agents visually; popular drag-and-drop builder.",
         "2026-08-11",
     ),
+    "microsoft/autogen": (
+        "Code-first agent frameworks",
+        "Archived upstream; last in the dataset 2026-11-16 (61,969★ at archive). Microsoft's conversational multi-agent framework.",
+        "2026-11-16",
+    ),
+    "microsoft/agent-framework": (
+        "Code-first agent frameworks",
+        "Repo returns 404 on GitHub since late Nov 2026; last in the dataset 2026-11-16. Only `microsoft/agent-framework-go` (≈700★) remains public.",
+        "2026-11-16",
+    ),
 }
 
 TAXONOMY = {
@@ -52,18 +62,22 @@ TAXONOMY = {
     "openai/openai-agents-python": ("Code-first agent frameworks", "Lightweight, powerful framework for multi-agent workflows; handoffs + guardrails + tracing."),
     "google/adk-python": ("Code-first agent frameworks", "Google's code-first Agent Development Kit — build, evaluate & deploy agents."),
     "agentscope-ai/agentscope": ("Code-first agent frameworks", "Build agents you can see/understand/trust; strong observability + multi-agent."),
-    "microsoft/agent-framework": ("Code-first agent frameworks", "Microsoft's framework to build, orchestrate & deploy multi-agent workflows (health 92)."),
     "VoltAgent/voltagent": ("Code-first agent frameworks", "TypeScript agent-engineering platform + open-source framework."),
     "strands-agents/harness-sdk": ("Code-first agent frameworks", "Model-driven agents in a few lines; very high health (96) and bus factor 7."),
     "i-am-bee/beeai-framework": ("Code-first agent frameworks", "Production-ready agents in both Python and TypeScript."),
     "liquidos-ai/AutoAgents": ("Code-first agent frameworks", "Rust multi-agent framework to build, deploy & coordinate agents."),
     "crewAIInc/crewAI": ("Code-first agent frameworks", "Role-based 'crew' multi-agent framework — agents with roles, goals & tools collaborate."),
-    "microsoft/autogen": ("Code-first agent frameworks", "Microsoft's conversational multi-agent framework; agents talk to solve tasks."),
     "huggingface/smolagents": ("Code-first agent frameworks", "Minimalist code-agent framework — agents that write & run Python to act."),
     "agno-agi/agno": ("Code-first agent frameworks", "Fast multimodal agent framework (ex-phidata) with memory/tools/teams."),
     "FoundationAgents/MetaGPT": ("Code-first agent frameworks", "Multi-agent 'software company' — assigns SOPs/roles (PM, architect, engineer)."),
     "camel-ai/camel": ("Code-first agent frameworks", "Large multi-agent 'society' framework for studying agent cooperation at scale."),
     "stanfordnlp/dspy": ("Code-first agent frameworks", "Programmatic prompt/pipeline optimization — compile agent behavior instead of hand-prompting."),
+    "langchain-ai/deepagents": ("Code-first agent frameworks", "LangGraph-based 'deep agent' harness — planning tool, sub-agents and a virtual filesystem out of the box."),
+    "mastra-ai/mastra": ("Code-first agent frameworks", "TypeScript agent framework with workflows, memory, evals and tracing — the TS answer to LangGraph."),
+    "pydantic/pydantic-ai": ("Code-first agent frameworks", "Type-safe Python agent framework from the Pydantic team; structured outputs, graphs, durable-execution hooks."),
+    "anthropics/claude-agent-sdk-python": ("Code-first agent frameworks", "The SDK under Claude Code — build your own orchestrator on Claude's agent loop, tools and sub-agents."),
+    "microsoft/agent-framework-go": ("Code-first agent frameworks", "Microsoft Agent Framework for Go — build, orchestrate and deploy agents and multi-agent workflows; the surviving public repo after microsoft/agent-framework went 404."),
+    "kyegomez/swarms": ("Code-first agent frameworks", "Multi-agent framework with many swarm topologies (sequential, hierarchical, mixture); heavy on marketing — verify claims."),
     "assafelovic/gpt-researcher": ("Vertical / domain systems", "Autonomous research agent that plans, searches & writes cited reports."),
 
     # ===== Visual / low-code workflow platforms =====
@@ -83,18 +97,38 @@ TAXONOMY = {
     "OrchestratorInc/agent-orchestrator": ("Coding-agent orchestration", "Orchestrates parallel coding agents — plans tasks, spawns agents, handles CI autonomously."),
     "getpaseo/paseo": ("Coding-agent orchestration", "Run & coordinate coding agents from phone, desktop and CLI."),
     "vercel-labs/coding-agent-template": ("Coding-agent orchestration", "Multi-agent coding platform on Vercel Sandbox + AI Gateway; declining, verify first."),
+    # -- fleet / parallel-workspace tier (added 2026-11-26) --
+    "stablyai/orca": ("Coding-agent orchestration", "Run a fleet of coding agents (Claude Code, Codex, Grok…) on your own subscriptions; desktop + mobile. The breakout of the tier."),
+    "coder/xum": ("Coding-agent orchestration", "Coder's desktop app for isolated, parallel agentic development (ex coder/mux) — Orca's closest rival."),
+    "manaflow-ai/cmux": ("Coding-agent orchestration", "Terminal/workspace manager built for running many coding agents side by side."),
+    "BloopAI/vibe-kanban": ("Coding-agent orchestration", "Kanban board that dispatches tasks to Claude Code / Codex / Gemini in isolated worktrees and reviews results."),
+    "ParadevAI/Paradev": ("Coding-agent orchestration", "Parallel coding-agent workspace (formerly superset-sh/superset)."),
+    "smtg-ai/claude-squad": ("Coding-agent orchestration", "tmux + git-worktree manager for several Claude Code / Codex / Aider sessions at once."),
+    "Dicklesworthstone/ntm": ("Coding-agent orchestration", "Named Tmux Manager — Go control plane to spawn, tile and coordinate Claude, Codex and Gemini agents."),
+    "gastownhall/gastown": ("Coding-agent orchestration", "Steve Yegge's multi-agent 'town' — many coding agents with roles working one codebase."),
+    "gastownhall/beads": ("Coding-agent orchestration", "Git-backed issue tracker designed as shared memory/work queue for coding agents (pairs with gastown)."),
+    "humanlayer/humanlayer": ("Coding-agent orchestration", "Human-in-the-loop layer for coding agents on hard, complex codebases — approvals and steering."),
+    "openai/symphony": ("Coding-agent orchestration", "Turns project tickets into isolated autonomous implementation runs (Elixir); quiet for ~70 days, verify."),
+    "Continuum-AI-Corp/OrcaReplay": ("Coding-agent orchestration", "Time travel for agents — record, replay, fork and debug any agent run."),
 
     # ===== Agent OS / long-horizon harness =====
     "elizaOS/eliza": ("Agent OS / long-horizon harness", "Open-source 'agentic operating system' — long-running autonomous agents."),
+    "letta-ai/letta": ("Agent OS / long-horizon harness", "Stateful agents with self-editing memory (ex-MemGPT) — agents that persist and learn across sessions."),
 
     # ===== Durable / production infra =====
     "flyteorg/flyte": ("Durable / production infra", "Dynamic, resilient orchestration (Go/K8s) — coordinate data, models & compute durably."),
     "inngest/agent-kit": ("Durable / production infra", "Build multi-agent networks in TS with deterministic routing + durable execution via MCP."),
+    "temporalio/temporal": ("Durable / production infra", "The reference durable-execution engine — workflows survive crashes, retries and restarts; widely used under agents."),
+    "hatchet-dev/hatchet": ("Durable / production infra", "Orchestration engine for background tasks, AI agents and durable workflows on Postgres."),
+    "restatedev/restate": ("Durable / production infra", "Rust durable-execution runtime — resilient handlers and workflows without a separate orchestrator cluster."),
+    "dbos-inc/dbos-transact-py": ("Durable / production infra", "Database-backed durable Python workflows — durability as a library, just Postgres."),
+    "inngest/inngest": ("Durable / production infra", "Step-function workflow platform for AI and background jobs, serverless or self-hosted."),
 
     # ===== Vertical / domain systems =====
     "TauricResearch/TradingAgents": ("Vertical / domain systems", "Multi-agent LLM framework for financial trading — a vertical reference architecture (79k★)."),
 
     # ===== Protocols & meta-frameworks =====
+    "a2aproject/A2A": ("Protocols & meta-frameworks", "Agent2Agent — open protocol (Linux Foundation) for cross-vendor agent discovery and hand-offs; complements MCP."),
     "veegee82/agent-workflow-protocol": ("Protocols & meta-frameworks", "Open standard for multi-agent workflows — scripted pipelines to self-organizing teams."),
     "sentient-agi/ROMA": ("Protocols & meta-frameworks", "Recursive meta-agent framework to build multi-agent systems; declining/low health."),
     "TinyAGI/tinyagi": ("Protocols & meta-frameworks", "Agent-teams orchestrator aimed at one-person companies."),
@@ -165,13 +199,18 @@ for a in APPROACHES:
 A("- **The split that matters:** *code-first frameworks* (langgraph, openai-agents, "
   "semantic-kernel) give you fine control in a programming language; *visual platforms* "
   "(n8n, dify) trade control for speed and non-engineer access; *coding-agent "
-  "orchestration* (ruflo, agent-orchestrator) is a newer niche that runs **swarms of coding "
-  "agents** in parallel.")
-A("- **Big-tech has entered:** Microsoft (agent-framework, semantic-kernel), Google "
-  "(adk-python), OpenAI (openai-agents-python), AWS (strands-agents) all ship first-party "
-  "frameworks — a strong maturity signal.")
-A("- **Highest-health picks:** `n8n`/`dify` (100), `strands-agents` (96), "
-  "`microsoft/agent-framework` & `semantic-kernel` (92). `Flowise` used to sit in this "
+  "orchestration* is the fastest-moving niche: it runs **fleets of coding agents** in "
+  "parallel, isolated workspaces.")
+A("- **The new fleet tier (late 2026):** `stablyai/orca` broke out (+12k★ in 13 days, #2 in trending-now), followed by "
+  "`coder/xum`, `cmux`, `vibe-kanban` and `claude-squad`. Pair a fleet runner with `beads` "
+  "(agent work queue), `humanlayer` (approvals) and `OrcaReplay` (record/replay debugging).")
+A("- **Durable execution underneath:** once agents run in production, `temporal`, `hatchet`, "
+  "`restate`, `dbos` or `inngest` supply retries and checkpointing so a long run survives crashes.")
+A("- **Big-tech has entered:** Microsoft (semantic-kernel), Google (adk-python, A2A), OpenAI "
+  "(openai-agents-python, symphony), Anthropic (claude-agent-sdk), AWS (strands-agents) all "
+  "ship first-party frameworks — a strong maturity signal.")
+A("- **Highest-health picks:** `n8n`/`semantic-kernel` (99), `agno`/`agentscope`/`temporal` "
+  "(97). `Flowise` used to sit in this "
   "band and was **archived upstream** in August 2026 — see *Retired from the scored set*.")
 A("")
 
@@ -182,10 +221,11 @@ A("| You want… | Use this approach | Top picks |")
 A("|---|---|---|")
 A("| Fine-grained control, in code | Code-first framework | `langgraph`, `openai-agents-python` |")
 A("| Fast builds / non-engineers | Visual / low-code | `n8n`, `dify` |")
-A("| Parallel **coding** agents | Coding-agent orchestration | `ruflo`, `OrchestratorInc/agent-orchestrator` |")
-A("| Always-on autonomous agents | Agent OS / harness | `elizaOS/eliza`, `deer-flow` |")
-A("| Durable, fault-tolerant prod | Production infra | `flyte`, `inngest/agent-kit` |")
-A("| A standard, not a library | Protocol / meta | `agent-workflow-protocol` |")
+A("| A fleet of **coding** agents in parallel | Coding-agent orchestration | `stablyai/orca`, `coder/xum`, `vibe-kanban` |")
+A("| Your own orchestrator on Claude | Code-first framework | `claude-agent-sdk-python`, `deepagents` |")
+A("| Always-on autonomous agents | Agent OS / harness | `elizaOS/eliza`, `letta`, `deer-flow` |")
+A("| Durable, fault-tolerant prod | Production infra | `temporal`, `hatchet`, `restate` |")
+A("| A standard, not a library | Protocol / meta | `A2A` |")
 A("")
 
 # --- Comparison tables per approach

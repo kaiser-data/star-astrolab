@@ -1,0 +1,45 @@
+{
+  "slug": "data-anonymization",
+  "title": "Pseudonymizing & Anonymizing Data \u2014 How-To, Landscape & Task Rankings",
+  "file": "data-anonymization.md",
+  "category": "Engineering",
+  "summary": "How to pseudonymize or anonymize data properly, plus 23 tools (109,300\u2605) ranked per task: PII engines and models, LLM privacy gateways, database masking, k-anonymity and differential privacy, synthetic data, and image/PDF redaction.",
+  "tool_count": 23,
+  "total_stars": 109300,
+  "categories": {
+    "PII engine": 3,
+    "Detection model": 5,
+    "LLM privacy gateway": 2,
+    "Database & test data": 2,
+    "Statistical anonymization & DP": 4,
+    "Synthetic data": 2,
+    "Images, video & documents": 3,
+    "Privacy-preserving computation": 2
+  },
+  "top_tools": [
+    {
+      "name": "explosion/spaCy",
+      "stars": 34118
+    },
+    {
+      "name": "joke2k/faker",
+      "stars": 19506
+    },
+    {
+      "name": "data-privacy-stack/presidio",
+      "stars": 12177
+    },
+    {
+      "name": "OpenMined/PySyft",
+      "stars": 10069
+    },
+    {
+      "name": "flwrlabs/flower",
+      "stars": 7235
+    }
+  ],
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
+  "generator": "scripts/reports/data_anonymization.py",
+  "created": "2026-12-05"
+}

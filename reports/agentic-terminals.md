@@ -1,8 +1,8 @@
 # Terminals for Agentic Programming — Which Terminal App, on Which OS, for How Many Sessions?
 
-> Derived from **kaiser-data**'s 2,963 starred repos (snapshot `2026-11-30T17:51:18.224Z`), cross-referenced with the repo-similarity graph (2,963 nodes / 9,855 edges, 44 communities). The OS matrix, gap table, and scorecard are backed by external evidence gathered 2026-08-23 (GitHub API + 2026 head-to-head comparisons) — see Methodology.
+> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities). The OS matrix, gap table, and scorecard are backed by external evidence gathered 2026-08-23 (GitHub API + 2026 head-to-head comparisons) — see Methodology.
 >
-> Generated 2026-11-30 by `scripts/reports/agentic_terminals.py` (regenerate any time — no API cost).
+> Generated 2026-12-05 by `scripts/reports/agentic_terminals.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/agentic-terminals-top-tools.svg)
 
@@ -16,8 +16,8 @@
 - **The break point is roughly four agents.** Below it, any terminal works and panes are fine. Above it, undifferentiated panes actively hurt — you scroll to find the one that crashed — and you need per-session identity (branch, worktree, status) plus notifications that come to you.
 - **One worktree per agent is the step people skip and regret.** Several agents in panes against a single working directory conflict or overwrite each other's edits. Claude Code ships `-w` / `--worktree` and `--tmux` to do exactly this — verified against the installed binary, not a blog post.
 - **The agent already integrates with one terminal by name.** `claude --worktree --tmux` "uses iTerm2 native panes when available; use `--tmux=classic` for traditional tmux". On macOS that makes `iTerm2` — already in your stars — the zero-install multi-session answer, and it is a first-party signal worth more than any render benchmark in this report.
-- **The structural gap this report was written about is now closed.** The terminal layer is **53 repos (1,471,702★)** against **7 relevant apps (34,747★) still missing** — where earlier editions of this report catalogued 45 absent terminal apps against 14 held. Coding *agents* were always covered exhaustively (31 tools, 1.2M★ in `ai-coding-tuis`); the terminal they live in has caught up.
-- **Agent-aware terminals are represented now** (3): the category 2026 actually produced — terminals that know an agent is running and surface its state — is `warp` (66,185★), `cmux` (29,021★), `waveterm` (22,763★). This was the report's headline gap and is the one to re-check first if the gap table ever looks stale again.
+- **The structural gap this report was written about is now closed.** The terminal layer is **53 repos (1,473,878★)** against **7 relevant apps (34,747★) still missing** — where earlier editions of this report catalogued 45 absent terminal apps against 14 held. Coding *agents* were always covered exhaustively (31 tools, 1.2M★ in `ai-coding-tuis`); the terminal they live in has caught up.
+- **Agent-aware terminals are represented now** (3): the category 2026 actually produced — terminals that know an agent is running and surface its state — is `warp` (66,214★), `cmux` (29,080★), `waveterm` (22,784★). This was the report's headline gap and is the one to re-check first if the gap table ever looks stale again.
 - **What you do have** breaks down as:
   - **Agent-aware terminal** (3): `warp`, `cmux`, `waveterm`
   - **Emulator** (11): `terminal`, `tabby`, `alacritty`, `ghostty`, `kitty`, `wezterm`, `iTerm2`, `rio`, `tilix`, `contour`, `ghostling`
@@ -89,138 +89,138 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | Shell & history | Shell | MIT | 190,950 (▲84) | Classic | 85 | very active | 1d ago | 17.3y | 70 |
-| [microsoft/terminal](https://github.com/microsoft/terminal) | Emulator | C++ | MIT | 105,566 (▲83) | Classic | 83 | very active | 3d ago | 9.3y | 22 |
-| [junegunn/fzf](https://github.com/junegunn/fzf) | Shell & history | Go | MIT | 84,676 (▲318) | Classic | 74 | very active | 0d ago | 13.1y | 7 |
-| [Eugeny/tabby](https://github.com/Eugeny/tabby) | Emulator | TypeScript | MIT | 75,649 (▲100) | Classic | 90 | very active | 1d ago | 9.9y | 40 |
-| [alacritty/alacritty](https://github.com/alacritty/alacritty) | Emulator | Rust | Apache  2.0 | 66,393 (▲122) | Mature | 65 | active | 12d ago | 10.8y | 6 |
-| [warpdotdev/warp](https://github.com/warpdotdev/warp) | Agent-aware terminal | Rust | GNU Affero General Public  v3.0 | 66,185 (▲78) | Classic | 91 | very active | 0d ago | 5.4y | 23 |
-| [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | Emulator | Zig | MIT | 64,640 (▲271) | Classic | 69 | very active | 0d ago | 4.7y | 18 |
-| [starship/starship](https://github.com/starship/starship) | Shell & history | Rust | ISC | 61,039 (▲168) | Classic | 72 | very active | 0d ago | 7.7y | 26 |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | Multiplexer / session | Rust | Apache  2.0 | 53,659 (▲1,194) | Hot | 82 | very active | 11d ago | 8mo | 9 |
-| [tmux/tmux](https://github.com/tmux/tmux) | Multiplexer / session | C | ISC | 50,713 (▲200) | Classic | 79 | very active | 0d ago | 11.5y | 3 |
-| [nushell/nushell](https://github.com/nushell/nushell) | Shell & history | Rust | MIT | 41,199 (▲122) | Classic | 94 | very active | 1d ago | 7.6y | 36 |
-| [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) | Shell & history | Rust | MIT | 40,885 (▲177) | Classic | 72 | very active | 1d ago | 6.7y | 20 |
-| [zellij-org/zellij](https://github.com/zellij-org/zellij) | Multiplexer / session | Rust | MIT | 36,370 (▲172) | Classic | 75 | very active | 0d ago | 6.2y | 14 |
-| [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) | Emulator | Python | GNU General Public  v3.0 | 35,922 (▲114) | Classic | 80 | very active | 0d ago | 10.1y | 6 |
-| [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell) | Shell & history | Rust | Other | 34,579 (▲67) | Classic | 89 | very active | 0d ago | 14.6y | 31 |
-| [microsoft/WSL](https://github.com/microsoft/WSL) | Windows & shells | C++ | MIT | 34,507 (▲49) | Classic | 84 | very active | 0d ago | 10.7y | 15 |
-| [atuinsh/atuin](https://github.com/atuinsh/atuin) | Shell & history | Rust | MIT | 32,745 (▲168) | Classic | 83 | very active | 0d ago | 6.2y | 12 |
-| [wezterm/wezterm](https://github.com/wezterm/wezterm) | Emulator | Rust | Other | 29,753 (▲87) | Classic | 78 | very active | 0d ago | 8.8y | 36 |
-| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | Agent-aware terminal | Swift | Other | 29,021 (▲108) | Rising | 75 | very active | 0d ago | 10mo | 1 |
-| [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | Terminal capability / reference | Shell | Other | 27,344 (▲7) | Classic | 80 | very active | 0d ago | 15.7y | 3 |
-| [cmderdev/cmder](https://github.com/cmderdev/cmder) | Windows & shells | PowerShell | MIT | 27,014 (▲2) | Classic | 63 | very active | 0d ago | 13.4y | 4 |
-| [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | Multiplexer / session | Shell | MIT | 25,477 (▼1) | Mature | 36 | active | 1mo ago | 14.3y | 0 |
-| [pranshuparmar/witr](https://github.com/pranshuparmar/witr) | Shell & history | Go | Apache  2.0 | 23,514 (▲162) | Hot | 75 | very active | 1d ago | 11mo | 5 |
-| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | Agent-aware terminal | Go | Apache  2.0 | 22,763 (▲32) | Classic | 66 | very active | 6d ago | 4.5y | 5 |
-| [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | Remote & web sessions | TypeScript | MIT | 21,392 (▲9) | Classic | 74 | very active | 3d ago | 12.7y | 20 |
-| [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) | Terminal capability / reference | — | — | 21,170 (▲38) | Classic | 83 | very active | 8d ago | 7.7y | 82 |
-| [gnachman/iTerm2](https://github.com/gnachman/iTerm2) | Emulator | Swift | GNU General Public  v2.0 | 18,346 (▲26) | Classic | 60 | very active | 0d ago | 15.7y | 6 |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | Parallel-agent orchestration | TypeScript | Apache  2.0 | 15,326 (▲277) | Hot | 94 | very active | 0d ago | 9mo | 20 |
-| [tmux-plugins/tpm](https://github.com/tmux-plugins/tpm) | Multiplexer / session | Shell | MIT | 15,202 (▲13) | Declining | 19 | stale | 6mo ago | 12.5y | 0 |
-| [mobile-shell/mosh](https://github.com/mobile-shell/mosh) | Remote & web sessions | C++ | GNU General Public  v3.0 | 14,698 (▲13) | Declining | 17 | stale | 8mo ago | 15.9y | 0 |
-| [tsl0922/ttyd](https://github.com/tsl0922/ttyd) | Remote & web sessions | C | MIT | 12,699 (▲28) | Mature | 38 | active | 6d ago | 10.2y | 0 |
-| [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | Parallel-agent orchestration | Go | GNU Affero General Public  v3.0 | 8,891 (▲36) | Declining | 56 | active | 17d ago | 1.7y | 1 |
-| [raphamorim/rio](https://github.com/raphamorim/rio) | Emulator | Rust | MIT | 7,781 (▲14) | Classic | 76 | very active | 0d ago | 4.2y | 6 |
-| [blinksh/blink](https://github.com/blinksh/blink) | Remote & web sessions | Swift | GNU General Public  v3.0 | 7,030 (▲2) | Classic | 52 | very active | 21d ago | 10.7y | 2 |
-| [generalaction/emdash](https://github.com/generalaction/emdash) | Parallel-agent orchestration | TypeScript | Apache  2.0 | 6,322 (▲27) | Hot | 79 | very active | 0d ago | 1.3y | 5 |
-| [tmate-io/tmate](https://github.com/tmate-io/tmate) | Remote & web sessions | C | Other | 6,135 (▲3) | Mature | 38 | active | 1mo ago | 13.5y | 1 |
-| [gnunn1/tilix](https://github.com/gnunn1/tilix) | Emulator | D | Mozilla Public  2.0 | 5,744 (▼1) | Mature | 25 | slowing | 5mo ago | 10.9y | 0 |
-| [butlerx/wetty](https://github.com/butlerx/wetty) | Remote & web sessions | TypeScript | MIT | 5,490 (▲3) | Classic | 76 | very active | 3d ago | 12.7y | 9 |
-| [hpjansson/chafa](https://github.com/hpjansson/chafa) | Terminal capability / reference | C | GNU Lesser General Public  v3.0 | 5,429 (▲7) | Classic | 66 | very active | 15d ago | 8.6y | 2 |
-| [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | Shell & history | Awk | Apache  2.0 | 4,770 (▲5) | Classic | 69 | very active | 7d ago | 4.2y | 4 |
-| [hackerb9/lsix](https://github.com/hackerb9/lsix) | Terminal capability / reference | Shell | GNU General Public  v3.0 | 4,174 | Abandoned | 5 | stale | 2.4y ago | 9.5y | 0 |
-| [dagger/container-use](https://github.com/dagger/container-use) | Terminal hardening | Go | Apache  2.0 | 4,111 (▲6) | Declining | 34 | active | 17d ago | 1.5y | 0 |
-| [MisterTea/EternalTerminal](https://github.com/MisterTea/EternalTerminal) | Remote & web sessions | C++ | Apache  2.0 | 3,963 (▲7) | Classic | 75 | very active | 7d ago | 10.0y | 10 |
-| [omnara-ai/omnara](https://github.com/omnara-ai/omnara) | Parallel-agent orchestration | Go | Apache  2.0 | 3,463 (▲24) | Hot | 84 | very active | 0d ago | 1.4y | 15 |
-| [contour-terminal/contour](https://github.com/contour-terminal/contour) | Emulator | C++ | Apache  2.0 | 3,105 (▲12) | Classic | 71 | very active | 0d ago | 7.3y | 4 |
-| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | Multiplexer / session | Go | MIT | 2,946 (▲9) | Mature | 73 | very active | 7d ago | 2.9y | 15 |
-| [pvolok/dekit](https://github.com/pvolok/dekit) | Parallel-agent orchestration | Rust | MIT | 2,826 (▲8) | Classic | 75 | very active | 1d ago | 5.3y | 4 |
-| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Terminal hardening | Rust | GNU Affero General Public  v3.0 | 2,791 (▲6) | Rising | 79 | very active | 1d ago | 10mo | 2 |
-| [sorenisanerd/gotty](https://github.com/sorenisanerd/gotty) | Remote & web sessions | TypeScript | MIT | 2,576 (▲2) | Classic | 77 | very active | 9d ago | 5.6y | 4 |
-| [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) | Parallel-agent orchestration | TypeScript | MIT | 2,132 (▲32) | Hot | 75 | very active | 1d ago | 1.1y | 10 |
-| [tmux-python/libtmux](https://github.com/tmux-python/libtmux) | Multiplexer / session | Python | MIT | 1,219 (▲1) | Mature | 77 | very active | 1d ago | 10.5y | 1 |
-| [ghostty-org/ghostling](https://github.com/ghostty-org/ghostling) | Emulator | C | MIT | 1,183 (▲3) | Declining | 26 | slowing | 3mo ago | 8mo | 0 |
-| [caarlos0/dotfiles](https://github.com/caarlos0/dotfiles) | Shell & history | Shell | MIT | 225 | Mature | 80 | very active | 0d ago | 3.7y | 1 |
+| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | Shell & history | Shell | MIT | 191,115 (▲165) | Classic | 85 | very active | 1d ago | 17.3y | 64 |
+| [microsoft/terminal](https://github.com/microsoft/terminal) | Emulator | C++ | MIT | 105,587 (▲21) | Classic | 83 | very active | 1d ago | 9.3y | 26 |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | Shell & history | Go | MIT | 84,781 (▲105) | Classic | 74 | very active | 4d ago | 13.1y | 8 |
+| [Eugeny/tabby](https://github.com/Eugeny/tabby) | Emulator | TypeScript | MIT | 75,698 (▲49) | Classic | 95 | very active | 3d ago | 10.0y | 42 |
+| [alacritty/alacritty](https://github.com/alacritty/alacritty) | Emulator | Rust | Apache  2.0 | 66,462 (▲69) | Mature | 72 | active | 2d ago | 10.8y | 8 |
+| [warpdotdev/warp](https://github.com/warpdotdev/warp) | Agent-aware terminal | Rust | GNU Affero General Public  v3.0 | 66,214 (▲29) | Classic | 96 | very active | 1d ago | 5.4y | 26 |
+| [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | Emulator | Zig | MIT | 64,805 (▲165) | Classic | 69 | very active | 1d ago | 4.7y | 16 |
+| [starship/starship](https://github.com/starship/starship) | Shell & history | Rust | ISC | 61,132 (▲93) | Classic | 72 | very active | 4d ago | 7.7y | 26 |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | Multiplexer / session | Rust | Apache  2.0 | 54,098 (▲439) | Hot | 83 | very active | 4d ago | 8mo | 9 |
+| [tmux/tmux](https://github.com/tmux/tmux) | Multiplexer / session | C | ISC | 50,775 (▲62) | Classic | 79 | very active | 1d ago | 11.5y | 4 |
+| [nushell/nushell](https://github.com/nushell/nushell) | Shell & history | Rust | MIT | 41,282 (▲83) | Classic | 94 | very active | 1d ago | 7.6y | 35 |
+| [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) | Shell & history | Rust | MIT | 40,985 (▲100) | Classic | 74 | very active | 2d ago | 6.8y | 20 |
+| [zellij-org/zellij](https://github.com/zellij-org/zellij) | Multiplexer / session | Rust | MIT | 36,470 (▲100) | Classic | 80 | very active | 2d ago | 6.3y | 14 |
+| [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) | Emulator | Python | GNU General Public  v3.0 | 35,987 (▲65) | Classic | 80 | very active | 1d ago | 10.1y | 11 |
+| [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell) | Shell & history | Rust | Other | 34,629 (▲50) | Classic | 89 | very active | 3d ago | 14.6y | 32 |
+| [microsoft/WSL](https://github.com/microsoft/WSL) | Windows & shells | C++ | MIT | 34,537 (▲30) | Classic | 84 | very active | 1d ago | 10.7y | 15 |
+| [atuinsh/atuin](https://github.com/atuinsh/atuin) | Shell & history | Rust | MIT | 32,846 (▲101) | Classic | 83 | very active | 1d ago | 6.2y | 34 |
+| [wezterm/wezterm](https://github.com/wezterm/wezterm) | Emulator | Rust | Other | 29,798 (▲45) | Classic | 78 | very active | 2d ago | 8.8y | 37 |
+| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | Agent-aware terminal | Swift | Other | 29,080 (▲59) | Hot | 75 | very active | 1d ago | 10mo | 4 |
+| [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | Terminal capability / reference | Shell | Other | 27,346 (▲2) | Classic | 80 | very active | 2d ago | 15.7y | 6 |
+| [cmderdev/cmder](https://github.com/cmderdev/cmder) | Windows & shells | PowerShell | MIT | 27,017 (▲3) | Classic | 63 | very active | 3d ago | 13.4y | 4 |
+| [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | Multiplexer / session | Shell | MIT | 25,484 (▲7) | Mature | 36 | active | 1mo ago | 14.3y | 0 |
+| [pranshuparmar/witr](https://github.com/pranshuparmar/witr) | Shell & history | Go | Apache  2.0 | 23,537 (▲23) | Hot | 74 | very active | 2d ago | 11mo | 5 |
+| [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | Agent-aware terminal | Go | Apache  2.0 | 22,784 (▲21) | Classic | 66 | very active | 11d ago | 4.5y | 5 |
+| [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | Remote & web sessions | TypeScript | MIT | 21,402 (▲10) | Classic | 68 | very active | 7d ago | 12.7y | 20 |
+| [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) | Terminal capability / reference | — | — | 21,191 (▲21) | Classic | 84 | very active | 1d ago | 7.7y | 81 |
+| [gnachman/iTerm2](https://github.com/gnachman/iTerm2) | Emulator | Swift | GNU General Public  v2.0 | 18,357 (▲11) | Classic | 60 | very active | 1d ago | 15.7y | 5 |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | Parallel-agent orchestration | TypeScript | Apache  2.0 | 15,429 (▲103) | Hot | 83 | very active | 1d ago | 9mo | 15 |
+| [tmux-plugins/tpm](https://github.com/tmux-plugins/tpm) | Multiplexer / session | Shell | MIT | 15,209 (▲7) | Declining | 19 | stale | 6mo ago | 12.6y | 0 |
+| [mobile-shell/mosh](https://github.com/mobile-shell/mosh) | Remote & web sessions | C++ | GNU General Public  v3.0 | 14,703 (▲5) | Declining | 17 | stale | 8mo ago | 15.9y | 0 |
+| [tsl0922/ttyd](https://github.com/tsl0922/ttyd) | Remote & web sessions | C | MIT | 12,708 (▲9) | Mature | 38 | active | 11d ago | 10.2y | 0 |
+| [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | Parallel-agent orchestration | Go | GNU Affero General Public  v3.0 | 8,919 (▲28) | Declining | 56 | active | 22d ago | 1.7y | 1 |
+| [raphamorim/rio](https://github.com/raphamorim/rio) | Emulator | Rust | MIT | 7,791 (▲10) | Classic | 76 | very active | 3d ago | 4.2y | 5 |
+| [blinksh/blink](https://github.com/blinksh/blink) | Remote & web sessions | Swift | GNU General Public  v3.0 | 7,033 (▲3) | Classic | 52 | very active | 25d ago | 10.7y | 2 |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | Parallel-agent orchestration | TypeScript | Apache  2.0 | 6,338 (▲16) | Mature | 79 | very active | 1d ago | 1.3y | 1 |
+| [tmate-io/tmate](https://github.com/tmate-io/tmate) | Remote & web sessions | C | Other | 6,136 (▲1) | Mature | 38 | active | 1mo ago | 13.5y | 1 |
+| [gnunn1/tilix](https://github.com/gnunn1/tilix) | Emulator | D | Mozilla Public  2.0 | 5,744 | Mature | 25 | slowing | 5mo ago | 10.9y | 0 |
+| [butlerx/wetty](https://github.com/butlerx/wetty) | Remote & web sessions | TypeScript | MIT | 5,492 (▲2) | Classic | 76 | very active | 8d ago | 12.7y | 9 |
+| [hpjansson/chafa](https://github.com/hpjansson/chafa) | Terminal capability / reference | C | GNU Lesser General Public  v3.0 | 5,436 (▲7) | Classic | 65 | very active | 19d ago | 8.6y | 2 |
+| [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd) | Shell & history | Awk | Apache  2.0 | 4,776 (▲6) | Classic | 67 | very active | 11d ago | 4.2y | 4 |
+| [hackerb9/lsix](https://github.com/hackerb9/lsix) | Terminal capability / reference | Shell | GNU General Public  v3.0 | 4,174 | Abandoned | 5 | stale | 2.5y ago | 9.5y | 0 |
+| [dagger/container-use](https://github.com/dagger/container-use) | Terminal hardening | Go | Apache  2.0 | 4,112 (▲1) | Declining | 44 | active | 1d ago | 1.5y | 1 |
+| [MisterTea/EternalTerminal](https://github.com/MisterTea/EternalTerminal) | Remote & web sessions | C++ | Apache  2.0 | 3,967 (▲4) | Classic | 75 | very active | 2d ago | 10.0y | 14 |
+| [omnara-ai/omnara](https://github.com/omnara-ai/omnara) | Parallel-agent orchestration | Go | Apache  2.0 | 3,476 (▲13) | Hot | 89 | very active | 1d ago | 1.4y | 15 |
+| [contour-terminal/contour](https://github.com/contour-terminal/contour) | Emulator | C++ | Apache  2.0 | 3,112 (▲7) | Classic | 71 | very active | 2d ago | 7.3y | 5 |
+| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | Multiplexer / session | Go | MIT | 2,948 (▲2) | Mature | 73 | very active | 1d ago | 2.9y | 15 |
+| [pvolok/dekit](https://github.com/pvolok/dekit) | Parallel-agent orchestration | Rust | MIT | 2,834 (▲8) | Classic | 76 | very active | 2d ago | 5.3y | 4 |
+| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Terminal hardening | Rust | GNU Affero General Public  v3.0 | 2,794 (▲3) | Rising | 79 | very active | 2d ago | 10mo | 2 |
+| [sorenisanerd/gotty](https://github.com/sorenisanerd/gotty) | Remote & web sessions | TypeScript | MIT | 2,578 (▲2) | Classic | 77 | very active | 14d ago | 5.7y | 4 |
+| [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) | Parallel-agent orchestration | TypeScript | MIT | 2,140 (▲8) | Hot | 75 | very active | 2d ago | 1.1y | 10 |
+| [tmux-python/libtmux](https://github.com/tmux-python/libtmux) | Multiplexer / session | Python | MIT | 1,218 (▼1) | Mature | 76 | very active | 3d ago | 10.5y | 1 |
+| [ghostty-org/ghostling](https://github.com/ghostty-org/ghostling) | Emulator | C | MIT | 1,186 (▲3) | Declining | 26 | slowing | 3mo ago | 8mo | 0 |
+| [caarlos0/dotfiles](https://github.com/caarlos0/dotfiles) | Shell & history | Shell | MIT | 226 (▲1) | Mature | 80 | very active | 2d ago | 3.7y | 1 |
 
 **Agent-aware terminal**
 
-- **warpdotdev/warp** (66,185★) — Markets itself as an 'agentic development environment': per-tab git/PR metadata, reusable `.toml` tab configs, unified agent notifications. Proprietary rendering engine, opinionated conventions, reported CJK IME issues.
-- **manaflow-ai/cmux** (29,021★) — Purpose-built for running several coding agents in parallel: Ghostty rendering engine, vertical tabs with per-tab git branch / worktree / PR status, notification rings and unread badges per pane, session restore, embedded browser, and a Unix-socket API agents can call to drive the UI. Codex CLI's sandbox can block the socket.
-- **wavetermdev/waveterm** (22,763★) — Open-source, cross-platform, AI-integrated terminal with graphical blocks — the non-proprietary answer to Warp, and the only genuinely tri-platform option in this layer.
+- **warpdotdev/warp** (66,214★) — Markets itself as an 'agentic development environment': per-tab git/PR metadata, reusable `.toml` tab configs, unified agent notifications. Proprietary rendering engine, opinionated conventions, reported CJK IME issues.
+- **manaflow-ai/cmux** (29,080★) — Purpose-built for running several coding agents in parallel: Ghostty rendering engine, vertical tabs with per-tab git branch / worktree / PR status, notification rings and unread badges per pane, session restore, embedded browser, and a Unix-socket API agents can call to drive the UI. Codex CLI's sandbox can block the socket.
+- **wavetermdev/waveterm** (22,784★) — Open-source, cross-platform, AI-integrated terminal with graphical blocks — the non-proprietary answer to Warp, and the only genuinely tri-platform option in this layer.
 
 **Emulator**
 
-- **microsoft/terminal** (105,566★) — The default answer on Windows, where Ghostty and cmux simply don't run. Pairs with WSL for a POSIX agent environment.
-- **Eugeny/tabby** (75,649★) — Cross-platform with first-class SSH/serial profile management — useful when agents live on several remote boxes and you want saved profiles per host.
-- **alacritty/alacritty** (66,393★) — Long cited at ~30 MB resident against 60–100 MB for Kitty/Ghostty — the pick when the agent fleet, not the terminal, should own the RAM. That gap has closed: Ghostty 1.3.1 measures 23 MB settled on an M2 (see Methodology), so the memory argument for Alacritty no longer holds. No tabs or splits by design — which stops being a loss when paired with `herdr` or tmux, since those supply the tabs. Homebrew's cask was disabled 2026-09-01 for failing the macOS Gatekeeper check, so this is not currently installable that way.
-- **ghostty-org/ghostty** (64,640★) — Fastest sustained-output rendering on macOS in published 2026 comparisons; native Shift+Enter; `macos-option-as-alt = true` needed for Alt+, / Alt+. reasoning controls. Measured here at 23 MB resident / 33 MB phys_footprint settled and idle on an M2 running 1.3.1 — roughly 3× lighter than the 60–100 MB figure earlier editions of this report carried, and lighter than Alacritty's cited ~30 MB. On Linux it's GTK4 + optional libadwaita. Windows is planned post-1.0 with no timeline; WSL2 works but is explicitly unsupported.
-- **kovidgoyal/kitty** (35,922★) — The Kitty graphics protocol is the de-facto standard for inline images from agent output; built-in multiplexing; deep keyboard control. No Windows build.
-- **wezterm/wezterm** (29,753★) — Broadest graphics-protocol support (Kitty + sixel + iTerm2), built-in multiplexer with its own persistence, Lua config. The only first-tier emulator that is genuinely equal on all three desktop OSes. Rendering trails Ghostty.
-- **gnachman/iTerm2** (18,346★) — The long-standing macOS emulator — and the one Claude Code integrates with by name: `claude --worktree --tmux` uses iTerm2 native panes when available. Objective-C, single-maintainer, macOS only.
-- **raphamorim/rio** (7,781★) — Newer GPU emulator that also targets the browser — interesting for agent sessions surfaced over the web.
+- **microsoft/terminal** (105,587★) — The default answer on Windows, where Ghostty and cmux simply don't run. Pairs with WSL for a POSIX agent environment.
+- **Eugeny/tabby** (75,698★) — Cross-platform with first-class SSH/serial profile management — useful when agents live on several remote boxes and you want saved profiles per host.
+- **alacritty/alacritty** (66,462★) — Long cited at ~30 MB resident against 60–100 MB for Kitty/Ghostty — the pick when the agent fleet, not the terminal, should own the RAM. That gap has closed: Ghostty 1.3.1 measures 23 MB settled on an M2 (see Methodology), so the memory argument for Alacritty no longer holds. No tabs or splits by design — which stops being a loss when paired with `herdr` or tmux, since those supply the tabs. Homebrew's cask was disabled 2026-09-01 for failing the macOS Gatekeeper check, so this is not currently installable that way.
+- **ghostty-org/ghostty** (64,805★) — Fastest sustained-output rendering on macOS in published 2026 comparisons; native Shift+Enter; `macos-option-as-alt = true` needed for Alt+, / Alt+. reasoning controls. Measured here at 23 MB resident / 33 MB phys_footprint settled and idle on an M2 running 1.3.1 — roughly 3× lighter than the 60–100 MB figure earlier editions of this report carried, and lighter than Alacritty's cited ~30 MB. On Linux it's GTK4 + optional libadwaita. Windows is planned post-1.0 with no timeline; WSL2 works but is explicitly unsupported.
+- **kovidgoyal/kitty** (35,987★) — The Kitty graphics protocol is the de-facto standard for inline images from agent output; built-in multiplexing; deep keyboard control. No Windows build.
+- **wezterm/wezterm** (29,798★) — Broadest graphics-protocol support (Kitty + sixel + iTerm2), built-in multiplexer with its own persistence, Lua config. The only first-tier emulator that is genuinely equal on all three desktop OSes. Rendering trails Ghostty.
+- **gnachman/iTerm2** (18,357★) — The long-standing macOS emulator — and the one Claude Code integrates with by name: `claude --worktree --tmux` uses iTerm2 native panes when available. Objective-C, single-maintainer, macOS only.
+- **raphamorim/rio** (7,791★) — Newer GPU emulator that also targets the browser — interesting for agent sessions surfaced over the web.
 - **gnunn1/tilix** (5,744★) — GTK3 tiling emulator with saved session layouts — the Linux-native way to get a fixed multi-agent pane grid without a multiplexer.
-- **contour-terminal/contour** (3,105★) — Standards-focused emulator; a reference implementation for VT and sixel behaviour.
-- **ghostty-org/ghostling** (1,183★) — A minimum-viable emulator demonstrating the libghostty C API — a reference consumer of Ghostty's embeddable core, not the core and not Ghostty itself.
+- **contour-terminal/contour** (3,112★) — Standards-focused emulator; a reference implementation for VT and sixel behaviour.
+- **ghostty-org/ghostling** (1,186★) — A minimum-viable emulator demonstrating the libghostty C API — a reference consumer of Ghostty's embeddable core, not the core and not Ghostty itself.
 
 **Multiplexer / session**
 
-- **herdrdev/herdr** (53,659★) — A background server the terminals live inside: agents survive a closed lid, a dropped network, and a reboot, and reattach from any terminal or over SSH. Marks every pane working/blocked/idle, and its socket API is the same surface agents drive. One Rust binary, macOS/Linux with Windows in beta.
-- **tmux/tmux** (50,713★) — The 2007 multiplexer that became agent infrastructure — process isolation, detach/reattach, and a stable `send-keys` API orchestrators target. Runs anywhere POSIX.
-- **zellij-org/zellij** (36,370★) — Better out-of-the-box UX than tmux (floating panes, visible keybindings) but no `send-keys`-equivalent with comparable API stability, and native session persistence is still roadmap — which is why orchestrators keep targeting tmux.
-- **gpakosz/.tmux** (25,477★) — The widely-used opinionated tmux config — the fastest path from bare tmux to a usable multi-agent cockpit.
-- **tmux-plugins/tpm** (15,202★) — tmux plugin manager — the prerequisite for everything below.
-- **joshmedeski/sesh** (2,946★) — Smart tmux session manager — one keystroke from repo to a named agent session, which is the actual bottleneck once you run one session per worktree.
-- **tmux-python/libtmux** (1,219★) — Typed Python API over tmux — what you write against instead of shelling out to `send-keys` when you build your own agent supervisor.
+- **herdrdev/herdr** (54,098★) — A background server the terminals live inside: agents survive a closed lid, a dropped network, and a reboot, and reattach from any terminal or over SSH. Marks every pane working/blocked/idle, and its socket API is the same surface agents drive. One Rust binary, macOS/Linux with Windows in beta.
+- **tmux/tmux** (50,775★) — The 2007 multiplexer that became agent infrastructure — process isolation, detach/reattach, and a stable `send-keys` API orchestrators target. Runs anywhere POSIX.
+- **zellij-org/zellij** (36,470★) — Better out-of-the-box UX than tmux (floating panes, visible keybindings) but no `send-keys`-equivalent with comparable API stability, and native session persistence is still roadmap — which is why orchestrators keep targeting tmux.
+- **gpakosz/.tmux** (25,484★) — The widely-used opinionated tmux config — the fastest path from bare tmux to a usable multi-agent cockpit.
+- **tmux-plugins/tpm** (15,209★) — tmux plugin manager — the prerequisite for everything below.
+- **joshmedeski/sesh** (2,948★) — Smart tmux session manager — one keystroke from repo to a named agent session, which is the actual bottleneck once you run one session per worktree.
+- **tmux-python/libtmux** (1,218★) — Typed Python API over tmux — what you write against instead of shelling out to `send-keys` when you build your own agent supervisor.
 
 **Parallel-agent orchestration**
 
-- **OrchestratorInc/agent-orchestrator** (15,326★) — Agent IDE over tmux + git worktrees — plans tasks, spawns fleets, handles CI fixes and merge conflicts autonomously.
-- **smtg-ai/claude-squad** (8,891★) — Manages multiple terminal agents (Claude Code, Codex, OpenCode, Amp) in isolated worktrees from one TUI — the cheapest way to get past four concurrent agents without adopting a new terminal.
-- **generalaction/emdash** (6,322★) — Open-source agentic development environment (YC W26): runs many coding agents side by side, each in its own git worktree, with diff review and merge from one window.
-- **omnara-ai/omnara** (3,463★) — Command-centre view over agents running elsewhere, including from a phone — the answer to 'which agent is stuck' when you're away from the machine.
-- **pvolok/dekit** (2,826★) — Runs many commands in parallel with per-process panes — the generic, OS-portable version of agent multiplexing.
-- **nimbalyst/nimbalyst** (2,132★) — Visual workspace for Claude Code/Codex/OpenCode: an agent kanban where each card is a task, branch, or running session showing active / blocked / awaiting-review / ready-to-merge — plus a native iPhone app for reviewing and resuming.
+- **OrchestratorInc/agent-orchestrator** (15,429★) — Agent IDE over tmux + git worktrees — plans tasks, spawns fleets, handles CI fixes and merge conflicts autonomously.
+- **smtg-ai/claude-squad** (8,919★) — Manages multiple terminal agents (Claude Code, Codex, OpenCode, Amp) in isolated worktrees from one TUI — the cheapest way to get past four concurrent agents without adopting a new terminal.
+- **generalaction/emdash** (6,338★) — Open-source agentic development environment (YC W26): runs many coding agents side by side, each in its own git worktree, with diff review and merge from one window.
+- **omnara-ai/omnara** (3,476★) — Command-centre view over agents running elsewhere, including from a phone — the answer to 'which agent is stuck' when you're away from the machine.
+- **pvolok/dekit** (2,834★) — Runs many commands in parallel with per-process panes — the generic, OS-portable version of agent multiplexing.
+- **nimbalyst/nimbalyst** (2,140★) — Visual workspace for Claude Code/Codex/OpenCode: an agent kanban where each card is a task, branch, or running session showing active / blocked / awaiting-review / ready-to-merge — plus a native iPhone app for reviewing and resuming.
 
 **Remote & web sessions**
 
-- **xtermjs/xterm.js** (21,392★) — The terminal component inside browsers and Electron apps — what you'd build on to give an agent fleet a web UI.
-- **mobile-shell/mosh** (14,698★) — UDP-based roaming shell that survives IP changes and sleep — the layer that stops a laptop lid closing from killing an SSH-attached agent run. Pair with tmux; mosh has no scrollback of its own.
-- **tsl0922/ttyd** (12,699★) — Shares a terminal over the web — the simplest way to look in on a long agent run from a phone or another machine without an app.
-- **blinksh/blink** (7,030★) — Mosh + SSH client for iOS with a real keyboard story — the way to attach to a tmux session full of agents from a phone or iPad.
-- **tmate-io/tmate** (6,135★) — Instant shared tmux session over a relay — useful for pairing a colleague into a running agent session.
-- **butlerx/wetty** (5,490★) — Terminal over HTTP/HTTPS with auth — the self-hosted variant of the same idea as ttyd.
-- **MisterTea/EternalTerminal** (3,963★) — Reconnecting SSH replacement that keeps the session alive across network changes, with native scrollback (unlike mosh).
-- **sorenisanerd/gotty** (2,576★) — The maintained fork of the original gotty — share a command's output as a web page.
+- **xtermjs/xterm.js** (21,402★) — The terminal component inside browsers and Electron apps — what you'd build on to give an agent fleet a web UI.
+- **mobile-shell/mosh** (14,703★) — UDP-based roaming shell that survives IP changes and sleep — the layer that stops a laptop lid closing from killing an SSH-attached agent run. Pair with tmux; mosh has no scrollback of its own.
+- **tsl0922/ttyd** (12,708★) — Shares a terminal over the web — the simplest way to look in on a long agent run from a phone or another machine without an app.
+- **blinksh/blink** (7,033★) — Mosh + SSH client for iOS with a real keyboard story — the way to attach to a tmux session full of agents from a phone or iPad.
+- **tmate-io/tmate** (6,136★) — Instant shared tmux session over a relay — useful for pairing a colleague into a running agent session.
+- **butlerx/wetty** (5,492★) — Terminal over HTTP/HTTPS with auth — the self-hosted variant of the same idea as ttyd.
+- **MisterTea/EternalTerminal** (3,967★) — Reconnecting SSH replacement that keeps the session alive across network changes, with native scrollback (unlike mosh).
+- **sorenisanerd/gotty** (2,578★) — The maintained fork of the original gotty — share a command's output as a web page.
 
 **Windows & shells**
 
-- **microsoft/WSL** (34,507★) — The thing that actually makes agentic coding viable on Windows — a real Linux userland for the agent's shell commands. Most agent tooling assumes POSIX.
-- **cmderdev/cmder** (27,014★) — Portable console emulator bundle for Windows — the pre-WSL answer, still widely used.
+- **microsoft/WSL** (34,537★) — The thing that actually makes agentic coding viable on Windows — a real Linux userland for the agent's shell commands. Most agent tooling assumes POSIX.
+- **cmderdev/cmder** (27,017★) — Portable console emulator bundle for Windows — the pre-WSL answer, still widely used.
 
 **Shell & history**
 
-- **ohmyzsh/ohmyzsh** (190,950★) — The default zsh framework; mostly ergonomics, some startup-time cost — which multiplies when you spawn a shell per agent pane.
-- **junegunn/fzf** (84,676★) — Fuzzy selection is what makes 'jump to the right session/worktree/file' cheap for a human supervising agents.
-- **starship/starship** (61,039★) — Cross-shell prompt; carries git/worktree/branch state that tells you which agent's pane you're looking at — genuinely useful at 6+ sessions.
-- **nushell/nushell** (41,199★) — Structured-data shell — pipelines return tables, which is markedly easier for an agent to parse than ad-hoc text. Also one of the few shells equally native on Windows.
-- **ajeetdsouza/zoxide** (40,885★) — Frecency-based `cd` — trivial, and saves real time across many worktrees.
-- **fish-shell/fish-shell** (34,579★) — Best interactive defaults; non-POSIX, so agent-generated shell snippets can break.
-- **atuinsh/atuin** (32,745★) — Searchable, synced shell history — the audit trail for what an agent actually ran, and the only practical way to reconstruct it across many machines and sessions.
-- **pranshuparmar/witr** (23,514★) — 'Why is this running?' — traces any process, port, container, or file back to its origin; the triage tool for a pane you no longer recognise.
-- **x-cmd/x-cmd** (4,770★) — 'Shell superpowers for AI agents' — POSIX-portable command toolkit agents can call without installing a language runtime.
-- **caarlos0/dotfiles** (225★) — A maintained real-world `$HOME/.config` (fish + tmux + nix) — the reference for making a terminal reproducible across machines.
+- **ohmyzsh/ohmyzsh** (191,115★) — The default zsh framework; mostly ergonomics, some startup-time cost — which multiplies when you spawn a shell per agent pane.
+- **junegunn/fzf** (84,781★) — Fuzzy selection is what makes 'jump to the right session/worktree/file' cheap for a human supervising agents.
+- **starship/starship** (61,132★) — Cross-shell prompt; carries git/worktree/branch state that tells you which agent's pane you're looking at — genuinely useful at 6+ sessions.
+- **nushell/nushell** (41,282★) — Structured-data shell — pipelines return tables, which is markedly easier for an agent to parse than ad-hoc text. Also one of the few shells equally native on Windows.
+- **ajeetdsouza/zoxide** (40,985★) — Frecency-based `cd` — trivial, and saves real time across many worktrees.
+- **fish-shell/fish-shell** (34,629★) — Best interactive defaults; non-POSIX, so agent-generated shell snippets can break.
+- **atuinsh/atuin** (32,846★) — Searchable, synced shell history — the audit trail for what an agent actually ran, and the only practical way to reconstruct it across many machines and sessions.
+- **pranshuparmar/witr** (23,537★) — 'Why is this running?' — traces any process, port, container, or file back to its origin; the triage tool for a pane you no longer recognise.
+- **x-cmd/x-cmd** (4,776★) — 'Shell superpowers for AI agents' — POSIX-portable command toolkit agents can call without installing a language runtime.
+- **caarlos0/dotfiles** (226★) — A maintained real-world `$HOME/.config` (fish + tmux + nix) — the reference for making a terminal reproducible across machines.
 
 **Terminal hardening**
 
-- **dagger/container-use** (4,111★) — Containerized dev environments so parallel agents can't collide — the isolation half of running fleets safely.
-- **sheeki03/tirith** (2,791★) — Terminal security for devs and agents — intercepts homograph URLs, pipe-to-shell, ANSI injection, and exfiltration before execution.
+- **dagger/container-use** (4,112★) — Containerized dev environments so parallel agents can't collide — the isolation half of running fleets safely.
+- **sheeki03/tirith** (2,794★) — Terminal security for devs and agents — intercepts homograph URLs, pipe-to-shell, ANSI injection, and exfiltration before execution.
 
 **Terminal capability / reference**
 
-- **mbadolato/iTerm2-Color-Schemes** (27,344★) — 450+ schemes ported across iTerm2, Kitty, Alacritty, Ghostty, Windows Terminal — the de-facto emulator compatibility matrix.
-- **rothgar/awesome-tuis** (21,170★) — The canonical index of terminal user interfaces — the discovery surface for the layer this report says you're under-invested in.
-- **hpjansson/chafa** (5,429★) — Terminal graphics for any emulator (sixel, Kitty, iTerm2 protocols) — how agent-generated images render where no native protocol exists.
+- **mbadolato/iTerm2-Color-Schemes** (27,346★) — 450+ schemes ported across iTerm2, Kitty, Alacritty, Ghostty, Windows Terminal — the de-facto emulator compatibility matrix.
+- **rothgar/awesome-tuis** (21,191★) — The canonical index of terminal user interfaces — the discovery surface for the layer this report says you're under-invested in.
+- **hpjansson/chafa** (5,436★) — Terminal graphics for any emulator (sixel, Kitty, iTerm2 protocols) — how agent-generated images render where no native protocol exists.
 - **hackerb9/lsix** (4,174★) — `ls` for images via sixel — the minimal proof that inline graphics work in your stack.
 
 ## The gap — terminal apps missing from your stars
@@ -324,48 +324,49 @@ Read the scorecard as a shape, not a total. `Ghostty` and `tmux` are near-opposi
 
 ## Graph analysis — how the terminal layer sits in your ecosystem
 
-**Community clustering.** These 53 tools span **13 of the graph's 44 communities** — a scatter, not a cluster, which is itself the finding: the terminal layer has no centre of gravity in your stars the way the agent layer does.
+**Community clustering.** These 53 tools span **15 of the graph's 48 communities** — a scatter, not a cluster, which is itself the finding: the terminal layer has no centre of gravity in your stars the way the agent layer does.
 
-- **Community 7** (22): `hpjansson/chafa`, `hackerb9/lsix`, `mbadolato/iTerm2-Color-Schemes`, `warpdotdev/warp`, `Eugeny/tabby`, `alacritty/alacritty`, `wezterm/wezterm`, `raphamorim/rio`, `gnunn1/tilix`, `contour-terminal/contour`, `zellij-org/zellij`, `gpakosz/.tmux`, `pvolok/dekit`, `xtermjs/xterm.js`, `tsl0922/ttyd`, `blinksh/blink`, `ohmyzsh/ohmyzsh`, `starship/starship`, `nushell/nushell`, `ajeetdsouza/zoxide`, `fish-shell/fish-shell`, `atuinsh/atuin`
-- **Community 25** (8): `rothgar/awesome-tuis`, `wavetermdev/waveterm`, `kovidgoyal/kitty`, `joshmedeski/sesh`, `butlerx/wetty`, `sorenisanerd/gotty`, `cmderdev/cmder`, `junegunn/fzf`
-- **Community 10** (6): `herdrdev/herdr`, `OrchestratorInc/agent-orchestrator`, `caarlos0/dotfiles`, `manaflow-ai/cmux`, `omnara-ai/omnara`, `nimbalyst/nimbalyst`
-- **Community 2** (3): `ghostty-org/ghostling`, `x-cmd/x-cmd`, `ghostty-org/ghostty`
-- **Community 5** (3): `microsoft/terminal`, `MisterTea/EternalTerminal`, `microsoft/WSL`
-- **Community 20** (2): `sheeki03/tirith`, `pranshuparmar/witr`
-- **Community 12** (2): `dagger/container-use`, `tmate-io/tmate`
-- **Community 4** (2): `tmux-plugins/tpm`, `smtg-ai/claude-squad`
+- **Community 27** (19): `hpjansson/chafa`, `hackerb9/lsix`, `mbadolato/iTerm2-Color-Schemes`, `warpdotdev/warp`, `Eugeny/tabby`, `alacritty/alacritty`, `wezterm/wezterm`, `gnunn1/tilix`, `zellij-org/zellij`, `gpakosz/.tmux`, `pvolok/dekit`, `xtermjs/xterm.js`, `tsl0922/ttyd`, `ohmyzsh/ohmyzsh`, `starship/starship`, `nushell/nushell`, `ajeetdsouza/zoxide`, `fish-shell/fish-shell`, `atuinsh/atuin`
+- **Community 20** (7): `herdrdev/herdr`, `OrchestratorInc/agent-orchestrator`, `caarlos0/dotfiles`, `manaflow-ai/cmux`, `joshmedeski/sesh`, `generalaction/emdash`, `junegunn/fzf`
+- **Community 4** (6): `rothgar/awesome-tuis`, `wavetermdev/waveterm`, `kovidgoyal/kitty`, `butlerx/wetty`, `sorenisanerd/gotty`, `cmderdev/cmder`
+- **Community 25** (3): `ghostty-org/ghostling`, `x-cmd/x-cmd`, `ghostty-org/ghostty`
+- **Community 21** (3): `sheeki03/tirith`, `pranshuparmar/witr`, `raphamorim/rio`
+- **Community 14** (3): `microsoft/terminal`, `contour-terminal/contour`, `microsoft/WSL`
+- **Community 16** (2): `dagger/container-use`, `tmate-io/tmate`
+- **Community 9** (2): `tmux-plugins/tpm`, `smtg-ai/claude-squad`
+- **Community 41** (2): `tmux-python/libtmux`, `MisterTea/EternalTerminal`
 
-**Centrality (PageRank in the full 2,963-repo graph)** — the most hub-like terminal-layer repos you hold:
+**Centrality (PageRank in the full 3,017-repo graph)** — the most hub-like terminal-layer repos you hold:
 
-- `pvolok/dekit` — PageRank 0.0009
-- `sheeki03/tirith` — PageRank 0.0008
+- `pvolok/dekit` — PageRank 0.0008
+- `wavetermdev/waveterm` — PageRank 0.0007
 - `herdrdev/herdr` — PageRank 0.0006
+- `sheeki03/tirith` — PageRank 0.0006
 - `warpdotdev/warp` — PageRank 0.0006
-- `wavetermdev/waveterm` — PageRank 0.0006
 - `fish-shell/fish-shell` — PageRank 0.0005
-- `alacritty/alacritty` — PageRank 0.0005
 - `microsoft/terminal` — PageRank 0.0005
-- `atuinsh/atuin` — PageRank 0.0004
+- `alacritty/alacritty` — PageRank 0.0005
 - `wezterm/wezterm` — PageRank 0.0004
+- `tmux-python/libtmux` — PageRank 0.0004
 
 **Direct links between these tools** (similarity edges where both endpoints are in this report):
 
 - `microsoft/WSL` ⇄ `microsoft/terminal` (w=0.550)
 - `ghostty-org/ghostty` ⇄ `ghostty-org/ghostling` (w=0.500)
-- `nushell/nushell` ⇄ `fish-shell/fish-shell` (w=0.480) — topics: shell, rust; authors: intertermux-code
+- `raphamorim/rio` ⇄ `sheeki03/tirith` (w=0.479) — topics: rust, terminal; authors: github-actions[bot]
 - `pvolok/dekit` ⇄ `alacritty/alacritty` (w=0.467) — topics: linux, macos, rust, terminal
-- `raphamorim/rio` ⇄ `sheeki03/tirith` (w=0.431) — topics: rust, terminal; authors: github-actions[bot]
+- `nushell/nushell` ⇄ `fish-shell/fish-shell` (w=0.450) — topics: shell, rust
 - `pvolok/dekit` ⇄ `warpdotdev/warp` (w=0.414) — topics: linux, macos, rust, terminal
-- `sheeki03/tirith` ⇄ `pranshuparmar/witr` (w=0.405) — topics: cli, terminal; authors: github-actions[bot]
 - `wavetermdev/waveterm` ⇄ `alacritty/alacritty` (w=0.385) — topics: linux, macos, terminal, windows
 - `fish-shell/fish-shell` ⇄ `warpdotdev/warp` (w=0.383) — topics: shell, terminal, rust
 - `wezterm/wezterm` ⇄ `Eugeny/tabby` (w=0.375) — topics: terminal-emulators, terminal, serial
+- `starship/starship` ⇄ `atuinsh/atuin` (w=0.366) — topics: rust, zsh, fish, bash; authors: hezhizhen, github-actions[bot], mvanhorn
 - `raphamorim/rio` ⇄ `wezterm/wezterm` (w=0.365) — topics: rust, terminal, terminal-emulator, terminal-emulators; authors: aymanbagabas
-- `wezterm/wezterm` ⇄ `fish-shell/fish-shell` (w=0.362) — topics: rust, terminal; authors: Dani-Google, GhostCoder6969
+- `wezterm/wezterm` ⇄ `fish-shell/fish-shell` (w=0.360) — topics: rust, terminal; authors: Dani-Google, GhostCoder6969
 - `warpdotdev/warp` ⇄ `alacritty/alacritty` (w=0.336) — topics: rust, linux, macos, terminal
 - `manaflow-ai/cmux` ⇄ `herdrdev/herdr` (w=0.333) — topics: claude-code, codex, terminal, tmux
 - `ajeetdsouza/zoxide` ⇄ `starship/starship` (w=0.326) — topics: rust, zsh, bash, powershell; authors: ump45nose, b84330808
-- …and 37 more.
+- …and 38 more.
 
 ## Maintenance & risk signal
 
@@ -373,54 +374,54 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| OrchestratorInc/agent-orchestrator | 94 | Hot | very active | 4 | 24% | 369 |
+| warpdotdev/warp | 96 | Classic | very active | 5 | 20% | 55 |
+| Eugeny/tabby | 95 | Classic | very active | 5 | 15% | 212 |
 | nushell/nushell | 94 | Classic | very active | 4 | 30% | 128 |
-| warpdotdev/warp | 91 | Classic | very active | 4 | 25% | 55 |
-| Eugeny/tabby | 90 | Classic | very active | 4 | 17% | 212 |
-| fish-shell/fish-shell | 89 | Classic | very active | 3 | 33% | 71 |
-| ohmyzsh/ohmyzsh | 85 | Classic | very active | 20 | 13% | 0 |
-| omnara-ai/omnara | 84 | Hot | very active | 2 | 35% | 147 |
-| microsoft/WSL | 84 | Classic | very active | 2 | 37% | 121 |
-| rothgar/awesome-tuis | 83 | Classic | very active | 32 | 9% | 0 |
-| microsoft/terminal | 83 | Classic | very active | 2 | 43% | 161 |
-| atuinsh/atuin | 83 | Classic | very active | 2 | 36% | 106 |
-| herdrdev/herdr | 82 | Hot | very active | 2 | 44% | 98 |
-| caarlos0/dotfiles | 80 | Mature | very active | 1 | 100% | 44 |
-| mbadolato/iTerm2-Color-Schemes | 80 | Classic | very active | 1 | 98% | 38 |
-| kovidgoyal/kitty | 80 | Classic | very active | 1 | 87% | 149 |
-| tmux/tmux | 79 | Classic | very active | 1 | 67% | 45 |
-| sheeki03/tirith | 79 | Rising | very active | 1 | 56% | 91 |
-| generalaction/emdash | 79 | Hot | very active | 1 | 64% | 178 |
-| wezterm/wezterm | 78 | Classic | very active | 7 | 19% | 64 |
-| tmux-python/libtmux | 77 | Mature | very active | 1 | 100% | 150 |
+| omnara-ai/omnara | 89 | Hot | very active | 3 | 29% | 155 |
+| fish-shell/fish-shell | 89 | Classic | very active | 3 | 29% | 71 |
+| ohmyzsh/ohmyzsh | 85 | Classic | very active | 15 | 12% | 0 |
+| rothgar/awesome-tuis | 84 | Classic | very active | 31 | 9% | 0 |
+| microsoft/WSL | 84 | Classic | very active | 2 | 34% | 121 |
+| herdrdev/herdr | 83 | Hot | very active | 2 | 44% | 98 |
+| OrchestratorInc/agent-orchestrator | 83 | Hot | very active | 2 | 42% | 377 |
+| microsoft/terminal | 83 | Classic | very active | 2 | 37% | 161 |
+| atuinsh/atuin | 83 | Classic | very active | 2 | 27% | 107 |
+| caarlos0/dotfiles | 80 | Mature | very active | 1 | 100% | 45 |
+| mbadolato/iTerm2-Color-Schemes | 80 | Classic | very active | 1 | 93% | 38 |
+| kovidgoyal/kitty | 80 | Classic | very active | 1 | 76% | 149 |
+| zellij-org/zellij | 80 | Classic | very active | 2 | 49% | 73 |
+| tmux/tmux | 79 | Classic | very active | 1 | 73% | 45 |
+| sheeki03/tirith | 79 | Rising | very active | 1 | 53% | 91 |
+| generalaction/emdash | 79 | Mature | very active | 1 | 100% | 180 |
+| wezterm/wezterm | 78 | Classic | very active | 7 | 17% | 64 |
 | sorenisanerd/gotty | 77 | Classic | very active | 1 | 82% | 14 |
-| raphamorim/rio | 76 | Classic | very active | 1 | 92% | 147 |
+| raphamorim/rio | 76 | Classic | very active | 1 | 93% | 147 |
+| tmux-python/libtmux | 76 | Mature | very active | 1 | 100% | 150 |
+| pvolok/dekit | 76 | Classic | very active | 1 | 97% | 36 |
 | butlerx/wetty | 76 | Classic | very active | 1 | 53% | 43 |
-| pranshuparmar/witr | 75 | Hot | very active | 1 | 83% | 22 |
-| manaflow-ai/cmux | 75 | Rising | very active | 1 | 100% | 905 |
-| zellij-org/zellij | 75 | Classic | very active | 1 | 50% | 73 |
-| pvolok/dekit | 75 | Classic | very active | 1 | 96% | 35 |
-| nimbalyst/nimbalyst | 75 | Hot | very active | 1 | 76% | 139 |
-| MisterTea/EternalTerminal | 75 | Classic | very active | 2 | 34% | 77 |
-| xtermjs/xterm.js | 74 | Classic | very active | 3 | 27% | 89 |
-| junegunn/fzf | 74 | Classic | very active | 1 | 77% | 87 |
-| joshmedeski/sesh | 73 | Mature | very active | 1 | 69% | 85 |
+| manaflow-ai/cmux | 75 | Hot | very active | 1 | 79% | 1001 |
+| nimbalyst/nimbalyst | 75 | Hot | very active | 1 | 74% | 139 |
+| MisterTea/EternalTerminal | 75 | Classic | very active | 2 | 38% | 77 |
+| pranshuparmar/witr | 74 | Hot | very active | 1 | 83% | 22 |
+| junegunn/fzf | 74 | Classic | very active | 1 | 75% | 87 |
+| ajeetdsouza/zoxide | 74 | Classic | very active | 3 | 28% | 39 |
+| joshmedeski/sesh | 73 | Mature | very active | 1 | 66% | 86 |
+| alacritty/alacritty | 72 | Mature | active | 4 | 13% | 108 |
 | starship/starship | 72 | Classic | very active | 1 | 58% | 142 |
-| ajeetdsouza/zoxide | 72 | Classic | very active | 3 | 27% | 38 |
-| contour-terminal/contour | 71 | Classic | very active | 1 | 52% | 40 |
-| x-cmd/x-cmd | 69 | Classic | very active | 1 | 76% | 153 |
-| ghostty-org/ghostty | 69 | Classic | very active | 2 | 30% | 1 |
-| hpjansson/chafa | 66 | Classic | very active | 1 | 99% | 34 |
+| contour-terminal/contour | 71 | Classic | very active | 1 | 70% | 40 |
+| ghostty-org/ghostty | 69 | Classic | very active | 2 | 32% | 1 |
+| xtermjs/xterm.js | 68 | Classic | very active | 2 | 27% | 89 |
+| x-cmd/x-cmd | 67 | Classic | very active | 1 | 78% | 153 |
 | wavetermdev/waveterm | 66 | Classic | very active | 1 | 69% | 163 |
-| alacritty/alacritty | 65 | Mature | active | 3 | 17% | 108 |
+| hpjansson/chafa | 65 | Classic | very active | 1 | 99% | 34 |
 | cmderdev/cmder | 63 | Classic | very active | 1 | 79% | 36 |
-| gnachman/iTerm2 | 60 | Classic | very active | 1 | 93% | 0 |
+| gnachman/iTerm2 | 60 | Classic | very active | 1 | 96% | 0 |
 | smtg-ai/claude-squad | 56 | Declining | active | 1 | 100% | 20 |
 | blinksh/blink | 52 | Classic | very active | 1 | 95% | 0 |
+| dagger/container-use | 44 | Declining | active | 1 | 100% | 14 |
 | tsl0922/ttyd | 38 | Mature | active | 0 | 0% | 29 |
 | tmate-io/tmate | 38 | Mature | active | 1 | 100% | 5 |
 | gpakosz/.tmux | 36 | Mature | active | 0 | 0% | 0 |
-| dagger/container-use | 34 | Declining | active | 0 | 0% | 14 |
 | ghostty-org/ghostling | 26 | Declining | slowing | 0 | 0% | 0 |
 | gnunn1/tilix | 25 | Mature | slowing | 0 | 0% | 72 |
 | tmux-plugins/tpm | 19 | Declining | stale | 0 | 0% | 0 |
@@ -464,15 +465,15 @@ Watch items:
 
 ## Adjacent (deliberately not counted as terminal-layer tools)
 
-- **anthropics/claude-code** (157,615★) — The agent, not the terminal — see the `ai-coding-tuis` report.
-- **openai/codex** (136,887★) — Same: agent layer. This report is about what it runs inside.
-- **OrchestratorInc/agent-orchestrator** (15,326★) — Also covered by `agent-orchestration` and `agent-harnesses`; listed here for its tmux dependency.
-- **sheeki03/tirith** (2,791★) — Also in `ai-coding-tuis` as a safety tool; kept here because the attack surface is the terminal itself.
-- **BloopAI/vibe-kanban** (28,861★) — Parallel-agent management, but a web UI rather than a terminal surface.
-- **getagentseal/codeburn** (11,949★) — Token/cost tracking — `token-savings` and `ai-coding-tuis` cover it.
-- **charmbracelet/bubbletea** (45,946★) — How TUIs are built, not where agents run — `ai-coding-tuis`.
-- **zed-industries/zed** (96,058★) — Has a terminal, but it's an editor; out of scope.
-- **gravitational/teleport** (21,153★) — Access control for infrastructure — relevant to remote agents, but an infra product, not a terminal.
+- **anthropics/claude-code** (158,140★) — The agent, not the terminal — see the `ai-coding-tuis` report.
+- **openai/codex** (137,256★) — Same: agent layer. This report is about what it runs inside.
+- **OrchestratorInc/agent-orchestrator** (15,429★) — Also covered by `agent-orchestration` and `agent-harnesses`; listed here for its tmux dependency.
+- **sheeki03/tirith** (2,794★) — Also in `ai-coding-tuis` as a safety tool; kept here because the attack surface is the terminal itself.
+- **BloopAI/vibe-kanban** (28,906★) — Parallel-agent management, but a web UI rather than a terminal surface.
+- **getagentseal/codeburn** (11,993★) — Token/cost tracking — `token-savings` and `ai-coding-tuis` cover it.
+- **charmbracelet/bubbletea** (46,010★) — How TUIs are built, not where agents run — `ai-coding-tuis`.
+- **zed-industries/zed** (96,315★) — Has a terminal, but it's an editor; out of scope.
+- **gravitational/teleport** (21,162★) — Access control for infrastructure — relevant to remote agents, but an infra product, not a terminal.
 
 ## Methodology & caveats
 
@@ -487,4 +488,4 @@ Watch items:
 - **The gap table does not refresh.** Re-running the pipeline updates every in-dataset metric; the missing-repo stars and the frozen citations need a manual pass. Re-verify after any major terminal release.
 - **`cmux` is very young** (created 2026-01-28; 1,751 open issues and 2,668 open PRs at check time — GitHub's `open_issues_count` of 4,419 conflates the two, and several published write-ups repeat it as an issue count). It is the top recommendation for the parallel-agent case on merit, not on stability — weigh that if you'd rather not be an early adopter.
 
-<sub>In-dataset tools: 53 · Missing tools catalogued: 7 · Snapshot: 2026-11-30T17:51:18.224Z</sub>
+<sub>In-dataset tools: 53 · Missing tools catalogued: 7 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

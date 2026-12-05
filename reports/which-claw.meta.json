@@ -3,9 +3,9 @@
   "title": "Which Claw Should I Use? \u2014 A Decision Report",
   "file": "which-claw.md",
   "category": "AI / Comparison",
-  "summary": "Decision report ranking 13 standalone OpenClaw-family claws (incl. functional ones like Hermes) on a transparent composite (health, adoption, resilience, maturity, momentum). Winner: zeroclaw \u2014 robust across 6 weight profiles. Adds weight-sensitivity, Pareto-dominance & graph analysis, plus a per-claw 'where each shines' table.",
+  "summary": "Decision report ranking 13 standalone OpenClaw-family claws (incl. functional ones like Hermes) on a transparent composite (health, adoption, resilience, maturity, momentum). Winner: openclaw \u2014 robust across 6 weight profiles. Adds weight-sensitivity, Pareto-dominance & graph analysis, plus a per-claw 'where each shines' table.",
   "tool_count": 13,
-  "total_stars": 1156396,
+  "total_stars": 1157655,
   "categories": {
     "General assistant": 8,
     "Secure runtime": 3,
@@ -13,28 +13,28 @@
   },
   "top_tools": [
     {
-      "name": "zeroclaw-labs/zeroclaw",
-      "stars": 33652
+      "name": "openclaw/openclaw",
+      "stars": 395623
     },
     {
-      "name": "openclaw/openclaw",
-      "stars": 395475
+      "name": "zeroclaw-labs/zeroclaw",
+      "stars": 33674
     },
     {
       "name": "NousResearch/hermes-agent",
-      "stars": 267214
+      "stars": 268082
     },
     {
       "name": "ultraworkers/claw-code",
-      "stars": 194692
+      "stars": 194668
     },
     {
       "name": "code-yeongyu/oh-my-openagent",
-      "stars": 71229
+      "stars": 71313
     }
   ],
-  "snapshot": "2026-11-30T17:51:18.224Z",
-  "generated": "2026-11-30",
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
   "generator": "scripts/reports/which_claw.py",
-  "created": "2026-11-23"
+  "created": "2026-06-03"
 }

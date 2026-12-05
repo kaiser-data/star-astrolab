@@ -5,7 +5,7 @@
   "category": "AI / Comparison",
   "summary": "Which terminal to run coding agents in, decided by OS first and concurrent-session count second: a per-OS matrix (macOS/Linux/Windows/remote/mobile), a session-count ladder from 1 to 12+ agents, an 8-criterion scorecard across cmux/Warp/Ghostty/Kitty/WezTerm/tmux/Zellij/herdr, and a gap analysis showing 7 terminal apps (34,747\u2605) missing from the stars against 53 present.",
   "tool_count": 53,
-  "total_stars": 1471702,
+  "total_stars": 1473878,
   "categories": {
     "Agent-aware terminal": 3,
     "Emulator": 11,
@@ -20,27 +20,27 @@
   "top_tools": [
     {
       "name": "ohmyzsh/ohmyzsh",
-      "stars": 190950
+      "stars": 191115
     },
     {
       "name": "microsoft/terminal",
-      "stars": 105566
+      "stars": 105587
     },
     {
       "name": "junegunn/fzf",
-      "stars": 84676
+      "stars": 84781
     },
     {
       "name": "Eugeny/tabby",
-      "stars": 75649
+      "stars": 75698
     },
     {
       "name": "alacritty/alacritty",
-      "stars": 66393
+      "stars": 66462
     }
   ],
-  "snapshot": "2026-11-30T17:51:18.224Z",
-  "generated": "2026-11-30",
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
   "generator": "scripts/reports/agentic_terminals.py",
-  "created": "2026-11-23"
+  "created": "2026-08-23"
 }

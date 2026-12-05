@@ -3,9 +3,9 @@
   "title": "LLM Evaluation Tooling \u2014 Landscape Report",
   "file": "llm-evaluation-tooling.md",
   "category": "AI / Evaluation",
-  "summary": "29 LLM evaluation tools (233,294\u2605): observability+eval platforms, eval frameworks, benchmarks/leaderboards, and safety/red-team \u2014 framed online vs. offline.",
+  "summary": "29 LLM evaluation tools (234,030\u2605): observability+eval platforms, eval frameworks, benchmarks/leaderboards, and safety/red-team \u2014 framed online vs. offline.",
   "tool_count": 29,
-  "total_stars": 233294,
+  "total_stars": 234030,
   "categories": {
     "Observability + eval platform": 6,
     "Evaluation framework": 10,
@@ -15,27 +15,27 @@
   "top_tools": [
     {
       "name": "langfuse/langfuse",
-      "stars": 38017
+      "stars": 38185
     },
     {
       "name": "mlflow/mlflow",
-      "stars": 29034
+      "stars": 29072
     },
     {
       "name": "promptfoo/promptfoo",
-      "stars": 27854
+      "stars": 27984
     },
     {
       "name": "comet-ml/opik",
-      "stars": 23530
+      "stars": 23568
     },
     {
-      "name": "openai/evals",
-      "stars": 19819
+      "name": "confident-ai/deepeval",
+      "stars": 19879
     }
   ],
-  "snapshot": "2026-11-30T17:51:18.224Z",
-  "generated": "2026-11-30",
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
   "generator": "scripts/reports/llm_evaluation.py",
-  "created": "2026-11-23"
+  "created": "2026-05-31"
 }

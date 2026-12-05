@@ -3,9 +3,9 @@
   "title": "Terminal AI Coding Agents (TUIs) \u2014 Best Picks, Advantages & Disadvantages",
   "file": "ai-coding-tuis.md",
   "category": "AI / Comparison",
-  "summary": "31 terminal AI coding tools (1,507,584\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
+  "summary": "31 terminal AI coding tools (1,513,219\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
   "tool_count": 31,
-  "total_stars": 1507584,
+  "total_stars": 1513219,
   "categories": {
     "Terminal coding agent": 14,
     "Session / token ops": 6,
@@ -16,27 +16,27 @@
   "top_tools": [
     {
       "name": "anomalyco/opencode",
-      "stars": 230196
+      "stars": 230877
     },
     {
       "name": "farion1231/cc-switch",
-      "stars": 158215
+      "stars": 158992
     },
     {
       "name": "anthropics/claude-code",
-      "stars": 157615
+      "stars": 158140
     },
     {
       "name": "openai/codex",
-      "stars": 136887
+      "stars": 137256
     },
     {
       "name": "earendil-works/pi",
-      "stars": 124882
+      "stars": 125475
     }
   ],
-  "snapshot": "2026-11-30T17:51:18.224Z",
-  "generated": "2026-11-30",
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
   "generator": "scripts/reports/ai_coding_tuis.py",
-  "created": "2026-11-23"
+  "created": "2026-07-19"
 }

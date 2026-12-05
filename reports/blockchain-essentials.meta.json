@@ -5,7 +5,7 @@
   "category": "AI / Comparison",
   "summary": "A layered field guide to the 37 essential blockchain/web3/DeFi repos in the dataset \u2014 languages, toolchains, libraries, clients, DeFi protocols, ZK, Solana \u2014 plus the hottest AI\u00d7crypto trends (x402 agentic payments, autonomous trading) and a where-to-start learning path.",
   "tool_count": 37,
-  "total_stars": 470653,
+  "total_stars": 471274,
   "categories": {
     "Languages & compilers": 2,
     "Dev toolkits": 2,
@@ -24,27 +24,27 @@
   "top_tools": [
     {
       "name": "TauricResearch/TradingAgents",
-      "stars": 124208
+      "stars": 124620
     },
     {
       "name": "openbq-org/OpenBB",
-      "stars": 75928
+      "stars": 76025
     },
     {
       "name": "ethereum/go-ethereum",
-      "stars": 51491
+      "stars": 51493
     },
     {
       "name": "OpenZeppelin/openzeppelin-contracts",
-      "stars": 27371
+      "stars": 27375
     },
     {
       "name": "argotorg/solidity",
-      "stars": 25783
+      "stars": 25785
     }
   ],
-  "snapshot": "2026-11-30T17:51:18.224Z",
-  "generated": "2026-11-30",
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
   "generator": "scripts/reports/blockchain_essentials.py",
-  "created": "2026-11-23"
+  "created": "2026-06-03"
 }

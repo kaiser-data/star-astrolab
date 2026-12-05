@@ -13,14 +13,14 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Repos by movement type</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Risers</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">2,142</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">2,248</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Breakouts</text>
-<path d="M244,67 h318.3 q4,0 4,4 v10 q0,4 -4,4 h-318.3 z" class="bar"/>
-<text x="572.3" y="76.0" class="val" dominant-baseline="central">2,007</text>
+<path d="M244,67 h313.5 q4,0 4,4 v10 q0,4 -4,4 h-313.5 z" class="bar"/>
+<text x="567.5" y="76.0" class="val" dominant-baseline="central">2,075</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">Cooling</text>
-<path d="M244,94 h17.5 q4,0 4,4 v10 q0,4 -4,4 h-17.5 z" class="bar"/>
-<text x="271.5" y="103.0" class="val" dominant-baseline="central">134</text>
+<path d="M244,94 h16.8 q4,0 4,4 v10 q0,4 -4,4 h-16.8 z" class="bar"/>
+<text x="270.8" y="103.0" class="val" dominant-baseline="central">136</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">New entrants</text>
-<path d="M244,121 h3.1 q4,0 4,4 v10 q0,4 -4,4 h-3.1 z" class="bar"/>
-<text x="257.1" y="130.0" class="val" dominant-baseline="central">44</text>
+<path d="M244,121 h11.5 q4,0 4,4 v10 q0,4 -4,4 h-11.5 z" class="bar"/>
+<text x="265.5" y="130.0" class="val" dominant-baseline="central">101</text>
 </svg>

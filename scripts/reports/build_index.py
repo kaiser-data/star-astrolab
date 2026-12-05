@@ -58,6 +58,7 @@ GENERATORS = [
     "harness_engineering.py",
     "video_creation.py",
     "agent_skills.py",
+    "data_anonymization.py",
 ]
 
 def run_generators():

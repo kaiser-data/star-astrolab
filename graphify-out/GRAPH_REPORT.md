@@ -1,16 +1,16 @@
-# Graph Report - github-stars-analyzer  (2026-10-26)
+# Graph Report - github-stars-analyzer  (2026-12-05)
 
 ## Corpus Check
-- 236 files · ~4,061,294 words
+- 241 files · ~4,963,211 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2074 nodes · 2141 edges · 139 communities (120 shown, 19 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 22 edges (avg confidence: 0.8)
+- 2171 nodes · 2274 edges · 142 communities (125 shown, 17 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 23 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b913cbed`
+- Built from commit: `fa92ce74`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -38,6 +38,7 @@
 - [[_COMMUNITY_Community 20|Community 20]]
 - [[_COMMUNITY_Community 21|Community 21]]
 - [[_COMMUNITY_Community 22|Community 22]]
+- [[_COMMUNITY_Community 23|Community 23]]
 - [[_COMMUNITY_Community 24|Community 24]]
 - [[_COMMUNITY_Community 25|Community 25]]
 - [[_COMMUNITY_Community 26|Community 26]]
@@ -133,6 +134,7 @@
 - [[_COMMUNITY_task-3-brief|task-3-brief.md]]
 - [[_COMMUNITY_task-4-brief|task-4-brief.md]]
 - [[_COMMUNITY_task-5-brief|task-5-brief.md]]
+- [[_COMMUNITY_task-6-brief|task-6-brief.md]]
 - [[_COMMUNITY___init__.py|__init__.py]]
 - [[_COMMUNITY_Decision Classifiers & Guard Models — Landscape Report|Decision Classifiers & Guard Models — Landscape Report]]
 - [[_COMMUNITY_decision_classifiers.py|decision_classifiers.py]]
@@ -146,19 +148,20 @@
 - [[_COMMUNITY_harness_engineering.py|harness_engineering.py]]
 - [[_COMMUNITY_Handoff — 2026-10-01|Handoff — 2026-10-01]]
 - [[_COMMUNITY_POST|POST]]
-- [[_COMMUNITY_Handoff — 2026-10-25|Handoff — 2026-10-25]]
+- [[_COMMUNITY_Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings|Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings]]
+- [[_COMMUNITY_Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings|Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `load_data()` - 33 edges
+1. `scripts` - 20 edges
 2. `useGraph()` - 20 edges
-3. `scripts` - 19 edges
+3. `The field guide, by layer` - 15 edges
 4. `The field guide, by layer` - 15 edges
-5. `The field guide, by layer` - 15 edges
+5. `GitHub Astrolab` - 14 edges
 6. `LLM-Driven 3D Modelling for 3D Printing — Landscape Report` - 14 edges
 7. `Charting & Data-Visualization Tools — Advantages, Disadvantages & Use Cases` - 14 edges
-8. `Inference Engines for the Jetson Orin Nano Super 8GB — What Actually Runs, and What Actually Helps` - 14 edges
-9. `LLM-Driven 3D Modelling for 3D Printing — Landscape Report` - 14 edges
-10. `Charting & Data-Visualization Tools — Advantages, Disadvantages & Use Cases` - 14 edges
+8. `Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings` - 14 edges
+9. `Inference Engines for the Jetson Orin Nano Super 8GB — What Actually Runs, and What Actually Helps` - 14 edges
+10. `LLM-Driven 3D Modelling for 3D Printing — Landscape Report` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `test_resolve_stack_reports_unresolved_entries()` --calls--> `resolve_stack()`  [INFERRED]
@@ -175,23 +178,23 @@
 ## Import Cycles
 - None detected.
 
-## Communities (139 total, 19 thin omitted)
+## Communities (142 total, 17 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.06
-Nodes (29): ALL_STAGES, AllRepos(), Comparator(), GraphContext, GraphProvider(), STAGE_COLOR, useGraph(), HealthHistogram() (+21 more)
+Nodes (28): ALL_STAGES, AllRepos(), Comparator(), GraphContext, GraphProvider(), STAGE_COLOR, useGraph(), HealthHistogram() (+20 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.04
-Nodes (46): dependencies, dexie, @fontsource-variable/geist, @fontsource-variable/geist-mono, graphology, graphology-communities-louvain, graphology-metrics, graphology-shortest-path (+38 more)
+Nodes (47): dependencies, dexie, @fontsource-variable/geist, @fontsource-variable/geist-mono, graphology, graphology-communities-louvain, graphology-metrics, graphology-shortest-path (+39 more)
 
 ### Community 2 - "Community 2"
-Cohesion: 0.06
-Nodes (36): clientIp(), extractErrorMessage(), getContext(), handler(), jsonResponse(), LLM_BASE_URL, PROVIDER, PROVIDER_HOSTS (+28 more)
+Cohesion: 0.07
+Nodes (35): clientIp(), extractErrorMessage(), getContext(), handler(), jsonResponse(), LLM_BASE_URL, PROVIDER, PROVIDER_HOSTS (+27 more)
 
 ### Community 3 - "Community 3"
-Cohesion: 0.05
-Nodes (50): args, classified, data, dist, inArg, now, OUT, ABORT_AFTER_CONSECUTIVE (+42 more)
+Cohesion: 0.13
+Nodes (14): ABORT_AFTER_CONSECUTIVE, args, byKind, failures, MAX_FAILURE_RATE, maxAgeArg, OUT_PATH, paceMs (+6 more)
 
 ### Community 4 - "Community 4"
 Cohesion: 0.06
@@ -226,8 +229,8 @@ Cohesion: 0.07
 Nodes (28): Adjacent (deliberately not listed as memory tools), Agent Memory & Conversational Knowledge Graphs, Beever Atlas, By category, Chat & workspace connectors, Competitors not in your stars, Executive summary, Extraction & ontology (+20 more)
 
 ### Community 12 - "Community 12"
-Cohesion: 0.08
-Nodes (24): 1. BLOCKER — CI ingest truncates the dataset (1,596 → 96 repos), 2. Report generator crashes on an empty taxonomy, 3. Credential hygiene — action required, 4. Known limitations, not bugs, 5. Reproducing the current state, 6. Suggested order of work, 7. What was fixed on 2026-08-12, Handoff — 2026-08-11 (+16 more)
+Cohesion: 0.07
+Nodes (28): IS_DESKTOP(), MapView(), NO_ITEMS, PROXY_GEOMETRY, PROXY_MATERIAL, RENDERER_CONFIG, boundsOf(), buildBackdrop() (+20 more)
 
 ### Community 13 - "Community 13"
 Cohesion: 0.08
@@ -269,6 +272,10 @@ Nodes (21): Adjacent (deliberately not listed), By category, Calibration / uncer
 Cohesion: 0.06
 Nodes (30): authorSets, classified, communities, COMMUNITY_PALETTE, communityContext, communityMeta, __dirname, fgLinks (+22 more)
 
+### Community 23 - "Community 23"
+Cohesion: 0.06
+Nodes (24): classified, extraTopics, found, limit, lines, maxAge, maxLogV, maxWeight (+16 more)
+
 ### Community 25 - "Community 25"
 Cohesion: 0.09
 Nodes (21): By category, Client / host, Executive summary, Gateway / control plane, Graph analysis — how they relate, Learning / reference, Maintenance & risk signal, Master comparison (+13 more)
@@ -290,12 +297,16 @@ Cohesion: 0.10
 Nodes (20): Adjacent (deliberately not listed here), By layer, Claude Code Superpowers — Setup Strategies from Your Stars, Code-graph / retrieval, Config / setup kit, Executive summary, Graph analysis — how they relate, Harness / coding agent (+12 more)
 
 ### Community 30 - "Community 30"
-Cohesion: 0.10
-Nodes (20): Architecture, Ask AI — natural language over the graph, Ask AI setup, Browse — the whole corpus, filtered, Compare — two repos, side by side, Data pipeline, Deploy, Features (+12 more)
+Cohesion: 0.08
+Nodes (24): Architecture, Ask AI — natural language over the graph, Ask AI setup, Browse — the whole corpus, filtered, Built with Astrolab, Compare — two repos, side by side, Data pipeline, Deploy (+16 more)
 
 ### Community 31 - "Community 31"
 Cohesion: 0.10
 Nodes (20): Adjacent (deliberately not listed here), By layer, Claude Code Superpowers — Setup Strategies from Your Stars, Code-graph / retrieval, Config / setup kit, Executive summary, Graph analysis — how they relate, Harness / coding agent (+12 more)
+
+### Community 32 - "Community 32"
+Cohesion: 0.06
+Nodes (7): load_data(), make_node_for(), Shared helpers for the report generators in scripts/reports/.  Every generator r, Markdown for curated entries that have left the dataset.      `sample.mjs` drops, Return (classified, graph) dicts — the two inputs every report uses., Build the node_for(full_name) lookup used in graph-analysis sections., retired_rows()
 
 ### Community 33 - "Community 33"
 Cohesion: 0.10
@@ -306,8 +317,8 @@ Cohesion: 0.10
 Nodes (19): 🔥 Agentic payments (x402), 🔥 AI × finance / trading, Blockchain Repos You Need to Know — A Field Guide, Caveats, Client libraries (TS/JS), Contract libraries & standards, DeFi protocol references, Dev toolkits (+11 more)
 
 ### Community 35 - "Community 35"
-Cohesion: 0.12
-Nodes (18): meta_bits(), baseline_snapshot(), _esc(), fmt_int(), fmt_stars(), make_node_for(), newly_archived(), Shared helpers for the report generators in scripts/reports/.  Every generator r (+10 more)
+Cohesion: 0.22
+Nodes (7): _esc(), fmt_int(), fmt_stars(), Dependency-free horizontal bar chart as an SVG string.      items: [(label, nume, Star count with a trend marker when snapshot history exists.      e.g. "12,345 (, svg_hbar(), meta_bits()
 
 ### Community 36 - "Community 36"
 Cohesion: 0.11
@@ -323,7 +334,7 @@ Nodes (18): Adjacent (deliberately not listed as RAG tools), Build something wit
 
 ### Community 39 - "Community 39"
 Cohesion: 0.11
-Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-10-11 → 2026-10-24, 13d), Frontier models on hardware you already own (+10 more)
+Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-11-23 → 2026-12-05, 12d), Frontier models on hardware you already own (+10 more)
 
 ### Community 40 - "Community 40"
 Cohesion: 0.11
@@ -338,7 +349,7 @@ Cohesion: 0.11
 Nodes (18): Adjacent (deliberately not listed as RAG tools), Build something with this stack, By category, Embeddings / rerankers, Executive summary, Graph analysis — how they relate, Ingestion / parsing / chunking, Maintenance & risk signal (+10 more)
 
 ### Community 43 - "Community 43"
-Cohesion: 0.19
+Cohesion: 0.16
 Nodes (4): MD_COMPONENTS, fmt(), ReportCard(), SORTS
 
 ### Community 44 - "Community 44"
@@ -347,7 +358,7 @@ Nodes (12): abandoned, added, authorSets, classic, data, g, hot, keepKeys (+4 mo
 
 ### Community 45 - "Community 45"
 Cohesion: 0.11
-Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-10-11 → 2026-10-24, 13d), Frontier models on hardware you already own (+10 more)
+Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-11-23 → 2026-12-05, 12d), Frontier models on hardware you already own (+10 more)
 
 ### Community 46 - "Community 46"
 Cohesion: 0.11
@@ -401,6 +412,10 @@ Nodes (16): Adjacent (deliberately not listed as extraction tools), By category,
 Cohesion: 0.12
 Nodes (16): Adjacent (deliberately not listed as harnesses), Agent Harnesses — Six Approaches to Running Autonomous Agents, Autonomous long-horizon, By approach, Determinism & spec-driven, Executive summary, Fleet / parallel orchestration, Graph analysis — how they relate (+8 more)
 
+### Community 59 - "Community 59"
+Cohesion: 0.20
+Nodes (4): APP_TABS, REACT_CHUNK, SITE_URL, THREE_CHUNK
+
 ### Community 62 - "Document Extraction Frameworks — Landscape & Task Rankings"
 Cohesion: 0.12
 Nodes (16): Adjacent (deliberately not listed as extraction tools), By category, Conversion framework, Document Extraction Frameworks — Landscape & Task Rankings, Executive summary, Format-specific / serving, Graph analysis — how they relate, Maintenance & risk signal (+8 more)
@@ -414,8 +429,8 @@ Cohesion: 0.12
 Nodes (15): Adjacent (deliberately not in the core list), Fundamental (13), Graph analysis — how they relate, Maintenance & risk signal, Master comparison, Methodology & caveats, Must-have (20), Projects to build (with the repos) (+7 more)
 
 ### Community 65 - "openclaw_ecosystem.py"
-Cohesion: 0.13
-Nodes (14): 1. Verdict, 2. Score-by-score, 3. Formula, 4. Blind spots, 5. Revised table, ElizaOS — Fit 5 / Ops 6, Hermes Agent — Fit 9 / Ops 8, IronClaw — Fit 6 / Ops 7 (+6 more)
+Cohesion: 0.10
+Nodes (20): Adjacent (deliberately not listed as video tools), Agentic pipeline, By category, Edit & render, Eight rules from our own films, Executive summary, Generated b-roll, Graph analysis — how they relate (+12 more)
 
 ### Community 66 - "load_data"
 Cohesion: 0.13
@@ -458,8 +473,8 @@ Cohesion: 0.14
 Nodes (13): Deeper analysis, Graph signal: centrality, clustering & the *real* network effect, How the top picks score (component view), Is this verdict robust, or did the weights decide it?, Methodology & caveats, Pareto check: which claws are never the metric-optimal pick?, Pick by what you care about, The one thing the score can't measure: network effect (+5 more)
 
 ### Community 76 - "render_html.py"
-Cohesion: 0.15
-Nodes (12): 1. The prompt library — what it is, 2. The thing no test can catch, 3. Known debt — deliberate, not forgotten, 4. Merge note — read before the next weekly refresh, 5. Where things are, 6. Open, if anyone wants it, Adding a prompt, Handoff — 2026-09-13 (+4 more)
+Cohesion: 0.10
+Nodes (20): Adjacent (deliberately not listed as video tools), Agentic pipeline, By category, Edit & render, Eight rules from our own films, Executive summary, Generated b-roll, Graph analysis — how they relate (+12 more)
 
 ### Community 77 - "agent_memory.py"
 Cohesion: 0.15
@@ -486,12 +501,12 @@ Cohesion: 0.29
 Nodes (10): composite(), dominated_by(), mean_rank(), mom(), pvec(), rank_of(), Multiplicative gate: 1.0 up to 60d since push, decaying to a 0.6 floor.     Fres, score_components() (+2 more)
 
 ### Community 83 - "Inference Engines for the Jetson Orin Nano Super 8GB — What Actually Runs, and What Actually Helps"
-Cohesion: 0.18
-Nodes (10): 1. The drift class — what it was, and why it matters more than the six entries, 2. Drift runs both ways — the 45, 3. Still open, 4. Credentials — current state, 5. Reproducing, Handoff — 2026-08-30, Shipped and verified, The convention now (+2 more)
+Cohesion: 0.10
+Nodes (19): Adjacent (not covered here), Agent Skills — How to Write, Measure, Slim Down and Secure Them, Author & capture, By stage, Discover & distribute, Evaluate & benchmark, Executive summary, Graph analysis — how they relate (+11 more)
 
 ### Community 84 - "jetson_inference.py"
-Cohesion: 0.18
-Nodes (10): 1. The decision-classifiers report, 2. Companion page outside this repo, 3. Discovery lessons from this session, 4. A rename, 5. Open items, 6. Where things are, Handoff — 2026-09-25, Short-name collisions (+2 more)
+Cohesion: 0.10
+Nodes (19): Adjacent (not covered here), Agent Skills — How to Write, Measure, Slim Down and Secure Them, Author & capture, By stage, Discover & distribute, Evaluate & benchmark, Executive summary, Graph analysis — how they relate (+11 more)
 
 ### Community 85 - "promptlib.py"
 Cohesion: 0.18
@@ -502,8 +517,8 @@ Cohesion: 0.20
 Nodes (7): comp_table(), activity_label(), days_between(), deltas(), [(name, gain, per_day, now, then)] for repos present in both snapshots., (lang, lifecycle, activity, url, description) for a repo, safely., row_meta()
 
 ### Community 87 - "LLM-Driven 3D Modelling for 3D Printing — Landscape Report"
-Cohesion: 0.27
-Nodes (9): build(), created_date(), inject_charts(), make_charts(), First git commit date (YYYY-MM-DD) of a report's markdown.      `generated` is b, Render at-a-glance SVGs from a report's meta. Returns md image lines.      Chart, Insert chart images after the intro blockquote of a generated report., Run every generator, then report the ones that failed and the ones that drifted. (+1 more)
+Cohesion: 0.21
+Nodes (10): logRate(), loadIgnored(), ROOT, ALL, args, counts, fetchAllStarred(), pickStratified() (+2 more)
 
 ### Community 88 - "Task 5 report: two more prompts"
 Cohesion: 0.22
@@ -538,12 +553,12 @@ Cohesion: 0.42
 Nodes (8): INPUTS=None must render no 'Measure these first' section., run_generator(), table_columns_match(), test_additional_prompts_generate_cleanly(), test_rag_prompt_has_no_inputs_table(), test_stump_base_generates_without_drift(), test_stump_base_markdown_tables_are_well_formed(), test_stump_base_meta_has_required_keys_and_nonempty_brief()
 
 ### Community 96 - "Handoff — 2026-08-30"
-Cohesion: 0.25
-Nodes (7): 1. Merging PR #3, 2. Discovery changes (`scripts/discover.mjs`, `scripts/lib/discover/`), 3. What the GLiClass evaluation found, 4. Lessons from this session, 5. Open items, Handoff — 2026-09-26, TL;DR
+Cohesion: 0.27
+Nodes (9): build(), created_date(), inject_charts(), make_charts(), First git commit date (YYYY-MM-DD) of a report's markdown.      `generated` is b, Render at-a-glance SVGs from a report's meta. Returns md image lines.      Chart, Insert chart images after the intro blockquote of a generated report., Run every generator, then report the ones that failed and the ones that drifted. (+1 more)
 
 ### Community 97 - "Global Constraints"
-Cohesion: 0.25
-Nodes (7): 1. The new report (`scripts/reports/harness_engineering.py`), 2. Verification, 3. Lessons, 4. Open items, Evidence (frozen 2026-10-01, does not refresh on rebuild), Handoff — 2026-10-01, TL;DR
+Cohesion: 0.22
+Nodes (8): Architecture, Constraints, Data encoding (Deep Sky and Holo), Features available in every look, Goal, Looks (switcher pinned top-centre over the map), Sky looks for the 3D map — design, Verification
 
 ### Community 98 - "discover-summary.mjs"
 Cohesion: 0.18
@@ -558,20 +573,20 @@ Cohesion: 0.29
 Nodes (6): Adding a new report, Data flow, Pitfalls, Refreshing data (upstream of reports), Star-Reports Pipeline, Task-ranked reports (web-research-backed)
 
 ### Community 101 - "test_prompt_outputs.py"
-Cohesion: 0.29
-Nodes (6): 1. What changed upstream (checked 2026-09-29), 2. `decision-classifiers` changes (`scripts/reports/decision_classifiers.py`), 3. Lessons, 4. Open items, Handoff — 2026-09-29, TL;DR
+Cohesion: 0.33
+Nodes (6): authHeader(), GitHubError, graphql(), rateSummary(), rest(), retryAfterSeconds()
 
 ### Community 102 - "Task 7 report: Prompts tab"
-Cohesion: 0.29
-Nodes (6): 1. Discovery and starring, 2. Report changes (generators in `scripts/reports/`), 3. Lessons, 4. Open items, Handoff — 2026-10-11, TL;DR
+Cohesion: 0.25
+Nodes (7): args, classified, data, dist, inArg, now, OUT
 
 ### Community 103 - "Scoring review: 24/7 VPS claw convenience ranking (Codex, gpt-6-astra)"
 Cohesion: 0.29
 Nodes (6): GLiClass as a discovery relevance signal — pilot, 2026-09-25, Live test 2: hand-labelled search hits (`agentic-terminals`, 47 candidates), Live test: search hits (`agentic-terminals`, 47 candidates), Offline test: labelled report members, Resources, Where it stands
 
 ### Community 104 - "Tree-stump base for a Pokal"
-Cohesion: 0.29
-Nodes (6): 1. Verdict, 2. Score-by-score, 3. Formula, 4. Blind spots, 5. Revised table, Scoring review: 24/7 VPS claw convenience ranking (Codex, gpt-6-astra)
+Cohesion: 0.50
+Nodes (7): projectCandidate(), README_KEYS, readmeExcerpt(), resolveRepos(), searchRepos(), graphqlWithRetry(), sleep()
 
 ### Community 105 - "Tree-stump base for a Pokal"
 Cohesion: 0.29
@@ -618,36 +633,44 @@ Cohesion: 0.33
 Nodes (5): Anything that surprised me, Self-review findings, Task 1 report: Prompt library core, Test commands and actual output, What was implemented
 
 ### Community 118 - "task-2-brief.md"
-Cohesion: 0.50
-Nodes (3): Current scores, Scoring review request, What to return
+Cohesion: 0.67
+Nodes (6): busFactor(), classifyRepo(), daysAgo(), healthScore(), lifecycleStage(), momentum()
+
+### Community 122 - "task-6-brief.md"
+Cohesion: 0.33
+Nodes (6): baseline_snapshot(), newly_archived(), True if the repo is archived now but wasn't in the baseline snapshot., The snapshot to diff against: second-newest in data/snapshots/.      build_index, (delta, baseline_date) vs the previous snapshot, or None if no history., star_delta()
 
 ### Community 125 - "Decision Classifiers & Guard Models — Landscape Report"
 Cohesion: 0.15
 Nodes (12): includeFiles, maxDuration, buildCommand, cleanUrls, framework, functions, api/ask.mjs, headers (+4 more)
 
-### Community 138 - "Handoff — 2026-10-25"
-Cohesion: 0.22
-Nodes (8): 1. Commits this session, 2. Hosting: Netlify → Vercel, 3. Styling and performance, 4. Data and reports, 5. Open items, 6. Ask AI on Nebius, with a spend cap, Handoff — 2026-10-25, TL;DR
+### Community 140 - "Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings"
+Cohesion: 0.09
+Nodes (22): A recipe that holds up, Adjacent (deliberately not listed), By category, Database & test data, Detection model, Executive summary, Graph analysis: how they relate, Images, video & documents (+14 more)
+
+### Community 141 - "Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings"
+Cohesion: 0.09
+Nodes (22): A recipe that holds up, Adjacent (deliberately not listed), By category, Database & test data, Detection model, Executive summary, Graph analysis: how they relate, Images, video & documents (+14 more)
 
 ## Knowledge Gaps
-- **1398 isolated node(s):** `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS`, `PROVIDER`, `config` (+1393 more)
+- **1459 isolated node(s):** `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS`, `PROVIDER`, `name` (+1454 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **19 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `load_data()` connect `Community 32` to `task-5-brief.md`, `Community 35`, `Community 9`, `test_build_prompts.py`, `Inference Engines for the Jetson Orin Nano Super 8GB — What Actually Runs, and What Actually Helps`, `task-1-brief.md`, `LLM-Driven 3D Modelling for 3D Printing — Landscape Report`, `task-3-brief.md`, `task-4-brief.md`, `LLM-Driven 3D Modelling for 3D Printing — Landscape Report`, `Decision Classifiers & Guard Models — Landscape Report`, `decision_classifiers.py`, `ai_engineer_stack.py`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `sleep()` connect `Tree-stump base for a Pokal` to `Community 3`, `test_prompt_outputs.py`, `Community 23`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `useGraph()` connect `Community 0` to `Community 12`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `resolveRepos()` connect `Tree-stump base for a Pokal` to `Community 8`, `task-2-brief.md`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS` to the rest of the system?**
-  _1441 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1502 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.05628415300546448 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06077694235588972 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.041666666666666664 - nodes in this community are weakly interconnected._
 - **Should `Community 2` be split into smaller, more focused modules?**
-  _Cohesion score 0.06464646464646465 - nodes in this community are weakly interconnected._
-- **Should `Community 3` be split into smaller, more focused modules?**
-  _Cohesion score 0.05310734463276836 - nodes in this community are weakly interconnected._
-- **Should `Community 4` be split into smaller, more focused modules?**
-  _Cohesion score 0.05714285714285714 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06755260243632337 - nodes in this community are weakly interconnected._

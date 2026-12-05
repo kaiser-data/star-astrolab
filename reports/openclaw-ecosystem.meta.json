@@ -3,9 +3,9 @@
   "title": "OpenClaw Ecosystem \u2014 What to Use Now",
   "file": "openclaw-ecosystem.md",
   "category": "AI / OpenClaw",
-  "summary": "29 OpenClaw (\ud83e\udd9e) ecosystem projects (1,303,150\u2605): the core assistant, alternative agent-OSes, secure runtimes, skills, routing, memory, observability, UIs & specialized agents \u2014 with an opinionated 'use now' stack and risk flags.",
+  "summary": "29 OpenClaw (\ud83e\udd9e) ecosystem projects (1,306,345\u2605): the core assistant, alternative agent-OSes, secure runtimes, skills, routing, memory, observability, UIs & specialized agents \u2014 with an opinionated 'use now' stack and risk flags.",
   "tool_count": 29,
-  "total_stars": 1303150,
+  "total_stars": 1306345,
   "categories": {
     "Alternatives": 5,
     "Hosting": 3,
@@ -16,27 +16,27 @@
   "top_tools": [
     {
       "name": "openclaw/openclaw",
-      "stars": 395475
+      "stars": 395623
     },
     {
       "name": "NousResearch/hermes-agent",
-      "stars": 267214
+      "stars": 268082
     },
     {
       "name": "farion1231/cc-switch",
-      "stars": 158215
+      "stars": 158992
     },
     {
       "name": "HKUDS/DeepTutor",
-      "stars": 64519
+      "stars": 65414
     },
     {
       "name": "CherryHQ/cherry-studio",
-      "stars": 53997
+      "stars": 54096
     }
   ],
-  "snapshot": "2026-11-30T17:51:18.224Z",
-  "generated": "2026-11-30",
+  "snapshot": "2026-12-05T03:05:18.795Z",
+  "generated": "2026-12-05",
   "generator": "scripts/reports/openclaw_ecosystem.py",
-  "created": "2026-11-23"
+  "created": "2026-05-31"
 }

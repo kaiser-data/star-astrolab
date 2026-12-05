@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">mattpocock/skills</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">336,220</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">338,588</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">obra/superpowers</text>
-<path d="M244,67 h334.2 q4,0 4,4 v10 q0,4 -4,4 h-334.2 z" class="bar"/>
-<text x="588.2" y="76.0" class="val" dominant-baseline="central">330,541</text>
+<path d="M244,67 h333.6 q4,0 4,4 v10 q0,4 -4,4 h-333.6 z" class="bar"/>
+<text x="587.6" y="76.0" class="val" dominant-baseline="central">332,240</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">affaan-m/ECC</text>
-<path d="M244,94 h316.7 q4,0 4,4 v10 q0,4 -4,4 h-316.7 z" class="bar"/>
-<text x="570.7" y="103.0" class="val" dominant-baseline="central">313,468</text>
-<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">anthropics/skills</text>
-<path d="M244,121 h203.4 q4,0 4,4 v10 q0,4 -4,4 h-203.4 z" class="bar"/>
-<text x="457.4" y="130.0" class="val" dominant-baseline="central">202,694</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">DietrichGebert/ponytail</text>
-<path d="M244,148 h202.8 q4,0 4,4 v10 q0,4 -4,4 h-202.8 z" class="bar"/>
-<text x="456.8" y="157.0" class="val" dominant-baseline="central">202,092</text>
+<path d="M244,94 h317.0 q4,0 4,4 v10 q0,4 -4,4 h-317.0 z" class="bar"/>
+<text x="571.0" y="103.0" class="val" dominant-baseline="central">315,919</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">DietrichGebert/ponytail</text>
+<path d="M244,121 h203.6 q4,0 4,4 v10 q0,4 -4,4 h-203.6 z" class="bar"/>
+<text x="457.6" y="130.0" class="val" dominant-baseline="central">204,296</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">anthropics/skills</text>
+<path d="M244,148 h203.3 q4,0 4,4 v10 q0,4 -4,4 h-203.3 z" class="bar"/>
+<text x="457.3" y="157.0" class="val" dominant-baseline="central">204,033</text>
 </svg>

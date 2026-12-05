@@ -62,6 +62,7 @@ GENERATORS = [
     "agent_skills.py",
     "data_anonymization.py",
     "browser_automation.py",
+    "security_for_builders.py",
 ]
 
 def run_generators():

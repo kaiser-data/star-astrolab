@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-05",
-  "count": 33,
+  "count": 34,
   "reports": [
     {
       "slug": "trending-now",
@@ -618,6 +618,50 @@
       "generated": "2026-12-05",
       "generator": "scripts/reports/blockchain_essentials.py",
       "created": "2026-06-03"
+    },
+    {
+      "slug": "security-for-builders",
+      "title": "Security for Builders & Their AI Agents \u2014 Landscape & Task Rankings",
+      "file": "security-for-builders.md",
+      "category": "Engineering",
+      "summary": "37 security tools (754,832\u2605) for builders and their AI agents, in seven layers \u2014 code scanning, secrets, AI pentesting, LLM red-teaming, agent/skill supply chain, cloud posture and access \u2014 ranked per task.",
+      "tool_count": 37,
+      "total_stars": 754832,
+      "categories": {
+        "Code & dependency scanning": 4,
+        "Secrets & credentials": 5,
+        "AI pentesting & security review": 8,
+        "LLM red-teaming & guardrails": 7,
+        "Agent & skill supply chain": 5,
+        "Cloud & fleet posture": 4,
+        "Access & network": 4
+      },
+      "top_tools": [
+        {
+          "name": "cloudflare/security-audit-skill",
+          "stars": 82034
+        },
+        {
+          "name": "usestrix/strix",
+          "stars": 78944
+        },
+        {
+          "name": "alibaba/open-code-review",
+          "stars": 58047
+        },
+        {
+          "name": "KeygraphHQ/shannon",
+          "stars": 52642
+        },
+        {
+          "name": "tailscale/tailscale",
+          "stars": 40203
+        }
+      ],
+      "snapshot": "2026-12-05T03:05:18.795Z",
+      "generated": "2026-12-05",
+      "generator": "scripts/reports/security_for_builders.py",
+      "created": "2026-12-05"
     },
     {
       "slug": "3d-printing-stack",

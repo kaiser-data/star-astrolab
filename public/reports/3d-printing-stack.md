@@ -11,14 +11,14 @@
 
 ## Executive summary
 
-- **33 tools** (391,632★ combined) covering the full path from a prompt to g-code, grouped by the stage of the pipeline they own:
+- **35 tools** (404,344★ combined) covering the full path from a prompt to g-code, grouped by the stage of the pipeline they own:
   - **Code-CAD authoring** (6): `FreeCAD`, `openscad`, `cadquery`, `build123d`, `modeling-app`, `partmode`
   - **Parametric component library** (3): `BOSL2`, `NopSCADlib`, `cq_warehouse`
   - **Implicit / SDF modelling** (3): `warp`, `sdf`, `libfive`
   - **Generative 3D (image→mesh)** (6): `ComfyUI`, `img2threejs`, `Hunyuan3D-2`, `TRELLIS.2`, `InstantMesh`, `Pixal3D`
   - **Mesh validation & repair** (7): `Open3D`, `instant-meshes`, `meshlab`, `trimesh`, `manifold`, `PyMeshLab`, `pymeshfix`
   - **Print prep & slicing** (4): `OrcaSlicer`, `PrusaSlicer`, `CuraEngine`, `lib3mf`
-  - **Agent bridge / viewer** (4): `mcp-for-blender`, `f3d`, `freecad-mcp`, `meshy-3d-agent`
+  - **Agent bridge / viewer** (6): `mcp-for-blender`, `forma`, `f3d`, `blender-skills`, `freecad-mcp`, `meshy-3d-agent`
 - **The principle the stack rests on:** chat models are unreliable at emitting mesh geometry and reliable at emitting *code that generates* geometry. Nothing here asks a model for an STL. It writes a script, the script runs, the result is rendered, asserted on, and sliced.
 - **Output quality is set by loop tightness, not model choice.** The two stages people skip — rendering the model back to an image the LLM can judge, and asserting on the mesh before slicing — are the two that separate printable output from plausible-looking failures.
 - **Looking good and printing are different problems.** The generative tools solve the first and actively work against the second: their meshes are routinely non-manifold, self-intersecting and baseless. The implicit/SDF route sidesteps the whole class of defect by making geometry watertight by construction.
@@ -54,11 +54,13 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generative 3D (image→mesh) | Python | MIT | 13,398 (▲80) | Declining | 19 | slowing | 4mo ago | 1.0y | 0 |
 | [openscad/openscad](https://github.com/openscad/openscad) | Code-CAD authoring | C++ | NOASSERTION | 10,803 (▲31) | Classic | 65 | very active | 2d ago | 16.1y | 22 |
 | [prusa3d/PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Print prep & slicing | C++ | AGPL-3.0 | 9,544 (▲12) | Classic | 89 | very active | 3d ago | 10.8y | 8 |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Agent bridge / viewer | Rust | GPL-3.0 | 7,891 | Hot | 70 | very active | 0d ago | 2d | 11 |
 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Implicit / SDF modelling | Python | Apache-2.0 | 7,395 (▲16) | Classic | 77 | very active | 2d ago | 4.7y | 11 |
 | [wjakob/instant-meshes](https://github.com/wjakob/instant-meshes) | Mesh validation & repair | C++ | NOASSERTION | 6,327 (▲9) | Abandoned | 4 | stale | 4.9y ago | 11.2y | 0 |
 | [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | Code-CAD authoring | Python | NOASSERTION | 6,206 (▲11) | Classic | 61 | very active | 4d ago | 8.1y | 10 |
 | [cnr-isti-vclab/meshlab](https://github.com/cnr-isti-vclab/meshlab) | Mesh validation & repair | C++ | GPL-3.0 | 5,947 (▲4) | Mature | 36 | active | 1mo ago | 10.1y | 0 |
 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | Agent bridge / viewer | C++ | BSD-3-Clause | 5,131 (▲8) | Classic | 83 | very active | 2d ago | 6.8y | 19 |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Agent bridge / viewer | Python | MIT | 4,821 | Hot | 73 | very active | 0d ago | 1mo | 7 |
 | [TencentARC/InstantMesh](https://github.com/TencentARC/InstantMesh) | Generative 3D (image→mesh) | Python | Apache-2.0 | 4,637 (▲3) | Abandoned | 4 | stale | 1.9y ago | 2.7y | 0 |
 | [gumyr/build123d](https://github.com/gumyr/build123d) | Code-CAD authoring | Python | Apache-2.0 | 3,953 (▲46) | Classic | 71 | very active | 5d ago | 4.4y | 8 |
 | [mikedh/trimesh](https://github.com/mikedh/trimesh) | Mesh validation & repair | Python | MIT | 3,741 (▲8) | Classic | 77 | very active | 2d ago | 13.4y | 21 |
@@ -216,9 +218,15 @@ _The wiring. Bridges hand an agent a real modelling application; the viewer clos
 - **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** · 37,056★ · Python · Hot  
   Puts Blender under direct agent control — print-toolbox checks, booleans, displacement, decimation.  
   <sub>topics: 3d-modeling, ai, blender, blender-addon, claude, generative-ai, llm, mcp</sub>
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** · 7,891★ · Rust · Hot  
+  1.2 MB pure-Rust rewrite of headless Blender for agents: B-rep modelling engine, CLI and MCP server, exports 3MF/glTF — no Blender install needed.  
+  <sub>topics: 3d, 3mf, ai-agents, cad, gltf, mcp, rust, step</sub>
 - **[f3d-app/f3d](https://github.com/f3d-app/f3d)** · 5,131★ · C++ · Classic  
   Fast CLI 3D viewer that screenshots from arbitrary cameras — the render-back step that gives a vision model eyes.  
   <sub>topics: stl-viewer, gltf-viewer, vtk, 3d-viewer, raytracing, physically-based-rendering, volume-rendering, command-line-tool</sub>
+- **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** · 4,821★ · Python · Hot  
+  Blender 5.3 workflows (modelling, UVs, PBR, baking, rigging) packaged as Agent Skills for Claude Code, Codex and others — teaches the agent to drive bpy well.  
+  <sub>topics: 3d, agent-skills, ai-agents, blender, blender-python, bpy, claude-code, claude-skills</sub>
 - **[neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)** · 3,585★ · Python · Classic  
   Parametric GUI CAD under agent control, leaving a feature tree a human can pick up afterwards.  
   <sub>topics: mcp, claude, freecad</sub>
@@ -264,12 +272,14 @@ No repair layer, because the class of defect cannot occur. The trade is that for
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 33 tools span **14 of the graph's 48 communities**.
+**Community clustering.** These 35 tools span **14 of the graph's 48 communities**.
 
 - **Community 2** (8): `openscad/openscad`, `FreeCAD/FreeCAD`, `nophead/NopSCADlib`, `cnr-isti-vclab/meshlab`, `cnr-isti-vclab/PyMeshLab`, `isl-org/Open3D`, `OrcaSlicer/OrcaSlicer`, `f3d-app/f3d`
 - **Community 24** (7): `CadQuery/cadquery`, `gumyr/build123d`, `BOMWiki/partmode`, `gumyr/cq_warehouse`, `fogleman/sdf`, `Tencent-Hunyuan/Hunyuan3D-2`, `mikedh/trimesh`
 - **Community 23** (3): `TencentARC/Pixal3D`, `TencentARC/InstantMesh`, `Comfy-Org/ComfyUI`
 - **Community 21** (2): `BelfrySCAD/BOSL2`, `Ultimaker/CuraEngine`
+- **Community 1** (2): `libfive/libfive`, `wrong-nebula/forma`
+- **Community 14** (2): `microsoft/TRELLIS.2`, `EL4CTEO/blender-skills`
 - **Community 9** (2): `img2threejs/img2threejs`, `meshy-dev/meshy-3d-agent`
 - **Community 4** (2): `elalish/manifold`, `pyvista/pymeshfix`
 - **Community 7** (2): `wjakob/instant-meshes`, `prusa3d/PrusaSlicer`
@@ -278,6 +288,7 @@ No repair layer, because the class of defect cannot occur. The trade is that for
 
 - `NVIDIA/warp` — PageRank 0.0007
 - `pyvista/pymeshfix` — PageRank 0.0007
+- `wrong-nebula/forma` — PageRank 0.0006
 - `gumyr/build123d` — PageRank 0.0005
 - `fogleman/sdf` — PageRank 0.0004
 - `gumyr/cq_warehouse` — PageRank 0.0004
@@ -285,7 +296,6 @@ No repair layer, because the class of defect cannot occur. The trade is that for
 - `openscad/openscad` — PageRank 0.0004
 - `TencentARC/Pixal3D` — PageRank 0.0003
 - `TencentARC/InstantMesh` — PageRank 0.0003
-- `cnr-isti-vclab/meshlab` — PageRank 0.0003
 
 **Direct links** (similarity edges where both endpoints are in this report):
 
@@ -337,7 +347,9 @@ Bus factor = commit concentration (1 = single-maintainer risk).
 | OrcaSlicer/OrcaSlicer | 78 | Classic | very active | 1 | 76% | 86 |
 | NVIDIA/warp | 77 | Classic | very active | 1 | 66% | 57 |
 | mikedh/trimesh | 77 | Classic | very active | 1 | 55% | 497 |
+| EL4CTEO/blender-skills | 73 | Hot | very active | 1 | 81% | 11 |
 | gumyr/build123d | 71 | Classic | very active | 1 | 89% | 16 |
+| wrong-nebula/forma | 70 | Hot | very active | 1 | 75% | 5 |
 | Ultimaker/CuraEngine | 68 | Classic | very active | 2 | 31% | 5 |
 | meshy-dev/meshy-3d-agent | 67 | Hot | very active | 1 | 67% | 13 |
 | openscad/openscad | 65 | Classic | very active | 1 | 52% | 12 |
@@ -417,4 +429,4 @@ Ready-to-paste build prompts generated from this report's stack — the tools ab
 - **Printing figures** are conventional starting points for FDM at 0.4 mm, not measurements from your printer. Calibrate with test coupons before trusting a tolerance.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and lag GitHub's current state. In this set especially, low health frequently means *finished* — see above.
 
-<sub>Tools covered: 33 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 35 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

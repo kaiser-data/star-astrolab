@@ -3,12 +3,12 @@
   "title": "Terminal AI Coding Agents (TUIs) \u2014 Best Picks, Advantages & Disadvantages",
   "file": "ai-coding-tuis.md",
   "category": "AI / Comparison",
-  "summary": "32 terminal AI coding tools (1,513,530\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
-  "tool_count": 32,
-  "total_stars": 1513530,
+  "summary": "33 terminal AI coding tools (1,559,286\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
+  "tool_count": 33,
+  "total_stars": 1559286,
   "categories": {
     "Terminal coding agent": 14,
-    "Session / token ops": 7,
+    "Session / token ops": 8,
     "Safety / isolation": 4,
     "Multi-CLI glue": 5,
     "TUI building blocks": 2

@@ -3,17 +3,17 @@
   "title": "How the Best Videos Are Made \u2014 The Open Video-Creation Stack",
   "file": "video-creation.md",
   "category": "AI / Apps",
-  "summary": "45 open tools (1,751,656\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
-  "tool_count": 45,
-  "total_stars": 1751656,
+  "summary": "48 open tools (1,783,414\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
+  "tool_count": 48,
+  "total_stars": 1783414,
   "categories": {
     "Real footage": 4,
     "Generated b-roll": 9,
     "Narration (TTS)": 11,
     "Music & sound": 3,
     "Listening & QA": 4,
-    "Edit & render": 8,
-    "Agentic pipeline": 6
+    "Edit & render": 9,
+    "Agentic pipeline": 8
   },
   "top_tools": [
     {

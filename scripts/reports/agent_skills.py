@@ -116,6 +116,9 @@ TAXONOMY = {
         "Red-teaming platform with a dedicated skills scan next to agent, MCP and infrastructure scans."),
     "tech-leads-club/agent-skills": ("Vet & secure",
         "A registry that only publishes verified, tested skills, citing >13% of marketplace skills with critical vulnerabilities."),
+
+    # ===== Rising stars starred 2026-12-04 =====
+    "mocasus/unprompted": ("Quality-gate exemplars", "Art-directed web-design skill and anti-slop gate: 6 WCAG archetypes, Tailwind v4/shadcn exporters and a 25-rule CLI check the agent must pass."),
 }
 
 # Overlaps routed elsewhere, kept honest.
@@ -248,7 +251,7 @@ A("- **Self-improving skills are promising but thin.** `UpSkill` and `Memento-Sk
   "evolve skills from runs, but `UpSkill` has stalled, `OpenSpace` left the field (its repo "
   "became the unrelated `HKUDS/AgentPilot`), and none publishes an independent evaluation. "
   "`ECC` is the maintained option today.")
-A("- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`.")
+A("- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`, `mocasus/unprompted`.")
 A("")
 
 # --- Anatomy

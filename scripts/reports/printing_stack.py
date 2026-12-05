@@ -84,6 +84,10 @@ TAXONOMY = {
     "neka-nat/freecad-mcp": (C_AGT, "Parametric GUI CAD under agent control, leaving a feature tree a human can pick up afterwards."),
     "f3d-app/f3d": (C_AGT, "Fast CLI 3D viewer that screenshots from arbitrary cameras — the render-back step that gives a vision model eyes."),
     "meshy-dev/meshy-3d-agent": (C_AGT, "Agent skills for a hosted 3D-generation platform; a reference pattern for wiring generation into a tool loop."),
+
+    # ===== Rising stars starred 2026-12-04 =====
+    "wrong-nebula/forma": (C_AGT, "1.2 MB pure-Rust rewrite of headless Blender for agents: B-rep modelling engine, CLI and MCP server, exports 3MF/glTF — no Blender install needed."),
+    "EL4CTEO/blender-skills": (C_AGT, "Blender 5.3 workflows (modelling, UVs, PBR, baking, rigging) packaged as Agent Skills for Claude Code, Codex and others — teaches the agent to drive bpy well."),
 }
 
 ORDER = [C_CAD, C_LIB, C_SDF, C_GEN, C_FIX, C_PRN, C_AGT]

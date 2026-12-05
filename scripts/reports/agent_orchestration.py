@@ -132,6 +132,10 @@ TAXONOMY = {
     "veegee82/agent-workflow-protocol": ("Protocols & meta-frameworks", "Open standard for multi-agent workflows — scripted pipelines to self-organizing teams."),
     "sentient-agi/ROMA": ("Protocols & meta-frameworks", "Recursive meta-agent framework to build multi-agent systems; declining/low health."),
     "TinyAGI/tinyagi": ("Protocols & meta-frameworks", "Agent-teams orchestrator aimed at one-person companies."),
+
+    # ===== Rising stars starred 2026-12-04 =====
+    "mdiri-ai/SoduWork": ("Coding-agent orchestration", "Self-hosted, multi-harness engine where teams and their agents share work — orchestration across Claude Code, Codex and other harnesses."),
+    "sherwinvishesh/clara": ("Coding-agent orchestration", "Project board for teams working with coding agents: tasks are Markdown in the repo, people use a CLI/web board, agents pick up work directly."),
 }
 
 # Canonical orchestration tools NOT in this user's stars (honest landscape context).

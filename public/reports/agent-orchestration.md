@@ -13,10 +13,10 @@
 
 ## Executive summary
 
-- **62 agent-orchestration tools** in your stars (**2,127,020★**), organized by *how you express coordination*:
+- **64 agent-orchestration tools** in your stars (**2,137,870★**), organized by *how you express coordination*:
   - **Code-first agent frameworks** (21): `MetaGPT`, `crewAI`, `langgraph`, `agno`, `dspy`, `agentscope`, `deepagents`, `openai-agents-python`, `smolagents`, `mastra`, `semantic-kernel`, `adk-python`, `pydantic-ai`, `camel`, `voltagent`, `harness-sdk`, `claude-agent-sdk-python`, `swarms`, `beeai-framework`, `AutoAgents`, `agent-framework-go`
   - **Visual / low-code platforms** (4): `n8n`, `dify`, `langflow`, `sim`
-  - **Coding-agent orchestration** (22): `orca`, `deer-flow`, `ruflo`, `oh-my-openagent`, `agents`, `oh-my-claudecode`, `beads`, `cmux`, `vibe-kanban`, `symphony`, `paseo`, `gastown`, `Paradev`, `eigent`, `agent-orchestrator`, `humanlayer`, `claude-squad`, `xum`, `coding-agent-template`, `kanzo`, `OrcaReplay`, `ntm`
+  - **Coding-agent orchestration** (24): `orca`, `deer-flow`, `ruflo`, `oh-my-openagent`, `agents`, `oh-my-claudecode`, `beads`, `cmux`, `vibe-kanban`, `symphony`, `paseo`, `gastown`, `Paradev`, `eigent`, `agent-orchestrator`, `humanlayer`, `SoduWork`, `claude-squad`, `xum`, `coding-agent-template`, `kanzo`, `OrcaReplay`, `clara`, `ntm`
   - **Agent OS / long-horizon harness** (2): `letta`, `eliza`
   - **Durable / production infra** (7): `temporal`, `hatchet`, `flyte`, `inngest`, `restate`, `dbos-transact-py`, `agent-kit`
   - **Vertical / domain systems** (2): `TradingAgents`, `gpt-researcher`
@@ -96,11 +96,13 @@
 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 15,965 (▲26) | TypeScript | 77 | very active | Hot | 1 |
 | [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,429 (▲103) | TypeScript | 83 | very active | Hot | 2 |
 | [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) | 12,996 (▲17) | TypeScript | 77 | very active | Mature | 1 |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 9,965 | JavaScript | 85 | very active | Hot | 2 |
 | [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 8,919 (▲28) | Go | 56 | active | Declining | 1 |
 | [coder/xum](https://github.com/coder/xum) | 2,085 (▲2) | TypeScript | 78 | very active | Hot | 1 |
 | [vercel-labs/coding-agent-template](https://github.com/vercel-labs/coding-agent-template) | 1,801 (▲1) | TypeScript | 27 | slowing | Declining | 0 |
 | [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo) | 1,446 (▲38) | Rust | 79 | very active | Hot | 1 |
 | [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 1,271 (▲14) | TypeScript | 57 | slowing | Hot | 1 |
+| [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | 885 | TypeScript | 66 | very active | Rising | 1 |
 | [Dicklesworthstone/ntm](https://github.com/Dicklesworthstone/ntm) | 472 (▲1) | Go | 79 | very active | Rising | 1 |
 
 ### Agent OS / long-horizon harness
@@ -277,6 +279,9 @@ _Coordinate *swarms of coding agents* (Claude Code, Codex, Cursor…) on a codeb
 - **[humanlayer/humanlayer](https://github.com/humanlayer/humanlayer)** · 12,996★ · TypeScript · Mature · health 77  
   Human-in-the-loop layer for coding agents on hard, complex codebases — approvals and steering.  
   <sub>topics: agents, ai, human-in-the-loop, llm, llms, humanlayer</sub>
+- **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** · 9,965★ · JavaScript · Hot · health 85  
+  Self-hosted, multi-harness engine where teams and their agents share work — orchestration across Claude Code, Codex and other harnesses.  
+  <sub>topics: agent-harness, agent-orchestration, agent-workflows, ai-agents, ai-workflows, anti-slop</sub>
 - **[smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad)** · 8,919★ · Go · Declining · health 56  
   tmux + git-worktree manager for several Claude Code / Codex / Aider sessions at once.  
   <sub>topics: claude-code, cli, vibe-coding, codex, opencode</sub>
@@ -292,6 +297,9 @@ _Coordinate *swarms of coding agents* (Claude Code, Codex, Cursor…) on a codeb
 - **[Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)** · 1,271★ · TypeScript · Hot · health 57  
   Time travel for agents — record, replay, fork and debug any agent run.  
   <sub>topics: agent-debugging, agent-tracing, ai-agent, ai-agents, ai-debugger, ai-debugging</sub>
+- **[sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)** · 885★ · TypeScript · Rising · health 66  
+  Project board for teams working with coding agents: tasks are Markdown in the repo, people use a CLI/web board, agents pick up work directly.  
+  <sub>topics: agile, ai-agents, claude-code, cli, codex, coding-agents</sub>
 - **[Dicklesworthstone/ntm](https://github.com/Dicklesworthstone/ntm)** · 472★ · Go · Rising · health 79  
   Named Tmux Manager — Go control plane to spawn, tile and coordinate Claude, Codex and Gemini agents.  
   <sub>topics: ai-agents, cli, developer-tools, go, tmux</sub>
@@ -363,22 +371,23 @@ _Standards and meta-layers above any single framework._
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 62 tools span **21 of the graph's 48 communities**.
+**Community clustering.** These 64 tools span **21 of the graph's 48 communities**.
 
 - **Community 3** (12): `langchain-ai/langgraph`, `openai/openai-agents-python`, `VoltAgent/voltagent`, `i-am-bee/beeai-framework`, `langchain-ai/deepagents`, `mastra-ai/mastra`, `langgenius/dify`, `simstudioai/sim`, `langflow-ai/langflow`, `openai/symphony`, `elizaOS/eliza`, `a2aproject/A2A`
 - **Community 1** (11): `liquidos-ai/AutoAgents`, `crewAIInc/crewAI`, `agno-agi/agno`, `n8n-io/n8n`, `BloopAI/vibe-kanban`, `gastownhall/gastown`, `gastownhall/beads`, `letta-ai/letta`, `inngest/agent-kit`, `restatedev/restate`, `inngest/inngest`
 - **Community 20** (9): `ruvnet/ruflo`, `Yeachan-Heo/oh-my-claudecode`, `OrchestratorInc/agent-orchestrator`, `getpaseo/paseo`, `stablyai/orca`, `manaflow-ai/cmux`, `ParadevAI/Paradev`, `Dicklesworthstone/ntm`, `hatchet-dev/hatchet`
 - **Community 19** (6): `strands-agents/harness-sdk`, `camel-ai/camel`, `kyegomez/swarms`, `bytedance/deer-flow`, `eigent-ai/eigent`, `veegee82/agent-workflow-protocol`
+- **Community 8** (3): `emanuele-em/kanzo`, `TinyAGI/tinyagi`, `sherwinvishesh/clara`
+- **Community 9** (3): `wshobson/agents`, `smtg-ai/claude-squad`, `mdiri-ai/SoduWork`
 - **Community 14** (2): `microsoft/semantic-kernel`, `microsoft/agent-framework-go`
 - **Community 10** (2): `FoundationAgents/MetaGPT`, `TauricResearch/TradingAgents`
 - **Community 21** (2): `stanfordnlp/dspy`, `humanlayer/humanlayer`
-- **Community 8** (2): `emanuele-em/kanzo`, `TinyAGI/tinyagi`
 - **Community 13** (2): `code-yeongyu/oh-my-openagent`, `Continuum-AI-Corp/OrcaReplay`
-- **Community 9** (2): `wshobson/agents`, `smtg-ai/claude-squad`
 - **Community 17** (2): `temporalio/temporal`, `dbos-inc/dbos-transact-py`
 
 **Centrality (PageRank in the full 1,071-repo graph)** — most 'hub-like' orchestration tools in your ecosystem:
 
+- `sherwinvishesh/clara` — PageRank 0.0023
 - `openai/openai-agents-python` — PageRank 0.0012
 - `langchain-ai/langgraph` — PageRank 0.0011
 - `langchain-ai/deepagents` — PageRank 0.0009
@@ -386,9 +395,8 @@ _Standards and meta-layers above any single framework._
 - `agno-agi/agno` — PageRank 0.0008
 - `anthropics/claude-agent-sdk-python` — PageRank 0.0008
 - `inngest/agent-kit` — PageRank 0.0007
+- `mdiri-ai/SoduWork` — PageRank 0.0007
 - `microsoft/agent-framework-go` — PageRank 0.0006
-- `emanuele-em/kanzo` — PageRank 0.0006
-- `microsoft/semantic-kernel` — PageRank 0.0006
 
 **Direct links between orchestration tools** (top similarity edges where both endpoints are in this report):
 
@@ -403,11 +411,11 @@ _Standards and meta-layers above any single framework._
 - `crewAIInc/crewAI` ⇄ `liquidos-ai/AutoAgents` (w=0.429) — topics: agents, ai, ai-agents
 - `liquidos-ai/AutoAgents` ⇄ `inngest/agent-kit` (w=0.429) — topics: ai, ai-agents, llm
 - `mastra-ai/mastra` ⇄ `VoltAgent/voltagent` (w=0.425) — topics: agents, ai, chatbots, javascript
+- `sherwinvishesh/clara` ⇄ `emanuele-em/kanzo` (w=0.409) — topics: ai-agents, claude-code, cli, codex
 - `langchain-ai/langgraph` ⇄ `i-am-bee/beeai-framework` (w=0.384) — topics: agents, ai, framework, llm; authors: dependabot[bot]
 - `bytedance/deer-flow` ⇄ `langchain-ai/deepagents` (w=0.350) — topics: ai, langchain, langgraph, python
 - `ParadevAI/Paradev` ⇄ `OrchestratorInc/agent-orchestrator` (w=0.340) — topics: claude-code, codex, ai-agents, parallel-agents
-- `pydantic/pydantic-ai` ⇄ `openai/openai-agents-python` (w=0.323) — topics: python, llm, harness
-- …and 26 more.
+- …and 29 more.
 
 ## Maintenance & risk signal
 
@@ -430,6 +438,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Orchestration is
 | langgenius/dify | Visual / low-code platforms | 85 | Classic | very active | 2 |
 | Yeachan-Heo/oh-my-claudecode | Coding-agent orchestration | 85 | Hot | very active | 2 |
 | flyteorg/flyte | Durable / production infra | 85 | Classic | very active | 2 |
+| mdiri-ai/SoduWork | Coding-agent orchestration | 85 | Hot | very active | 2 |
 | langchain-ai/langgraph | Code-first agent frameworks | 83 | Classic | very active | 2 |
 | crewAIInc/crewAI | Code-first agent frameworks | 83 | Classic | very active | 2 |
 | OrchestratorInc/agent-orchestrator | Coding-agent orchestration | 83 | Hot | very active | 2 |
@@ -466,6 +475,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Orchestration is
 | kyegomez/swarms | Code-first agent frameworks | 68 | Classic | very active | 2 |
 | wshobson/agents | Coding-agent orchestration | 67 | Hot | very active | 2 |
 | liquidos-ai/AutoAgents | Code-first agent frameworks | 66 | Mature | active | 2 |
+| sherwinvishesh/clara | Coding-agent orchestration | 66 | Rising | very active | 1 |
 | gastownhall/gastown | Coding-agent orchestration | 64 | Rising | active | 1 |
 | letta-ai/letta | Agent OS / long-horizon harness | 60 | Mature | active | 1 |
 | Continuum-AI-Corp/OrcaReplay | Coding-agent orchestration | 57 | Hot | slowing | 1 |
@@ -500,4 +510,4 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 | [`microsoft/agent-framework`](https://github.com/microsoft/agent-framework) | Code-first agent frameworks | Repo returns 404 on GitHub since late Nov 2026; last in the dataset 2026-11-16. Only `microsoft/agent-framework-go` (≈700★) remains public. | 2026-11-16 |
 | [`microsoft/autogen`](https://github.com/microsoft/autogen) | Code-first agent frameworks | Archived upstream; last in the dataset 2026-11-16 (61,969★ at archive). Microsoft's conversational multi-agent framework. | 2026-11-16 |
 
-<sub>Tools covered: 62 across 7 approaches · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 64 across 7 approaches · Snapshot: 2026-12-05T03:05:18.795Z</sub>

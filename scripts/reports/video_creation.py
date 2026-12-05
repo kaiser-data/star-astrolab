@@ -86,6 +86,11 @@ TAXONOMY = {
     "HKUDS/ViMax": ("Agentic pipeline", "Director, screenwriter and producer agents around a video generator."),
     "mutonby/openshorts": ("Agentic pipeline", "Finds the strongest moments in a long video and cuts 9:16 shorts."),
     "nateherkai/herk-edit-kit": ("Agentic pipeline", "Edit reels and YouTube Shorts from Claude Code or Codex."),
+
+    # ===== Rising stars starred 2026-12-04 =====
+    "shinyobjectz/raea": ("Edit & render", "Render Anything Engine: the agent writes videos, motion graphics and 3D scenes as React/TypeScript, rendered on your own GPU. Remotion-like, agent-first."),
+    "lemomo-ai/lemo-opuscar": ("Agentic pipeline", "99 film styles made in code for Claude Code — each a style prompt plus a demo film made entirely in code. Pick a look, then let the agent build the film."),
+    "lumtekvn/lumreels": ("Agentic pipeline", "Text to 9:16 vertical video in 100+ styles: the AI codes each scene (HTML/SVG/WebGL), adds music and voice, renders MP4. Ships an MCP server."),
 }
 
 # Adjacent but deliberately excluded (kept honest in the report)

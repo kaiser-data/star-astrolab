@@ -11,13 +11,13 @@
 
 ## Executive summary
 
-- **32 repos about making skills better** (2,453,978★), sorted by the stage of a skill's life they help with. Skill *packs* (collections of content) are left to the Claude Code Superpowers report; this one is about the craft.
+- **33 repos about making skills better** (2,454,630★), sorted by the stage of a skill's life they help with. Skill *packs* (collections of content) are left to the Claude Code Superpowers report; this one is about the craft.
 - **Most skills are never measured.** Only a few repos here test a skill against a baseline: `microsoft/waza` (graded trials, token budgets, eval coverage) and `stevesolun/ctx` (cheapest setup that stays reliable on your own repo). Start there before tuning wording.
 - **Context cost is the quiet tax.** Every installed skill's description sits in the context on every turn; the body loads when triggered. Cut both: short descriptions, bodies split into files loaded on demand (`book-to-skill`), unused skills removed (`token-optimizer`), and a token budget enforced in review (`waza tokens compare`).
 - **The best skills end with a check that can fail.** `hallmark` lints in a real browser and asks a fresh-context reviewer; `fable-mode` and `addyosmani/agent-skills` put a gate on every stage. Copy that shape.
 - **Install with suspicion.** NVIDIA's `SkillSpector` dataset found 26.1% of 31,132 public skills vulnerable and 5.2% likely malicious (its own figures). Scan before installing anything from a large catalog.
 - **Self-improving skills are promising but thin.** `UpSkill` and `Memento-Skills` evolve skills from runs, but `UpSkill` has stalled, `OpenSpace` left the field (its repo became the unrelated `HKUDS/AgentPilot`), and none publishes an independent evaluation. `ECC` is the maintained option today.
-- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`.
+- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`, `mocasus/unprompted`.
 
 ## The life of a skill
 
@@ -54,6 +54,7 @@
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Quality-gate exemplars | 66,187 (▲2,741) | 56 | very active | Hot | Design skill that lints its own result in a real browser against known AI-slop patterns, then hands it to a fresh-context reviewer. Gates in tiers. |
 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Quality-gate exemplars | 64,005 (▲880) | 61 | very active | Hot | One narrow output rule (answer first) packaged as a skill. Shows how small a skill that changes behaviour can be. |
 | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | Quality-gate exemplars | 19,420 (▲91) | 9 | stale | Declining | A single skill file that strips AI tells from prose. Narrow scope, easy to test. |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) | Quality-gate exemplars | 652 | 71 | very active | Rising | Art-directed web-design skill and anti-slop gate: 6 WCAG archetypes, Tailwind v4/shadcn exporters and a 25-rule CLI check the agent must pass. |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | Self-improving skills | 315,919 (▲2,451) | 79 | very active | Hot | Harness performance system that turns repeated wins into skills and 'instincts'; plan → test → review → remember → improve. |
 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Self-improving skills | 43,180 (▲118) | 97 | very active | Hot | Context database that stores skills next to memory and knowledge as browsable files with generated summaries. |
 | [Memento-Teams/Memento-Skills](https://github.com/Memento-Teams/Memento-Skills) | Self-improving skills | 1,594 (▲1) | 27 | slowing | Declining | A skill-centred agent runtime that writes and refines its own skills through reflection and replanning. |
@@ -146,6 +147,9 @@ _Skills worth copying for their *shape*: they finish with a check that can fail,
 - **[hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop)** · 19,420★ · — · Declining · health 9 · last push 8mo ago  
   A single skill file that strips AI tells from prose. Narrow scope, easy to test.  
   <sub>topics: —</sub>
+- **[mocasus/unprompted](https://github.com/mocasus/unprompted)** · 652★ · JavaScript · Rising · health 71 · last push 0d ago  
+  Art-directed web-design skill and anti-slop gate: 6 WCAG archetypes, Tailwind v4/shadcn exporters and a 25-rule CLI check the agent must pass.  
+  <sub>topics: agent-skills, anti-slop, antigravity, claude-code, cursor-rules, design-tokens</sub>
 
 ### Self-improving skills
 
@@ -229,9 +233,9 @@ Put together from the repos above. Each step names the tool that makes it concre
 
 ## Graph analysis — how they relate
 
-**Community clustering.** 32 of these 32 repos are in the similarity graph, spread over **18 of its 48 communities** — skills cut across the agent, design and security clusters rather than forming one of their own.
+**Community clustering.** 33 of these 33 repos are in the similarity graph, spread over **18 of its 48 communities** — skills cut across the agent, design and security clusters rather than forming one of their own.
 
-- **Community 9** (9): `stevesolun/ctx`, `DietrichGebert/ponytail`, `addyosmani/agent-skills`, `Leonxlnx/taste-skill`, `ayghri/i-have-adhd`, `affaan-m/ECC`, `sickn33/agentic-awesome-skills`, `ComposioHQ/awesome-claude-skills`, `tech-leads-club/agent-skills`
+- **Community 9** (10): `stevesolun/ctx`, `DietrichGebert/ponytail`, `addyosmani/agent-skills`, `Leonxlnx/taste-skill`, `ayghri/i-have-adhd`, `affaan-m/ECC`, `sickn33/agentic-awesome-skills`, `ComposioHQ/awesome-claude-skills`, `tech-leads-club/agent-skills`, `mocasus/unprompted`
 - **Community 5** (3): `anthropics/skills`, `pbakaus/impeccable`, `anthropics/claude-plugins-official`
 - **Community 14** (2): `microsoft/skill-recorder`, `microsoft/waza`
 - **Community 0** (2): `pinchbench/skill`, `Memento-Teams/Memento-Skills`
@@ -243,19 +247,21 @@ Put together from the repos above. Each step names the tool that makes it concre
 - `affaan-m/ECC` — PageRank 0.0010
 - `addyosmani/agent-skills` — PageRank 0.0010
 - `anthropics/claude-plugins-official` — PageRank 0.0009
+- `mocasus/unprompted` — PageRank 0.0007
 - `tech-leads-club/agent-skills` — PageRank 0.0007
 - `microsoft/waza` — PageRank 0.0007
 - `anthropics/skills` — PageRank 0.0006
 - `Leonxlnx/taste-skill` — PageRank 0.0006
-- `DietrichGebert/ponytail` — PageRank 0.0005
 
 **Direct links between these repos:**
 
+- `mocasus/unprompted` ⇄ `Leonxlnx/taste-skill` (w=0.479) — topics: agent-skills, anti-slop, claude-code, ui-design
 - `tech-leads-club/agent-skills` ⇄ `addyosmani/agent-skills` (w=0.444) — topics: skills, antigravity, claude-code, cursor
 - `DietrichGebert/ponytail` ⇄ `affaan-m/ECC` (w=0.435) — topics: ai-agents, claude, claude-code, developer-tools
 - `Leonxlnx/taste-skill` ⇄ `addyosmani/agent-skills` (w=0.358) — topics: claude-code, codex, agent-skills, cursor
 - `stevesolun/ctx` ⇄ `affaan-m/ECC` (w=0.333) — topics: ai-agents, anthropic, claude, claude-code
 - `sickn33/agentic-awesome-skills` ⇄ `ComposioHQ/awesome-claude-skills` (w=0.326) — topics: ai-agents, antigravity, claude-code, mcp
+- `mocasus/unprompted` ⇄ `addyosmani/agent-skills` (w=0.300) — topics: agent-skills, antigravity, claude-code, codex
 - `pbakaus/impeccable` ⇄ `anthropics/skills` (w=0.200) — topics: agent-skills
 - `ayghri/i-have-adhd` ⇄ `affaan-m/ECC` (w=0.167) — topics: developer-tools, productivity
 - `tech-leads-club/agent-skills` ⇄ `obra/superpowers` (w=0.154) — topics: skills, ai
@@ -303,4 +309,4 @@ Watch items: the self-improving layer (`Memento-Skills`, `UpSkill`) is where the
 - **Claims** (token savings, vulnerability rates, benchmark deltas) are quoted from each project's README in the `2026-12-05` snapshot and were not re-run here.
 - **Metrics** (health, lifecycle, last push) are precomputed at snapshot time and may lag GitHub.
 
-<sub>Repos covered: 32 across 7 stages · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Repos covered: 33 across 7 stages · Snapshot: 2026-12-05T03:05:18.795Z</sub>

@@ -1,16 +1,16 @@
 # Graph Report - github-stars-analyzer  (2026-12-05)
 
 ## Corpus Check
-- 249 files · ~4,995,135 words
+- 253 files · ~5,008,929 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2275 nodes · 2385 edges · 149 communities (132 shown, 17 thin omitted)
+- 2316 nodes · 2424 edges · 151 communities (136 shown, 15 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 32 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `02162130`
+- Built from commit: `5be940a3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -154,7 +154,7 @@
 - [[_COMMUNITY_Security for Builders & Their AI Agents — Landscape & Task Rankings|Security for Builders & Their AI Agents — Landscape & Task Rankings]]
 - [[_COMMUNITY_index_maps|index_maps]]
 - [[_COMMUNITY_retired_rows|retired_rows]]
-- [[_COMMUNITY_warn_missing|warn_missing]]
+- [[_COMMUNITY_load_data|load_data]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `scripts` - 20 edges
@@ -183,7 +183,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (149 total, 17 thin omitted)
+## Communities (151 total, 15 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.06
@@ -311,7 +311,7 @@ Nodes (20): Adjacent (deliberately not listed here), By layer, Claude Code Super
 
 ### Community 32 - "Community 32"
 Cohesion: 0.06
-Nodes (7): load_data(), make_node_for(), Shared helpers for the report generators in scripts/reports/.  Every generator r, Return (classified, graph) dicts — the two inputs every report uses., Write a report's sidecar meta (consumed by build_index.py)., Build the node_for(full_name) lookup used in graph-analysis sections., write_meta()
+Nodes (11): index_maps(), make_node_for(), Shared helpers for the report generators in scripts/reports/.  Every generator r, Markdown for curated entries that have left the dataset.      `sample.mjs` drops, (by_name, nodes_by_id, name_to_nodeid) — the three lookups every report builds., Write a report's sidecar meta (consumed by build_index.py)., Print the curation-drift line build_index.py collects.      A curated name that, Build the node_for(full_name) lookup used in graph-analysis sections. (+3 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.10
@@ -518,8 +518,8 @@ Cohesion: 0.18
 Nodes (10): Done criteria, Global Constraints, Prompt Library Implementation Plan, Task 1: Prompt library core, Task 2: The stump-base generator, Task 3: The prompt build step, Task 4: Wire prompts into the main build, Task 5: Two more prompts, from two other reports (+2 more)
 
 ### Community 86 - "LLM-Driven 3D Modelling for 3D Printing — Landscape Report"
-Cohesion: 0.20
-Nodes (7): comp_table(), activity_label(), days_between(), deltas(), [(name, gain, per_day, now, then)] for repos present in both snapshots., (lang, lifecycle, activity, url, description) for a repo, safely., row_meta()
+Cohesion: 0.33
+Nodes (5): days_between(), deltas(), [(name, gain, per_day, now, then)] for repos present in both snapshots., (lang, lifecycle, activity, url, description) for a repo, safely., row_meta()
 
 ### Community 87 - "LLM-Driven 3D Modelling for 3D Printing — Landscape Report"
 Cohesion: 0.21
@@ -598,8 +598,8 @@ Cohesion: 0.29
 Nodes (6): Measure these first, The prompt, The stack this uses, Tree-stump base for a Pokal, Variants, Verify before you print
 
 ### Community 107 - "test_build_prompts.py"
-Cohesion: 0.33
-Nodes (6): col_values(), full_degree(), isolation_verdict(), All marks for one primitive across the matrix rows., Edge count in the whole 1,596-repo graph, not just this report's slice., Name the call — including when the honest call is 'the metric can't support one'
+Cohesion: 0.20
+Nodes (8): col_values(), full_degree(), isolation_verdict(), All marks for one primitive across the matrix rows., Edge count in the whole 1,596-repo graph, not just this report's slice., Name the call — including when the honest call is 'the metric can't support one', comp_table(), activity_label()
 
 ### Community 108 - "Retrieval-evaluation harness"
 Cohesion: 0.29
@@ -677,20 +677,28 @@ Nodes (19): Access & network, Adjacent (deliberately not listed), Agent & skill 
 Cohesion: 0.10
 Nodes (19): Access & network, Adjacent (deliberately not listed), Agent & skill supply chain, AI pentesting & security review, By layer, Cloud & fleet posture, Code & dependency scanning, Executive summary (+11 more)
 
+### Community 146 - "index_maps"
+Cohesion: 0.11
+Nodes (18): Adjacent (deliberately not listed), By layer, Code knowledge graph, Data catalog & lineage, Executive summary, Graph analysis: how they relate, Graph database, Graph memory for agents (+10 more)
+
+### Community 147 - "retired_rows"
+Cohesion: 0.11
+Nodes (18): Adjacent (deliberately not listed), By layer, Code knowledge graph, Data catalog & lineage, Executive summary, Graph analysis: how they relate, Graph database, Graph memory for agents (+10 more)
+
 ## Knowledge Gaps
-- **1527 isolated node(s):** `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS`, `PROVIDER`, `name` (+1522 more)
+- **1559 isolated node(s):** `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS`, `PROVIDER`, `name` (+1554 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `svg_hbar()` connect `Community 35` to `Community 32`, `Community 9`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Why does `make_charts()` connect `Community 9` to `Community 35`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
-- **Why does `sleep()` connect `Tree-stump base for a Pokal` to `Community 3`, `test_prompt_outputs.py`, `Community 23`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS` to the rest of the system?**
-  _1576 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1608 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.06077694235588972 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**

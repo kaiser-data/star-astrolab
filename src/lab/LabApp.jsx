@@ -381,6 +381,16 @@ function LabContent() {
     }
   }, [tab]);
 
+  // Compare writes its pair back to the URL (replace, not push: picking is not navigation).
+  const setPair = useCallback((a, b) => {
+    setParams((prev) => {
+      const p = new URLSearchParams(prev);
+      if (a) p.set('a', a); else p.delete('a');
+      if (b) p.set('b', b); else p.delete('b');
+      return p;
+    }, { replace: true });
+  }, [setParams]);
+
   const goCompare = useCallback((a, b) => {
     setParams((prev) => {
       const p = new URLSearchParams(prev);
@@ -437,7 +447,7 @@ function LabContent() {
           </GraphErrorBoundary>
         );
       })()}
-      {tab === 'compare' && <Comparator initialA={compareA} initialB={compareB} />}
+      {tab === 'compare' && <Comparator initialA={compareA} initialB={compareB} onPairChange={setPair} />}
       {tab === 'reports' && (
         <Suspense fallback={<TabFallback label="reports" />}>
           <ReportsView />

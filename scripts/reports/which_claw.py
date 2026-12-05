@@ -66,7 +66,7 @@ KIND_LABEL = {
 SHINES = {
     "openclaw/openclaw": {
         "shines": "Your **default daily driver** — own-your-data personal assistant on any OS, with the deepest plugin/skill/router/memory ecosystem to extend in TypeScript.",
-        "skip": "you're wary of a single-maintainer core (bus 1), or you prefer Python/Rust."},
+        "skip": "you'd rather not track one very fast-moving core project, or you prefer Python/Rust."},
     "zeroclaw-labs/zeroclaw": {
         "shines": "**Production self-host where quality matters** — 'deploy anywhere, swap anything' infra, fully autonomous, top health & resilience. The connoisseur's pick.",
         "skip": "you depend on OpenClaw's accessory ecosystem or want a TS codebase."},
@@ -78,7 +78,7 @@ SHINES = {
         "skip": "you need a rich plugin ecosystem or heavy multi-agent orchestration."},
     "HKUDS/nanobot": {
         "shines": "**Embedding a lightweight agent into your own tools/chats/workflows** — small Python surface, quick to wire in.",
-        "skip": "you want a full assistant *platform* or strong maintainer resilience (bus 2)."},
+        "skip": "you want a full assistant *platform* or a broad maintainer bench."},
     "code-yeongyu/oh-my-openagent": {
         "shines": "**Serious software engineering on big codebases** — a TUI/IDE 'pickaxe' agent harness for complex SWE and multi-tool orchestration.",
         "skip": "you want a general life/personal assistant rather than a coding harness."},
@@ -93,16 +93,16 @@ SHINES = {
         "skip": "you're not on NVIDIA infra or want a simple self-host."},
     "RightNow-AI/openfang": {
         "shines": "**MCP-native Agent-OS** — pick it if Model Context Protocol tooling is your backbone (Rust).",
-        "skip": "bus factor 1 + ~20d-stale pushes concern you, or you want TS."},
+        "skip": "its maintenance signals (see the watch-outs below) concern you, or you want TS."},
     "nanocoai/nanoclaw": {
         "shines": "**Containerized assistant with chat connectors** — WhatsApp/Telegram/Slack/Discord/Gmail, memory + scheduled jobs, on Anthropic's Agents SDK, sandboxed for safety.",
         "skip": "you want top health or the full OpenClaw ecosystem."},
     "ultraworkers/claw-code": {
         "shines": "**Bleeding-edge fast coding agent** (Rust, built on oh-my-codex) — if you chase the newest and tolerate churn.",
-        "skip": "you need stability — health 58, **0 releases**, very young. Treat as experimental."},
+        "skip": "you need stability: it moves fast and churns. Treat as experimental."},
     "nullclaw/nullclaw": {
         "shines": "**Absolute minimal footprint** — the fastest/smallest autonomous infra, written in Zig, for the performance-obsessed self-hoster.",
-        "skip": "you want ecosystem, plugins, or a larger community (7.6k★, bus 1)."},
+        "skip": "you want ecosystem, plugins, or a larger community."},
 }
 
 # ---- Load --------------------------------------------------------------------
@@ -207,7 +207,8 @@ PARETO_DIMS = ["health", "stars", "bus", "releases", "momentum", "freshness"]
 def pvec(n):
     r = by_name[n]
     return (r.get("health_score") or 0, r["stars"], r.get("bus_factor") or 0,
-            r.get("releases_total") or 0, mom(r) or 0, -(r.get("days_since_push") or 999))
+            r.get("releases_total") or 0, mom(r) or 0,
+            -(r["days_since_push"] if r.get("days_since_push") is not None else 999))
 def dominated_by(n):
     out = []
     vn = pvec(n)
@@ -281,7 +282,8 @@ P("## TL;DR — two honest answers")
 P("")
 P(f"**On raw metrics, [`{top}`]({by_name[top]['url']}) wins** (composite "
   f"{composite(by_name[top]):.3f}): health {by_name[top].get('health_score')}, bus factor "
-  f"{by_name[top].get('bus_factor')}, very active. And it's **robust** — it stays #1 under 4 of 6 "
+  f"{by_name[top].get('bus_factor')}, {activity_label(by_name[top])}. And it's **robust** — it stays #1 under "
+  f"{sum(1 for p in PROFILES if profile_winner[p] == top)} of {len(PROFILES)} "
   f"weighting profiles (see the sensitivity analysis), so that's not an artifact of how I weighted "
   f"the score. If you want the cleanest, most resilient standalone claw and don't care about the "
   f"surrounding tooling, take it.")
@@ -345,8 +347,9 @@ if HERMES in ranked:
     P(f"**Where's Hermes?** [`{HERMES}`]({hr['url']}) lands **#{h_rank}** "
       f"(composite {composite(hr):.3f}) — the **strongest functional claw** and it {rel} "
       f"OpenClaw (#{ranked.index(HUB)+1}). Health {hr.get('health_score')}, bus factor "
-      f"{hr.get('bus_factor')} (vs OpenClaw's {by_name[HUB].get('bus_factor')} — more resilient), "
-      f"{fmt_int(hr['stars'])}★, very active.")
+      f"{hr.get('bus_factor')} (vs OpenClaw's {by_name[HUB].get('bus_factor')}"
+      f"{' — more resilient' if (hr.get('bus_factor') or 0) > (by_name[HUB].get('bus_factor') or 0) else ''}), "
+      f"{fmt_int(hr['stars'])}★, {activity_label(hr)}.")
     if above:
         ar = by_name[above]
         P(f"It sits just behind [`{above}`]({ar['url']}), which edges it on health "
@@ -414,7 +417,8 @@ if HERMES in stability:
 if HUB in stability:
     P(f"- **OpenClaw is polarising** — #{min(stability[HUB])} under adoption/hype profiles but "
       f"#{max(stability[HUB])} under quality-first. It's a **scale play** (raw stars + momentum), "
-      f"not a **quality play** (its bus-factor-1 sinks it whenever resilience is weighted).")
+      f"not a **quality play** (its bus factor of {by_name[HUB].get('bus_factor')} and "
+      f"health {by_name[HUB].get('health_score')} weigh on it whenever resilience is weighted).")
 # most volatile
 volat = max(present, key=lambda n: max(stability[n]) - min(stability[n]))
 P(f"- **`{volat.split('/')[-1]}` is the most volatile** — #{min(stability[volat])} under one "
@@ -464,8 +468,8 @@ if pareto_dominated:
 P("### Graph signal: centrality, clustering & the *real* network effect")
 P("")
 ncomm = len(claw_communities)
-P(f"In the repo-similarity graph (1,138 nodes / {fmt_int(len(gr['links']))} edges), the claws "
-  f"**don't form one cluster** — they scatter across **{ncomm} of 25 communities**. There is no "
+P(f"In the repo-similarity graph ({fmt_int(len(gr['nodes']))} nodes / {fmt_int(len(gr['links']))} edges), the claws "
+  f"**don't form one cluster** — they scatter across **{ncomm} of {len(gr['communities'])} communities**. There is no "
   f"single 'claw' neighbourhood; these are genuinely different projects that happen to share a "
   f"role.")
 P("")
@@ -578,15 +582,21 @@ for n in ranked:
         issues.append(f"health {r.get('health_score')}")
     if (r.get("days_since_push") or 0) > 45:
         issues.append(f"{r.get('days_since_push')}d since last push")
-    if (r.get("bus_factor") or 0) <= 1:
-        issues.append(f"bus factor {r.get('bus_factor')} (single-maintainer risk)")
+    bf = r.get("bus_factor")
+    if bf == 0:
+        issues.append("no commits in the last 90 days (bus factor 0)")
+    elif bf == 1:
+        issues.append("bus factor 1 (single-maintainer risk)")
     if issues:
         flagged = True
         P(f"- **{n}** — {'; '.join(issues)}.")
 if not flagged:
     P("- No major red flags among the ranked claws at this snapshot.")
 P("")
-P("> Heads-up: `openagen/zeroclaw` (1.9k★, ~79d stale) is an **older, different** project from "
+_oz = by_name.get("openagen/zeroclaw")
+_oz_meta = (f" ({fmt_int(_oz['stars'])}★, {days_to_human(_oz.get('days_since_push'))} since last push)"
+            if _oz else "")
+P(f"> Heads-up: `openagen/zeroclaw`{_oz_meta} is an **older, different** project from "
   "the healthy **`zeroclaw-labs/zeroclaw`** ranked above — don't confuse them.")
 P("")
 

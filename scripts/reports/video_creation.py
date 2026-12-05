@@ -56,10 +56,10 @@ TAXONOMY = {
     "kyutai-labs/pocket-tts": ("Narration (TTS)", "Small TTS that runs on a CPU — drafts and scratch narration without a GPU."),
     "jamiepine/voicebox": ("Narration (TTS)", "Open voice studio app: clone, dictate, create — a GUI around open TTS models."),
     "debpalash/VoiceStudio": ("Narration (TTS)", "Fully local ElevenLabs-style studio (cloning, voice design); AGPL-3.0."),
-    "Blaizzy/mlx-audio": ("Narration (TTS)", "TTS/STT/STS on Apple Silicon via MLX — narration drafts on a Mac."),
+    "Neywa-Labs/mlx-audio": ("Narration (TTS)", "TTS/STT/STS on Apple Silicon via MLX — narration drafts on a Mac."),
 
     # Music & sound
-    "ace-step/ACE-Step-1.5": ("Music & sound", "MIT music model: a full instrumental take in seconds; section tags in the lyrics field shape the arc. Our score engine."),
+    "ACE-Music/ACE-Step-1.5": ("Music & sound", "MIT music model: a full instrumental take in seconds; section tags in the lyrics field shape the arc. Our score engine."),
     "HeartMuLa/heartlib": ("Music & sound", "Apache-2.0 music-generation family (model, codec, lyric transcriber) — the main open rival in ACE-Step's own benchmark."),
     "WordPress/openverse": ("Music & sound", "Search engine for openly licensed images and audio (CC0/CC-BY) — music and effects with a licence trail."),
 
@@ -80,7 +80,7 @@ TAXONOMY = {
     "OpenCut-app/OpenCut": ("Edit & render", "The open-source CapCut alternative — quick manual edits."),
 
     # Agentic, end-to-end
-    "calesthio/OpenMontage": ("Agentic pipeline", "Agentic video production system: 12 pipelines from brief to finished film."),
+    "OpenMontageInc/OpenMontage": ("Agentic pipeline", "Agentic video production system: 12 pipelines from brief to finished film."),
     "harry0703/MoneyPrinterTurbo": ("Agentic pipeline", "Topic or keyword → short video with stock footage, TTS and subtitles in one click."),
     "dramaclaw/dramaclaw": ("Agentic pipeline", "Script-to-film engine for dramas, ads and explainers."),
     "HKUDS/ViMax": ("Agentic pipeline", "Director, screenwriter and producer agents around a video generator."),
@@ -128,10 +128,10 @@ TASK_RANKINGS = [
     ("Narration without cloning or a GPU",
      [("microsoft/VibeVoice", "MIT Realtime-0.5B, preset voices, streams"),
       ("kyutai-labs/pocket-tts", "runs on a CPU"),
-      ("Blaizzy/mlx-audio", "Apple Silicon")],
+      ("Neywa-Labs/mlx-audio", "Apple Silicon")],
      "Good for scratch narration while the cut is still moving; cast the final voice later."),
     ("A score that fits the picture",
-     [("ace-step/ACE-Step-1.5", "MIT; 4 takes of ~80 s in ~2 min on an L40S (measured)"),
+     [("ACE-Music/ACE-Step-1.5", "MIT; 4 takes of ~80 s in ~2 min on an L40S (measured)"),
       ("HeartMuLa/heartlib", "Apache-2.0 alternative, strongest open rival in ACE-Step's paper"),
       ("WordPress/openverse", "licensed human-made tracks when generation won't do")],
      "Score after picture lock, whole bars per scene, generate exact length + 2 bars — never time-stretch."),
@@ -151,7 +151,7 @@ TASK_RANKINGS = [
       ("ManimCommunity/manim", "diagrams and math explainers")],
      "Code edits are re-runnable: a script change re-renders both formats (16:9 + 4:5) in minutes."),
     ("Topic to finished short in one go",
-     [("calesthio/OpenMontage", "most complete agentic pipeline"),
+     [("OpenMontageInc/OpenMontage", "most complete agentic pipeline"),
       ("harry0703/MoneyPrinterTurbo", "simplest: topic → short with subtitles"),
       ("dramaclaw/dramaclaw", "story-driven ads and dramas")],
      "Fast drafts; nobody checks that the claims on screen are true — keep a human truth pass."),

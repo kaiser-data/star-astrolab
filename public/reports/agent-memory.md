@@ -11,9 +11,9 @@
 
 ## Executive summary
 
-- **36 tools** across the memory stack (**767,014★** combined):
+- **37 tools** across the memory stack (**831,662★** combined):
   - **Graph-native memory** (7): `cognee`, `graphiti`, `semantica`, `trustgraph`, `MemMachine`, `mcp-knowledge-graph`, `MGP`
-  - **Vector-first memory** (8): `mem0`, `mempalace`, `TencentDB-Agent-Memory`, `letta`, `Memori`, `memvid`, `honcho`, `memsearch`
+  - **Vector-first memory** (9): `mem0`, `hindsight`, `mempalace`, `TencentDB-Agent-Memory`, `letta`, `Memori`, `memvid`, `honcho`, `memsearch`
   - **Vector & graph stores** (7): `milvus`, `qdrant`, `pgvector`, `weaviate`, `lancedb`, `FalkorDB`, `helix-db`
   - **Extraction & ontology** (5): `LightRAG`, `graphrag`, `cocoindex`, `open-ontologies`, `GraphRAG-SDK`
   - **Chat & workspace connectors** (4): `onyx`, `nanoclaw`, `eliza`, `cyrus`
@@ -46,6 +46,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | Vector-first memory | Python | Apache-2.0 | 70,015 (▲293) | Classic | 88 | very active | 7d ago | 3.5y | 25 |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Vector-first memory | Python | MIT | 64,648 | Mature | 79 | very active | 1d ago | 1.1y | 2 |
 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Vector-first memory | Python | MIT | 60,808 (▲44) | Hot | 76 | very active | 4d ago | 8mo | 25 |
 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | Vector & graph stores | Go | Apache-2.0 | 46,803 (▲37) | Classic | 99 | very active | 1d ago | 7.2y | 39 |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Extraction & ontology | Python | MIT | 41,018 (▲60) | Mature | 79 | very active | 1d ago | 2.2y | 12 |
@@ -228,6 +229,9 @@ _Recall-first memory: embed, store, retrieve the top-k. Simpler to operate and h
 - **[mem0ai/mem0](https://github.com/mem0ai/mem0)** · 70,015★ · Python · Classic  
   The most deployed memory layer: message lists in, extracted facts out, with add/search/update/delete semantics over a vector store.  
   <sub>topics: ai, chatgpt, llm, python, rag, long-term-memory, memory, memory-management</sub>
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** · 64,648★ · Python · Mature  
+  Agent memory framed as *learning* — distilling repeated experience into reusable guidance rather than storing transcripts.  
+  <sub>topics: agentic-ai, memory, agents, ai-memory</sub>
 - **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** · 60,808★ · Python · Hot  
   Benchmark-led open memory system — competes explicitly on published memory-benchmark scores.  
   <sub>topics: ai, chromadb, llm, mcp, memory, python</sub>
@@ -340,7 +344,7 @@ _Thin, and general-purpose rather than memory-specific. The category's weakest l
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 36 tools span **12 of the graph's 48 communities** — a wide spread for one report, which is itself the finding: 'agent memory' is not one community in your stars, it is a theme cutting across several.
+**Community clustering.** These 37 tools span **13 of the graph's 48 communities** — a wide spread for one report, which is itself the finding: 'agent memory' is not one community in your stars, it is a theme cutting across several.
 
 - **Community 1** (7): `letta-ai/letta`, `TencentCloud/TencentDB-Agent-Memory`, `memvid/memvid`, `milvus-io/milvus`, `weaviate/weaviate`, `pgvector/pgvector`, `lancedb/lancedb`
 - **Community 13** (5): `topoteretes/cognee`, `plastic-labs/honcho`, `zilliztech/memsearch`, `cyrusagents/cyrus`, `comet-ml/opik`
@@ -380,30 +384,31 @@ _Thin, and general-purpose rather than memory-specific. The category's weakest l
 - `milvus-io/milvus` ⇄ `weaviate/weaviate` (w=0.202) — topics: nearest-neighbor-search, vector-search, image-search, hnsw
 - `pgvector/pgvector` ⇄ `weaviate/weaviate` (w=0.100) — topics: nearest-neighbor-search, approximate-nearest-neighbor-search
 
-**Isolation.** 22 of 36 tools have *no* similarity edge to any other tool in this report. Isolation is only meaningful in the tiers that are supposed to cluster — a database sharing no vocabulary with a memory framework says nothing, so the stores tier is discounted below. For the rest, the call is mine, based on isolation × activity:
+**Isolation.** 23 of 37 tools have *no* similarity edge to any other tool in this report. Isolation is only meaningful in the tiers that are supposed to cluster — a database sharing no vocabulary with a memory framework says nothing, so the stores tier is discounted below. For the rest, the call is mine, based on isolation × activity:
 
 | Isolated tool | ★ | Tier | Activity | Edges in full graph | Read |
 |---|---|---|---|---|---|
-| `MemPalace/mempalace` | 60,808 | Vector-first memory | very active | 15 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
-| `HKUDS/LightRAG` | 41,018 | Extraction & ontology | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
-| `microsoft/graphrag` | 36,816 | Extraction & ontology | active | 11 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
+| `hindsightai/hindsight` | 64,648 | Vector-first memory | very active | 7 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
+| `MemPalace/mempalace` | 60,808 | Vector-first memory | very active | 15 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
+| `HKUDS/LightRAG` | 41,018 | Extraction & ontology | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
+| `microsoft/graphrag` | 36,816 | Extraction & ontology | active | 11 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
 | `onyx-dot-app/onyx` | 33,647 | Chat & workspace connectors | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
-| `getzep/graphiti` | 33,288 | Graph-native memory | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
+| `getzep/graphiti` | 33,288 | Graph-native memory | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
 | `Zackriya-Solutions/meetily` | 33,259 | Meeting & transcript capture | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
 | `TencentCloud/TencentDB-Agent-Memory` | 31,331 | Vector-first memory | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
-| `nanocoai/nanoclaw` | 31,210 | Chat & workspace connectors | very active | 9 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
-| `promptfoo/promptfoo` | 27,984 | Memory evaluation | very active | 6 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
+| `nanocoai/nanoclaw` | 31,210 | Chat & workspace connectors | very active | 9 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
+| `promptfoo/promptfoo` | 27,984 | Memory evaluation | very active | 6 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
 | `letta-ai/letta` | 25,639 | Vector-first memory | active | 7 | **Watch** — connected elsewhere, but its own activity is fading. The risk is maintenance, not obscurity. |
-| `comet-ml/opik` | 23,568 | Memory evaluation | very active | 6 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
+| `comet-ml/opik` | 23,568 | Memory evaluation | very active | 6 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
 | `screenpipe/screenpipe` | 22,650 | Meeting & transcript capture | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
 | `elizaOS/eliza` | 19,952 | Chat & workspace connectors | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
 | `memvid/memvid` | 17,450 | Vector-first memory | slowing | 4 | **Dead end** — few edges anywhere *and* losing momentum. Read it as fading. |
-| `HelixDB/helix-db` | 6,344 | Vector & graph stores | very active | 6 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
-| `trustgraph-ai/trustgraph` | 3,490 | Graph-native memory | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
+| `HelixDB/helix-db` | 6,344 | Vector & graph stores | very active | 6 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
+| `trustgraph-ai/trustgraph` | 3,490 | Graph-native memory | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
 | `fabio-rovai/open-ontologies` | 3,191 | Extraction & ontology | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
 | `Vexa-ai/vexa` | 3,048 | Meeting & transcript capture | very active | 4 | **Genuinely peripheral, still moving** — few edges anywhere but actively developed. Early or idiosyncratic; the one shape worth a look. |
-| `zilliztech/memsearch` | 2,991 | Vector-first memory | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
-| `cyrusagents/cyrus` | 924 | Chat & workspace connectors | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 38. Different neighbourhood, not a dead end. |
+| `zilliztech/memsearch` | 2,991 | Vector-first memory | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
+| `cyrusagents/cyrus` | 924 | Chat & workspace connectors | very active | 5 | **Artifact, not a signal** — well connected in the wider graph, just not to these 37. Different neighbourhood, not a dead end. |
 | `shaneholloman/mcp-knowledge-graph` | 885 | Graph-native memory | stale | 4 | **Dead end** — few edges anywhere *and* losing momentum. Read it as fading. |
 | `HKUDS/MGP` | 65 | Graph-native memory | slowing | 4 | **Dead end** — few edges anywhere *and* losing momentum. Read it as fading. |
 
@@ -438,6 +443,7 @@ A memory tool that stopped shipping is a warning about the category, not just th
 | `weaviate/weaviate` | Vector & graph stores | 78 | Classic | very active | 1d ago | 1 | 95% |
 | `promptfoo/promptfoo` | Memory evaluation | 79 | Classic | very active | 1d ago | 1 | 66% |
 | `HKUDS/LightRAG` | Extraction & ontology | 79 | Mature | very active | 1d ago | 1 | 82% |
+| `hindsightai/hindsight` | Vector-first memory | 79 | Mature | very active | 1d ago | 1 | 79% |
 | `fabio-rovai/open-ontologies` | Extraction & ontology | 80 | Hot | very active | 1d ago | 1 | 67% |
 | `HelixDB/helix-db` | Vector & graph stores | 80 | Mature | very active | 2d ago | 1 | 88% |
 | `elizaOS/eliza` | Chat & workspace connectors | 80 | Mature | very active | 1d ago | 1 | 100% |
@@ -455,7 +461,7 @@ A memory tool that stopped shipping is a warning about the category, not just th
 | `milvus-io/milvus` | Vector & graph stores | 99 | Classic | very active | 1d ago | 8 | 9% |
 
 **Slowing or stale (4):** `HKUDS/MGP`, `MemoriLabs/Memori`, `memvid/memvid`, `shaneholloman/mcp-knowledge-graph`. 
-**Single-maintainer risk (20 above 1k★):** `FalkorDB/FalkorDB`, `FalkorDB/GraphRAG-SDK`, `HKUDS/LightRAG`, `HelixDB/helix-db`, `MemMachine/MemMachine`, `MemPalace/mempalace`, `MemoriLabs/Memori`, `Vexa-ai/vexa`, `Zackriya-Solutions/meetily`, `cocoindex-io/cocoindex`, `elizaOS/eliza`, `fabio-rovai/open-ontologies`, `letta-ai/letta`, `nanocoai/nanoclaw`, `pgvector/pgvector`, `promptfoo/promptfoo`, `screenpipe/screenpipe`, `trustgraph-ai/trustgraph`, `weaviate/weaviate`, `zilliztech/memsearch`.
+**Single-maintainer risk (21 above 1k★):** `FalkorDB/FalkorDB`, `FalkorDB/GraphRAG-SDK`, `HKUDS/LightRAG`, `HelixDB/helix-db`, `MemMachine/MemMachine`, `MemPalace/mempalace`, `MemoriLabs/Memori`, `Vexa-ai/vexa`, `Zackriya-Solutions/meetily`, `cocoindex-io/cocoindex`, `elizaOS/eliza`, `fabio-rovai/open-ontologies`, `hindsightai/hindsight`, `letta-ai/letta`, `nanocoai/nanoclaw`, `pgvector/pgvector`, `promptfoo/promptfoo`, `screenpipe/screenpipe`, `trustgraph-ai/trustgraph`, `weaviate/weaviate`, `zilliztech/memsearch`.
 
 Read the stale list as a statement about the category: agent memory has had a high launch rate and a high abandonment rate since 2025. Anything you build on here should treat the memory layer as replaceable — keep extraction and storage separable so a dead dependency costs you a rewrite of one module, not the graph.
 
@@ -542,7 +548,7 @@ _— · unverified_
 ## Methodology & caveats
 
 - **Source**: `data/classified.json` + `public/data/graph.json` for all repo metrics and graph structure. No API calls at generation time; fully reproducible.
-- **Selection**: keyword scan over `full_name` + `description` + `topics` for memory, knowledge graph, graph rag, temporal graph, entity extraction, ontology, retrieval, rag, vector, embedding, semantic search, conversation, chat history, slack, discord, teams, transcript, meeting notes, second brain, pkm, note-taking, context engineering, episodic and recall — 225 candidates, hand-curated to 36. Matches were checked against descriptions, not just names: `vllm` ('memory-efficient'), `sudo-rs` ('memory safe'), `Graphite`/`PixiEditor` ('vector' graphics) and `Memento`/`NeMo-Agent-Toolkit` ('agent teams', not Microsoft Teams) are keyword collisions and were excluded.
+- **Selection**: keyword scan over `full_name` + `description` + `topics` for memory, knowledge graph, graph rag, temporal graph, entity extraction, ontology, retrieval, rag, vector, embedding, semantic search, conversation, chat history, slack, discord, teams, transcript, meeting notes, second brain, pkm, note-taking, context engineering, episodic and recall — 225 candidates, hand-curated to 37. Matches were checked against descriptions, not just names: `vllm` ('memory-efficient'), `sudo-rs` ('memory safe'), `Graphite`/`PixiEditor` ('vector' graphics) and `Memento`/`NeMo-Agent-Toolkit` ('agent teams', not Microsoft Teams) are keyword collisions and were excluded.
 - **Primitive matrix evidence** was gathered on 2026-08-12 from official documentation and GitHub code search, and is frozen as literal data in the generator so regeneration stays deterministic and offline. Primary sources:
   - Slack: [`reactions.get`](https://docs.slack.dev/reference/methods/reactions.get/) (reaction objects are `{name, users, count}` — no timestamps; the docs state the `users` array *'might not always contain all users that have reacted'*) and [`reaction_added`](https://docs.slack.dev/reference/events/reaction_added/) (carries `event_ts`, `user`, `item`).
   - Microsoft: [`chatMessageReaction`](https://learn.microsoft.com/en-us/graph/api/resources/chatmessagereaction) (carries `createdDateTime` and `user` per reaction).
@@ -560,4 +566,4 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 |---|---|---|---|
 | [`airweave-ai/airweave`](https://github.com/airweave-ai/airweave) | Chat & workspace connectors | Archived upstream; last in the dataset 2026-08-28. Context retrieval layer with typed per-source entity schemas; the only tool in the set whose message entities carry reaction payloads (Teams, ClickUp). Still scored in the primitives matrix below. | 2026-08-28 |
 
-<sub>Tools covered: 36 · Matrix rows: 16 · Evidence date: 2026-08-12 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 37 · Matrix rows: 16 · Evidence date: 2026-08-12 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

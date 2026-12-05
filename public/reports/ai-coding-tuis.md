@@ -11,9 +11,9 @@
 
 ## Executive summary
 
-- **31 terminal-AI-coding tools** in your stars (**1,513,219★** combined), split into the agents themselves and the terminal ecosystem around them:
+- **32 terminal-AI-coding tools** in your stars (**1,513,530★** combined), split into the agents themselves and the terminal ecosystem around them:
   - **Terminal coding agent** (14): `opencode`, `claude-code`, `codex`, `pi`, `gemini-cli`, `oh-my-openagent`, `goose`, `aider`, `Codewhale`, `qwen-code`, `crush`, `freebuff`, `copilot-cli`, `tig`
-  - **Session / token ops** (6): `rtk`, `context-mode`, `codeburn`, `ctx`, `claude-auto-resume`, `ClaudeNightsWatch`
+  - **Session / token ops** (7): `rtk`, `context-mode`, `codeburn`, `ctx`, `claude-auto-resume`, `ClaudeNightsWatch`, `opaline`
   - **Safety / isolation** (4): `container-use`, `tirith`, `cc-safety-net`, `agentshield`
   - **Multi-CLI glue** (5): `cc-switch`, `free-claude-code`, `zcf`, `langchain-code`, `terminal-jarvis`
   - **TUI building blocks** (2): `bubbletea`, `bubbles`
@@ -66,6 +66,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [terryso/claude-auto-resume](https://github.com/terryso/claude-auto-resume) | Session / token ops | Shell | MIT | 819 (▼1) | Declining | 17 | stale | 6mo ago | 1.4y | 0 |
 | [zamalali/langchain-code](https://github.com/zamalali/langchain-code) | Multi-CLI glue | Python | Apache-2.0 | 440 | Abandoned | 3 | stale | 1.0y ago | 1.3y | 0 |
 | [aniketkarne/ClaudeNightsWatch](https://github.com/aniketkarne/ClaudeNightsWatch) | Session / token ops | Shell | MIT | 371 | Declining | 41 | active | 1mo ago | 1.4y | 1 |
+| [evrendom/opaline](https://github.com/evrendom/opaline) | Session / token ops | TypeScript | Apache-2.0 | 311 | Rising | 78 | very active | 1d ago | 9mo | 1 |
 | [rsrohan99/tig](https://github.com/rsrohan99/tig) | Terminal coding agent | Python | — | 150 | Abandoned | 5 | stale | 1.6y ago | 1.6y | 0 |
 | [BA-CalderonMorales/terminal-jarvis](https://github.com/BA-CalderonMorales/terminal-jarvis) | Multi-CLI glue | Rust | MIT | 138 | Mature | 77 | very active | 11d ago | 1.3y | 1 |
 
@@ -79,15 +80,15 @@ The core comparison. Sourced from 2026 head-to-head reviews, Terminal-Bench resu
 | **[opencode](https://github.com/anomalyco/opencode)** | 230,877 | Most-starred OSS agent, MIT license; provider-neutral — 75+ endpoints incl. Bedrock, OpenRouter, local Ollama; strong TUI; no vendor lock-in | Bring-your-own-model means quality varies with the model you pick; harness benchmark scores trail the vendor-tuned agents |
 | **[codex](https://github.com/openai/codex)** | 137,256 | #1 named CLI agent on Terminal-Bench 2.1 (83.4% w/ GPT-5.5); fast single-binary Rust TUI; excels at intent-driven, pattern-following edits | OpenAI-models only; less transparent reasoning than Claude Code on big refactors; ecosystem (hooks/plugins) thinner |
 | **[gemini-cli](https://github.com/google-gemini/gemini-cli)** | 109,565 | 1M-token context — holds a monorepo in one window; Apache-2.0; was the best free tier in the field | Deprecated June 2026: replaced by closed-source Antigravity CLI (agy), free tier cut from ~1,000 to ~20 requests/day — adopt with exit plan |
-| **[goose](https://github.com/aaif-goose/goose)** | 57,283 | MCP-first and extensible beyond coding (install/execute/test); any-LLM incl. local; Block-backed, health 99 in this snapshot | Less specialized for pure code-editing loops; leaderboard results modest — team optimizes for failure-pattern fixes, not benchmark rank |
-| **[aider](https://github.com/Aider-AI/aider)** | 50,357 | Best git discipline (clean auto-commits); precise file-scoped edits; provider-resilient; the safest 'pair programmer' rather than autonomous agent | Not autonomous — no system-wide orchestration; no MCP support; momentum slowing (52d since push, health 50 in snapshot) |
+| **[goose](https://github.com/aaif-goose/goose)** | 57,283 | MCP-first and extensible beyond coding (install/execute/test); any-LLM incl. local; Block-backed | Less specialized for pure code-editing loops; leaderboard results modest — team optimizes for failure-pattern fixes, not benchmark rank |
+| **[aider](https://github.com/Aider-AI/aider)** | 50,357 | Best git discipline (clean auto-commits); precise file-scoped edits; provider-resilient; the safest 'pair programmer' rather than autonomous agent | Not autonomous — no system-wide orchestration; no MCP support; maintenance has slowed sharply (see health and last push in the tables) |
 | **[crush](https://github.com/charmbracelet/crush)** | 29,270 | The most polished TUI aesthetics in the field; multi-model; Charm's Bubble Tea expertise shows in UX | Youngest of the majors — no public benchmark record; non-standard license; smaller ecosystem |
 | **[qwen-code](https://github.com/QwenLM/qwen-code)** | 31,104 | Competitive Qwen3-Coder models; best-in-class on Chinese-language briefs and Alibaba-cloud ecosystem; Apache-2.0 | OAuth free tier discontinued 2026-04 — headline value now requires paid API; less strong outside the Qwen model family |
 | **[copilot-cli](https://github.com/github/copilot-cli)** | 11,500 | Copilot agent with native GitHub integration (issues, PRs, Actions); familiar billing for Copilot shops | Premium-request pricing — one debugging session can eat a week's free allocation; value collapses off-GitHub (GitLab/Bitbucket) |
 | **[pi](https://github.com/earendil-works/pi)** | 125,475 | Minimal, hackable toolkit (API + agent loop + TUI + CLI) — ideal base for building your own agent; MIT | A toolkit, not a turnkey product — you assemble the workflow yourself; smaller community than the big four |
 | **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)** | 71,313 | Token-efficiency-first harness (the 'tokenmaxxer' pick) layered on Codex/OpenCode for complex codebases | Depends on underlying agents; opinionated workflow; no OSS license declared |
 | **[freebuff](https://github.com/CodebuffAI/freebuff)** | 14,438 | Simple terminal codegen with low setup friction; Apache-2.0 | Far smaller scope and community than the majors; fewer agentic features (no deep hooks/MCP story) |
-| **[tig](https://github.com/rsrohan99/tig)** | 150 | Historic multi-LLM flexibility (Gemini, Groq, Deepseek) before the majors had it | Abandoned (437d since push, health 5) — do not adopt; kept here to show the category's churn |
+| **[tig](https://github.com/rsrohan99/tig)** | 150 | Historic multi-LLM flexibility (Gemini, Groq, Deepseek) before the majors had it | Abandoned upstream — do not adopt; kept here to show the category's churn |
 
 ## Task rankings — which TUI for which job
 
@@ -173,6 +174,9 @@ _The cost layer: agentic coding burns tokens, and these tools cut, track, and re
 - **[aniketkarne/ClaudeNightsWatch](https://github.com/aniketkarne/ClaudeNightsWatch)** · 371★ · Shell · Declining  
   Autonomous task runner that watches Claude usage windows and executes queued tasks.  
   <sub>topics: —</sub>
+- **[evrendom/opaline](https://github.com/evrendom/opaline)** · 311★ · TypeScript · Rising  
+  Local Mac app for Claude Code & Codex session analytics. Formerly `rudel`.  
+  <sub>topics: analytics, claude-code, cli, codex, developer-tools, opaline, coding-agents, desktop-app</sub>
 
 ### Safety / isolation
 
@@ -232,12 +236,12 @@ The June 2026 Terminal-Bench 2.1 snapshot makes one thing unambiguous — the ag
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 31 tools span **17 of the graph's 48 communities**.
+**Community clustering.** These 32 tools span **17 of the graph's 48 communities**.
 
 - **Community 16** (4): `charmbracelet/crush`, `dagger/container-use`, `charmbracelet/bubbletea`, `charmbracelet/bubbles`
 - **Community 21** (4): `CodebuffAI/freebuff`, `mksglu/context-mode`, `sheeki03/tirith`, `BA-CalderonMorales/terminal-jarvis`
+- **Community 8** (3): `anomalyco/opencode`, `earendil-works/pi`, `evrendom/opaline`
 - **Community 20** (3): `github/copilot-cli`, `getagentseal/codeburn`, `ctxrs/ctx`
-- **Community 8** (2): `anomalyco/opencode`, `earendil-works/pi`
 - **Community 10** (2): `Aider-AI/aider`, `terryso/claude-auto-resume`
 - **Community 24** (2): `codewhale-hq/Codewhale`, `UfoMiao/zcf`
 - **Community 4** (2): `rtk-ai/rtk`, `Alishahryar1/free-claude-code`
@@ -289,6 +293,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | sheeki03/tirith | 79 | Rising | very active | 1 | 53% | 91 |
 | farion1231/cc-switch | 79 | Hot | very active | 1 | 51% | 103 |
 | charmbracelet/crush | 78 | Hot | very active | 1 | 58% | 203 |
+| evrendom/opaline | 78 | Rising | very active | 1 | 100% | 45 |
 | code-yeongyu/oh-my-openagent | 77 | Mature | very active | 1 | 98% | 387 |
 | Alishahryar1/free-claude-code | 77 | Hot | very active | 1 | 93% | 177 |
 | BA-CalderonMorales/terminal-jarvis | 77 | Mature | very active | 1 | 100% | 58 |
@@ -328,4 +333,4 @@ Watch items: `gemini-cli` is deprecated upstream (Antigravity CLI replaced it, J
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity; frozen benchmark citations need manual review as new models/agents ship.
 
-<sub>Tools covered: 31 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 32 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

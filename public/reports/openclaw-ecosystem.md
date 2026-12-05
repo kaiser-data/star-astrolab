@@ -216,7 +216,7 @@ Low health and/or not pushed recently — verify before wiring into anything you
 | [nearai/ironclaw](https://github.com/nearai/ironclaw) | 57 | Declining | 25d ago | declining |
 | [crshdn/mission-control](https://github.com/crshdn/mission-control) | 61 | Declining | 4d ago | declining |
 
-> Note: `openagen/zeroclaw` (1.9k★, 70d stale) is a *different, older* project than the healthy **`zeroclaw-labs/zeroclaw`** (h93) recommended above — don't confuse them.
+> Note: `openagen/zeroclaw` (1,913★, 8mo since last push) is a *different, older* project than **`zeroclaw-labs/zeroclaw`** (health 88) recommended above — don't confuse them.
 
 ## Graph analysis — how they relate
 
@@ -259,7 +259,7 @@ Low health and/or not pushed recently — verify before wiring into anything you
 
 - **Source**: `data/classified.json` + `public/data/graph.json`. No external calls; fully reproducible.
 - **Selection**: scan for `openclaw` / `clawd*` / `moltbot` across name/description/topics/README, then manual curation. Repos that merely *mention* OpenClaw in passing (general agent harnesses, awesome-lists, unrelated tools) were excluded; memory/MCP-centric repos are covered in their own reports and only the OpenClaw-specific ones appear here.
-- **Metrics** (health, lifecycle, bus_factor, days_since_push) are precomputed at snapshot time. **OpenClaw moves extremely fast** — treat all ages/stars as a May-2026 snapshot and re-verify before adopting.
+- **Metrics** (health, lifecycle, bus_factor, days_since_push) are precomputed at snapshot time. **OpenClaw moves extremely fast** — treat all ages/stars as a `2026-12-05` snapshot and re-verify before adopting.
 - Re-run after a fresh `classified.json` to refresh.
 
 ### Retired from the scored set

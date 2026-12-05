@@ -89,7 +89,6 @@ TAXONOMY = {
     "OpenNMT/CTranslate2": ("Speech & non-LLM runtime", "The engine underneath `faster-whisper`, which you already star — quantized transformer inference with a small footprint."),
 
     # ===== Compiler & substrate — promoted from the gap table once starred =====
-    "microsoft/onnxruntime": ("Compiler & substrate", "The actual runtime behind the ONNX format you already star, with CUDA and TensorRT execution providers. Everything small on this box — STT, TTS, embeddings — can run here."),
     "ggml-org/ggml": ("Compiler & substrate", "The tensor library underneath llama.cpp and whisper.cpp, both of which you star. Where quantization formats and CUDA kernels actually land."),
     "apache/tvm": ("Compiler & substrate", "The compiler MLC-LLM is built on — relevant if you want to understand or tune what MLC produces for SM 8.7."),
 
@@ -322,10 +321,10 @@ A("- **Measured ceiling on this box:** **36.8 tok/s** at 0.8B, **18 tok/s** at 3
   "at batch ≥ 32.")
 A(f"- **Engine coverage is now good at both layers.** {len(present)} engines present "
   f"({fmt_int(total_stars)}★), with only {len(MISSING)} relevant projects still missing "
-  f"({fmt_int(missing_stars)}★). The substrate gap earlier editions flagged is closed: "
-  f"`onnxruntime` (the engine under the ONNX *format*), `ggml` (the substrate of "
+  f"({fmt_int(missing_stars)}★). The substrate layer is mostly held: `ggml` (the substrate of "
   f"`llama.cpp` and `whisper.cpp`), `tvm` (what MLC compiles through) and `CTranslate2` "
-  f"(the engine under `faster-whisper`) are all held now. What remains missing is "
+  f"(the engine under `faster-whisper`). `onnxruntime` dropped out when "
+  f"`microsoft/onnxruntime` started returning 404 on GitHub (late Nov 2026). What remains missing is "
   f"stale or off-target rather than structural — see the gap table.")
 A("")
 

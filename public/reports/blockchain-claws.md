@@ -83,7 +83,7 @@ Claw + skills, assembled by goal:
 
 ## Caveats
 
-- **Snapshot-bound** to the May-2026 dataset; crypto tooling moves weekly. Re-verify before wiring anything that touches funds.
+- **Snapshot-bound** to the `2026-12-05` dataset; crypto tooling moves weekly. Re-verify before wiring anything that touches funds.
 - **Skills ≠ audited.** `awesome-*` lists and MCP servers are starting points, not vetted dependencies — review any tool that signs transactions or holds keys.
 - **A claw orchestrates; it doesn't custody.** Keep signing/keys in a sandboxed, least-privilege layer (see ironclaw/nanoclaw) — never hand raw keys to a general assistant.
 - Fit ratings are editorial (based on each repo's own topics/description); stars/health/bus factor are precomputed dataset metrics.

@@ -31,6 +31,11 @@ META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 # LLM/agent (brain) → TTS (voice) → stream back over a realtime transport.
 # Each category below owns one stage; the frameworks stitch them together.
 RETIRED = {
+    "microsoft/foundry-local": (
+        "Voice-capable runtime / serving",
+        "Repo returns 404 on GitHub since late Nov 2026; last in the dataset 2026-11-16 (2,654★). Microsoft's local runtime bundling Whisper speech-to-text.",
+        "2026-11-16",
+    ),
     "supertone-inc/supertonic": (
         "Text-to-speech / TTS",
         "Archived upstream 2026-09 and renamed to `supertone-oss-archive/supertonic`; last in the "
@@ -77,7 +82,6 @@ TAXONOMY = {
 
     # Voice-capable runtime / serving — the host
     "mudler/LocalAI": ("Voice-capable runtime / serving", "Drop-in local AI engine exposing OpenAI-compatible TTS/STT/LLM endpoints — self-host the whole voice stack."),
-    "microsoft/foundry-local": ("Voice-capable runtime / serving", "Microsoft's local model runtime bundling speech-to-text (Whisper) for offline, on-device voice."),
     "Azure-Samples/cognitive-services-speech-sdk": ("Voice-capable runtime / serving", "Reference samples for Azure's hosted Speech SDK — STT/TTS/translation if you prefer a managed cloud."),
     "Picovoice/picollm": ("Voice-capable runtime / serving", "On-device LLM inference from the Picovoice (Porcupine/Cheetah wake-word & STT) voice stack."),
     "alexpinel/Dot": ("Voice-capable runtime / serving", "Self-contained local app combining TTS, RAG, and LLMs — an all-local talking assistant."),

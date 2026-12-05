@@ -145,18 +145,40 @@ P("")
 ratio_stars = a_stars / b_stars if b_stars else 0
 ratio_commits = (A_.get("commits_90d") or 0) / max(1, B_.get("commits_90d") or 1)
 ratio_mom = (mom(A_) or 0) / max(1, mom(B_) or 1)
-P(f"- **Adoption & momentum → OpenClaw.** {ratio_stars:.1f}× the stars and ~{ratio_mom:.1f}× "
-  f"the 30-day momentum. It's also younger ({days_to_human(A_.get('age_days'))} vs "
-  f"{days_to_human(B_.get('age_days'))}), so it reached a larger base faster.")
-P(f"- **Velocity & release cadence → OpenClaw.** ~{ratio_commits:.1f}× the 90-day commits and "
-  f"**{fmt_int(A_.get('releases_total'))} releases vs {fmt_int(B_.get('releases_total'))}** — a far "
-  f"more established, iterative shipping process.")
-P(f"- **Contributor breadth → Hermes.** {B_.get('unique_authors_90d')} unique authors in 90 days "
-  f"vs {A_.get('unique_authors_90d')} — a wider bench, though its top author carries more "
-  f"({B_.get('top_author_share'):.0%} vs {A_.get('top_author_share'):.0%}).")
-P(f"- **Health → OpenClaw** ({A_.get('health_score')} vs {B_.get('health_score')}), and both "
-  f"share bus factor {A_.get('bus_factor')} — neither is a one-person project, but neither is "
-  f"deeply decentralised either.")
+# Every arrow below is computed from the same fields as the table above, so the
+# verdict can't drift from the numbers it sits under.
+NAME = {"A": "OpenClaw", "B": "Hermes", "=": "neither"}
+def lead(a_val, b_val, higher_better=True):
+    return NAME[winner(a_val, b_val, higher_better)]
+def times(x, y):
+    hi, lo = max(x or 0, y or 0), min(x or 0, y or 0)
+    return f"{hi / lo:.1f}×" if lo else "far more"
+a_c, b_c = A_.get("commits_90d") or 0, B_.get("commits_90d") or 0
+a_r, b_r = A_.get("releases_total") or 0, B_.get("releases_total") or 0
+a_u, b_u = A_.get("unique_authors_90d") or 0, B_.get("unique_authors_90d") or 0
+a_t, b_t = A_.get("top_author_share"), B_.get("top_author_share")
+P(f"- **Adoption → {lead(a_stars, b_stars)}.** {times(a_stars, b_stars)} the stars "
+  f"({fmt_int(a_stars)} vs {fmt_int(b_stars)}); 30-day momentum → {lead(mom(A_), mom(B_))} "
+  f"({times(mom(A_), mom(B_))}). Ages: OpenClaw {days_to_human(A_.get('age_days'))}, "
+  f"Hermes {days_to_human(B_.get('age_days'))}.")
+if abs(a_c - b_c) <= 0.05 * max(a_c, b_c, 1):
+    vel = f"roughly even ({fmt_int(a_c)} vs {fmt_int(b_c)} commits in 90 days)"
+else:
+    vel = f"{lead(a_c, b_c)} ({fmt_int(a_c)} vs {fmt_int(b_c)} commits in 90 days)"
+P(f"- **Velocity:** {vel}. **Releases → {lead(a_r, b_r)}** "
+  f"({fmt_int(a_r)} vs {fmt_int(b_r)}).")
+share = ""
+if isinstance(a_t, (int, float)) and isinstance(b_t, (int, float)):
+    more = "Hermes" if b_t > a_t else "OpenClaw"
+    share = (f" The top author carries more of the commits at {more} "
+             f"(OpenClaw {a_t:.0%}, Hermes {b_t:.0%}).")
+P(f"- **Contributor breadth → {lead(a_u, b_u)}:** OpenClaw {a_u}, Hermes {b_u} unique authors "
+  f"in 90 days.{share}")
+a_bf, b_bf = A_.get("bus_factor"), B_.get("bus_factor")
+bf_txt = (f"both have bus factor {a_bf}" if a_bf == b_bf
+          else f"bus factor OpenClaw {a_bf}, Hermes {b_bf}")
+P(f"- **Health → {lead(A_.get('health_score'), B_.get('health_score'))}** "
+  f"({A_.get('health_score')} vs {B_.get('health_score')}); {bf_txt}.")
 P(f"- **Stack split.** OpenClaw is **TypeScript**, Hermes is **Python** — often the deciding "
   f"factor for what you'll actually extend.")
 P("")
@@ -188,10 +210,11 @@ if edge:
       + (f" — {'; '.join(why)}." if why else "."))
 else:
     P("- **No direct similarity edge** between them in the graph.")
-P(f"- **Hermes explicitly tags the OpenClaw ecosystem** — its topics include "
-  + ", ".join(f"`{t}`" for t in (B_.get("topics") or []) if t in
-              ("openclaw", "clawdbot", "moltbot")) + " — i.e. it positions in/around the "
-  "same space (interop or competition), not as an unrelated project.")
+_eco = [t for t in (B_.get("topics") or []) if t in ("openclaw", "clawdbot", "moltbot")]
+if _eco:
+    P(f"- **Hermes explicitly tags the OpenClaw ecosystem** — its topics include "
+      + ", ".join(f"`{t}`" for t in _eco) + " — i.e. it positions in/around the "
+      "same space (interop or competition), not as an unrelated project.")
 P(f"- **The accessory ecosystem orbits OpenClaw**, not Hermes: your stars already include "
   "`nanoclaw`, `clawhub`, `ClawRouter`, `opik-openclaw`, `openclaw-supermemory`, "
   "`NemoClaw`, `moltworker` — all OpenClaw-specific. That network effect is a real "
@@ -243,7 +266,7 @@ P("")
 # --- Caveats
 P("## Caveats")
 P("")
-P("- **Snapshot-bound.** All figures are the May-2026 dataset; this space moves weekly and "
+P(f"- **Snapshot-bound.** All figures are from the `{gen[:10]}` dataset; this space moves weekly and "
   "momentum especially can flip fast.")
 P("- **Stars ≠ fit.** Adoption and velocity don't decide *your* use case — language, "
   "extension model, and the specific tasks matter more. Treat this as a starting point.")

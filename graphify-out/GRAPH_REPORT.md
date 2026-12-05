@@ -1,16 +1,16 @@
 # Graph Report - github-stars-analyzer  (2026-12-05)
 
 ## Corpus Check
-- 241 files · ~4,963,211 words
+- 241 files · ~4,965,966 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2171 nodes · 2274 edges · 142 communities (125 shown, 17 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 23 edges (avg confidence: 0.8)
+- 2177 nodes · 2283 edges · 142 communities (127 shown, 15 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fa92ce74`
+- Built from commit: `f9bc18a0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -178,7 +178,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (142 total, 17 thin omitted)
+## Communities (142 total, 15 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.06
@@ -218,7 +218,7 @@ Nodes (38): candidates, landscape, limit, maxStaleDays, md, minStars, now, resul
 
 ### Community 9 - "Community 9"
 Cohesion: 0.10
-Nodes (25): build_prompts_index(), inject_cross_links(), load_metas(), Copy prompt markdown to public/ and write the index., Run each generator; collect drift and failures, raise on neither.      Returns (, Add a prompts section to each parent report. Returns reports modified., run_prompt_generators(), inject_prompt_links() (+17 more)
+Nodes (25): inject_prompt_links(), Shared helpers for prompt generators.  Named promptlib, not lib, because scripts, # TODO: the three generators' main() functions (stump_base.py, rag_eval_harness., Resolve [(stage, full_name)] against the classified dataset.      Returns (resol, Markdown table of the stack, carrying each tool's current metrics.      The metr, Add a cross-link section to a parent report's markdown.      Follows the inject_, render_stack_table(), resolve_stack() (+17 more)
 
 ### Community 10 - "Community 10"
 Cohesion: 0.07
@@ -318,7 +318,7 @@ Nodes (19): 🔥 Agentic payments (x402), 🔥 AI × finance / trading, Blockcha
 
 ### Community 35 - "Community 35"
 Cohesion: 0.22
-Nodes (7): _esc(), fmt_int(), fmt_stars(), Dependency-free horizontal bar chart as an SVG string.      items: [(label, nume, Star count with a trend marker when snapshot history exists.      e.g. "12,345 (, svg_hbar(), meta_bits()
+Nodes (7): meta_bits(), _esc(), fmt_int(), fmt_stars(), Dependency-free horizontal bar chart as an SVG string.      items: [(label, nume, Star count with a trend marker when snapshot history exists.      e.g. "12,345 (, svg_hbar()
 
 ### Community 36 - "Community 36"
 Cohesion: 0.11
@@ -553,8 +553,8 @@ Cohesion: 0.42
 Nodes (8): INPUTS=None must render no 'Measure these first' section., run_generator(), table_columns_match(), test_additional_prompts_generate_cleanly(), test_rag_prompt_has_no_inputs_table(), test_stump_base_generates_without_drift(), test_stump_base_markdown_tables_are_well_formed(), test_stump_base_meta_has_required_keys_and_nonempty_brief()
 
 ### Community 96 - "Handoff — 2026-08-30"
-Cohesion: 0.27
-Nodes (9): build(), created_date(), inject_charts(), make_charts(), First git commit date (YYYY-MM-DD) of a report's markdown.      `generated` is b, Render at-a-glance SVGs from a report's meta. Returns md image lines.      Chart, Insert chart images after the intro blockquote of a generated report., Run every generator, then report the ones that failed and the ones that drifted. (+1 more)
+Cohesion: 0.23
+Nodes (11): build(), created_date(), inject_charts(), make_charts(), First git commit date (YYYY-MM-DD) of a report's markdown.      `generated` is b, Render at-a-glance SVGs from a report's meta. Returns md image lines.      Chart, Delete a chart this run no longer qualifies for, here and in public/.      Other, Insert chart images after the intro blockquote of a generated report. (+3 more)
 
 ### Community 97 - "Global Constraints"
 Cohesion: 0.22
@@ -632,9 +632,17 @@ Nodes (5): Coverage snapshot, Recommended to Star — Blockchain / DeFi Gaps, �
 Cohesion: 0.33
 Nodes (5): Anything that surprised me, Self-review findings, Task 1 report: Prompt library core, Test commands and actual output, What was implemented
 
+### Community 117 - "task-1-brief.md"
+Cohesion: 0.29
+Nodes (4): cell(), _facts(), Escape a value for a markdown table cell.      Authored prose here includes shel, days_to_human()
+
 ### Community 118 - "task-2-brief.md"
 Cohesion: 0.67
 Nodes (6): busFactor(), classifyRepo(), daysAgo(), healthScore(), lifecycleStage(), momentum()
+
+### Community 119 - "task-3-brief.md"
+Cohesion: 0.33
+Nodes (3): lead(), Return ('A'|'B'|'=') for which repo wins a metric., winner()
 
 ### Community 122 - "task-6-brief.md"
 Cohesion: 0.33
@@ -655,19 +663,19 @@ Nodes (22): A recipe that holds up, Adjacent (deliberately not listed), By categ
 ## Knowledge Gaps
 - **1459 isolated node(s):** `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS`, `PROVIDER`, `name` (+1454 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `sleep()` connect `Tree-stump base for a Pokal` to `Community 3`, `test_prompt_outputs.py`, `Community 23`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `fmt_stars()` connect `Community 35` to `Community 32`, `task-6-brief.md`, `LLM-Driven 3D Modelling for 3D Printing — Landscape Report`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Why does `useGraph()` connect `Community 0` to `Community 12`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
-- **Why does `resolveRepos()` connect `Tree-stump base for a Pokal` to `Community 8`, `task-2-brief.md`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS` to the rest of the system?**
-  _1502 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1503 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.06077694235588972 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**

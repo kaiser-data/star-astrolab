@@ -29,6 +29,11 @@ META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 # ---- Retired from the scored set ---------------------------------------------
 # Archived upstream, so sample.mjs drops them and they resolve against nothing.
 RETIRED = {
+    "Klavis-AI/klavis": (
+        "Gateway / control plane",
+        "Archived upstream; last in the dataset 2026-11-02 (5,830★). MCP integration platform for using tools reliably at scale.",
+        "2026-11-02",
+    ),
     "browserbase/mcp-server-browserbase": (
         "Server · browser/web",
         "Archived upstream; last in the dataset 2026-07-20. Let LLMs control a cloud browser via Browserbase + Stagehand.",
@@ -53,7 +58,6 @@ TAXONOMY = {
     "Kochava-Studios/witsy": ("Client / host", "Desktop AI assistant doubling as a universal MCP client."),
 
     # Gateways / registries / control planes
-    "Klavis-AI/klavis": ("Gateway / control plane", "MCP integration platform so agents use tools reliably at scale."),
     "aipotheosis-labs/gate22": ("Gateway / control plane", "Open-source MCP gateway & control plane to govern which tools agents may use."),
     "googleapis/mcp-toolbox": ("Gateway / control plane", "Google's open MCP server for databases — one gateway fronting many DBs."),
     "oomol-lab/open-connector": ("Gateway / control plane", "Open-source auth gateway connecting 1000+ SaaS providers to agents via MCP, SDK & HTTP."),
@@ -101,7 +105,7 @@ TAXONOMY = {
     "mobile-next/mobile-mcp": ("Server · game/platform", "MCP server for mobile automation/scraping (iOS, Android, emulators)."),
 
     # Learning / reference (curated lists & curricula)
-    "punkpeye/awesome-mcp-servers": ("Learning / reference", "The flagship awesome-list of MCP servers (88k★)."),
+    "punkpeye/awesome-mcp-servers": ("Learning / reference", "The flagship awesome-list of MCP servers."),
     "wong2/awesome-mcp-servers": ("Learning / reference", "Curated list of MCP servers."),
     "microsoft/mcp-for-beginners": ("Learning / reference", "Microsoft's open curriculum teaching MCP fundamentals."),
 }
@@ -186,7 +190,7 @@ A("| Role | What it does | Tools in your stars |")
 A("|---|---|---|")
 A("| **SDK / framework** | Build servers/clients | `fastmcp`, `mcp-use`, `fastapi_mcp` |")
 A("| **Client / host** | Apps that consume servers | `mcphub.nvim`, `witsy` |")
-A("| **Gateway / control plane** | Route, secure & govern servers | `klavis`, `gate22`, `mcp-toolbox` |")
+A("| **Gateway / control plane** | Route, secure & govern servers | `gate22`, `mcp-toolbox` |")
 A("| **Servers** | Expose a capability to agents | "
   + str(n_servers) + " across browser, DB, dev-tools, code-intel, docs, game engines |")
 A("| **Learning** | Lists & curricula | `awesome-mcp-servers` (×2), `mcp-for-beginners` |")
@@ -351,22 +355,22 @@ A("| If you want… | Start with | Why |")
 A("|---|---|---|")
 guide = [
     ("To build an MCP server in Python", "`PrefectHQ/fastmcp`",
-     "The standard Pythonic framework; health 84, very active."),
+     "The standard Pythonic framework, very active."),
     ("To expose an existing FastAPI app as MCP", "`tadata-org/fastapi_mcp`",
-     "No rewrite — but note declining health (25); verify before relying on it."),
+     "No rewrite — but its health has collapsed (see the maintenance table); verify before relying on it."),
     ("A fullstack/TS way to build MCP apps", "`mcp-use/mcp-use`",
      "Build both servers and ChatGPT/Claude MCP apps."),
     ("To give an agent a real browser", "`microsoft/playwright-mcp`",
      "First-party Microsoft server; most-starred browser MCP here."),
     ("Database access for agents", "`googleapis/mcp-toolbox` or `bytebase/dbhub`",
-     "Google's multi-DB gateway (health 92) or a zero-dep single server."),
+     "Google's multi-DB gateway or a zero-dep single server."),
     ("GitHub as agent tools", "`github/github-mcp-server`",
-     "Official, Go, health 88 — issues/PRs/repos out of the box."),
+     "Official, Go — issues/PRs/repos out of the box."),
     ("Accurate, current library docs in your editor", "`upstash/context7`",
-     "56k★; pipes up-to-date docs to LLMs, killing version drift."),
+     "Pipes up-to-date docs to LLMs, killing version drift."),
     ("Semantic code editing for a coding agent", "`oraios/serena`",
-     "LSP-backed semantic retrieval & editing toolkit; health 84."),
-    ("To govern which tools agents can use", "`aipotheosis-labs/gate22` or `Klavis-AI/klavis`",
+     "LSP-backed semantic retrieval & editing toolkit."),
+    ("To govern which tools agents can use", "`aipotheosis-labs/gate22`",
      "Gateway/control-plane layer for policy & scale."),
 ]
 for want, pick, why in guide:
@@ -383,7 +387,7 @@ A("- **Selection**: word-boundary scan for `mcp` / 'model context protocol' acro
   "Many repos *mention* MCP support (agents, IDEs, gateways like litellm/Portkey) but "
   "aren't MCP-specific tools — those were excluded to keep the list about MCP itself.")
 A("- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may "
-  "lag GitHub's current state. MCP moves *very* fast — treat ages/stars as a May-2026 "
+  f"lag GitHub's current state. MCP moves *very* fast — treat ages/stars as a `{gen[:10]}` "
   "snapshot.")
 A("- Re-run after a fresh `classified.json` to refresh.")
 A("")

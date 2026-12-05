@@ -119,7 +119,8 @@ def hotness(r):
     s += (r.get("commits_90d") or 0) / 50.0
     s += {"Hot": 30, "Rising": 25, "Mature": 8, "Classic": 5,
           "Declining": -5, "Abandoned": -20}.get(r.get("lifecycle_stage"), 0)
-    s += max(0, 30 - (r.get("days_since_push") or 99))
+    dsp = r.get("days_since_push")
+    s += max(0, 30 - (dsp if dsp is not None else 99))  # 0 = pushed today, not missing
     return s
 
 def life_badge(r):
@@ -172,7 +173,9 @@ P("")
 P("1. **Agentic payments (x402).** `coinbase/x402` (payments over HTTP) + `ClawRouter` (USDC on "
   "Base & Solana) + `x402scan` — agent-to-agent stablecoin settlement, brand-new and "
   "accelerating. The most genuinely *novel* movement here.")
-P("2. **Autonomous AI trading.** `TauricResearch/TradingAgents` (82k★) and `HKUDS/AI-Trader` are "
+_ta = by_name.get("TauricResearch/TradingAgents")
+_ta_note = f" ({fmt_int(_ta['stars'])}★)" if _ta else ""
+P(f"2. **Autonomous AI trading.** `TauricResearch/TradingAgents`{_ta_note} and `HKUDS/AI-Trader` are "
   "high-momentum, and `elizaOS/eliza` ships at enormous velocity "
   f"({fmt_int(by_name['elizaOS/eliza'].get('commits_90d')) if 'elizaOS/eliza' in by_name else '—'} "
   "commits/90d).")

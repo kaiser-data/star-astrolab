@@ -45,7 +45,7 @@ Composite = 25% health + 25% adoption + 20% resilience + 15% maturity + 15% mome
 | 12 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | General assistant | **0.517** | 30,184 (▲3) | 54 | 4,772 | 8d ago | 0 | Go |
 | 13 | [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | General assistant | **0.285** | 18,305 (▲10) | 41 | 776 | 5mo ago | 0 | Rust |
 
-**Where's Hermes?** [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) lands **#3** (composite 0.821) — the **strongest functional claw** and it trails OpenClaw (#1). Health 80, bus factor 2 (vs OpenClaw's 2 — more resilient), 268,082★, very active.
+**Where's Hermes?** [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) lands **#3** (composite 0.821) — the **strongest functional claw** and it trails OpenClaw (#1). Health 80, bus factor 2 (vs OpenClaw's 2), 268,082★, very active.
 It sits just behind [`zeroclaw-labs/zeroclaw`](https://github.com/zeroclaw-labs/zeroclaw), which edges it on health (88 vs 80) and resilience (bus 3 vs 2). 
 The catch: Hermes carries **none** of the OpenClaw accessory ecosystem and is **Python-first** — so it's the natural pick if you'd rather extend in Python than TypeScript, or value NousResearch's lineage over ecosystem lock-in. See the dedicated **Hermes vs OpenClaw** report for the full head-to-head.
 
@@ -88,7 +88,7 @@ A single weight vector is easy to rig. So here's the ranking re-run under **six 
 **Read-out.**
 - **`openclaw` is the robust #1** — first under 4 of 6 profiles, mean rank 1.3, never below #2. The top spot is *not* an artifact of the chosen weights.
 - **Hermes is the stability champion of the top tier** — mean 2.8, range #2–#3; it never leaves the podium under any weighting. The most *weighting-proof* pick.
-- **OpenClaw is polarising** — #1 under adoption/hype profiles but #2 under quality-first. It's a **scale play** (raw stars + momentum), not a **quality play** (its bus-factor-1 sinks it whenever resilience is weighted).
+- **OpenClaw is polarising** — #1 under adoption/hype profiles but #2 under quality-first. It's a **scale play** (raw stars + momentum), not a **quality play** (its bus factor of 2 and health 84 weigh on it whenever resilience is weighted).
 - **`zeroclaw` is the most volatile** — #1 under one profile, #6 under others. A weighting-dependent gamble, not a safe default.
 
 ### Pareto check: which claws are never the metric-optimal pick?
@@ -116,7 +116,7 @@ Ignoring fit and weights entirely: a claw is **dominated** if another claw match
 
 ### Graph signal: centrality, clustering & the *real* network effect
 
-In the repo-similarity graph (1,138 nodes / 10,032 edges), the claws **don't form one cluster** — they scatter across **9 of 25 communities**. There is no single 'claw' neighbourhood; these are genuinely different projects that happen to share a role.
+In the repo-similarity graph (3,017 nodes / 10,032 edges), the claws **don't form one cluster** — they scatter across **9 of 48 communities**. There is no single 'claw' neighbourhood; these are genuinely different projects that happen to share a role.
 
 - **Centrality (PageRank).** Most hub-like claws: `hermes-agent` (0.0010), `openfang` (0.0006), `nullclaw` (0.0005). Note PageRank tracks *similarity* connectivity, not quality — a claw is central when many neighbours resemble it.
 - **Closest claw pair:** `nullclaw` ⇄ `openclaw` (w=0.38) — near-substitutes. The `zeroclaw` ⇄ `openclaw` edge confirms they compete for the same slot.
@@ -128,19 +128,19 @@ These claws are **not interchangeable** — they target different jobs. Use this
 
 | Claw | Type | Lang | Shines at | Skip if… |
 |---|---|---|---|---|
-| [openclaw](https://github.com/openclaw/openclaw) | General assistant | TypeScript | Your **default daily driver** — own-your-data personal assistant on any OS, with the deepest plugin/skill/router/memory ecosystem to extend in TypeScript. | you're wary of a single-maintainer core (bus 1), or you prefer Python/Rust. |
+| [openclaw](https://github.com/openclaw/openclaw) | General assistant | TypeScript | Your **default daily driver** — own-your-data personal assistant on any OS, with the deepest plugin/skill/router/memory ecosystem to extend in TypeScript. | you'd rather not track one very fast-moving core project, or you prefer Python/Rust. |
 | [zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | General assistant | Rust | **Production self-host where quality matters** — 'deploy anywhere, swap anything' infra, fully autonomous, top health & resilience. The connoisseur's pick. | you depend on OpenClaw's accessory ecosystem or want a TS codebase. |
 | [hermes-agent](https://github.com/NousResearch/hermes-agent) † | General assistant | Python | **Python-first builders** who want an agent that *learns/grows over time*, broad model interop, and NousResearch's research lineage. | you want TS or the OpenClaw plug-in ecosystem (it has neither). |
-| [claw-code](https://github.com/ultraworkers/claw-code) | Coding agent | Rust | **Bleeding-edge fast coding agent** (Rust, built on oh-my-codex) — if you chase the newest and tolerate churn. | you need stability — health 58, **0 releases**, very young. Treat as experimental. |
+| [claw-code](https://github.com/ultraworkers/claw-code) | Coding agent | Rust | **Bleeding-edge fast coding agent** (Rust, built on oh-my-codex) — if you chase the newest and tolerate churn. | you need stability: it moves fast and churns. Treat as experimental. |
 | [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) † | Coding agent | TypeScript | **Serious software engineering on big codebases** — a TUI/IDE 'pickaxe' agent harness for complex SWE and multi-tool orchestration. | you want a general life/personal assistant rather than a coding harness. |
-| [nanobot](https://github.com/HKUDS/nanobot) † | General assistant | Python | **Embedding a lightweight agent into your own tools/chats/workflows** — small Python surface, quick to wire in. | you want a full assistant *platform* or strong maintainer resilience (bus 2). |
+| [nanobot](https://github.com/HKUDS/nanobot) † | General assistant | Python | **Embedding a lightweight agent into your own tools/chats/workflows** — small Python surface, quick to wire in. | you want a full assistant *platform* or a broad maintainer bench. |
 | [eliza](https://github.com/elizaOS/eliza) † | General assistant | Java | **Always-on autonomous social agents** — Discord/Telegram/Slack bots, crypto/web3 agents, swarms, on a mature plugin framework. | you want a personal CLI/desktop assistant, not deployed autonomous bots. |
 | [nanoclaw](https://github.com/nanocoai/nanoclaw) | Secure runtime | TypeScript | **Containerized assistant with chat connectors** — WhatsApp/Telegram/Slack/Discord/Gmail, memory + scheduled jobs, on Anthropic's Agents SDK, sandboxed for safety. | you want top health or the full OpenClaw ecosystem. |
 | [NemoClaw](https://github.com/NVIDIA/NemoClaw) | Secure runtime | TypeScript | **Enterprise GPU / managed inference** — run OpenClaw *or* Hermes more securely inside NVIDIA OpenShell. | you're not on NVIDIA infra or want a simple self-host. |
 | [ironclaw](https://github.com/nearai/ironclaw) | Secure runtime | Rust | **Privacy/security-first** agent-OS — sandboxed CodeAct via WASM; good when the agent runs untrusted code and isolation matters. | you want plug-and-play or the largest community/ecosystem. |
-| [nullclaw](https://github.com/nullclaw/nullclaw) | General assistant | Zig | **Absolute minimal footprint** — the fastest/smallest autonomous infra, written in Zig, for the performance-obsessed self-hoster. | you want ecosystem, plugins, or a larger community (7.6k★, bus 1). |
+| [nullclaw](https://github.com/nullclaw/nullclaw) | General assistant | Zig | **Absolute minimal footprint** — the fastest/smallest autonomous infra, written in Zig, for the performance-obsessed self-hoster. | you want ecosystem, plugins, or a larger community. |
 | [picoclaw](https://github.com/sipeed/picoclaw) | General assistant | Go | **Edge / embedded / SBC** deployments — a tiny, fast, single Go binary to automate mundane tasks cheaply, anywhere. | you need a rich plugin ecosystem or heavy multi-agent orchestration. |
-| [openfang](https://github.com/RightNow-AI/openfang) | General assistant | Rust | **MCP-native Agent-OS** — pick it if Model Context Protocol tooling is your backbone (Rust). | bus factor 1 + ~20d-stale pushes concern you, or you want TS. |
+| [openfang](https://github.com/RightNow-AI/openfang) | General assistant | Rust | **MCP-native Agent-OS** — pick it if Model Context Protocol tooling is your backbone (Rust). | its maintenance signals (see the watch-outs below) concern you, or you want TS. |
 
 ## The one thing the score can't measure: network effect
 
@@ -166,10 +166,10 @@ These claws are **not interchangeable** — they target different jobs. Use this
 - **nanocoai/nanoclaw** — bus factor 1 (single-maintainer risk).
 - **nearai/ironclaw** — health 57; bus factor 1 (single-maintainer risk).
 - **nullclaw/nullclaw** — 58d since last push; bus factor 1 (single-maintainer risk).
-- **sipeed/picoclaw** — health 54; bus factor 0 (single-maintainer risk).
-- **RightNow-AI/openfang** — health 41; 156d since last push; bus factor 0 (single-maintainer risk).
+- **sipeed/picoclaw** — health 54; no commits in the last 90 days (bus factor 0).
+- **RightNow-AI/openfang** — health 41; 156d since last push; no commits in the last 90 days (bus factor 0).
 
-> Heads-up: `openagen/zeroclaw` (1.9k★, ~79d stale) is an **older, different** project from the healthy **`zeroclaw-labs/zeroclaw`** ranked above — don't confuse them.
+> Heads-up: `openagen/zeroclaw` (1,913★, 8mo since last push) is an **older, different** project from the healthy **`zeroclaw-labs/zeroclaw`** ranked above — don't confuse them.
 
 ## Methodology & caveats
 

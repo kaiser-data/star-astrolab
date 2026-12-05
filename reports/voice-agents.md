@@ -316,6 +316,7 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 
 | Project | Category | Why it left | Metrics as of |
 |---|---|---|---|
+| [`microsoft/foundry-local`](https://github.com/microsoft/foundry-local) | Voice-capable runtime / serving | Repo returns 404 on GitHub since late Nov 2026; last in the dataset 2026-11-16 (2,654★). Microsoft's local runtime bundling Whisper speech-to-text. | 2026-11-16 |
 | [`supertone-inc/supertonic`](https://github.com/supertone-inc/supertonic) | Text-to-speech / TTS | Archived upstream 2026-09 and renamed to `supertone-oss-archive/supertonic`; last in the dataset 2026-09-06. Lightning-fast on-device multilingual TTS via ONNX — still usable, no longer developed. | 2026-09-06 |
 
 <sub>Tools covered: 29 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

@@ -3,15 +3,16 @@
   "title": "Token-Savings & Context-Efficiency Tooling",
   "file": "token-savings.md",
   "category": "AI / Efficiency",
-  "summary": "14 token-savings tools (539,311\u2605), organized by workload \u2014 coding agents/codebases, generation/prompting, retrieval/RAG, long-running memory, and model-level. Includes a stacking guide and risk flags.",
-  "tool_count": 14,
-  "total_stars": 539311,
+  "summary": "15 token-savings tools (541,606\u2605), organized by workload \u2014 coding agents/codebases, generation/prompting, retrieval/RAG, long-running memory, and model-level. Includes a stacking guide and risk flags.",
+  "tool_count": 15,
+  "total_stars": 541606,
   "categories": {
-    "Coding": 7,
+    "Coding": 8,
     "Generation": 1,
     "Retrieval": 3,
     "Memory": 1,
-    "Model-level": 1
+    "Model-level": 1,
+    "Methodology": 1
   },
   "top_tools": [
     {

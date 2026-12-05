@@ -218,7 +218,7 @@ P("")
 # --- Caveats
 P("## Caveats")
 P("")
-P("- **Snapshot-bound** to the May-2026 dataset; crypto tooling moves weekly. Re-verify before "
+P(f"- **Snapshot-bound** to the `{gen[:10]}` dataset; crypto tooling moves weekly. Re-verify before "
   "wiring anything that touches funds.")
 P("- **Skills ≠ audited.** `awesome-*` lists and MCP servers are starting points, not vetted "
   "dependencies — review any tool that signs transactions or holds keys.")

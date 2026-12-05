@@ -81,7 +81,7 @@ THEMES = [
         "them. Big mixture-of-experts models are being squeezed onto consumer machines, and "
         "the repos doing it are among the fastest relative movers in the dataset.",
         ["JustVugg/colibri", "lyogavin/airllm", "ggml-org/llama.cpp",
-         "Mesh-LLM/mesh-llm", "microsoft/foundry-local"],
+         "Mesh-LLM/mesh-llm"],
     ),
     (
         "Token economics became a product category",
@@ -134,6 +134,11 @@ name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
 node_for = make_node_for(nodes_by_id, name_to_nodeid)
 
 snap_files = sorted(f for f in os.listdir(SNAPSHOT_DIR) if f.endswith(".json"))
+# Only snapshots up to the dataset's own vintage: replaying older data must not
+# trend against snapshots from its future.
+VINTAGE = (cl.get("generatedAt") or "")[:10]
+if VINTAGE:
+    snap_files = [f for f in snap_files if f[:10] <= VINTAGE]
 if len(snap_files) < 2:
     # Nothing to trend against yet — a legitimate no-op, not a failure. Exit 0 so
     # build_index.py doesn't count this as a broken generator.
@@ -147,6 +152,11 @@ for f in snap_files:
 
 dates = list(snaps.keys())
 NEWEST, OLDEST = dates[-1], dates[0]
+if VINTAGE and NEWEST != VINTAGE:
+    # build_index.py snapshots before generating, so this only happens on a
+    # standalone run after a refresh. Say so instead of trending stale data.
+    print(f"  note: newest snapshot {NEWEST} predates the dataset ({VINTAGE}); "
+          "run build_index.py (it snapshots first) for an up-to-date board")
 
 
 def days_between(a, b):
@@ -197,16 +207,20 @@ breakouts = sorted(
 )
 sustained = sorted(longrun, key=lambda x: -x[2])
 
-prev_names = set(snaps[PREV]["repos"])
+# Entrants and departures diff against the *immediately* previous snapshot, not the
+# widened PREV: "new since the last refresh" must mean the last refresh. (Against a
+# widened baseline, repos already present in dates[-2] were miscounted as new.)
+LAST = dates[-2]
+prev_names = set(snaps[LAST]["repos"])
 entrants = sorted(
     [n for n in by_name if n not in prev_names],
     key=lambda n: -(by_name[n].get("stars") or 0),
 )
 
-newly_archived_now = [
-    name for name, cur in snaps[NEWEST]["repos"].items()
-    if cur.get("archived") and (snaps[PREV]["repos"].get(name) or {}).get("archived") is False
-]
+# sample.mjs drops archived repos before classification, so snapshots never carry
+# archived=true. A repo that was in the last snapshot and is gone now was archived,
+# renamed, deleted or unstarred — report it as a departure.
+departed = sorted(n for n in snaps[LAST]["repos"] if n not in by_name)
 
 # Repos that were climbing over the long window but have decelerated since.
 # Testing for zero recent gain is useless on a multi-week window — almost
@@ -276,10 +290,11 @@ if BASELINE_WAS_WIDENED:
 A(f"- **{fmt_int(len([r for r in recent if r[1] > 0]))} repos gained stars** in the recent window, "
   f"adding **{fmt_int(total_gain)}★** between them.")
 if entrants:
-    A(f"- **{len(entrants)} repos are new to the dataset** since the last refresh — newly starred, "
+    A(f"- **{len(entrants)} repos are new to the dataset** since the last refresh (`{LAST}`) — newly starred, "
       f"so they have no baseline to diff and are listed separately.")
-if newly_archived_now:
-    A(f"- **{len(newly_archived_now)} repos were archived** during this window — see *Cooling off*.")
+if departed:
+    A(f"- **{len(departed)} repos left the dataset** since `{LAST}` (archived, renamed or "
+      f"unstarred) — see *Cooling off*.")
 A(f"- **Measured, not estimated.** `classified.json` carries a `momentum` field, but it is a "
   f"lifetime-stars/day proxy (its own source comment calls it \"a serviceable proxy\"). "
   f"Everything below is observed snapshot-to-snapshot movement over a known number of days.")
@@ -363,13 +378,13 @@ for theme, blurb, members in THEMES:
     for m in sorted(present_members, key=lambda x: -(recent_by_name.get(x, 0))):
         r = by_name[m]
         g = recent_by_name.get(m)
-        mv = f"+{fmt_int(g)}★ in {RECENT_DAYS}d" if g else "new to the dataset"
+        mv = f"+{fmt_int(g)}★ in {RECENT_DAYS}d" if g is not None else "new to the dataset"
         A(f"- **[{m}]({r['url']})** · {fmt_int(r['stars'])}★ · {mv}  ")
         A(f"  {(r.get('description') or '—').strip()}")
     A("")
 
 # --- New entrants
-A("## New entrants — newly starred since the last refresh")
+A(f"## New entrants — newly starred since the last refresh (`{LAST}`)")
 A("")
 A("These joined the dataset during this window, so they have no baseline to diff. "
   "They are what *you* just found interesting, which is its own kind of trend signal.")
@@ -407,9 +422,9 @@ if cooling:
 else:
     A("- _Nothing that was climbing has decelerated meaningfully in this window._")
 A("")
-if newly_archived_now:
-    A(f"**Archived during this window** ({len(newly_archived_now)}): "
-      + ", ".join(f"`{n}`" for n in sorted(newly_archived_now)))
+if departed:
+    A(f"**Left the dataset since `{LAST}`** ({len(departed)}: archived upstream, renamed or "
+      "unstarred): " + ", ".join(f"`{n}`" for n in departed))
     A("")
 
 # --- Graph analysis
@@ -501,7 +516,7 @@ featured = list(dict.fromkeys(
     [n for n, *_ in risers[:TOP_N]]
     + [b[0] for b in breakouts[:TOP_N]]
     + [n for n, *_ in sustained[:TOP_N]]
-    + entrants
+    + entrants[:40]
     + [c[0] for c in cooling[:15]]
 ))
 featured = [n for n in featured if n in by_name]

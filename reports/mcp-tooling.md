@@ -27,7 +27,7 @@
 |---|---|---|
 | **SDK / framework** | Build servers/clients | `fastmcp`, `mcp-use`, `fastapi_mcp` |
 | **Client / host** | Apps that consume servers | `mcphub.nvim`, `witsy` |
-| **Gateway / control plane** | Route, secure & govern servers | `klavis`, `gate22`, `mcp-toolbox` |
+| **Gateway / control plane** | Route, secure & govern servers | `gate22`, `mcp-toolbox` |
 | **Servers** | Expose a capability to agents | 25 across browser, DB, dev-tools, code-intel, docs, game engines |
 | **Learning** | Lists & curricula | `awesome-mcp-servers` (×2), `mcp-for-beginners` |
 
@@ -237,7 +237,7 @@ _Drive game engines and mobile/desktop platforms._
 _Where the ecosystem is catalogued and taught._
 
 - **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** · 98,781★ · — · Mature  
-  The flagship awesome-list of MCP servers (88k★).  
+  The flagship awesome-list of MCP servers.  
   <sub>topics: ai, mcp</sub>
 - **[microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)** · 17,798★ · Jupyter Notebook · Mature  
   Microsoft's open curriculum teaching MCP fundamentals.  
@@ -356,21 +356,21 @@ Bus factor = commit concentration (1 = single-maintainer risk). MCP servers are 
 
 | If you want… | Start with | Why |
 |---|---|---|
-| To build an MCP server in Python | `PrefectHQ/fastmcp` | The standard Pythonic framework; health 84, very active. |
-| To expose an existing FastAPI app as MCP | `tadata-org/fastapi_mcp` | No rewrite — but note declining health (25); verify before relying on it. |
+| To build an MCP server in Python | `PrefectHQ/fastmcp` | The standard Pythonic framework, very active. |
+| To expose an existing FastAPI app as MCP | `tadata-org/fastapi_mcp` | No rewrite — but its health has collapsed (see the maintenance table); verify before relying on it. |
 | A fullstack/TS way to build MCP apps | `mcp-use/mcp-use` | Build both servers and ChatGPT/Claude MCP apps. |
 | To give an agent a real browser | `microsoft/playwright-mcp` | First-party Microsoft server; most-starred browser MCP here. |
-| Database access for agents | `googleapis/mcp-toolbox` or `bytebase/dbhub` | Google's multi-DB gateway (health 92) or a zero-dep single server. |
-| GitHub as agent tools | `github/github-mcp-server` | Official, Go, health 88 — issues/PRs/repos out of the box. |
-| Accurate, current library docs in your editor | `upstash/context7` | 56k★; pipes up-to-date docs to LLMs, killing version drift. |
-| Semantic code editing for a coding agent | `oraios/serena` | LSP-backed semantic retrieval & editing toolkit; health 84. |
-| To govern which tools agents can use | `aipotheosis-labs/gate22` or `Klavis-AI/klavis` | Gateway/control-plane layer for policy & scale. |
+| Database access for agents | `googleapis/mcp-toolbox` or `bytebase/dbhub` | Google's multi-DB gateway or a zero-dep single server. |
+| GitHub as agent tools | `github/github-mcp-server` | Official, Go — issues/PRs/repos out of the box. |
+| Accurate, current library docs in your editor | `upstash/context7` | Pipes up-to-date docs to LLMs, killing version drift. |
+| Semantic code editing for a coding agent | `oraios/serena` | LSP-backed semantic retrieval & editing toolkit. |
+| To govern which tools agents can use | `aipotheosis-labs/gate22` | Gateway/control-plane layer for policy & scale. |
 
 ## Methodology & caveats
 
 - **Source**: `data/classified.json` + `public/data/graph.json`. No external calls; fully reproducible.
 - **Selection**: word-boundary scan for `mcp` / 'model context protocol' across name/description/topics/README, then manual curation into roles + server domains. Many repos *mention* MCP support (agents, IDEs, gateways like litellm/Portkey) but aren't MCP-specific tools — those were excluded to keep the list about MCP itself.
-- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. MCP moves *very* fast — treat ages/stars as a May-2026 snapshot.
+- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. MCP moves *very* fast — treat ages/stars as a `2026-12-05` snapshot.
 - Re-run after a fresh `classified.json` to refresh.
 
 ### Retired from the scored set
@@ -379,6 +379,7 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 
 | Project | Category | Why it left | Metrics as of |
 |---|---|---|---|
+| [`Klavis-AI/klavis`](https://github.com/Klavis-AI/klavis) | Gateway / control plane | Archived upstream; last in the dataset 2026-11-02 (5,830★). MCP integration platform for using tools reliably at scale. | 2026-11-02 |
 | [`browserbase/mcp-server-browserbase`](https://github.com/browserbase/mcp-server-browserbase) | Server · browser/web | Archived upstream; last in the dataset 2026-07-20. Let LLMs control a cloud browser via Browserbase + Stagehand. | 2026-07-20 |
 | [`storybookjs/mcp`](https://github.com/storybookjs/mcp) | Server · dev-tooling | Archived upstream 2026-09; last in the dataset 2026-09-06. Storybook's MCP server for component-driven workflows. | 2026-09-06 |
 

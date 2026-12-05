@@ -81,7 +81,7 @@ TAXONOMY = {
     "mem0ai/mem0": (VECTOR_MEM, "The most deployed memory layer: message lists in, extracted facts out, with add/search/update/delete semantics over a vector store."),
     "MemPalace/mempalace": (VECTOR_MEM, "Benchmark-led open memory system — competes explicitly on published memory-benchmark scores."),
     "letta-ai/letta": (VECTOR_MEM, "The MemGPT lineage: stateful agents with self-editing memory blocks and an explicit context-window manager."),
-    "vectorize-io/hindsight": (VECTOR_MEM, "Agent memory framed as *learning* — distilling repeated experience into reusable guidance rather than storing transcripts."),
+    "hindsightai/hindsight": (VECTOR_MEM, "Agent memory framed as *learning* — distilling repeated experience into reusable guidance rather than storing transcripts."),
     "TencentCloud/TencentDB-Agent-Memory": (VECTOR_MEM, "Team-level memory hub turning conversations, docs and code into reusable memory types — one of the few explicitly org-scoped rather than user-scoped."),
     "memvid/memvid": (VECTOR_MEM, "Serverless single-file memory layer — trades pipeline complexity for a portable artifact."),
     "MemoriLabs/Memori": (VECTOR_MEM, "LLM-agnostic memory infrastructure that turns agent execution and conversation into structured, queryable state."),
@@ -753,7 +753,7 @@ def isolation_verdict(name):
     fading = act in ("slowing", "stale") or (by_name[name].get("commits_90d") or 0) < 10
     if deg >= 5 and not fading:
         return ("**Artifact, not a signal** — well connected in the wider graph, just not to "
-                "these 38. Different neighbourhood, not a dead end.")
+                f"these {len(present)}. Different neighbourhood, not a dead end.")
     if deg >= 5 and fading:
         return ("**Watch** — connected elsewhere, but its own activity is fading. The risk is "
                 "maintenance, not obscurity.")
@@ -767,16 +767,17 @@ for n in sorted(isolated, key=lambda x: -by_name[x]["stars"]):
     A(f"| `{n}` | {fmt_int(by_name[n]['stars'])} | {TAXONOMY[n][0]} | "
       f"{activity_label(by_name[n])} | {full_degree(n)} | {isolation_verdict(n)} |")
 A("")
-A("**My read, and a correction to the obvious one.** The tempting story — *isolated in a "
-  "crowded category means unexploited angle* — does not survive contact with the data here. "
-  "Every isolated tool above still has "
-  f"{min(full_degree(n) for n in isolated)}–{max(full_degree(n) for n in isolated)} edges in "
-  "the full graph. They are not isolated in the ecosystem; they are isolated *in this "
-  "report's slice of it*, because this graph's edges come from shared topics and shared "
-  "contributors, and a Microsoft research repo simply does not share either with a "
-  "single-maintainer MCP server. `microsoft/graphrag` is the proof: the most-copied approach "
-  "in the whole category, and it shows up here with zero in-report edges. Calling that an "
-  "unexploited angle would be a metric artifact dressed up as an insight.")
+if isolated:  # min()/max() below need at least one isolated tool
+    A("**My read, and a correction to the obvious one.** The tempting story — *isolated in a "
+      "crowded category means unexploited angle* — does not survive contact with the data here. "
+      "Every isolated tool above still has "
+      f"{min(full_degree(n) for n in isolated)}–{max(full_degree(n) for n in isolated)} edges in "
+      "the full graph. They are not isolated in the ecosystem; they are isolated *in this "
+      "report's slice of it*, because this graph's edges come from shared topics and shared "
+      "contributors, and a Microsoft research repo simply does not share either with a "
+      "single-maintainer MCP server. `microsoft/graphrag` is the proof: the most-copied approach "
+      "in the whole category, and it shows up here with zero in-report edges. Calling that an "
+      "unexploited angle would be a metric artifact dressed up as an insight.")
 A("")
 fading_iso = [n for n in isolated
               if activity_label(by_name[n]) in ("slowing", "stale")

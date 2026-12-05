@@ -9,6 +9,8 @@ Build the reports index consumed by the web app's Reports tab.
 Run: python3 scripts/reports/build_index.py
 """
 import glob
+import re
+from datetime import datetime, timezone
 import json
 import os
 import shutil
@@ -76,14 +78,17 @@ def run_generators():
     that ever runs the generators. Six entries drifted unnoticed that way. The
     warnings are surfaced per-generator now and summarised by the caller.
 
-    Returns (failed, drift) where drift is [(generator, warning line), …].
+    Returns (failed, drift, skipped) where drift is [(generator, warning line), …]
+    and skipped lists generators that are missing or produced no output.
     """
     failed = []
     drift = []
+    skipped = []
     for g in GENERATORS:
         path = os.path.join(HERE, g)
         if not os.path.exists(path):
             print(f"  skip (missing): {g}")
+            skipped.append(g)
             continue
         print(f"  running {g} …")
         proc = subprocess.run([sys.executable, path], cwd=ROOT,
@@ -96,12 +101,16 @@ def run_generators():
                 print(f"      {line}")
             failed.append(g)
             continue
+        # A generator may exit 0 without writing anything (e.g. trending-now with
+        # too little history); its previous output must then be flagged stale.
+        if "skipping" in (proc.stdout or ""):
+            skipped.append(g)
         for line in (proc.stdout or "").splitlines():
             line = line.strip()
             if line.startswith("WARNING"):
                 print(f"  ⚠ {g}: {line}")
                 drift.append((g, line))
-    return failed, drift
+    return failed, drift, skipped
 
 def created_date(md_file):
     """First git commit date (YYYY-MM-DD) of a report's markdown.
@@ -140,6 +149,8 @@ def make_charts(meta):
         with open(os.path.join(ASSETS_DIR, name), "w") as f:
             f.write(svg)
         imgs.append(f"![{top_title}](assets/{name})")
+    else:
+        _remove_stale_chart(f"{meta['slug']}-top-tools.svg")
     cats = {k: v for k, v in (meta.get("categories") or {}).items() if v}
     cat_title = meta.get("chart_cat_title") or "Tools per category"
     if len(cats) >= 3:
@@ -149,14 +160,47 @@ def make_charts(meta):
         with open(os.path.join(ASSETS_DIR, name), "w") as f:
             f.write(svg)
         imgs.append(f"![{cat_title}](assets/{name})")
+    else:
+        _remove_stale_chart(f"{meta['slug']}-categories.svg")
     return imgs
+
+
+def _remove_stale_chart(name):
+    """Delete a chart this run no longer qualifies for, here and in public/.
+
+    Otherwise copytree keeps publishing the old SVG and an already-injected
+    image line keeps pointing at it.
+    """
+    for d in (ASSETS_DIR, os.path.join(PUBLIC_DIR, "assets")):
+        p = os.path.join(d, name)
+        if os.path.exists(p):
+            os.remove(p)
+
+
+CHART_LINE = re.compile(r"!\[[^\]]*\]\(assets/[^)]+-(top-tools|categories)\.svg\)")
 
 
 def inject_charts(md_path, imgs):
     """Insert chart images after the intro blockquote of a generated report."""
     with open(md_path) as f:
         lines = f.read().split("\n")
-    if not imgs or any("](assets/" in l for l in lines):
+    # Replace rather than skip: drop chart lines from an earlier build (and the
+    # blank line after each) so a newly qualified or dropped chart is reflected.
+    cleaned = []
+    skip_blank = False
+    for l in lines:
+        if CHART_LINE.fullmatch(l.strip()):
+            skip_blank = True
+            continue
+        if skip_blank and l.strip() == "":
+            skip_blank = False
+            continue
+        skip_blank = False
+        cleaned.append(l)
+    lines = cleaned
+    if not imgs:
+        with open(md_path, "w") as f:
+            f.write("\n".join(lines))
         return
     # skip the H1, then the first blockquote block; insert after its blank line
     i = 0
@@ -170,7 +214,7 @@ def inject_charts(md_path, imgs):
         f.write("\n".join(lines))
 
 
-def build():
+def build(failed=()):
     os.makedirs(PUBLIC_DIR, exist_ok=True)
     os.makedirs(ASSETS_DIR, exist_ok=True)
     metas = []
@@ -184,6 +228,12 @@ def build():
         # Stable creation date (first commit) alongside the rolling `generated`;
         # persisted into the sidecar so the app can sort by it.
         meta["created"] = created_date(meta["file"]) or meta.get("created") or meta["generated"]
+        # A generator that crashed left last run's files behind: still publish
+        # them, but flag them so the index doesn't present old numbers as fresh.
+        if os.path.basename(meta.get("generator", "")) in failed:
+            meta["stale"] = True
+        else:
+            meta.pop("stale", None)
         with open(mp, "w") as f:
             json.dump(meta, f, indent=2)
         inject_charts(md_src, make_charts(meta))
@@ -198,7 +248,7 @@ def build():
     # Sort by tool_count desc so the biggest landscapes lead.
     metas.sort(key=lambda m: -m.get("tool_count", 0))
     index = {
-        "generated": metas[0]["generated"] if metas else None,
+        "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "count": len(metas),
         "reports": metas,
     }
@@ -212,7 +262,7 @@ if __name__ == "__main__":
     subprocess.run([sys.executable, os.path.join(HERE, "snapshot.py")],
                    check=True, cwd=ROOT)
     print("Regenerating reports…")
-    failed, drift = run_generators()
+    failed, drift, skipped = run_generators()
 
     # Prompt generators run between the report generators and build(). build()
     # injects charts and copies each report to public/reports/ in the SAME loop,
@@ -225,7 +275,7 @@ if __name__ == "__main__":
     inject_cross_links()
 
     print("Building index…")
-    build()
+    build(failed=set(failed) | set(skipped))
     build_prompts_index()
     if drift:
         # Not fatal: a curated repo going archived or renamed is normal upstream

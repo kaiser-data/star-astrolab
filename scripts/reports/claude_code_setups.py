@@ -219,8 +219,10 @@ for c in ORDER:
     if cats.get(c):
         A(f"  - **{c}** ({len(cats[c])}): "
           + ", ".join(f"`{x.split('/')[-1]}`" for x in sorted(cats[c], key=lambda x: -by_name[x]['stars'])))
-A("- **Skills are the leverage point.** `obra/superpowers` (the most-starred repo in this "
-  "whole set) and `anthropics/skills` replace most always-on `CLAUDE.md` prose with "
+_sp = by_name.get("obra/superpowers")
+_sp_note = f" ({fmt_int(_sp['stars'])}★)" if _sp else ""
+A(f"- **Skills are the leverage point.** `obra/superpowers`{_sp_note} "
+  "and `anthropics/skills` replace most always-on `CLAUDE.md` prose with "
   "on-demand expertise — cheaper *and* sharper.")
 A("- **Token-saving is now a stack, not a setting.** A proxy (`rtk`), a leaner code-search "
   "(`semble`, ~98% fewer tokens than reading files), output compression (`headroom`), and a "

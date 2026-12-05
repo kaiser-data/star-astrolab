@@ -716,20 +716,38 @@ for n in sorted(present, key=lambda x: -(by_name[x].get("health_score") or 0)):
 A("")
 A("Watch items:")
 A("")
-A("- **`ghostty-org/ghostling`** is Declining (78d since push, 4 commits in 90d, bus "
-  "factor 1) — it is a libghostty demo, not a terminal to depend on. The project you "
-  "want starred is `ghostty-org/ghostty`.")
-A("- **`dagger/container-use`** is Declining (60d since push, 1 commit in 90d) despite "
-  "being the isolation story for parallel agents — there is no maintained replacement "
-  "in your stars.")
-A("- **`gnachman/iTerm2`** and **`tmux/tmux`** are both healthy but bus-factor 1, with "
-  "top-author shares of 93% and 67%. Decade-old projects with one hand on the wheel.")
-A("- **`herdrdev/herdr`** is the interesting risk: 25,579★ in 137 days, 994 commits in "
-  "90d, 26 contributors — but bus factor 1 and a category (agent multiplexers) with a "
-  "dozen competitors. High upside, high churn. Its scorecard marks here come from its "
-  "own README (background server, pane state marking, socket API, Windows beta), not "
-  "from hands-on testing or a third-party review — the weakest evidence base of any "
-  "headline recommendation in this report.")
+# Watch items are computed from the same metrics as the table above, so a repo that
+# recovers (or collapses) changes its line instead of contradicting the table.
+def _facts(n):
+    r = by_name[n]
+    tas = r.get("top_author_share")
+    return (f"{r.get('lifecycle_stage', '—')}, {days_to_human(r.get('days_since_push'))} since "
+            f"push, {r.get('commits_90d') or 0} commits and {r.get('unique_authors_90d') or 0} "
+            f"authors in 90d, bus factor {r.get('bus_factor')}"
+            + (f", top-author share {tas:.0%}" if isinstance(tas, (int, float)) and r.get("commits_90d") else ""))
+def _weak(n):
+    r = by_name.get(n)
+    return r is not None and (r.get("lifecycle_stage") in ("Declining", "Abandoned")
+                              or (r.get("days_since_push") or 0) > 60)
+if _weak("ghostty-org/ghostling"):
+    A(f"- **`ghostty-org/ghostling`** ({_facts('ghostty-org/ghostling')}) is a libghostty "
+      "demo, not a terminal to depend on. The project you want starred is `ghostty-org/ghostty`.")
+if _weak("dagger/container-use"):
+    A(f"- **`dagger/container-use`** ({_facts('dagger/container-use')}) is losing momentum "
+      "despite being the isolation story for parallel agents — there is no maintained "
+      "replacement in your stars.")
+_solo = [n for n in ("gnachman/iTerm2", "tmux/tmux") if n in by_name and by_name[n].get("bus_factor") == 1]
+if _solo:
+    A("- " + " and ".join(f"**`{n}`** ({_facts(n)})" for n in _solo)
+      + ": decade-old projects with one hand on the wheel.")
+if "herdrdev/herdr" in by_name:
+    _h = by_name["herdrdev/herdr"]
+    A(f"- **`herdrdev/herdr`** is the interesting risk: {fmt_int(_h['stars'])}★ in "
+      f"{days_to_human(_h.get('age_days'))} ({_facts('herdrdev/herdr')}), in a category "
+      "(agent multiplexers) with a dozen competitors. High upside, high churn. Its scorecard "
+      "marks here come from its own README (background server, pane state marking, socket "
+      "API, Windows beta), not from hands-on testing or a third-party review — the weakest "
+      "evidence base of any headline recommendation in this report.")
 A("- **Outside the dataset**, four load-bearing pieces are stale: "
   "`tmux-plugins/tmux-resurrect` (~2y, and it's the reboot-persistence story), "
   "`ekzhang/sshx` (>1y, and it's network-exposed), `ConEmu/ConEmu` (>1y), and "

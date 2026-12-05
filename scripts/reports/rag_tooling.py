@@ -29,6 +29,11 @@ META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 # ---- Curated taxonomy --------------------------------------------------------
 # ---- Retired from the scored set (archived upstream) -------------------------
 RETIRED = {
+    "marqo-ai/marqo": (
+        "Vector DB / search",
+        "Archived upstream; last in the dataset 2026-11-23 (5,025★). End-to-end vector search that bundled embedding inference (text + image).",
+        "2026-11-23",
+    ),
     "airweave-ai/airweave": (
         "RAG framework / engine",
         "Archived upstream; last in the dataset 2026-08-28. Context-retrieval layer that syncs apps/DBs into agent-queryable knowledge.",
@@ -60,7 +65,6 @@ TAXONOMY = {
     "lancedb/lancedb": ("Vector DB / search", "Embedded, serverless vector DB (columnar/Lance format); zero-ops local RAG."),
     "microsoft/graphrag": ("RAG framework / engine", "Microsoft's reference GraphRAG — LLM-built entity graph + community summaries over a corpus."),
     "neuml/txtai": ("RAG framework / engine", "All-in-one embeddings DB + RAG + workflows in one package."),
-    "marqo-ai/marqo": ("Vector DB / search", "End-to-end vector search that bundles embedding inference (text + image)."),
     "manticoresoftware/manticoresearch": ("Vector DB / search", "Full-text, vector and hybrid search in one SQL-speaking engine — a lighter Elasticsearch alternative with real-time indexing."),
 
     # Ingestion / parsing / chunking
@@ -318,13 +322,13 @@ A("| If you want… | Start with | Why |")
 A("|---|---|---|")
 guide = [
     ("A batteries-included RAG app over your docs", "`infiniflow/ragflow`",
-     "Most-starred engine here (health 96); strong document parsing + chunking out of the box."),
+     "Most-starred engine here; strong document parsing + chunking out of the box."),
     ("A composable toolkit to build custom RAG", "`run-llama/llama_index` or `deepset-ai/haystack`",
      "Mature libraries; connectors, indices, and pipeline primitives."),
     ("Graph-structured / multi-hop retrieval", "`HKUDS/LightRAG`",
      "Fast GraphRAG; builds an entity graph over chunks."),
     ("A production vector store at scale", "`qdrant/qdrant`",
-     "High-performance Rust vector DB; health 88, widely deployed."),
+     "High-performance Rust vector DB, widely deployed."),
     ("RAG with zero new infrastructure", "`pgvector/pgvector`",
      "Adds vector search to the Postgres you already run."),
     ("Best document parsing for ingestion", "`Unstructured-IO/unstructured` (+ `PaddleOCR`)",

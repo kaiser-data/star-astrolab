@@ -142,7 +142,7 @@ def best_in(cat, **filters):
         r = by_name[n]
         if filters.get("min_health") and (r.get("health_score") or 0) < filters["min_health"]:
             return False
-        if filters.get("fresh") and (r.get("days_since_push") or 999) > 45:
+        if filters.get("fresh") and (r["days_since_push"] if r.get("days_since_push") is not None else 999) > 45:
             return False
         return True
     pool = [n for n in pool if ok(n)]
@@ -257,8 +257,12 @@ if risky:
         A(f"| [{n}]({r['url']}) | {r.get('health_score','—')} | {r.get('lifecycle_stage','—')} | "
           f"{days_to_human(r.get('days_since_push'))} ago | {'; '.join(note)} |")
     A("")
-    A("> Note: `openagen/zeroclaw` (1.9k★, 70d stale) is a *different, older* project than "
-      "the healthy **`zeroclaw-labs/zeroclaw`** (h93) recommended above — don't confuse them.")
+    _oz, _zl = by_name.get("openagen/zeroclaw"), by_name.get("zeroclaw-labs/zeroclaw")
+    _oz_meta = (f" ({fmt_int(_oz['stars'])}★, {days_to_human(_oz.get('days_since_push'))} since last push)"
+                if _oz else "")
+    _zl_meta = f" (health {_zl.get('health_score')})" if _zl else ""
+    A(f"> Note: `openagen/zeroclaw`{_oz_meta} is a *different, older* project than "
+      f"**`zeroclaw-labs/zeroclaw`**{_zl_meta} recommended above — don't confuse them.")
 else:
     A("- _Nothing flagged._")
 A("")
@@ -325,7 +329,7 @@ A("- **Selection**: scan for `openclaw` / `clawd*` / `moltbot` across "
   "OpenClaw-specific ones appear here.")
 A("- **Metrics** (health, lifecycle, bus_factor, days_since_push) are precomputed at "
   "snapshot time. **OpenClaw moves extremely fast** — treat all ages/stars as a "
-  "May-2026 snapshot and re-verify before adopting.")
+  f"`{gen[:10]}` snapshot and re-verify before adopting.")
 A("- Re-run after a fresh `classified.json` to refresh.")
 A("")
 for _line in retired_rows(RETIRED, by_name):
@@ -337,13 +341,9 @@ with open(OUT, "w") as f:
 
 # --- Sidecar meta -------------------------------------------------------------
 top = sorted(present, key=lambda x: -by_name[x]["stars"])[:5]
-card_cats = {
-    "Alternatives": len(cats.get("Alternative agent / OS", [])),
-    "Hosting": len(cats.get("Hosting / secure runtime", [])),
-    "Skills": len(cats.get("Skills / directory", [])),
-    "UIs": len(cats.get("Desktop / orchestration", [])),
-    "Specialized": len(cats.get("Specialized agent", [])),
-}
+# Every taxonomy category, so the "Tools per category" chart doesn't silently drop
+# Core / Routing / Memory / Observability.
+card_cats = {c: len(cats.get(c, [])) for c in order}
 meta = {
     "slug": SLUG,
     "title": TITLE,

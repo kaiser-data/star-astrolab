@@ -11,14 +11,14 @@
 
 ## Executive summary
 
-- **42 video-making tools** in your stars (**1,642,477★** combined), arranged along the way a film is made:
+- **45 video-making tools** in your stars (**1,751,656★** combined), arranged along the way a film is made:
   - **Real footage** (4): `scrcpy`, `playwright`, `gitlogue`, `reelbird`
   - **Generated b-roll** (9): `ComfyUI`, `diffusers`, `Wan2.2`, `WanGP`, `LTX-2`, `seedance-2.0`, `FastVideo`, `LightX2V`, `LTX-Desktop`
-  - **Narration (TTS)** (10): `VoiceStudio`, `voicebox`, `VibeVoice`, `VoxCPM`, `fish-speech`, `chatterbox`, `index-tts`, `F5-TTS`, `Qwen3-TTS`, `pocket-tts`
-  - **Music & sound** (2): `heartlib`, `openverse`
+  - **Narration (TTS)** (11): `VoiceStudio`, `voicebox`, `VibeVoice`, `VoxCPM`, `fish-speech`, `chatterbox`, `index-tts`, `F5-TTS`, `Qwen3-TTS`, `pocket-tts`, `mlx-audio`
+  - **Music & sound** (3): `ACE-Step-1.5`, `heartlib`, `openverse`
   - **Listening & QA** (4): `faster-whisper`, `whisperX`, `claude-video`, `earshot`
   - **Edit & render** (8): `OpenCut`, `hyperframes`, `remotion`, `anime`, `manim`, `motion`, `filmcraft`, `Math-To-Manim`
-  - **Agentic pipeline** (5): `MoneyPrinterTurbo`, `ViMax`, `openshorts`, `dramaclaw`, `herk-edit-kit`
+  - **Agentic pipeline** (6): `MoneyPrinterTurbo`, `OpenMontage`, `ViMax`, `openshorts`, `dramaclaw`, `herk-edit-kit`
 - **A good video is mostly not generated.** The best results here came from real screen footage of the product, a calm voice, music written to the finished cut and a mix checked on a phone. Generated video only adds mood between the true parts.
 - **Every stage now has a strong open option you can run yourself**: `LTX-2` and `Wan2.2` for b-roll, `VoxCPM` and `Qwen3-TTS` for the voice, `ACE-Step-1.5` for the score, `remotion` for the edit.
 - **New this month: tools that listen.** `earshot` gives an agent ears: it can tell whether the music's beat matches the cuts and whether the mix will hold up. Until now only a person could check that.
@@ -65,6 +65,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [microsoft/playwright](https://github.com/microsoft/playwright) | Real footage | TypeScript | Apache-2.0 | 101,707 (▲304) | Classic | 80 | very active | 1d ago | 7.1y | 12 |
 | [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | Edit & render | TypeScript | MIT | 99,832 (▲184) | Declining | 41 | slowing | 2mo ago | 1.5y | 1 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Edit & render | TypeScript | Apache-2.0 | 95,355 (▲2,146) | Hot | 78 | very active | 1d ago | 9mo | 5 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agentic pipeline | Python | AGPL-3.0 | 85,355 (▲836) | Hot | 59 | very active | 3d ago | 8mo | 6 |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | Edit & render | TypeScript | NOASSERTION | 77,473 (▲680) | Classic | 80 | very active | 1d ago | 6.5y | 7 |
 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | Edit & render | JavaScript | MIT | 75,482 (▲199) | Mature | 64 | active | 3d ago | 10.7y | 1 |
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | Narration (TTS) | Python | MIT | 61,763 (▲166) | Hot | 75 | very active | 1d ago | 10mo | 5 |
@@ -82,6 +83,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | Edit & render | Rust | Apache-2.0 | 19,448 (▲163) | Hot | 74 | very active | 2d ago | 2mo | 8 |
 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Generated b-roll | Python | Apache-2.0 | 19,157 (▲106) | Declining | 33 | slowing | 2mo ago | 1.4y | 2 |
 | [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | Narration (TTS) | Python | MIT | 15,716 (▲16) | Mature | 68 | active | 8d ago | 2.2y | 3 |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Music & sound | Python | MIT | 15,448 (▲121) | Declining | 51 | active | 26d ago | 1.3y | 0 |
 | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Narration (TTS) | Python | Apache-2.0 | 14,858 (▲72) | Declining | 17 | stale | 8mo ago | 10mo | 0 |
 | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Agentic pipeline | Python | MIT | 13,105 (▲35) | Mature | 44 | active | 8d ago | 1.7y | 1 |
 | [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) | Generated b-roll | Python | NOASSERTION | 12,552 (▲144) | Mature | 74 | very active | 2d ago | 1.8y | 2 |
@@ -89,6 +91,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts) | Narration (TTS) | Python | MIT | 10,491 (▲30) | Hot | 74 | very active | 1d ago | 11mo | 31 |
 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | Agentic pipeline | Python | MIT | 10,225 (▲119) | Hot | 69 | very active | 2d ago | 11mo | 10 |
 | [Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) | Generated b-roll | Python | MIT | 8,482 (▲84) | Rising | 57 | slowing | 2mo ago | 9mo | 1 |
+| [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | Narration (TTS) | Python | MIT | 8,376 (▲19) | Mature | 78 | very active | 4d ago | 2.0y | 16 |
 | [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) | Agentic pipeline | Python | NOASSERTION | 7,198 (▼65) | Hot | 77 | very active | 2d ago | 8mo | 7 |
 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Listening & QA | Python | MIT | 6,403 (▲265) | Rising | 74 | very active | 13d ago | 1mo | 1 |
 | [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) | Real footage | Rust | ISC | 5,299 (▲7) | Hot | 75 | very active | 5d ago | 1.1y | 3 |
@@ -222,11 +225,17 @@ _Open voices. Pick by licence first, then by ear: cast two lines in several voic
 - **[kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts)** · 10,491★ · Python · Hot  
   Small TTS that runs on a CPU — drafts and scratch narration without a GPU.  
   <sub>topics: —</sub>
+- **[Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio)** · 8,376★ · Python · Mature  
+  TTS/STT/STS on Apple Silicon via MLX — narration drafts on a Mac.  
+  <sub>topics: apple-silicon, audio-processing, mlx, multimodal, speech-recognition, speech-synthesis, speech-to-text, text-to-speech</sub>
 
 ### Music & sound
 
 _The score and the sound around the voice — generated to the cut, or found with a licence attached._
 
+- **[ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** · 15,448★ · Python · Declining  
+  MIT music model: a full instrumental take in seconds; section tags in the lyrics field shape the arc. Our score engine.  
+  <sub>topics: text2music</sub>
 - **[HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib)** · 3,847★ · Python · Rising  
   Apache-2.0 music-generation family (model, codec, lyric transcriber) — the main open rival in ACE-Step's own benchmark.  
   <sub>topics: ai-music, audio-codec, cover-song, music-ai, music-generation, music-remix, pytorch, text-to-music</sub>
@@ -287,6 +296,9 @@ _Brief-to-film systems. Fast for drafts and shorts; none of them checks that wha
 - **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** · 147,458★ · Python · Mature  
   Topic or keyword → short video with stock footage, TTS and subtitles in one click.  
   <sub>topics: python, tiktok, ai-video-generator, content-creation, ffmpeg, instagram-reels, llm, short-video</sub>
+- **[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** · 85,355★ · Python · Hot  
+  Agentic video production system: 12 pipelines from brief to finished film.  
+  <sub>topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg</sub>
 - **[HKUDS/ViMax](https://github.com/HKUDS/ViMax)** · 13,105★ · Python · Mature  
   Director, screenwriter and producer agents around a video generator.  
   <sub>topics: agentic-aigc, video-generation</sub>
@@ -311,14 +323,14 @@ Until recently an agent making a film could check the picture (screenshots, cont
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 42 tools span **20 of the graph's 48 communities** — video making borrows from many neighbourhoods of the collection.
+**Community clustering.** These 45 tools span **20 of the graph's 48 communities** — video making borrows from many neighbourhoods of the collection.
 
-- **Community 29** (6): `hao-ai-lab/FastVideo`, `fishaudio/fish-speech`, `SWivid/F5-TTS`, `kyutai-labs/pocket-tts`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`
+- **Community 29** (8): `hao-ai-lab/FastVideo`, `fishaudio/fish-speech`, `SWivid/F5-TTS`, `kyutai-labs/pocket-tts`, `Neywa-Labs/mlx-audio`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `OpenMontageInc/OpenMontage`
 - **Community 14** (4): `microsoft/playwright`, `microsoft/VibeVoice`, `HeartMuLa/heartlib`, `OpenCut-app/OpenCut`
+- **Community 0** (4): `Emily2040/seedance-2.0`, `resemble-ai/chatterbox`, `ACE-Music/ACE-Step-1.5`, `bradautomates/claude-video`
 - **Community 8** (4): `heygen-com/hyperframes`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `nateherkai/herk-edit-kit`
 - **Community 24** (3): `Lightricks/LTX-2`, `Lightricks/LTX-Desktop`, `deepbeepmeep/WanGP`
 - **Community 23** (3): `Comfy-Org/ComfyUI`, `OpenBMB/VoxCPM`, `index-tts/index-tts`
-- **Community 0** (3): `Emily2040/seedance-2.0`, `resemble-ai/chatterbox`, `bradautomates/claude-video`
 - **Community 11** (2): `Wan-Video/Wan2.2`, `HKUDS/ViMax`
 - **Community 20** (2): `jamiepine/voicebox`, `debpalash/VoiceStudio`
 - **Community 6** (2): `WordPress/openverse`, `ManimCommunity/manim`
@@ -349,13 +361,13 @@ Until recently an agent making a film could check the picture (screenshots, cont
 - `fishaudio/fish-speech` ⇄ `m-bain/whisperX` (w=0.272) — authors: li-lizhe
 - `WordPress/openverse` ⇄ `ManimCommunity/manim` (w=0.250) — topics: python, hacktoberfest
 - `jamiepine/voicebox` ⇄ `debpalash/VoiceStudio` (w=0.224) — topics: ai, voice-ai, cuda, mlx
+- `Neywa-Labs/mlx-audio` ⇄ `m-bain/whisperX` (w=0.217) — topics: speech-recognition, speech-to-text
 - `Lightricks/LTX-2` ⇄ `deepbeepmeep/WanGP` (w=0.193) — topics: generative-ai, ltx-2
 - `hao-ai-lab/FastVideo` ⇄ `ModelTC/LightX2V` (w=0.193) — topics: diffusion-models, video-generation
 - `Lightricks/LTX-Desktop` ⇄ `deepbeepmeep/WanGP` (w=0.183) — topics: generative-ai, ltx-2
 - `dramaclaw/dramaclaw` ⇄ `Wan-Video/Wan2.2` (w=0.155) — topics: aigc, video-generation
 - `ModelTC/LightX2V` ⇄ `deepbeepmeep/WanGP` (w=0.145) — topics: ltx-video, hunyuan-video
-- `ModelTC/LightX2V` ⇄ `HKUDS/ViMax` (w=0.141) — topics: video-generation
-- …and 1 more.
+- …and 2 more.
 
 ## Maintenance & risk signal
 
@@ -371,6 +383,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | Comfy-Org/ComfyUI | 80 | Classic | very active | 2 | 43% | 168 |
 | debpalash/VoiceStudio | 80 | Hot | very active | 1 | 91% | 64 |
 | remotion-dev/remotion | 80 | Classic | very active | 1 | 59% | 707 |
+| Neywa-Labs/mlx-audio | 78 | Mature | very active | 1 | 73% | 48 |
 | heygen-com/hyperframes | 78 | Hot | very active | 1 | 71% | 700 |
 | dramaclaw/dramaclaw | 77 | Hot | very active | 1 | 71% | 32 |
 | HarleyCoops/Math-To-Manim | 76 | Hot | very active | 1 | 80% | 6 |
@@ -394,8 +407,10 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | OpenBMB/VoxCPM | 61 | Mature | active | 2 | 29% | 14 |
 | fishaudio/fish-speech | 59 | Mature | active | 2 | 38% | 15 |
 | SYSTRAN/faster-whisper | 59 | Classic | active | 2 | 38% | 21 |
+| OpenMontageInc/OpenMontage | 59 | Hot | very active | 1 | 68% | 0 |
 | Emily2040/seedance-2.0 | 57 | Rising | slowing | 1 | 100% | 2 |
 | bradautomates/claude-video | 57 | Rising | slowing | 1 | 100% | 8 |
+| ACE-Music/ACE-Step-1.5 | 51 | Declining | active | 0 | 0% | 13 |
 | index-tts/index-tts | 49 | Mature | slowing | 2 | 25% | 3 |
 | HeartMuLa/heartlib | 47 | Rising | very active | 1 | 83% | 0 |
 | HKUDS/ViMax | 44 | Mature | active | 1 | 100% | 1 |
@@ -430,4 +445,4 @@ Watch items: `ViMax` and `OpenCut` read *Declining* as tools (not models) — ch
 - **Craft rules and timings** come from our own productions (Astrolab promo, 2026-11): Modal run logs, ffmpeg `ebur128` loudness measurements and `earshot` reports. ACE-Step 1.5 benchmark claims are vendor-reported ([paper](https://arxiv.org/abs/2602.00744)).
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. Model numbers and licences are frozen text — re-check them when a major model ships.
 
-<sub>Tools covered: 42 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 45 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

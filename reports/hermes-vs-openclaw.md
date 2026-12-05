@@ -37,17 +37,16 @@
 
 ## What the numbers say
 
-- **Adoption & momentum → OpenClaw.** 1.5× the stars and ~2.0× the 30-day momentum. It's also younger (1.0y vs 1.4y), so it reached a larger base faster.
-- **Velocity & release cadence → OpenClaw.** ~1.0× the 90-day commits and **307 releases vs 64** — a far more established, iterative shipping process.
-- **Contributor breadth → Hermes.** 12 unique authors in 90 days vs 10 — a wider bench, though its top author carries more (35% vs 49%).
-- **Health → OpenClaw** (84 vs 80), and both share bus factor 2 — neither is a one-person project, but neither is deeply decentralised either.
+- **Adoption → OpenClaw.** 1.5× the stars (395,623 vs 268,082); 30-day momentum → OpenClaw (2.0×). Ages: OpenClaw 1.0y, Hermes 1.4y.
+- **Velocity:** roughly even (48,423 vs 49,209 commits in 90 days). **Releases → OpenClaw** (307 vs 64).
+- **Contributor breadth → Hermes:** OpenClaw 10, Hermes 12 unique authors in 90 days. The top author carries more of the commits at OpenClaw (OpenClaw 49%, Hermes 35%).
+- **Health → OpenClaw** (84 vs 80); both have bus factor 2.
 - **Stack split.** OpenClaw is **TypeScript**, Hermes is **Python** — often the deciding factor for what you'll actually extend.
 
 ## Ecosystem & graph signal
 
 - **Communities:** OpenClaw is in community 25, Hermes in 13 (different clusters). PageRank — OpenClaw 0.0005 vs Hermes 0.0010.
 - **No direct similarity edge** between them in the graph.
-- **Hermes explicitly tags the OpenClaw ecosystem** — its topics include  — i.e. it positions in/around the same space (interop or competition), not as an unrelated project.
 - **The accessory ecosystem orbits OpenClaw**, not Hermes: your stars already include `nanoclaw`, `clawhub`, `ClawRouter`, `opik-openclaw`, `openclaw-supermemory`, `NemoClaw`, `moltworker` — all OpenClaw-specific. That network effect is a real switching cost in OpenClaw's favour.
 
 ## The broader field
@@ -77,7 +76,7 @@ Where the two sit among the other personal-assistant / agent-harness projects in
 
 ## Caveats
 
-- **Snapshot-bound.** All figures are the May-2026 dataset; this space moves weekly and momentum especially can flip fast.
+- **Snapshot-bound.** All figures are from the `2026-12-05` dataset; this space moves weekly and momentum especially can flip fast.
 - **Stars ≠ fit.** Adoption and velocity don't decide *your* use case — language, extension model, and the specific tasks matter more. Treat this as a starting point.
 - Metrics (health, momentum, bus_factor) are precomputed by the analyzer pipeline.
 

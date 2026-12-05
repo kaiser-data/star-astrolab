@@ -167,7 +167,7 @@ TASK_RANKINGS = [
       ("ahujasid/mcp-for-blender", "when the fix needs a real modeller")],
      "OrcaSlicer documents a headless CLI with defined exit codes plus --detect-overhang-wall and --make-overhang-printable, which is what makes automated pass/fail possible."),
     ("Letting an agent drive an application directly",
-     [("ahujasid/mcp-for-blender", "28k★; mesh, materials, print toolbox"),
+     [("ahujasid/mcp-for-blender", "most-adopted bridge; mesh, materials, print toolbox"),
       ("neka-nat/freecad-mcp", "parametric, leaves a feature tree"),
       ("KittyCAD/modeling-app", "commercial text-to-CAD + agent")],
      "Zoo shipped the Zookeeper conversational CAD agent with Design Studio v1.1 in Jan 2026, adding engine-level tools to inspect and debug geometry mid-generation."),
@@ -185,11 +185,11 @@ SELECTION = [
     ("A single assertion to gate every model", "`mikedh/trimesh`",
      "is_watertight plus volume and bounds is 90% of the value for three lines of code."),
     ("Automated slicing you can read results from", "`OrcaSlicer/OrcaSlicer`",
-     "Documented CLI, exit codes and overhang detection; health 83 and shipping."),
+     "Documented CLI, exit codes and overhang detection; actively shipping."),
     ("Colour or multi-material output", "`3MFConsortium/lib3mf`",
      "STL cannot carry it; 3MF can."),
     ("An agent that operates a real modeller", "`ahujasid/mcp-for-blender`",
-     "28k★ and the broadest capability surface of the bridges here."),
+     "The most-adopted bridge here, with the broadest capability surface."),
 ]
 
 # ---- Load --------------------------------------------------------------------

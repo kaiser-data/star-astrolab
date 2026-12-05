@@ -29,7 +29,7 @@ Ranked by a composite of momentum, 90-day commit velocity, lifecycle stage and r
 **Two trends to watch:**
 
 1. **Agentic payments (x402).** `coinbase/x402` (payments over HTTP) + `ClawRouter` (USDC on Base & Solana) + `x402scan` — agent-to-agent stablecoin settlement, brand-new and accelerating. The most genuinely *novel* movement here.
-2. **Autonomous AI trading.** `TauricResearch/TradingAgents` (82k★) and `HKUDS/AI-Trader` are high-momentum, and `elizaOS/eliza` ships at enormous velocity (6,239 commits/90d).
+2. **Autonomous AI trading.** `TauricResearch/TradingAgents` (124,620★) and `HKUDS/AI-Trader` are high-momentum, and `elizaOS/eliza` ships at enormous velocity (6,239 commits/90d).
 
 **Quiet but foundational:** Rust is taking over the client/tooling layer — `agave`, `reth`, `foundry` all show very high 90-day commit counts despite mature/low momentum. High build activity, not hype.
 

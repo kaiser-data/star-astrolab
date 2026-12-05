@@ -283,10 +283,10 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | If you want… | Start with | Why |
 |---|---|---|
-| A batteries-included RAG app over your docs | `infiniflow/ragflow` | Most-starred engine here (health 96); strong document parsing + chunking out of the box. |
+| A batteries-included RAG app over your docs | `infiniflow/ragflow` | Most-starred engine here; strong document parsing + chunking out of the box. |
 | A composable toolkit to build custom RAG | `run-llama/llama_index` or `deepset-ai/haystack` | Mature libraries; connectors, indices, and pipeline primitives. |
 | Graph-structured / multi-hop retrieval | `HKUDS/LightRAG` | Fast GraphRAG; builds an entity graph over chunks. |
-| A production vector store at scale | `qdrant/qdrant` | High-performance Rust vector DB; health 88, widely deployed. |
+| A production vector store at scale | `qdrant/qdrant` | High-performance Rust vector DB, widely deployed. |
 | RAG with zero new infrastructure | `pgvector/pgvector` | Adds vector search to the Postgres you already run. |
 | Best document parsing for ingestion | `Unstructured-IO/unstructured` (+ `PaddleOCR`) | Turns messy PDFs/HTML into clean, chunkable elements; OCR for scanned docs. |
 | Good chunking without heavy deps | `feyninc/chonkie` | Lightweight, many strategies; JS port available. |
@@ -322,5 +322,6 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 | Project | Category | Why it left | Metrics as of |
 |---|---|---|---|
 | [`airweave-ai/airweave`](https://github.com/airweave-ai/airweave) | RAG framework / engine | Archived upstream; last in the dataset 2026-08-28. Context-retrieval layer that syncs apps/DBs into agent-queryable knowledge. | 2026-08-28 |
+| [`marqo-ai/marqo`](https://github.com/marqo-ai/marqo) | Vector DB / search | Archived upstream; last in the dataset 2026-11-23 (5,025★). End-to-end vector search that bundled embedding inference (text + image). | 2026-11-23 |
 
 <sub>Tools covered: 31 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

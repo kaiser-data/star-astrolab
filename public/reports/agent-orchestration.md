@@ -22,10 +22,10 @@
   - **Vertical / domain systems** (2): `TradingAgents`, `gpt-researcher`
   - **Protocols & meta-frameworks** (4): `A2A`, `ROMA`, `tinyagi`, `agent-workflow-protocol`
 - **The split that matters:** *code-first frameworks* (langgraph, openai-agents, semantic-kernel) give you fine control in a programming language; *visual platforms* (n8n, dify) trade control for speed and non-engineer access; *coding-agent orchestration* is the fastest-moving niche: it runs **fleets of coding agents** in parallel, isolated workspaces.
-- **The new fleet tier (late 2026):** `stablyai/orca` broke out (+12k★ in 13 days, #2 in trending-now), followed by `coder/xum`, `cmux`, `vibe-kanban` and `claude-squad`. Pair a fleet runner with `beads` (agent work queue), `humanlayer` (approvals) and `OrcaReplay` (record/replay debugging).
+- **The new fleet tier (late 2026):** `stablyai/orca` broke out (among the top risers in *Trending now*), followed by `coder/xum`, `cmux`, `vibe-kanban` and `claude-squad`. Pair a fleet runner with `beads` (agent work queue), `humanlayer` (approvals) and `OrcaReplay` (record/replay debugging).
 - **Durable execution underneath:** once agents run in production, `temporal`, `hatchet`, `restate`, `dbos` or `inngest` supply retries and checkpointing so a long run survives crashes.
 - **Big-tech has entered:** Microsoft (semantic-kernel), Google (adk-python, A2A), OpenAI (openai-agents-python, symphony), Anthropic (claude-agent-sdk), AWS (strands-agents) all ship first-party frameworks — a strong maturity signal.
-- **Highest-health picks:** `n8n`/`semantic-kernel` (99), `agno`/`agentscope`/`temporal` (97). `Flowise` used to sit in this band and was **archived upstream** in August 2026 — see *Retired from the scored set*.
+- **Highest-health picks:** `semantic-kernel` (100), `n8n` (100), `agentscope` (98), `harness-sdk` (96), `beeai-framework` (95). `Flowise` used to sit in this band and was **archived upstream** in August 2026 — see *Retired from the scored set*.
 
 ## Pick by how you want to express coordination
 
@@ -190,7 +190,7 @@ _SDKs you write agents in — maximum control over routing, state and hand-offs;
   TypeScript agent-engineering platform + open-source framework.  
   <sub>topics: agents, ai, chatbots, llm, mcp, nodejs</sub>
 - **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk)** · 9,386★ · TypeScript · Hot · health 96  
-  Model-driven agents in a few lines; very high health (96) and bus factor 7.  
+  Model-driven agents in a few lines; consistently high health and a broad maintainer bench.  
   <sub>topics: agentic, agentic-ai, agents, ai, autonomous-agents, llm</sub>
 - **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)** · 8,703★ · Python · Hot · health 81  
   The SDK under Claude Code — build your own orchestrator on Claude's agent loop, tools and sub-agents.  
@@ -213,10 +213,10 @@ _SDKs you write agents in — maximum control over routing, state and hand-offs;
 _Drag-and-drop canvases — fastest to a working flow, accessible to non-engineers, less granular control._
 
 - **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · 213,119★ · TypeScript · Classic · health 100  
-  Fair-code workflow automation with native AI nodes — the giant (189k★, health 100).  
+  Fair-code workflow automation with native AI nodes — the giant of the category.  
   <sub>topics: automation, ipaas, n8n, workflow, typescript, self-hosted</sub>
 - **[langgenius/dify](https://github.com/langgenius/dify)** · 162,380★ · Python · Classic · health 85  
-  Production-ready platform for agentic workflow development (health 100).  
+  Production-ready platform for agentic workflow development.  
   <sub>topics: ai, gpt, llm, openai, python, agent</sub>
 - **[langflow-ai/langflow](https://github.com/langflow-ai/langflow)** · 157,088★ · Python · Classic · health 79  
   Popular drag-and-drop builder for agents & flows; visual graph of components.  
@@ -338,7 +338,7 @@ _Fault-tolerant execution — retries, checkpointing, deterministic routing for 
 _Reference multi-agent architectures for a specific domain._
 
 - **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** · 124,620★ · TypeScript · Mature · health 79  
-  Multi-agent LLM framework for financial trading — a vertical reference architecture (79k★).  
+  Multi-agent LLM framework for financial trading — a vertical reference architecture.  
   <sub>topics: agent, finance, llm, multiagent, trading</sub>
 - **[assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher)** · 31,050★ · Python · Classic · health 79  
   Autonomous research agent that plans, searches & writes cited reports.  

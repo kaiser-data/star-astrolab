@@ -11,12 +11,12 @@
 
 ## Executive summary
 
-- **25 fine-tuning / post-training tools** in your stars (**811,992★** combined), organized along the training ladder:
+- **26 fine-tuning / post-training tools** in your stars (**817,956★** combined), organized along the training ladder:
   - **Full-stack fine-tuning framework** (6): `transformers`, `unsloth`, `LlamaFactory`, `pytorch-lightning`, `PaddleNLP`, `axolotl`
   - **PEFT & alignment library** (2): `peft`, `trl`
   - **RL post-training for agents** (4): `ART`, `OpenClaw-RL`, `OpenEnv`, `Memento`
   - **Learn-by-building** (7): `LLMs-from-scratch`, `annotated_deep_learning_paper_implementations`, `nanoGPT`, `Practical_RL`, `notebooks`, `LLM-engineer-handbook`, `pico-train`
-  - **Domain & on-device tuning** (3): `rf-detr`, `distil-whisper`, `fed-rag`
+  - **Domain & on-device tuning** (4): `rf-detr`, `mlx-vlm`, `distil-whisper`, `fed-rag`
   - **Hardware fit & serving** (3): `airllm`, `llmfit`, `transformerlab-app`
 - Mental model — post-training is a ladder: **check hardware fit → SFT/LoRA on your data → preference alignment (DPO) → RL post-training (GRPO) → serve the tuned artifact**. Most projects stop at rung two; the interesting 2026 action is on rungs three and four.
 - The frameworks have **converged on features and now compete on ergonomics**: `unsloth` (speed on one GPU), `LlamaFactory` (zero-code breadth), `axolotl` (reproducible team configs) all do LoRA/QLoRA/DPO/GRPO/vision — the choice is about *how you want to work*, not what's possible.
@@ -33,7 +33,7 @@
 | **3 · Preference alignment** | DPO / reward models | `trl` (+ framework wrappers) |
 | **4 · RL post-training** | GRPO on tasks & tool-use rollouts | `ART`, `OpenClaw-RL`, `OpenEnv` |
 | **Domain variants** | Vision, speech, RAG, Apple Silicon | `mlx-vlm`, `rf-detr`, `distil-whisper`, `fed-rag` |
-| **5 · Serve the artifact** | Adapters & tuned weights in production | `lorax`, `airllm`, `transformerlab-app` |
+| **5 · Serve the artifact** | Adapters & tuned weights in production | `airllm`, `transformerlab-app` |
 
 ## Master comparison
 
@@ -57,6 +57,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [OpenPipe/ART](https://github.com/OpenPipe/ART) | RL post-training for agents | Python | Apache-2.0 | 10,908 (▲28) | Hot | 77 | very active | 1d ago | 1.7y | 5 |
 | [roboflow/rf-detr](https://github.com/roboflow/rf-detr) | Domain & on-device tuning | Python | Apache-2.0 | 10,227 (▲28) | Hot | 79 | very active | 1d ago | 1.7y | 22 |
 | [yandexdataschool/Practical_RL](https://github.com/yandexdataschool/Practical_RL) | Learn-by-building | Jupyter Notebook | Unlicense | 6,628 | Mature | 41 | active | 1mo ago | 9.9y | 1 |
+| [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | Domain & on-device tuning | Python | MIT | 5,964 (▲9) | Mature | 79 | very active | 1d ago | 2.6y | 23 |
 | [unslothai/notebooks](https://github.com/unslothai/notebooks) | Learn-by-building | Jupyter Notebook | LGPL-3.0 | 5,882 (▲13) | Hot | 61 | very active | 2d ago | 2.0y | 21 |
 | [Gen-Verse/OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) | RL post-training for agents | Python | Apache-2.0 | 5,752 | Declining | 16 | stale | 6mo ago | 9mo | 0 |
 | [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) | Hardware fit & serving | Python | AGPL-3.0 | 5,200 (▲3) | Mature | 52 | active | 1mo ago | 2.9y | 0 |
@@ -80,7 +81,7 @@ Ranked picks per task. Dataset metrics say who's *healthy*; external comparisons
 | **RL post-training for tool-using agents (GRPO)** | `ART` — built for multi-turn agent rollouts; vLLM + TRL/Unsloth inside | `trl` — most accessible GRPOTrainer — single GPU, synchronous loop | `OpenEnv` — the environment interface to plug tasks into either | 2026 agent-RL surveys: ART/Unsloth for accessible GRPO; verl/OpenRLHF (not starred) for datacenter-scale async RL. |
 | **Understanding LLM training from first principles** | `LLMs-from-scratch` — the structured, book-quality path | `nanoGPT` — smallest real training loop that works | `pico-train` — training with full checkpoint transparency | nanoGPT is frozen by design (no push ~8 months) — that's a feature for learning, a bug for production. |
 | **Fine-tuning on Apple Silicon** | `mlx-vlm` — VLM tuning on unified memory, no CUDA | `transformerlab-app` — MLX backend behind a GUI | `LLMs-from-scratch` — runs fine on MPS at teaching scale | MLX ecosystem: a Mistral-7B LoRA adapter trains in <30 min on an M2 16GB (mlx-lm docs, 2026). |
-| **Serving fleets of tuned models on small hardware** | `lorax` — 1000s of LoRA adapters batched on one GPU | `airllm` — 70B-class inference on a single 4GB GPU | `llmfit` — plan the hardware fit *before* you train | LoRAX's per-request adapter loading is unmatched at high adapter counts; for a handful of adapters vLLM suffices (see local-vs-infra report). |
+| **Serving fleets of tuned models on small hardware** | `airllm` — 70B-class inference on a single 4GB GPU | `llmfit` — plan the hardware fit *before* you train | — | LoRAX (multi-LoRA serving) was archived upstream in 2026; use vLLM's multi-LoRA support for many adapters (see local-vs-infra report). |
 
 ## By category
 
@@ -168,6 +169,9 @@ _Fine-tuning beyond cloud-GPU text LLMs: vision models, speech distillation, RAG
 - **[roboflow/rf-detr](https://github.com/roboflow/rf-detr)** · 10,227★ · Python · Hot  
   Real-time detection/segmentation architecture built to be fine-tuned on custom vision datasets.  
   <sub>topics: computer-vision, detr, machine-learning, object-detection, rf-detr, instance-segmentation, sota</sub>
+- **[Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm)** · 5,964★ · Python · Mature  
+  Fine-tune and run vision-language models natively on Apple Silicon via MLX — unified memory instead of CUDA.  
+  <sub>topics: llava, llm, mlx, vision-transformer, apple-silicon, idefics, local-ai, paligemma</sub>
 - **[huggingface/distil-whisper](https://github.com/huggingface/distil-whisper)** · 4,115★ · Python · Abandoned  
   Knowledge distillation applied: Whisper 6× faster / 50% smaller within 1% WER — the distillation reference recipe.  
   <sub>topics: audio, speech-recognition, whisper</sub>
@@ -201,12 +205,13 @@ Fine-tuning in 2024 meant one thing: LoRA on instruction data. The 2026 stack is
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 25 tools span **11 of the graph's 48 communities**.
+**Community clustering.** These 26 tools span **11 of the graph's 48 communities**.
 
 - **Community 12** (9): `hiyouga/LlamaFactory`, `unslothai/unsloth`, `huggingface/transformers`, `huggingface/peft`, `huggingface/trl`, `openenv/OpenEnv`, `unslothai/notebooks`, `huggingface/distil-whisper`, `transformerlab/transformerlab-app`
 - **Community 23** (4): `Lightning-AI/pytorch-lightning`, `rasbt/LLMs-from-scratch`, `yandexdataschool/Practical_RL`, `roboflow/rf-detr`
 - **Community 20** (2): `axolotl-ai-cloud/axolotl`, `AlexsJones/llmfit`
 - **Community 0** (2): `Memento-Teams/Memento`, `pico-lm/pico-train`
+- **Community 29** (2): `labmlai/annotated_deep_learning_paper_implementations`, `Neywa-Labs/mlx-vlm`
 - **Community 37** (2): `VectorInstitute/fed-rag`, `lyogavin/airllm`
 
 **Centrality (PageRank in the full 3,017-repo graph)** — most 'hub-like' training tools in your ecosystem:
@@ -253,6 +258,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | unslothai/unsloth | 79 | Classic | very active | 1 | 96% | 99 |
 | axolotl-ai-cloud/axolotl | 79 | Classic | very active | 1 | 65% | 36 |
 | huggingface/trl | 79 | Classic | very active | 1 | 56% | 107 |
+| Neywa-Labs/mlx-vlm | 79 | Mature | very active | 1 | 56% | 96 |
 | roboflow/rf-detr | 79 | Hot | very active | 1 | 51% | 35 |
 | hiyouga/LlamaFactory | 77 | Classic | very active | 4 | 20% | 36 |
 | OpenPipe/ART | 77 | Hot | very active | 1 | 84% | 63 |
@@ -271,7 +277,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | huggingface/distil-whisper | 4 | Abandoned | stale | 0 | 0% | 0 |
 | karpathy/nanoGPT | 3 | Abandoned | stale | 0 | 0% | 0 |
 
-Watch items: `nanoGPT` and most learn-by-building repos read as frozen — expected and fine for their purpose, but don't depend on them. `distil-whisper` is abandoned in this snapshot (the *technique* lives on in papers and Whisper forks). `Memento` has gone quiet since its paper. `lorax` is slowing (single-maintainer, ~2 months between pushes) — if adapter serving is on your critical path, benchmark vLLM's multi-LoRA as the fallback. `PaddleNLP` is healthy mainly inside the Paddle ecosystem.
+Watch items: `nanoGPT` and most learn-by-building repos read as frozen — expected and fine for their purpose, but don't depend on them. `distil-whisper` is abandoned in this snapshot (the *technique* lives on in papers and Whisper forks). `Memento` has gone quiet since its paper. `predibase/lorax` was archived upstream, so for adapter serving use vLLM's multi-LoRA. `PaddleNLP` is healthy mainly inside the Paddle ecosystem.
 
 ## Which one should you use?
 
@@ -282,7 +288,7 @@ Watch items: `nanoGPT` and most learn-by-building repos read as frozen — expec
 - **Training an *agent*, not a chatbot** → `ART` (+ `OpenEnv` for environments); read `Memento` first to check whether memory beats weights for your case.
 - **You want to *understand* it** → `LLMs-from-scratch` cover to cover, then `nanoGPT`, then `pico-train` for introspection.
 - **Mac-only hardware** → `mlx-vlm` and the MLX ecosystem.
-- **After training** → `lorax` for many adapters, `airllm` for big models on tiny GPUs, `llmfit` *before* all of this to plan the fit.
+- **After training** → vLLM multi-LoRA for many adapters, `airllm` for big models on tiny GPUs, `llmfit` *before* all of this to plan the fit.
 
 ## Adjacent (deliberately not listed as training tools)
 
@@ -304,4 +310,4 @@ Watch items: `nanoGPT` and most learn-by-building repos read as frozen — expec
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity; benchmark citations are frozen text and need manual review when major releases land.
 
-<sub>Tools covered: 25 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 26 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

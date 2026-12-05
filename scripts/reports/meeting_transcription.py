@@ -38,7 +38,7 @@ TAXONOMY = {
     "thewh1teagle/vibe": ("Meeting assistant (end-to-end)", "Polished cross-platform desktop app for offline transcription (Whisper) with batch, subtitles, and diarization."),
     "SevaSk/ecoute": ("Meeting assistant (end-to-end)", "Live meeting listener — real-time transcription of mic + speaker audio with GPT-suggested responses as the call happens."),
     "rishikanthc/Scriberr": ("Meeting assistant (end-to-end)", "Self-hosted (Docker) team transcription service — upload recordings, get diarized transcripts + optional local-LLM summaries."),
-    "pluja/whishper": ("Meeting assistant (end-to-end)", "Self-hosted transcription suite with web UI — transcribe, translate, edit, and export subtitles, fully offline."),
+    "pluja/anysub": ("Meeting assistant (end-to-end)", "Formerly `whishper`. Self-hosted web UI that turns audio and video into subtitles — transcribe, translate, edit and export, fully offline."),
     "kaixxx/noScribe": ("Meeting assistant (end-to-end)", "Transcription built for qualitative researchers — diarized interview transcripts with an editor designed for coding/analysis."),
     "transcriptionstream/transcriptionstream": ("Meeting assistant (end-to-end)", "Turnkey self-hosted drop-folder: transcription + diarization + Ollama summarization as one service."),
 

@@ -63,7 +63,7 @@ TAXONOMY = {
     "google/adk-python": ("Code-first agent frameworks", "Google's code-first Agent Development Kit — build, evaluate & deploy agents."),
     "agentscope-ai/agentscope": ("Code-first agent frameworks", "Build agents you can see/understand/trust; strong observability + multi-agent."),
     "VoltAgent/voltagent": ("Code-first agent frameworks", "TypeScript agent-engineering platform + open-source framework."),
-    "strands-agents/harness-sdk": ("Code-first agent frameworks", "Model-driven agents in a few lines; very high health (96) and bus factor 7."),
+    "strands-agents/harness-sdk": ("Code-first agent frameworks", "Model-driven agents in a few lines; consistently high health and a broad maintainer bench."),
     "i-am-bee/beeai-framework": ("Code-first agent frameworks", "Production-ready agents in both Python and TypeScript."),
     "liquidos-ai/AutoAgents": ("Code-first agent frameworks", "Rust multi-agent framework to build, deploy & coordinate agents."),
     "crewAIInc/crewAI": ("Code-first agent frameworks", "Role-based 'crew' multi-agent framework — agents with roles, goals & tools collaborate."),
@@ -81,8 +81,8 @@ TAXONOMY = {
     "assafelovic/gpt-researcher": ("Vertical / domain systems", "Autonomous research agent that plans, searches & writes cited reports."),
 
     # ===== Visual / low-code workflow platforms =====
-    "n8n-io/n8n": ("Visual / low-code platforms", "Fair-code workflow automation with native AI nodes — the giant (189k★, health 100)."),
-    "langgenius/dify": ("Visual / low-code platforms", "Production-ready platform for agentic workflow development (health 100)."),
+    "n8n-io/n8n": ("Visual / low-code platforms", "Fair-code workflow automation with native AI nodes — the giant of the category."),
+    "langgenius/dify": ("Visual / low-code platforms", "Production-ready platform for agentic workflow development."),
     "simstudioai/sim": ("Visual / low-code platforms", "Build, deploy & orchestrate agents — 'central intelligence layer for your AI workforce'."),
     "langflow-ai/langflow": ("Visual / low-code platforms", "Popular drag-and-drop builder for agents & flows; visual graph of components."),
 
@@ -125,7 +125,7 @@ TAXONOMY = {
     "inngest/inngest": ("Durable / production infra", "Step-function workflow platform for AI and background jobs, serverless or self-hosted."),
 
     # ===== Vertical / domain systems =====
-    "TauricResearch/TradingAgents": ("Vertical / domain systems", "Multi-agent LLM framework for financial trading — a vertical reference architecture (79k★)."),
+    "TauricResearch/TradingAgents": ("Vertical / domain systems", "Multi-agent LLM framework for financial trading — a vertical reference architecture."),
 
     # ===== Protocols & meta-frameworks =====
     "a2aproject/A2A": ("Protocols & meta-frameworks", "Agent2Agent — open protocol (Linux Foundation) for cross-vendor agent discovery and hand-offs; complements MCP."),
@@ -201,7 +201,7 @@ A("- **The split that matters:** *code-first frameworks* (langgraph, openai-agen
   "(n8n, dify) trade control for speed and non-engineer access; *coding-agent "
   "orchestration* is the fastest-moving niche: it runs **fleets of coding agents** in "
   "parallel, isolated workspaces.")
-A("- **The new fleet tier (late 2026):** `stablyai/orca` broke out (+12k★ in 13 days, #2 in trending-now), followed by "
+A("- **The new fleet tier (late 2026):** `stablyai/orca` broke out (among the top risers in *Trending now*), followed by "
   "`coder/xum`, `cmux`, `vibe-kanban` and `claude-squad`. Pair a fleet runner with `beads` "
   "(agent work queue), `humanlayer` (approvals) and `OrcaReplay` (record/replay debugging).")
 A("- **Durable execution underneath:** once agents run in production, `temporal`, `hatchet`, "
@@ -209,8 +209,10 @@ A("- **Durable execution underneath:** once agents run in production, `temporal`
 A("- **Big-tech has entered:** Microsoft (semantic-kernel), Google (adk-python, A2A), OpenAI "
   "(openai-agents-python, symphony), Anthropic (claude-agent-sdk), AWS (strands-agents) all "
   "ship first-party frameworks — a strong maturity signal.")
-A("- **Highest-health picks:** `n8n`/`semantic-kernel` (99), `agno`/`agentscope`/`temporal` "
-  "(97). `Flowise` used to sit in this "
+_hh = sorted(present, key=lambda x: -(by_name[x].get("health_score") or 0))[:5]
+A("- **Highest-health picks:** "
+  + ", ".join(f"`{x.split('/')[-1]}` ({by_name[x].get('health_score')})" for x in _hh)
+  + ". `Flowise` used to sit in this "
   "band and was **archived upstream** in August 2026 — see *Retired from the scored set*.")
 A("")
 

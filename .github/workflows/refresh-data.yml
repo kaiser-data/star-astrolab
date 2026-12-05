@@ -26,6 +26,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    outputs:
+      drift: ${{ steps.reports.outputs.drift }}
     steps:
       - uses: actions/checkout@v5
 
@@ -72,8 +74,20 @@ jobs:
           touch .env
           npm run refresh
 
+      # Curation drift (a curated repo renamed, archived or unstarred upstream) is
+      # not a build failure, so it never turned anything red: 17 entries piled up
+      # unnoticed before the 2026-12-05 cleanup. Capture the warnings here; the
+      # `drift` job turns them into an issue.
       - name: Snapshot + regenerate reports
-        run: python3 scripts/reports/build_index.py
+        id: reports
+        run: |
+          set -o pipefail
+          python3 scripts/reports/build_index.py | tee build.log
+          {
+            echo "drift<<DRIFT_EOF"
+            grep -E '^  ⚠ .*WARNING' build.log | sed 's/^  ⚠ /- /' || true
+            echo "DRIFT_EOF"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Commit & push if changed
         run: |
@@ -85,6 +99,45 @@ jobs:
           else
             git commit -m "chore: weekly data refresh ($(date -u +%F))"
             git push
+          fi
+
+  # Open (or update) one issue listing curated repos that left the dataset, and
+  # close it once a refresh comes back clean. Needs a human to re-point or
+  # retire each entry — see the star-reports skill.
+  drift:
+    needs: refresh
+    if: success()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Report curation drift
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DRIFT: ${{ needs.refresh.outputs.drift }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create curation-drift --color FBCA04 \
+            --description "Automated: report generators reference repos that left the dataset" --force >/dev/null 2>&1 || true
+          existing=$(gh issue list --label curation-drift --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -z "$DRIFT" ]; then
+            if [ -n "$existing" ]; then
+              gh issue close "$existing" --comment "Clean on $(date -u +%F) — no curation drift. $RUN_URL"
+            fi
+            exit 0
+          fi
+          body="Curated repos that no longer resolve after the $(date -u +%F) refresh ($RUN_URL):
+
+          $DRIFT
+
+          Each is renamed (re-point the TAXONOMY key), archived/deleted (move it to
+          RETIRED and fix any prose that recommends it) or unstarred. Check with
+          \`gh api repos/<owner>/<name>\`. This issue closes itself after a clean run."
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "Report curation drift" --label curation-drift --body "$body"
           fi
 
   # This workflow was red for four weeks, twice, before anyone noticed: a failed

@@ -52,8 +52,8 @@ TAXONOMY = {
         "Cognitive context layer: 51+ MCP tools, multiple read modes, surgical reads (also in the MCP report)."),
     "JuliusBrussee/caveman": ("Coding agents & codebases", "Prompt-style skill", "~65%",
         "Claude Code skill that trims tokens by emitting terse 'caveman' output — cheap to try, trades readability."),
-    "HKUDS/FastCode": ("Coding agents & codebases", "Code understanding", "qualitative",
-        "Accelerates/streamlines code understanding — but low health and stale; verify first."),
+    "HKUDS/TokenWise": ("Coding agents & codebases", "Self-evolving context", "up to ~50% (vendor-reported)",
+        "Formerly FastCode. Rebuilt as self-evolving context that prunes what coding agents re-read; savings figure is the project's own claim."),
 
     # ===== Generation & structured prompting =====
     "toon-format/toon": ("Generation & structured prompting", "Compact data format", "~30–50% on structured data",
@@ -122,7 +122,7 @@ A("> **Read this first:** the right token-saver depends on **what you're spendin
   "on** — reading code, generating structured output, retrieving documents, or carrying "
   "long-session memory. So this report is organized **by workload**, not by tool type. "
   "Tools at different layers mostly **compose** rather than compete. All **% figures are "
-  "the projects' own claims** on the May-2026 snapshot — not independently benchmarked here.")
+  "the projects' own claims** as collected in May 2026 — not independently benchmarked here.")
 A("")
 
 present = [n for n in sel_names if n in by_name]
@@ -147,8 +147,11 @@ A(f"- **Different workload, different layer:** generation savings live in the *p
   f"(`toon`); retrieval savings in *what you fetch* (`dbhub`, `blockify`); long agents in "
   f"*session memory* (`claude-mem`); and model-level compression (`llm-compressor`) is a "
   f"separate concern entirely (cheaper inference, not fewer prompt tokens).")
-A(f"- **The one integration-free win:** `rtk` (a CLI proxy) claims 60–90% with no per-agent "
-  f"setup — and it's the most-starred here ({fmt_int(by_name['rtk-ai/rtk']['stars'])}★).")
+_rtk = by_name.get("rtk-ai/rtk")
+if _rtk:
+    _rank = sorted(present, key=lambda x: -by_name[x]["stars"]).index("rtk-ai/rtk") + 1
+    A(f"- **The one integration-free win:** `rtk` (a CLI proxy) claims 60–90% with no per-agent "
+      f"setup, and has {fmt_int(_rtk['stars'])}★ (#{_rank} by stars in this report).")
 A(f"- **Measure first:** `codeburn` shows where tokens actually go before you optimize.")
 A("")
 
@@ -225,8 +228,9 @@ A("")
 A("## Recommendations")
 A("")
 A("**For coding agents (most people):**")
-A("1. `rtk-ai/rtk` — best general, integration-free reduction (60–90%, "
-  f"{fmt_int(by_name['rtk-ai/rtk']['stars'])}★, health {by_name['rtk-ai/rtk'].get('health_score')}).")
+if _rtk:
+    A("1. `rtk-ai/rtk` — best general, integration-free reduction (60–90%, "
+      f"{fmt_int(_rtk['stars'])}★, health {_rtk.get('health_score')}).")
 A("2. `MinishLab/semble` (sharpest claim) or `colbymchenry/codegraph` (most adopted) — "
   "kill the read-the-codebase cost.")
 A("3. `mksglu/context-mode` — pair on top to tame tool output.")
@@ -341,6 +345,7 @@ meta = {
         "Retrieval": len(by_workload["Retrieval, RAG & documents"]),
         "Memory": len(by_workload["Long-running agents & memory"]),
         "Model-level": len(by_workload["Model & inference level"]),
+        "Methodology": len(by_workload.get("Methodology / cross-cutting", [])),
     },
     "top_tools": [{"name": n, "stars": by_name[n]["stars"]} for n in top],
     "snapshot": gen,

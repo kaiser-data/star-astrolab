@@ -58,7 +58,7 @@ TAXONOMY = {
     "unslothai/notebooks": ("Learn-by-building", "250+ ready-to-run fine-tuning & RL notebooks (text, vision, audio, TTS, embeddings) — the recipe box."),
 
     # Domain & on-device tuning
-    "Blaizzy/mlx-vlm": ("Domain & on-device tuning", "Fine-tune and run vision-language models natively on Apple Silicon via MLX — unified memory instead of CUDA."),
+    "Neywa-Labs/mlx-vlm": ("Domain & on-device tuning", "Fine-tune and run vision-language models natively on Apple Silicon via MLX — unified memory instead of CUDA."),
     "huggingface/distil-whisper": ("Domain & on-device tuning", "Knowledge distillation applied: Whisper 6× faster / 50% smaller within 1% WER — the distillation reference recipe."),
     "roboflow/rf-detr": ("Domain & on-device tuning", "Real-time detection/segmentation architecture built to be fine-tuned on custom vision datasets."),
     "VectorInstitute/fed-rag": ("Domain & on-device tuning", "Fine-tune RAG systems end-to-end (retriever + generator), including federated setups."),
@@ -66,7 +66,6 @@ TAXONOMY = {
     # Hardware fit & serving tuned models
     "AlexsJones/llmfit": ("Hardware fit & serving", "One command to find which models your hardware can run or train — the planning step before any tuning run."),
     "lyogavin/airllm": ("Hardware fit & serving", "Layer-by-layer offloading: 70B-class inference on a single 4GB GPU — run what you tuned on tiny hardware."),
-    "predibase/lorax": ("Hardware fit & serving", "Multi-LoRA inference server — dynamically batch 1000s of fine-tuned adapters on one GPU."),
     "transformerlab/transformerlab-app": ("Hardware fit & serving", "Open research workbench GUI: train, tune, evaluate and chat with models locally (CUDA + MLX backends)."),
 }
 
@@ -116,15 +115,14 @@ TASK_RANKINGS = [
       ("pico-lm/pico-train", "training with full checkpoint transparency")],
      "nanoGPT is frozen by design (no push ~8 months) — that's a feature for learning, a bug for production."),
     ("Fine-tuning on Apple Silicon",
-     [("Blaizzy/mlx-vlm", "VLM tuning on unified memory, no CUDA"),
+     [("Neywa-Labs/mlx-vlm", "VLM tuning on unified memory, no CUDA"),
       ("transformerlab/transformerlab-app", "MLX backend behind a GUI"),
       ("rasbt/LLMs-from-scratch", "runs fine on MPS at teaching scale")],
      "MLX ecosystem: a Mistral-7B LoRA adapter trains in <30 min on an M2 16GB (mlx-lm docs, 2026)."),
     ("Serving fleets of tuned models on small hardware",
-     [("predibase/lorax", "1000s of LoRA adapters batched on one GPU"),
-      ("lyogavin/airllm", "70B-class inference on a single 4GB GPU"),
+     [("lyogavin/airllm", "70B-class inference on a single 4GB GPU"),
       ("AlexsJones/llmfit", "plan the hardware fit *before* you train")],
-     "LoRAX's per-request adapter loading is unmatched at high adapter counts; for a handful of adapters vLLM suffices (see local-vs-infra report)."),
+     "LoRAX (multi-LoRA serving) was archived upstream in 2026; use vLLM's multi-LoRA support for many adapters (see local-vs-infra report)."),
 ]
 
 # ---- Load --------------------------------------------------------------------
@@ -211,7 +209,7 @@ A("| **2 · SFT / LoRA** | Supervised fine-tune on your data | "
 A("| **3 · Preference alignment** | DPO / reward models | `trl` (+ framework wrappers) |")
 A("| **4 · RL post-training** | GRPO on tasks & tool-use rollouts | `ART`, `OpenClaw-RL`, `OpenEnv` |")
 A("| **Domain variants** | Vision, speech, RAG, Apple Silicon | `mlx-vlm`, `rf-detr`, `distil-whisper`, `fed-rag` |")
-A("| **5 · Serve the artifact** | Adapters & tuned weights in production | `lorax`, `airllm`, `transformerlab-app` |")
+A("| **5 · Serve the artifact** | Adapters & tuned weights in production | `airllm`, `transformerlab-app` |")
 A("")
 
 # --- Master comparison
@@ -251,6 +249,7 @@ A("| Task | 🥇 First pick | 🥈 Second | 🥉 Third | Evidence / note |")
 A("|" + "---|" * 5)
 for task, picks, evidence in TASK_RANKINGS:
     cells = [f"`{repo.split('/')[-1]}` — {note}" for repo, note in picks]
+    cells += ["—"] * (3 - len(cells))
     A(f"| **{task}** | {cells[0]} | {cells[1]} | {cells[2]} | {evidence} |")
 A("")
 
@@ -387,8 +386,7 @@ A("Watch items: `nanoGPT` and most learn-by-building repos read as frozen — "
   "expected and fine for their purpose, but don't depend on them. "
   "`distil-whisper` is abandoned in this snapshot (the *technique* lives on in "
   "papers and Whisper forks). `Memento` has gone quiet since its paper. "
-  "`lorax` is slowing (single-maintainer, ~2 months between pushes) — if adapter "
-  "serving is on your critical path, benchmark vLLM's multi-LoRA as the fallback. "
+  "`predibase/lorax` was archived upstream, so for adapter serving use vLLM's multi-LoRA. "
   "`PaddleNLP` is healthy mainly inside the Paddle ecosystem.")
 A("")
 
@@ -407,7 +405,7 @@ A("- **Training an *agent*, not a chatbot** → `ART` (+ `OpenEnv` for environme
 A("- **You want to *understand* it** → `LLMs-from-scratch` cover to cover, then "
   "`nanoGPT`, then `pico-train` for introspection.")
 A("- **Mac-only hardware** → `mlx-vlm` and the MLX ecosystem.")
-A("- **After training** → `lorax` for many adapters, `airllm` for big models on "
+A("- **After training** → vLLM multi-LoRA for many adapters, `airllm` for big models on "
   "tiny GPUs, `llmfit` *before* all of this to plan the fit.")
 A("")
 

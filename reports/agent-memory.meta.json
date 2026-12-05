@@ -3,12 +3,12 @@
   "title": "Agent Memory & Conversational Knowledge Graphs",
   "file": "agent-memory.md",
   "category": "AI / RAG",
-  "summary": "36 agent-memory and conversational-knowledge-graph tools (767,014\u2605): graph-native vs vector-first memory, the stores underneath, chat connectors and meeting capture \u2014 plus a primitive-coverage matrix of which chat signals each tool actually consumes, and a ranked analysis of the ones nobody consumes at all.",
-  "tool_count": 36,
-  "total_stars": 767014,
+  "summary": "37 agent-memory and conversational-knowledge-graph tools (831,662\u2605): graph-native vs vector-first memory, the stores underneath, chat connectors and meeting capture \u2014 plus a primitive-coverage matrix of which chat signals each tool actually consumes, and a ranked analysis of the ones nobody consumes at all.",
+  "tool_count": 37,
+  "total_stars": 831662,
   "categories": {
     "Graph-native memory": 7,
-    "Vector-first memory": 8,
+    "Vector-first memory": 9,
     "Vector & graph stores": 7,
     "Extraction & ontology": 5,
     "Chat & workspace connectors": 4,
@@ -21,6 +21,10 @@
       "stars": 70015
     },
     {
+      "name": "hindsightai/hindsight",
+      "stars": 64648
+    },
+    {
       "name": "MemPalace/mempalace",
       "stars": 60808
     },
@@ -31,10 +35,6 @@
     {
       "name": "HKUDS/LightRAG",
       "stars": 41018
-    },
-    {
-      "name": "microsoft/graphrag",
-      "stars": 36816
     }
   ],
   "snapshot": "2026-12-05T03:05:18.795Z",

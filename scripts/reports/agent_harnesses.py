@@ -35,7 +35,6 @@ TAXONOMY = {
     "strands-agents/harness-sdk": ("Harness-as-SDK", "AWS's open SDK to build an agent harness and control it end-to-end in production."),
     "vercel/eve": ("Harness-as-SDK", "Vercel's framework for building agents — harness + sandbox as one integrated runtime."),
     "SAIL-Research-Lab/cheetahclaws": ("Harness-as-SDK", "Fast, easy agent-harness infrastructure aimed at long-horizon, multi-model runs."),
-    "pydantic/pydantic-ai-harness": ("Harness-as-SDK", "'Batteries for your Pydantic AI agent' — the harness as a thin add-on to a typed agent framework."),
     "1jehuang/jcode": ("Harness-as-SDK", "Rust-built coding-agent harness — CLI agent loop with MCP support and multi-model wiring."),
     "tinyhumansai/openhuman": ("Harness-as-SDK", "Lean open-source harness built for density — claims 500+ agents on a $10 VPS; the cost-floor end of the field."),
     "yologdev/yoagent": ("Harness-as-SDK", "The agent loop as a Rust crate — streams from seven LLM protocols, runs tools, loops until done."),
@@ -72,8 +71,8 @@ TAXONOMY = {
     "NVIDIA/NemoClaw": ("Sandbox substrate", "Run harnesses (Hermes, Deep Agents, OpenClaw) inside hardened NVIDIA sandboxes."),
     "trycua/cua": ("Sandbox substrate", "Sandboxes, SDKs, and benchmarks for computer-use agents — full-desktop harnessing."),
     "opensandbox-group/OpenSandbox": ("Sandbox substrate", "Secure, fast, extensible sandbox runtime purpose-built for AI agents."),
-    "deeplethe/forkd": ("Sandbox substrate", "fork() for agent microVMs — spawn 100 children in ~100ms; branch a live VM mid-run."),
-    "NVIDIA/OpenShell": ("Sandbox substrate", "NVIDIA's safe, private runtime for autonomous agents — the substrate NemoClaw runs on."),
+    "deeplethe/sandstorm": ("Sandbox substrate", "Formerly `forkd`: runs thousands of agent sandboxes on the cheapest machines, built on fast microVM forking."),
+    "ai-openshell/openshell": ("Sandbox substrate", "NVIDIA's safe, private runtime for autonomous agents — the substrate NemoClaw runs on."),
     "strands-agents/shell": ("Sandbox substrate", "A shell for the agent without the keys to your machine — scoped command execution as a library."),
 
     # 6. Autonomous long-horizon loops
@@ -337,7 +336,7 @@ guide = [
     ("Crash-proof long tasks", "`OthmanAdi/planning-with-files`",
      "Plans persisted to disk — resume after any failure."),
     ("Safe execution for untrusted agent code", "`e2b-dev/runtime`",
-     "Purpose-built sandbox runtime (cloud or self-hosted); `forkd` when you need 100 microVMs in 100ms."),
+     "Purpose-built sandbox runtime (cloud or self-hosted); `sandstorm` (ex-`forkd`) when you need thousands of cheap microVM sandboxes."),
     ("A 24/7 resident agent", "`stakpak/agent` (or `aniketkarne/ClaudeNightsWatch`)",
      "Daemon-style autonomy; NightsWatch exploits idle Claude usage windows overnight."),
     ("Research-grade long-horizon autonomy", "`bytedance/deer-flow`",

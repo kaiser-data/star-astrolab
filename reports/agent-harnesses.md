@@ -11,12 +11,12 @@
 
 ## Executive summary
 
-- A **harness** is everything around the model: the loop, tools, state, guardrails, and execution environment. **40 harness projects** in your stars (**1,770,244★** combined) cluster into **six distinct approaches** — they disagree about *where the harness lives* and *what the hard problem is*:
+- A **harness** is everything around the model: the loop, tools, state, guardrails, and execution environment. **42 harness projects** in your stars (**1,798,332★** combined) cluster into **six distinct approaches** — they disagree about *where the harness lives* and *what the hard problem is*:
   - **Harness-as-SDK** (11): `pi`, `openhuman`, `deepagents`, `jcode`, `parlant`, `harness-sdk`, `eve`, `cheetahclaws`, `dexto`, `yoagent`, `tinyagents`
   - **Meta-harness over coding agents** (7): `superpowers`, `ECC`, `ruflo`, `oh-my-openagent`, `oh-my-claudecode`, `Archon`, `munder-difflin`
   - **Fleet / parallel orchestration** (7): `multica`, `vibe-kanban`, `gastown`, `agent-orchestrator`, `Aperant`, `ccpm`, `container-use`
   - **Determinism & spec-driven** (5): `spec-kit`, `OpenSpec`, `planning-with-files`, `agents.md`, `loop-engineering`
-  - **Sandbox substrate** (5): `cua`, `NemoClaw`, `OpenSandbox`, `runtime`, `shell`
+  - **Sandbox substrate** (7): `cua`, `NemoClaw`, `openshell`, `OpenSandbox`, `sandstorm`, `runtime`, `shell`
   - **Autonomous long-horizon** (5): `deer-flow`, `agent-zero`, `sia`, `agent`, `ClaudeNightsWatch`
 - The fault line: **build the loop** (Harness-as-SDK) vs **wrap an existing agent** (meta-harness) vs **multiply agents** (fleet) — with determinism, sandboxing, and long-horizon autonomy as orthogonal bets any of them can adopt.
 - Star mass sits with the meta-harnesses (`superpowers`, `ECC`, `ruflo`) — the ecosystem is betting that the inner loop is a solved commodity and the value is in the layer above it.
@@ -57,6 +57,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [coleam00/Archon](https://github.com/coleam00/Archon) | Meta-harness over coding agents | TypeScript | MIT | 24,064 (▲32) | Hot | 79 | very active | 0d ago | 1.8y | 11 |
 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Sandbox substrate | TypeScript | Apache-2.0 | 23,143 (▲29) | Hot | 70 | very active | 1d ago | 8mo | 15 |
 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Harness-as-SDK | Rust | MIT | 22,283 (▲107) | Rising | 75 | very active | 1d ago | 11mo | 2 |
+| [ai-openshell/openshell](https://github.com/ai-openshell/openshell) | Sandbox substrate | Rust | Apache-2.0 | 22,193 (▲128) | Hot | 92 | very active | 1d ago | 9mo | 19 |
 | [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | Autonomous long-horizon | Python | NOASSERTION | 20,046 (▲17) | Mature | 79 | very active | 1d ago | 2.5y | 4 |
 | [gastownhall/gastown](https://github.com/gastownhall/gastown) | Fleet / parallel orchestration | Go | MIT | 18,988 (▲32) | Rising | 64 | active | 21d ago | 11mo | 1 |
 | [emcie-co/parlant](https://github.com/emcie-co/parlant) | Harness-as-SDK | Python | Apache-2.0 | 18,365 (▲4) | Mature | 78 | very active | 11d ago | 2.8y | 3 |
@@ -68,6 +69,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | Harness-as-SDK | TypeScript | Apache-2.0 | 9,386 (▲65) | Hot | 96 | very active | 1d ago | 1.6y | 29 |
 | [automazeio/ccpm](https://github.com/automazeio/ccpm) | Fleet / parallel orchestration | Shell | MIT | 8,480 (▲3) | Mature | 48 | active | 1mo ago | 1.3y | 1 |
 | [vercel/eve](https://github.com/vercel/eve) | Harness-as-SDK | TypeScript | Apache-2.0 | 6,202 (▲78) | Hot | 82 | very active | 1d ago | 5mo | 19 |
+| [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm) | Sandbox substrate | Rust | Apache-2.0 | 5,895 (▼201) | Hot | 84 | very active | 1d ago | 6mo | 4 |
 | [dagger/container-use](https://github.com/dagger/container-use) | Fleet / parallel orchestration | Go | Apache-2.0 | 4,112 (▲1) | Declining | 44 | active | 1d ago | 1.5y | 1 |
 | [hexo-ai/sia](https://github.com/hexo-ai/sia) | Autonomous long-horizon | Python | MIT | 2,178 (▲4) | Declining | 25 | slowing | 3mo ago | 8mo | 0 |
 | [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | Sandbox substrate | Go | Apache-2.0 | 1,904 (▲10) | Classic | 87 | very active | 1d ago | 3.3y | 21 |
@@ -201,9 +203,15 @@ _Infrastructure-first: before you scale agents you need somewhere safe and fast 
 - **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** · 23,143★ · TypeScript · Hot  
   Run harnesses (Hermes, Deep Agents, OpenClaw) inside hardened NVIDIA sandboxes.  
   <sub>topics: ai-agents, nvidia, openclaw, openshell, sandboxing, typescript, hermes, deep-agents</sub>
+- **[ai-openshell/openshell](https://github.com/ai-openshell/openshell)** · 22,193★ · Rust · Hot  
+  NVIDIA's safe, private runtime for autonomous agents — the substrate NemoClaw runs on.  
+  <sub>topics: —</sub>
 - **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** · 18,139★ · Go · Hot  
   Secure, fast, extensible sandbox runtime purpose-built for AI agents.  
   <sub>topics: ai, ai-infra, kubernetes, sandbox, ai-agent, aaif</sub>
+- **[deeplethe/sandstorm](https://github.com/deeplethe/sandstorm)** · 5,895★ · Rust · Hot  
+  Formerly `forkd`: runs thousands of agent sandboxes on the cheapest machines, built on fast microVM forking.  
+  <sub>topics: ai-agents, rust, sandbox, snapshot, agent-infrastructure, checkpoint-restore, code-execution, gvisor</sub>
 - **[e2b-dev/runtime](https://github.com/e2b-dev/runtime)** · 1,904★ · Go · Classic  
   The runtime behind E2B's cloud and self-hosted sandboxes — isolated microVMs for AI-generated code; the harness's execution floor.  
   <sub>topics: ai-agents, code-interpreter, consul, devtools, firecracker, gcp, go, golang</sub>
@@ -233,7 +241,7 @@ _Maximum autonomy: agents that run for hours or days, planning and re-planning, 
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 40 tools span **15 of the graph's 48 communities**.
+**Community clustering.** These 42 tools span **17 of the graph's 48 communities**.
 
 - **Community 20** (10): `tinyhumansai/openhuman`, `tinyhumansai/tinyagents`, `ruvnet/ruflo`, `Yeachan-Heo/oh-my-claudecode`, `coleam00/Archon`, `HarnessMD/munder-difflin`, `OrchestratorInc/agent-orchestrator`, `github/spec-kit`, `Fission-AI/OpenSpec`, `cobusgreyling/loop-engineering`
 - **Community 19** (4): `strands-agents/harness-sdk`, `SAIL-Research-Lab/cheetahclaws`, `strands-agents/shell`, `bytedance/deer-flow`
@@ -285,10 +293,12 @@ Bus factor = commit concentration (1 = single-maintainer risk). Harnesses are a 
 |---|---|---|---|---|---|---|
 | strands-agents/harness-sdk | 96 | Hot | very active | 6 | 10% | 167 |
 | github/spec-kit | 94 | Hot | very active | 4 | 18% | 250 |
+| ai-openshell/openshell | 92 | Hot | very active | 4 | 19% | 108 |
 | langchain-ai/deepagents | 89 | Hot | very active | 3 | 33% | 364 |
 | bytedance/deer-flow | 89 | Hot | very active | 11 | 10% | 3 |
 | e2b-dev/runtime | 87 | Classic | very active | 3 | 26% | 52 |
 | Yeachan-Heo/oh-my-claudecode | 85 | Hot | very active | 2 | 40% | 294 |
+| deeplethe/sandstorm | 84 | Hot | very active | 2 | 46% | 25 |
 | OrchestratorInc/agent-orchestrator | 83 | Hot | very active | 2 | 42% | 377 |
 | Fission-AI/OpenSpec | 83 | Hot | very active | 2 | 48% | 63 |
 | vercel/eve | 82 | Hot | very active | 2 | 33% | 353 |
@@ -334,7 +344,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Harnesses are a 
 | A team of agents working a backlog | `BloopAI/vibe-kanban` | Kanban-shaped orchestration over Claude Code/Codex; `ccpm` if you prefer GitHub Issues + worktrees. |
 | Reproducible, auditable agent output | `github/spec-kit` + `agentsmd/agents.md` | Spec-driven development plus the portable AGENTS.md behavior contract; `Fission-AI/OpenSpec` if you want a lighter, change-by-change spec workflow. |
 | Crash-proof long tasks | `OthmanAdi/planning-with-files` | Plans persisted to disk — resume after any failure. |
-| Safe execution for untrusted agent code | `e2b-dev/runtime` | Purpose-built sandbox runtime (cloud or self-hosted); `forkd` when you need 100 microVMs in 100ms. |
+| Safe execution for untrusted agent code | `e2b-dev/runtime` | Purpose-built sandbox runtime (cloud or self-hosted); `sandstorm` (ex-`forkd`) when you need thousands of cheap microVM sandboxes. |
 | A 24/7 resident agent | `stakpak/agent` (or `aniketkarne/ClaudeNightsWatch`) | Daemon-style autonomy; NightsWatch exploits idle Claude usage windows overnight. |
 | Research-grade long-horizon autonomy | `bytedance/deer-flow` | SuperAgent harness with sub-agents and sandboxes; strongest end-to-end autonomy here. |
 
@@ -358,4 +368,4 @@ Bus factor = commit concentration (1 = single-maintainer risk). Harnesses are a 
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity.
 
-<sub>Tools covered: 40 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 42 · Snapshot: 2026-12-05T03:05:18.795Z</sub>

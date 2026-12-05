@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img" aria-label="Tools per category">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="288" viewBox="0 0 680 288" role="img" aria-label="Tools per category">
 <style>
 text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 .srf{fill:#fbf9f3;stroke:#e2dccd}.ttl{fill:#0b0b0b;font-size:13.5px;font-weight:600}
@@ -9,21 +9,33 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 .lbl{fill:#a9a69c}.val{fill:#f2eee4}.bar{fill:#d9b04a}
 }
 </style>
-<rect x="0.5" y="0.5" width="679" height="179" rx="8" class="srf"/>
+<rect x="0.5" y="0.5" width="679" height="287" rx="8" class="srf"/>
 <text x="14" y="25" class="ttl">Tools per category</text>
-<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Specialized</text>
+<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Specialized agent</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
 <text x="594.0" y="49.0" class="val" dominant-baseline="central">6</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Alternatives</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Alternative agent / OS</text>
 <path d="M244,67 h282.7 q4,0 4,4 v10 q0,4 -4,4 h-282.7 z" class="bar"/>
 <text x="536.7" y="76.0" class="val" dominant-baseline="central">5</text>
-<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">UIs</text>
+<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">Desktop / orchestration</text>
 <path d="M244,94 h225.3 q4,0 4,4 v10 q0,4 -4,4 h-225.3 z" class="bar"/>
 <text x="479.3" y="103.0" class="val" dominant-baseline="central">4</text>
-<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">Hosting</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">Hosting / secure runtime</text>
 <path d="M244,121 h168.0 q4,0 4,4 v10 q0,4 -4,4 h-168.0 z" class="bar"/>
 <text x="422.0" y="130.0" class="val" dominant-baseline="central">3</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">Skills</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">Skills / directory</text>
 <path d="M244,148 h168.0 q4,0 4,4 v10 q0,4 -4,4 h-168.0 z" class="bar"/>
 <text x="422.0" y="157.0" class="val" dominant-baseline="central">3</text>
+<text x="236" y="184.0" class="lbl" text-anchor="end" dominant-baseline="central">Memory</text>
+<path d="M244,175 h168.0 q4,0 4,4 v10 q0,4 -4,4 h-168.0 z" class="bar"/>
+<text x="422.0" y="184.0" class="val" dominant-baseline="central">3</text>
+<text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">Observability</text>
+<path d="M244,202 h168.0 q4,0 4,4 v10 q0,4 -4,4 h-168.0 z" class="bar"/>
+<text x="422.0" y="211.0" class="val" dominant-baseline="central">3</text>
+<text x="236" y="238.0" class="lbl" text-anchor="end" dominant-baseline="central">Core</text>
+<path d="M244,229 h53.3 q4,0 4,4 v10 q0,4 -4,4 h-53.3 z" class="bar"/>
+<text x="307.3" y="238.0" class="val" dominant-baseline="central">1</text>
+<text x="236" y="265.0" class="lbl" text-anchor="end" dominant-baseline="central">Routing</text>
+<path d="M244,256 h53.3 q4,0 4,4 v10 q0,4 -4,4 h-53.3 z" class="bar"/>
+<text x="307.3" y="265.0" class="val" dominant-baseline="central">1</text>
 </svg>

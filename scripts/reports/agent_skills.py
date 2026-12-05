@@ -86,8 +86,6 @@ TAXONOMY = {
         "A single skill file that strips AI tells from prose. Narrow scope, easy to test."),
 
     # ===== Self-improving skills =====
-    "HKUDS/OpenSpace": ("Self-improving skills",
-        "A skill management layer: finds the right skill per task, tracks which skills work, and evolves them from failures, across Claude Code, Codex and OpenClaw."),
     "Memento-Teams/Memento-Skills": ("Self-improving skills",
         "A skill-centred agent runtime that writes and refines its own skills through reflection and replanning."),
     "HKUDS/UpSkill": ("Self-improving skills",
@@ -166,8 +164,8 @@ TASK_RANKINGS = [
      "Recorder and book-to-skill are active; UpSkill's loop is the right idea with thin maintenance."),
     ("Let skills improve between runs",
      [("affaan-m/ECC", "best-maintained; wins become skills/instincts"),
-      ("HKUDS/OpenSpace", "most complete idea (retrieve, evaluate, evolve) — stale"),
-      ("Memento-Teams/Memento-Skills", "reflection-driven, now a desktop app")],
+      ("Memento-Teams/Memento-Skills", "reflection-driven, now a desktop app"),
+      ("HKUDS/UpSkill", "learns from failures — declining, verify first")],
      "None of these publishes an independent evaluation of the evolved skills; keep a human review on every change."),
     ("Check a skill before installing it",
      [("NVIDIA/SkillSpector", "purpose-built, part of NVIDIA's signing pipeline"),
@@ -246,10 +244,11 @@ A("- **The best skills end with a check that can fail.** `hallmark` lints in a r
 A("- **Install with suspicion.** NVIDIA's `SkillSpector` dataset found 26.1% of 31,132 "
   "public skills vulnerable and 5.2% likely malicious (its own figures). Scan before "
   "installing anything from a large catalog.")
-A("- **Self-improving skills are promising but thin.** `OpenSpace`, `UpSkill` and "
-  "`Memento-Skills` all evolve skills from runs, but the first two have stalled and none "
-  "publishes an independent evaluation. `ECC` is the maintained option today.")
-A("- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`, `HKUDS/OpenSpace`.")
+A("- **Self-improving skills are promising but thin.** `UpSkill` and `Memento-Skills` "
+  "evolve skills from runs, but `UpSkill` has stalled, `OpenSpace` left the field (its repo "
+  "became the unrelated `HKUDS/AgentPilot`), and none publishes an independent evaluation. "
+  "`ECC` is the maintained option today.")
+A("- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`.")
 A("")
 
 # --- Anatomy
@@ -351,7 +350,7 @@ A("6. **Re-measure, then prune.** Compare against the baseline (`waza compare`).
   "skills that never fire or never help (`token-optimizer` finds unused ones).")
 A("7. **Scan before sharing or installing** (`SkillSpector`).")
 A("8. **Optional: feed failures back.** Turn recurring failures into new rules or skills "
-  "(`ECC`, `OpenSpace`, `UpSkill`) — but each automatic change goes back to step 6.")
+  "(`ECC`, `Memento-Skills`, `UpSkill`) — but each automatic change goes back to step 6.")
 A("")
 
 # --- Graph analysis
@@ -411,7 +410,7 @@ if risky:
         A(f"| {link(n)} | {stage_of(n)} | {r.get('health_score', '—')} | "
           f"{r.get('lifecycle_stage', '—')} | {days_to_human(r.get('days_since_push'))} ago |")
     A("")
-    A("Watch items: the self-improving layer (`OpenSpace`, `UpSkill`) is where the most "
+    A("Watch items: the self-improving layer (`Memento-Skills`, `UpSkill`) is where the most "
       "interesting ideas sit and also where maintenance is thinnest. Borrow the ideas; "
       "don't build on them without a fork plan.")
 else:
@@ -429,7 +428,7 @@ A("- **Your context feels heavy:** `alexgreensh/token-optimizer` to find unused 
 A("- **Outputs look generic or unchecked:** copy the gate pattern from `Nutlope/hallmark` "
   "or `addyosmani/agent-skills` into your own skills.")
 A("- **You want the cheapest setup that still works on your repo:** `stevesolun/ctx`.")
-A("- **You want skills that learn:** `affaan-m/ECC` today; watch `HKUDS/OpenSpace`.")
+A("- **You want skills that learn:** `affaan-m/ECC` today; watch `Memento-Teams/Memento-Skills`.")
 A("")
 
 # --- Adjacent

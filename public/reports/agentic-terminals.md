@@ -430,10 +430,10 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 Watch items:
 
-- **`ghostty-org/ghostling`** is Declining (78d since push, 4 commits in 90d, bus factor 1) — it is a libghostty demo, not a terminal to depend on. The project you want starred is `ghostty-org/ghostty`.
-- **`dagger/container-use`** is Declining (60d since push, 1 commit in 90d) despite being the isolation story for parallel agents — there is no maintained replacement in your stars.
-- **`gnachman/iTerm2`** and **`tmux/tmux`** are both healthy but bus-factor 1, with top-author shares of 93% and 67%. Decade-old projects with one hand on the wheel.
-- **`herdrdev/herdr`** is the interesting risk: 25,579★ in 137 days, 994 commits in 90d, 26 contributors — but bus factor 1 and a category (agent multiplexers) with a dozen competitors. High upside, high churn. Its scorecard marks here come from its own README (background server, pane state marking, socket API, Windows beta), not from hands-on testing or a third-party review — the weakest evidence base of any headline recommendation in this report.
+- **`ghostty-org/ghostling`** (Declining, 3mo since push, 0 commits and 0 authors in 90d, bus factor 0) is a libghostty demo, not a terminal to depend on. The project you want starred is `ghostty-org/ghostty`.
+- **`dagger/container-use`** (Declining, 1d since push, 4 commits and 1 authors in 90d, bus factor 1, top-author share 100%) is losing momentum despite being the isolation story for parallel agents — there is no maintained replacement in your stars.
+- **`gnachman/iTerm2`** (Classic, 1d since push, 1612 commits and 5 authors in 90d, bus factor 1, top-author share 96%) and **`tmux/tmux`** (Classic, 1d since push, 862 commits and 4 authors in 90d, bus factor 1, top-author share 73%): decade-old projects with one hand on the wheel.
+- **`herdrdev/herdr`** is the interesting risk: 54,098★ in 8mo (Hot, 4d since push, 359 commits and 9 authors in 90d, bus factor 2, top-author share 44%), in a category (agent multiplexers) with a dozen competitors. High upside, high churn. Its scorecard marks here come from its own README (background server, pane state marking, socket API, Windows beta), not from hands-on testing or a third-party review — the weakest evidence base of any headline recommendation in this report.
 - **Outside the dataset**, four load-bearing pieces are stale: `tmux-plugins/tmux-resurrect` (~2y, and it's the reboot-persistence story), `ekzhang/sshx` (>1y, and it's network-exposed), `ConEmu/ConEmu` (>1y), and `martanne/abduco` (3y). `stravu/crystal` has gone idle and moved to `nimbalyst/nimbalyst`.
 
 ## Which one should you use?

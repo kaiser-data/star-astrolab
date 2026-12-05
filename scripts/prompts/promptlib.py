@@ -81,12 +81,22 @@ def inject_prompt_links(md_path, prompts):
 
     Returns True when it wrote, False when it was a no-op.
     """
-    if not prompts:
-        return False
     with open(md_path) as f:
-        lines = f.read().split("\n")
-    if any(line.startswith(PROMPT_SECTION) for line in lines):
-        return False
+        original = f.read()
+    lines = original.split("\n")
+    # Replace, don't skip: drop a section from an earlier run (up to the next
+    # "## " heading) so changed titles/summaries, added or removed prompts show up.
+    start = next((i for i, l in enumerate(lines) if l.startswith(PROMPT_SECTION)), None)
+    if start is not None:
+        end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith("## ")),
+                   len(lines))
+        del lines[start:end]
+    if not prompts:
+        if start is None:
+            return False
+        with open(md_path, "w") as f:
+            f.write("\n".join(lines))
+        return True
 
     block = [
         PROMPT_SECTION,
@@ -105,6 +115,9 @@ def inject_prompt_links(md_path, prompts):
         len(lines),
     )
     lines[idx:idx] = block
+    updated = "\n".join(lines)
+    if updated == original:
+        return False  # idempotent: nothing changed since the last run
     with open(md_path, "w") as f:
-        f.write("\n".join(lines))
+        f.write(updated)
     return True

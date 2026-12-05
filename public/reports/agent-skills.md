@@ -16,8 +16,8 @@
 - **Context cost is the quiet tax.** Every installed skill's description sits in the context on every turn; the body loads when triggered. Cut both: short descriptions, bodies split into files loaded on demand (`book-to-skill`), unused skills removed (`token-optimizer`), and a token budget enforced in review (`waza tokens compare`).
 - **The best skills end with a check that can fail.** `hallmark` lints in a real browser and asks a fresh-context reviewer; `fable-mode` and `addyosmani/agent-skills` put a gate on every stage. Copy that shape.
 - **Install with suspicion.** NVIDIA's `SkillSpector` dataset found 26.1% of 31,132 public skills vulnerable and 5.2% likely malicious (its own figures). Scan before installing anything from a large catalog.
-- **Self-improving skills are promising but thin.** `OpenSpace`, `UpSkill` and `Memento-Skills` all evolve skills from runs, but the first two have stalled and none publishes an independent evaluation. `ECC` is the maintained option today.
-- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`, `HKUDS/OpenSpace`.
+- **Self-improving skills are promising but thin.** `UpSkill` and `Memento-Skills` evolve skills from runs, but `UpSkill` has stalled, `OpenSpace` left the field (its repo became the unrelated `HKUDS/AgentPilot`), and none publishes an independent evaluation. `ECC` is the maintained option today.
+- **New stars in this report:** `mattpocock/skills`, `Nutlope/hallmark`.
 
 ## The life of a skill
 
@@ -210,7 +210,7 @@ _A skill runs with your agent's permissions. Scan it like a dependency._
 | **Cut what a skill costs in context** | `microsoft/waza` — `tokens compare main --threshold` fails a PR that bloats a skill | `alexgreensh/token-optimizer` — finds unused skills and bloated configs | `virgiliojr94/book-to-skill` — per-chapter files loaded on demand; 24–51× claim | Load-on-demand files (progressive disclosure) are the main lever; the % figures are the projects' own. |
 | **Make the output of a skill trustworthy** | `Nutlope/hallmark` — browser lint + fresh-context reviewer, tiered gates | `addyosmani/agent-skills` — a gate per lifecycle phase | `mrtooher/fable-mode` — checks that can actually fail + cold double-check | Common pattern: the skill ends with a check that can fail, run by something other than the author's context. |
 | **Turn experience into new skills** | `microsoft/skill-recorder` — record the task once, get intent + steps | `virgiliojr94/book-to-skill` — from documents | `HKUDS/UpSkill` — from failures — but declining, verify first | Recorder and book-to-skill are active; UpSkill's loop is the right idea with thin maintenance. |
-| **Let skills improve between runs** | `affaan-m/ECC` — best-maintained; wins become skills/instincts | `HKUDS/OpenSpace` — most complete idea (retrieve, evaluate, evolve) — stale | `Memento-Teams/Memento-Skills` — reflection-driven, now a desktop app | None of these publishes an independent evaluation of the evolved skills; keep a human review on every change. |
+| **Let skills improve between runs** | `affaan-m/ECC` — best-maintained; wins become skills/instincts | `Memento-Teams/Memento-Skills` — reflection-driven, now a desktop app | `HKUDS/UpSkill` — learns from failures — declining, verify first | None of these publishes an independent evaluation of the evolved skills; keep a human review on every change. |
 | **Check a skill before installing it** | `NVIDIA/SkillSpector` — purpose-built, part of NVIDIA's signing pipeline | `Tencent/AI-Infra-Guard` — skills scan inside a full red-team platform | `tech-leads-club/agent-skills` — install only from a vetted registry | SkillSpector's 26.1% / 5.2% figures come from its own research dataset. |
 | **Find an existing skill instead of writing one** | `sickn33/agentic-awesome-skills` — local catalog search via AAS Core | `anthropics/claude-plugins-official` — official directory, plugin updates | `openclaw/clawhub` — if you run OpenClaw | Large catalogs do not rank quality — scan whatever you pick (row above). |
 
@@ -225,7 +225,7 @@ Put together from the repos above. Each step names the tool that makes it concre
 5. **End with a gate.** The last step should be a check that can fail — a lint, a test, a browser render, a fresh-context review (`hallmark`, `fable-mode`).
 6. **Re-measure, then prune.** Compare against the baseline (`waza compare`). Delete skills that never fire or never help (`token-optimizer` finds unused ones).
 7. **Scan before sharing or installing** (`SkillSpector`).
-8. **Optional: feed failures back.** Turn recurring failures into new rules or skills (`ECC`, `OpenSpace`, `UpSkill`) — but each automatic change goes back to step 6.
+8. **Optional: feed failures back.** Turn recurring failures into new rules or skills (`ECC`, `Memento-Skills`, `UpSkill`) — but each automatic change goes back to step 6.
 
 ## Graph analysis — how they relate
 
@@ -274,7 +274,7 @@ Put together from the repos above. Each step names the tool that makes it concre
 | [stevesolun/ctx](https://github.com/stevesolun/ctx) | Evaluate & benchmark | 45 | Declining | 1mo ago |
 | [anthropics/skills](https://github.com/anthropics/skills) | Author & capture | 49 | Mature | 2d ago |
 
-Watch items: the self-improving layer (`OpenSpace`, `UpSkill`) is where the most interesting ideas sit and also where maintenance is thinnest. Borrow the ideas; don't build on them without a fork plan.
+Watch items: the self-improving layer (`Memento-Skills`, `UpSkill`) is where the most interesting ideas sit and also where maintenance is thinnest. Borrow the ideas; don't build on them without a fork plan.
 
 ## Which one should you use?
 
@@ -282,7 +282,7 @@ Watch items: the self-improving layer (`OpenSpace`, `UpSkill`) is where the most
 - **Your context feels heavy:** `alexgreensh/token-optimizer` to find unused skills, then split long bodies into on-demand files.
 - **Outputs look generic or unchecked:** copy the gate pattern from `Nutlope/hallmark` or `addyosmani/agent-skills` into your own skills.
 - **You want the cheapest setup that still works on your repo:** `stevesolun/ctx`.
-- **You want skills that learn:** `affaan-m/ECC` today; watch `HKUDS/OpenSpace`.
+- **You want skills that learn:** `affaan-m/ECC` today; watch `Memento-Teams/Memento-Skills`.
 
 ## Adjacent (not covered here)
 

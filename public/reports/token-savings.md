@@ -9,20 +9,20 @@
 ![Tools per category](assets/token-savings-categories.svg)
 
 
-> **Read this first:** the right token-saver depends on **what you're spending tokens on** — reading code, generating structured output, retrieving documents, or carrying long-session memory. So this report is organized **by workload**, not by tool type. Tools at different layers mostly **compose** rather than compete. All **% figures are the projects' own claims** on the May-2026 snapshot — not independently benchmarked here.
+> **Read this first:** the right token-saver depends on **what you're spending tokens on** — reading code, generating structured output, retrieving documents, or carrying long-session memory. So this report is organized **by workload**, not by tool type. Tools at different layers mostly **compose** rather than compete. All **% figures are the projects' own claims** as collected in May 2026 — not independently benchmarked here.
 
 ## Executive summary
 
-- **14 token-savings tools** in your stars (**539,311★**), organized by workload:
-  - **Coding agents & codebases** (7): `caveman`, `rtk`, `codegraph`, `context-mode`, `codeburn`, `semble`, `lean-ctx`
+- **15 token-savings tools** in your stars (**541,606★**), organized by workload:
+  - **Coding agents & codebases** (8): `caveman`, `rtk`, `codegraph`, `context-mode`, `codeburn`, `semble`, `lean-ctx`, `TokenWise`
   - **Generation & structured prompting** (1): `toon`
   - **Retrieval, RAG & documents** (3): `DeepSeek-OCR`, `dbhub`, `blockify-agentic-data-optimization`
   - **Long-running agents & memory** (1): `claude-mem`
   - **Model & inference level** (1): `llm-compressor`
   - **Methodology / cross-cutting** (1): `Context-Engineering`
-- **Your collection skews hard to coding** — 7 of 14 tools. The big coding sink is *reading the codebase*, so the highest-leverage picks index/search code (`semble`, `codegraph`) or tame tool output (`context-mode`).
+- **Your collection skews hard to coding** — 8 of 15 tools. The big coding sink is *reading the codebase*, so the highest-leverage picks index/search code (`semble`, `codegraph`) or tame tool output (`context-mode`).
 - **Different workload, different layer:** generation savings live in the *prompt/format* (`toon`); retrieval savings in *what you fetch* (`dbhub`, `blockify`); long agents in *session memory* (`claude-mem`); and model-level compression (`llm-compressor`) is a separate concern entirely (cheaper inference, not fewer prompt tokens).
-- **The one integration-free win:** `rtk` (a CLI proxy) claims 60–90% with no per-agent setup — and it's the most-starred here (88,711★).
+- **The one integration-free win:** `rtk` (a CLI proxy) claims 60–90% with no per-agent setup, and has 88,711★ (#3 by stars in this report).
 - **Measure first:** `codeburn` shows where tokens actually go before you optimize.
 
 ## Comparison by workload
@@ -38,6 +38,7 @@
 | [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 11,993 (▲44) | 79 | very active | Measurement / observability | — (measures) |
 | [MinishLab/semble](https://github.com/MinishLab/semble) | 6,517 (▲12) | 72 | very active | Semantic code search | ~98% vs grep+read |
 | [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | 3,973 (▲5) | 80 | very active | Context layer | qualitative |
+| [HKUDS/TokenWise](https://github.com/HKUDS/TokenWise) | 2,295 (▼1) | 51 | active | Self-evolving context | up to ~50% (vendor-reported) |
 
 ### Generation & structured prompting
 
@@ -98,6 +99,9 @@ _Claude Code, Codex, Cursor, OpenCode, Hermes — the biggest token sink for mos
 - **[yvgude/lean-ctx](https://github.com/yvgude/lean-ctx)** · 3,973★ · Rust · Hot · health 80 · _Context layer_ · **qualitative**  
   Cognitive context layer: 51+ MCP tools, multiple read modes, surgical reads (also in the MCP report).  
   <sub>topics: ai, cursor, llm, mcp, rust, agentic-coding</sub>
+- **[HKUDS/TokenWise](https://github.com/HKUDS/TokenWise)** · 2,295★ · TypeScript · Rising · health 51 · _Self-evolving context_ · **up to ~50% (vendor-reported)**  
+  Formerly FastCode. Rebuilt as self-evolving context that prunes what coding agents re-read; savings figure is the project's own claim.  
+  <sub>topics: ai-agents, claude-code, codex, context-engineering, llm, token-optimization</sub>
 
 ### Generation & structured prompting
 
@@ -182,7 +186,7 @@ Low health and/or stale — verify before relying on:
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 14 tools span **9 of the graph's 48 communities** — token-savings is a cross-cutting concern, not a single cluster.
+**Community clustering.** These 15 tools span **10 of the graph's 48 communities** — token-savings is a cross-cutting concern, not a single cluster.
 
 - **Community 4** (2): `rtk-ai/rtk`, `yvgude/lean-ctx`
 - **Community 21** (2): `colbymchenry/codegraph`, `mksglu/context-mode`
@@ -192,6 +196,7 @@ Low health and/or stale — verify before relying on:
 
 **Centrality (PageRank in the full 1,071-repo graph):**
 
+- `HKUDS/TokenWise` — PageRank 0.0007
 - `mksglu/context-mode` — PageRank 0.0007
 - `yvgude/lean-ctx` — PageRank 0.0005
 - `vllm-project/llm-compressor` — PageRank 0.0004
@@ -199,7 +204,6 @@ Low health and/or stale — verify before relying on:
 - `rtk-ai/rtk` — PageRank 0.0003
 - `getagentseal/codeburn` — PageRank 0.0003
 - `JuliusBrussee/caveman` — PageRank 0.0003
-- `deepseek-ai/DeepSeek-OCR` — PageRank 0.0003
 
 **Direct links between these tools** (similarity edges where both endpoints are in this report):
 
@@ -212,4 +216,4 @@ Low health and/or stale — verify before relying on:
 - **% savings are vendor-claimed**, measured on the projects' own workloads — not verified here. Real savings depend heavily on *your* usage pattern.
 - **Metrics** (health, lifecycle, days_since_push) are precomputed at snapshot time and may lag GitHub. Re-run after a fresh `classified.json` to refresh.
 
-<sub>Tools covered: 14 across 6 workloads · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 15 across 6 workloads · Snapshot: 2026-12-05T03:05:18.795Z</sub>

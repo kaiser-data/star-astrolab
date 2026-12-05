@@ -7,11 +7,15 @@
   "tool_count": 29,
   "total_stars": 1306345,
   "categories": {
-    "Alternatives": 5,
-    "Hosting": 3,
-    "Skills": 3,
-    "UIs": 4,
-    "Specialized": 6
+    "Core": 1,
+    "Alternative agent / OS": 5,
+    "Hosting / secure runtime": 3,
+    "Skills / directory": 3,
+    "Routing": 1,
+    "Memory": 3,
+    "Observability": 3,
+    "Desktop / orchestration": 4,
+    "Specialized agent": 6
   },
   "top_tools": [
     {

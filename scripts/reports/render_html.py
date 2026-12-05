@@ -77,6 +77,7 @@ def convert(md, slug):
     lines = md.split("\n")
     i = 0
     intro = []
+    intro_done = False  # only the blockquote(s) before the first section are the hero intro
     in_list = False
 
     def close_list():
@@ -88,6 +89,18 @@ def convert(md, slug):
     while i < len(lines):
         ln = lines[i]
 
+        # Fenced code blocks (diagrams, CLI snippets): keep whitespace verbatim.
+        if ln.strip().startswith("```"):
+            close_list()
+            i += 1
+            code = []
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                code.append(lines[i])
+                i += 1
+            i += 1  # closing fence
+            out.append(f"<pre><code>{html.escape(chr(10).join(code))}</code></pre>")
+            continue
+
         # Chart images → inline SVG (external refs are blocked by the CSP)
         m = re.match(r"!\[([^\]]*)\]\((assets/[^)]+)\)", ln.strip())
         if m:
@@ -98,13 +111,21 @@ def convert(md, slug):
             i += 1
             continue
 
-        if ln.startswith("> "):
-            intro.append(ln[2:].strip())
-            i += 1
-            continue
-        if ln.strip() == ">":
-            intro.append("")
-            i += 1
+        if ln.startswith("## "):
+            intro_done = True
+        if ln.startswith("> ") or ln.strip() == ">":
+            if not intro_done:
+                intro.append(ln[2:].strip() if ln.startswith("> ") else "")
+                i += 1
+                continue
+            # A later callout stays in place as a blockquote instead of vanishing
+            # into the hero.
+            close_list()
+            quote = []
+            while i < len(lines) and (lines[i].startswith("> ") or lines[i].strip() == ">"):
+                quote.append(lines[i][2:].strip() if lines[i].startswith("> ") else "")
+                i += 1
+            out.append(f'<blockquote><p>{inline_md(" ".join(x for x in quote if x))}</p></blockquote>')
             continue
 
         # Tables
@@ -212,6 +233,9 @@ h1{
 }
 .intro{color:var(--ink-2);font-size:14.5px;max-width:78ch;margin:0}
 .intro code{font-size:12.5px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:3px solid var(--ink-2);color:var(--ink-2)}
+blockquote p{margin:0}
+pre{overflow-x:auto;padding:12px 14px;border-radius:8px;background:rgba(127,127,127,.08);font-size:12.5px;line-height:1.45}
 .stats{display:flex;flex-wrap:wrap;gap:10px 40px;margin:30px 0 0;padding:0;list-style:none}
 .stats div{display:flex;flex-direction:column}
 .stats b{

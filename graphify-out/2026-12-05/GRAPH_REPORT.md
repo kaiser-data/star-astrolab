@@ -1,7 +1,7 @@
 # Graph Report - github-stars-analyzer  (2026-12-05)
 
 ## Corpus Check
-- 241 files · ~4,963,185 words
+- 241 files · ~4,963,211 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0468d646`
+- Built from commit: `fa92ce74`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -334,7 +334,7 @@ Nodes (18): Adjacent (deliberately not listed as RAG tools), Build something wit
 
 ### Community 39 - "Community 39"
 Cohesion: 0.11
-Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-11-22 → 2026-12-05, 13d), Frontier models on hardware you already own (+10 more)
+Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-11-23 → 2026-12-05, 12d), Frontier models on hardware you already own (+10 more)
 
 ### Community 40 - "Community 40"
 Cohesion: 0.11
@@ -358,7 +358,7 @@ Nodes (12): abandoned, added, authorSets, classic, data, g, hot, keepKeys (+4 mo
 
 ### Community 45 - "Community 45"
 Cohesion: 0.11
-Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-11-22 → 2026-12-05, 13d), Frontier models on hardware you already own (+10 more)
+Nodes (18): Agents are leaving the terminal for specific jobs, Breakouts — fastest relative growth (≥300★ baseline), Cooling off, Design and spec as agent-readable artifacts, Emerging themes, Executive summary, Fastest risers — absolute (2026-11-23 → 2026-12-05, 12d), Frontier models on hardware you already own (+10 more)
 
 ### Community 46 - "Community 46"
 Cohesion: 0.11
@@ -664,7 +664,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Why does `useGraph()` connect `Community 0` to `Community 12`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
-- **Why does `render_stack_table()` connect `Community 9` to `Community 35`?**
+- **Why does `resolveRepos()` connect `Tree-stump base for a Pokal` to `Community 8`, `task-2-brief.md`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `LLM_BASE_URL`, `rateLog`, `PROVIDER_HOSTS` to the rest of the system?**
   _1502 weakly-connected nodes found - possible documentation gaps or missing edges._

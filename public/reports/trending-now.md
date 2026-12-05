@@ -15,7 +15,8 @@
 - **Window**: `2026-11-23` → `2026-12-05` (**12 days**), covering the **2,916 repos** present in both snapshots. Long-run comparisons use `2026-06-11` → `2026-12-05` (**177 days**).
   - The immediately preceding snapshot (`2026-11-30`) is only 5 days before this one — too short to separate signal from noise — so the baseline was widened to the newest snapshot at least 7 days back.
 - **2,248 repos gained stars** in the recent window, adding **560,978★** between them.
-- **101 repos are new to the dataset** since the last refresh — newly starred, so they have no baseline to diff and are listed separately.
+- **57 repos are new to the dataset** since the last refresh (`2026-11-30`) — newly starred, so they have no baseline to diff and are listed separately.
+- **3 repos left the dataset** since `2026-11-30` (archived, renamed or unstarred) — see *Cooling off*.
 - **Measured, not estimated.** `classified.json` carries a `momentum` field, but it is a lifetime-stars/day proxy (its own source comment calls it "a serviceable proxy"). Everything below is observed snapshot-to-snapshot movement over a known number of days.
 
 ## How to read this
@@ -268,53 +269,53 @@ _If an agent writes the code, the leverage moves upstream to the spec and the de
 - **[nexu-io/open-design](https://github.com/nexu-io/open-design)** · 110,883★ · +1,755★ in 12d  
   The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
-## New entrants — newly starred since the last refresh
+## New entrants — newly starred since the last refresh (`2026-11-30`)
 
 These joined the dataset during this window, so they have no baseline to diff. They are what *you* just found interesting, which is its own kind of trend signal.
 
 | Repo | Stars | Lang | Lifecycle | What it is |
 |---|---|---|---|---|
 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88,731 | Python | Hot | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 80,471 | C | Classic | OBS Studio - Free and open source software for live streaming and screen recording |
 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 64,648 | Python | Mature | Hindsight: Agent Memory That Learns |
-| [Semantic-Org/Semantic-UI](https://github.com/Semantic-Org/Semantic-UI) | 50,989 | JavaScript | Abandoned | Semantic is a UI component framework based around useful principles from natural lan… |
-| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 46,680 | TypeScript | Classic | The swiss army knife of lossless video/audio editing |
 | [yetone/magpie](https://github.com/yetone/magpie) | 45,756 | Go | Rising | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code a… |
 | [huggingface/agents-course](https://github.com/huggingface/agents-course) | 35,874 | MDX | Mature | This repository contains the Hugging Face Agents Course. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,642 | C++ | Classic | A monitor of resources |
-| [openai/symphony](https://github.com/openai/symphony) | 28,285 | Elixir | Declining | Symphony turns project work into isolated, autonomous implementation runs, allowing … |
-| [agentskills/agentskills](https://github.com/agentskills/agentskills) | 27,855 | Python | Declining | Specification and documentation for Agent Skills |
-| [a2aproject/A2A](https://github.com/a2aproject/A2A) | 26,815 | Shell | Hot | Agent2Agent (A2A) is an open protocol enabling communication and interoperability be… |
 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 25,520 | JavaScript | Hot | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own… |
-| [temporalio/temporal](https://github.com/temporalio/temporal) | 24,864 | Go | Classic | Temporal service |
 | [renovatebot/renovate](https://github.com/renovatebot/renovate) | 23,396 | TypeScript | Classic | Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io |
 | [joke2k/faker](https://github.com/joke2k/faker) | 19,506 | Python | Classic | Faker is a Python package that generates fake data for you. |
-| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 15,448 | Python | Declining | The most powerful local music generation model that outperforms almost all commercia… |
-| [Zulko/moviepy](https://github.com/Zulko/moviepy) | 15,256 | Python | Mature | Video editing with Python |
 | [89luca89/distrobox](https://github.com/89luca89/distrobox) | 13,154 | Go | Classic | Use any linux distribution inside your terminal. Enable both backward and forward co… |
 | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 13,082 | Python | Rising | Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Uni… |
-| [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) | 12,996 | TypeScript | Mature | The best way to get AI coding agents to solve hard problems in complex codebases. |
 | [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | 12,177 | Python | Classic | An open-source framework for detecting, redacting, masking, and anonymizing sensitiv… |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 10,937 | Shell | Hot | Avoid common App Store and Google Play rejections. Open playbook and pre-submission … |
 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 9,965 | JavaScript | Hot | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-ho… |
-| [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | 8,703 | Python | Hot | — |
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8,389 | Go | Mature | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 8,181 | Python | Hot | An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevatio… |
 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 7,891 | Rust | Hot | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeli… |
-| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 7,692 | JavaScript | Hot | Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander tur… |
-| [kyegomez/swarms](https://github.com/kyegomez/swarms) | 7,418 | Python | Classic | The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai |
-| [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) | 6,849 | Python | Declining | — |
-| [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | 6,637 | Python | Rising | Remove visible and invisible AI watermarks from images and video, clean supported au… |
 | [likec4/likec4](https://github.com/likec4/likec4) | 6,366 | TypeScript | Classic | Visualize, collaborate, and evolve the software architecture with always actual and … |
-| [inngest/inngest](https://github.com/inngest/inngest) | 6,098 | Go | Classic | The leading workflow orchestration platform.  Run stateful step functions and AI wor… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 5,855 | Assembly | Hot | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Q… |
-| [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | 5,746 | Python | Classic | :movie_camera: Python and OpenCV-based scene cut/transition detection program & libr… |
 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 5,711 | TypeScript | Rising | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and g… |
 | [doorkeeper-gem/doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) | 5,539 | Ruby | Classic | Doorkeeper is an OAuth 2 provider for Ruby on Rails / Grape. |
 | [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) | 5,365 | Python | Hot | MCP server for market analysis in AI assistants: quotes, options, smart-money analys… |
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 4,821 | Python | Hot | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CL… |
-| [restatedev/restate](https://github.com/restatedev/restate) | 4,776 | Rust | Classic | Restate is the platform for building resilient applications that tolerate all infras… |
-| _…and 61 more_ | | | | |
+| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | 4,210 | TypeScript | Hot | Private AI meeting notes that stay on your computer. No meeting bot. Free and open s… |
+| [google/differential-privacy](https://github.com/google/differential-privacy) | 3,385 | Go | Classic | Google's differential privacy libraries. |
+| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | 3,248 | — | Mature | A collection of free software and free culture resources for making amazing games. (… |
+| [openai/privacy-filter](https://github.com/openai/privacy-filter) | 2,826 | Python | Declining | OpenAI Privacy Filter |
+| [anycable/anycable](https://github.com/anycable/anycable) | 2,395 | Go | Classic | Realtime server for reliable two-way communication to power-up any backend |
+| [HKUDS/VideoAgent](https://github.com/HKUDS/VideoAgent) | 2,212 | Python | Declining | [EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Video Understanding and Ed… |
+| [meta-pytorch/opacus](https://github.com/meta-pytorch/opacus) | 1,976 | Python | Mature | Training PyTorch models with differential privacy |
+| [GreenmaskIO/greenmask](https://github.com/GreenmaskIO/greenmask) | 1,819 | Go | Classic | Database anonymization and test data management |
+| [ORB-HD/deface](https://github.com/ORB-HD/deface) | 1,652 | Python | Abandoned | Video anonymization by face detection |
+| [HKUDS/PhoneGo](https://github.com/HKUDS/PhoneGo) | 1,533 | Python | Mature | PhoneGo: Personal AI Agent on Your Phone |
+| [zephium-browser/Zephium](https://github.com/zephium-browser/Zephium) | 1,369 | Rust | Hot | A fast, fully-featured browser and work environment reimagined for you and your agen… |
+| [Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii) | 1,337 | Python | Hot | Local-first privacy guard: anonymize your documents before sharing with LLMs. |
+| [wheresrhys/fetch-mock](https://github.com/wheresrhys/fetch-mock) | 1,306 | JavaScript | Classic | Mock http requests made using fetch |
+| [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) | 1,177 | Python | Declining | Distill a good Claude Code / Codex session into a skill an open-weight model can fol… |
+| [apple-aiml-research/ml-clara](https://github.com/apple-aiml-research/ml-clara) | 1,153 | Python | Declining | — |
+| [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills) | 1,144 | Python | Rising | Skills for the Gemma and model/agent interactions |
+| [t895/DNSNet](https://github.com/t895/DNSNet) | 999 | Kotlin | Mature | DNS filter for Android |
+| [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo) | 917 | Python | Hot | — |
+| [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | 885 | TypeScript | Rising | Project management for software teams that work with coding agents. The board is Mar… |
+| [rubocop/rubocop-rails](https://github.com/rubocop/rubocop-rails) | 876 | Ruby | Classic | A RuboCop extension focused on enforcing Rails best practices and coding conventions… |
+| _…and 17 more_ | | | | |
 
 ## Cooling off
 
@@ -337,6 +338,8 @@ Deceleration, not decline. These averaged ≥1★/day across the 177-day long wi
 | [visenger/awesome-mlops](https://github.com/visenger/awesome-mlops) | 2.1 | 0.1 | **4%** of prior pace | 2.0y ago | Abandoned |
 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 1.7 | 0.1 | **5%** of prior pace | 8mo ago | Declining |
 | [AnmolSaini16/mapcn](https://github.com/AnmolSaini16/mapcn) | 15.2 | 0.8 | **5%** of prior pace | 4d ago | Rising |
+
+**Left the dataset since `2026-11-30`** (3: archived upstream, renamed or unstarred): `MobiusQuant/Gendangzou-skill`, `atilaahmettaner/tradingview-mcp`, `vectorize-io/hindsight`
 
 ## Graph analysis — where the movement clusters
 

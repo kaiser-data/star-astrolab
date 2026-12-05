@@ -62,8 +62,20 @@ def baseline_snapshot():
             files = sorted(f for f in os.listdir(SNAPSHOT_DIR) if f.endswith(".json"))
         except FileNotFoundError:
             files = []
-        if len(files) >= 2:
-            with open(os.path.join(SNAPSHOT_DIR, files[-2])) as f:
+        # Anchor on the dataset's own vintage, not on directory position: the
+        # baseline is the newest snapshot strictly older than classified.json.
+        # Picking "second-newest file" compared a dataset with itself (delta 0)
+        # whenever a generator ran without a fresh snapshot, or on older data.
+        older = files[:-1]
+        try:
+            with open(CLASSIFIED) as f:
+                vintage = (json.load(f).get("generatedAt") or "")[:10]
+            if vintage:
+                older = [x for x in files if x[:10] < vintage]
+        except (OSError, ValueError):
+            pass
+        if older:
+            with open(os.path.join(SNAPSHOT_DIR, older[-1])) as f:
                 snap = json.load(f)
             _BASELINE = (snap["date"], snap["repos"])
         else:

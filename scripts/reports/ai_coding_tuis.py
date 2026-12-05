@@ -50,9 +50,9 @@ TAXONOMY = {
     "mksglu/context-mode": ("Session / token ops", "Context-window optimizer for coding agents — sandboxes tool output (~98% reduction), persists session memory."),
     "getagentseal/codeburn": ("Session / token ops", "Local token/cost tracker across 31 coding tools and agents, by model, project, and tool."),
     "ctxrs/ctx": ("Session / token ops", "Search the coding-agent history already on your machine — cross-agent transcript recall."),
-    # Renamed upstream evrendom/rudel → opalinehq/cli (confirmed 2026-08-30); the
-    # old key silently dropped out of every table until then.
-    "opalinehq/cli": ("Session / token ops", "Claude Code & Codex session analytics. Formerly `rudel`."),
+    # Renamed upstream several times (evrendom/rudel → opalinehq/cli → evrendom/opaline,
+    # last checked 2026-12-05); each rename silently dropped it from every table.
+    "evrendom/opaline": ("Session / token ops", "Local Mac app for Claude Code & Codex session analytics. Formerly `rudel`."),
     "terryso/claude-auto-resume": ("Session / token ops", "Shell utility that resumes Claude CLI tasks when usage limits lift."),
     "aniketkarne/ClaudeNightsWatch": ("Session / token ops", "Autonomous task runner that watches Claude usage windows and executes queued tasks."),
 
@@ -104,11 +104,11 @@ PROS_CONS = [
      "1M-token context — holds a monorepo in one window; Apache-2.0; was the best free tier in the field",
      "Deprecated June 2026: replaced by closed-source Antigravity CLI (agy), free tier cut from ~1,000 to ~20 requests/day — adopt with exit plan"),
     ("aaif-goose/goose",
-     "MCP-first and extensible beyond coding (install/execute/test); any-LLM incl. local; Block-backed, health 99 in this snapshot",
+     "MCP-first and extensible beyond coding (install/execute/test); any-LLM incl. local; Block-backed",
      "Less specialized for pure code-editing loops; leaderboard results modest — team optimizes for failure-pattern fixes, not benchmark rank"),
     ("Aider-AI/aider",
      "Best git discipline (clean auto-commits); precise file-scoped edits; provider-resilient; the safest 'pair programmer' rather than autonomous agent",
-     "Not autonomous — no system-wide orchestration; no MCP support; momentum slowing (52d since push, health 50 in snapshot)"),
+     "Not autonomous — no system-wide orchestration; no MCP support; maintenance has slowed sharply (see health and last push in the tables)"),
     ("charmbracelet/crush",
      "The most polished TUI aesthetics in the field; multi-model; Charm's Bubble Tea expertise shows in UX",
      "Youngest of the majors — no public benchmark record; non-standard license; smaller ecosystem"),
@@ -129,7 +129,7 @@ PROS_CONS = [
      "Far smaller scope and community than the majors; fewer agentic features (no deep hooks/MCP story)"),
     ("rsrohan99/tig",
      "Historic multi-LLM flexibility (Gemini, Groq, Deepseek) before the majors had it",
-     "Abandoned (437d since push, health 5) — do not adopt; kept here to show the category's churn"),
+     "Abandoned upstream — do not adopt; kept here to show the category's churn"),
 ]
 
 # Task-ranked picks: (task, [(repo, note) x3], evidence)

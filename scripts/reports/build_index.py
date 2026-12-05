@@ -61,6 +61,7 @@ GENERATORS = [
     "video_creation.py",
     "agent_skills.py",
     "data_anonymization.py",
+    "browser_automation.py",
 ]
 
 def run_generators():

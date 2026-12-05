@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-05",
-  "count": 32,
+  "count": 33,
   "reports": [
     {
       "slug": "trending-now",
@@ -791,6 +791,50 @@
       "generated": "2026-12-05",
       "generator": "scripts/reports/ai_coding_tuis.py",
       "created": "2026-07-19"
+    },
+    {
+      "slug": "browser-automation",
+      "title": "Browser Automation for AI Agents \u2014 Landscape & Task Rankings",
+      "file": "browser-automation.md",
+      "category": "AI / Agents",
+      "summary": "33 browser-automation tools (1,316,657\u2605) for AI agents, in seven layers \u2014 engines, MCP/CLI control, LLM browser agents, computer use, scraping for LLMs, anti-bot and testing \u2014 ranked per task.",
+      "tool_count": 33,
+      "total_stars": 1316657,
+      "categories": {
+        "Browser engine & driver": 4,
+        "Agent control layer (MCP / CLI)": 7,
+        "LLM browser agent": 7,
+        "Computer use (beyond the browser)": 3,
+        "Scraping & crawling for LLMs": 7,
+        "Stealth & anti-bot": 2,
+        "Testing & QA": 3
+      },
+      "top_tools": [
+        {
+          "name": "firecrawl/firecrawl",
+          "stars": 216234
+        },
+        {
+          "name": "browser-use/browser-use",
+          "stars": 122701
+        },
+        {
+          "name": "D4Vinci/Scrapling",
+          "stars": 107859
+        },
+        {
+          "name": "microsoft/playwright",
+          "stars": 101707
+        },
+        {
+          "name": "unclecode/crawl4ai",
+          "stars": 88455
+        }
+      ],
+      "snapshot": "2026-12-05T03:05:18.795Z",
+      "generated": "2026-12-05",
+      "generator": "scripts/reports/browser_automation.py",
+      "created": "2026-12-05"
     },
     {
       "slug": "notebooklm-stack",

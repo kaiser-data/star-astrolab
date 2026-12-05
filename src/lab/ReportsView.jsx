@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { MD_COMPONENTS } from './markdownComponents';
@@ -119,8 +120,20 @@ const SORTS = {
 export default function ReportsView() {
   const [index, setIndex] = useState(null);
   const [error, setError] = useState(null);
-  const [active, setActive] = useState(null);
   const [sort, setSort] = useState('size');
+  // The open report lives in the URL (?tab=reports&report=<slug>), so every guide
+  // has a shareable link and the browser back button returns to the list.
+  const [params, setParams] = useSearchParams();
+  const activeSlug = params.get('report');
+  const active = (index && activeSlug && index.reports.find((r) => r.slug === activeSlug)) || null;
+  const setActive = useCallback((report) => {
+    setParams((prev) => {
+      const p = new URLSearchParams(prev);
+      if (report) p.set('report', report.slug); else p.delete('report');
+      return p;
+    });
+    window.scrollTo(0, 0);
+  }, [setParams]);
 
   useEffect(() => {
     let alive = true;

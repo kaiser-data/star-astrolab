@@ -149,5 +149,7 @@
   "147": "retired_rows",
   "148": "warn_missing",
   "149": "load_data",
-  "150": "openclaw_ecosystem.py"
+  "150": "openclaw_ecosystem.py",
+  "151": "build_index.py",
+  "152": "ship_and_operate.py"
 }

@@ -3220,7 +3220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_reports_agent_orchestration",
-      "community": 107,
+      "community": 86,
       "norm_label": "agent_orchestration.py"
     },
     {
@@ -3230,7 +3230,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "scripts_reports_agent_orchestration_approach_of",
-      "community": 107,
+      "community": 86,
       "norm_label": "approach_of()"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L234",
       "_origin": "ast",
       "id": "scripts_reports_agent_orchestration_comp_table",
-      "community": 107,
+      "community": 86,
       "norm_label": "comp_table()"
     },
     {
@@ -3480,117 +3480,117 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_reports_build_index",
-      "community": 9,
+      "community": 151,
       "norm_label": "build_index.py"
     },
     {
       "label": "run_generators()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L69",
+      "source_location": "L70",
       "_origin": "ast",
       "id": "scripts_reports_build_index_run_generators",
-      "community": 9,
+      "community": 151,
       "norm_label": "run_generators()"
     },
     {
       "label": "created_date()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L118",
+      "source_location": "L119",
       "_origin": "ast",
       "id": "scripts_reports_build_index_created_date",
-      "community": 9,
+      "community": 151,
       "norm_label": "created_date()"
     },
     {
       "label": "make_charts()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L136",
+      "source_location": "L137",
       "_origin": "ast",
       "id": "scripts_reports_build_index_make_charts",
-      "community": 9,
+      "community": 151,
       "norm_label": "make_charts()"
     },
     {
       "label": "_remove_stale_chart()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L171",
+      "source_location": "L172",
       "_origin": "ast",
       "id": "scripts_reports_build_index_remove_stale_chart",
-      "community": 9,
+      "community": 151,
       "norm_label": "_remove_stale_chart()"
     },
     {
       "label": "inject_charts()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L186",
+      "source_location": "L187",
       "_origin": "ast",
       "id": "scripts_reports_build_index_inject_charts",
-      "community": 9,
+      "community": 151,
       "norm_label": "inject_charts()"
     },
     {
       "label": "build()",
       "file_type": "code",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L220",
+      "source_location": "L221",
       "_origin": "ast",
       "id": "scripts_reports_build_index_build",
-      "community": 9,
+      "community": 151,
       "norm_label": "build()"
     },
     {
       "label": "Run every generator, then report the ones that failed and the ones that drifted.",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L70",
+      "source_location": "L71",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_70",
-      "community": 9,
+      "id": "scripts_reports_build_index_rationale_71",
+      "community": 151,
       "norm_label": "run every generator, then report the ones that failed and the ones that drifted."
     },
     {
       "label": "First git commit date (YYYY-MM-DD) of a report's markdown.      `generated` is b",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L119",
+      "source_location": "L120",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_119",
-      "community": 9,
+      "id": "scripts_reports_build_index_rationale_120",
+      "community": 151,
       "norm_label": "first git commit date (yyyy-mm-dd) of a report's markdown.      `generated` is b"
     },
     {
       "label": "Render at-a-glance SVGs from a report's meta. Returns md image lines.      Chart",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L137",
+      "source_location": "L138",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_137",
-      "community": 9,
+      "id": "scripts_reports_build_index_rationale_138",
+      "community": 151,
       "norm_label": "render at-a-glance svgs from a report's meta. returns md image lines.      chart"
     },
     {
       "label": "Delete a chart this run no longer qualifies for, here and in public/.      Other",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L172",
+      "source_location": "L173",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_172",
-      "community": 9,
+      "id": "scripts_reports_build_index_rationale_173",
+      "community": 151,
       "norm_label": "delete a chart this run no longer qualifies for, here and in public/.      other"
     },
     {
       "label": "Insert chart images after the intro blockquote of a generated report.",
       "file_type": "rationale",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L187",
+      "source_location": "L188",
       "_origin": "ast",
-      "id": "scripts_reports_build_index_rationale_187",
-      "community": 9,
+      "id": "scripts_reports_build_index_rationale_188",
+      "community": 151,
       "norm_label": "insert chart images after the intro blockquote of a generated report."
     },
     {
@@ -3880,7 +3880,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "scripts_reports_lib_load_data",
-      "community": 149,
+      "community": 32,
       "norm_label": "load_data()"
     },
     {
@@ -4030,7 +4030,7 @@
       "source_location": "L254",
       "_origin": "ast",
       "id": "scripts_reports_lib_activity_label",
-      "community": 107,
+      "community": 86,
       "norm_label": "activity_label()"
     },
     {
@@ -4050,7 +4050,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "scripts_reports_lib_rationale_25",
-      "community": 149,
+      "community": 32,
       "norm_label": "return (classified, graph) dicts \u2014 the two inputs every report uses."
     },
     {
@@ -4230,7 +4230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_reports_openclaw_ecosystem",
-      "community": 150,
+      "community": 32,
       "norm_label": "openclaw_ecosystem.py"
     },
     {
@@ -4240,7 +4240,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "scripts_reports_openclaw_ecosystem_best_in",
-      "community": 150,
+      "community": 32,
       "norm_label": "best_in()"
     },
     {
@@ -4381,6 +4381,36 @@
       "_origin": "ast",
       "id": "scripts_reports_security_for_builders_by_stars",
       "community": 145,
+      "norm_label": "by_stars()"
+    },
+    {
+      "label": "ship_and_operate.py",
+      "file_type": "code",
+      "source_file": "scripts/reports/ship_and_operate.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_reports_ship_and_operate",
+      "community": 152,
+      "norm_label": "ship_and_operate.py"
+    },
+    {
+      "label": "short()",
+      "file_type": "code",
+      "source_file": "scripts/reports/ship_and_operate.py",
+      "source_location": "L172",
+      "_origin": "ast",
+      "id": "scripts_reports_ship_and_operate_short",
+      "community": 152,
+      "norm_label": "short()"
+    },
+    {
+      "label": "by_stars()",
+      "file_type": "code",
+      "source_file": "scripts/reports/ship_and_operate.py",
+      "source_location": "L176",
+      "_origin": "ast",
+      "id": "scripts_reports_ship_and_operate_by_stars",
+      "community": 152,
       "norm_label": "by_stars()"
     },
     {
@@ -15464,6 +15494,206 @@
       "norm_label": "methodology & caveats"
     },
     {
+      "label": "ship-and-operate.md",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate",
+      "community": 149,
+      "norm_label": "ship-and-operate.md"
+    },
+    {
+      "label": "Ship & Operate It Yourself \u2014 DevOps for Small Teams, Landscape & Task Rankings",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "community": 149,
+      "norm_label": "ship & operate it yourself \u2014 devops for small teams, landscape & task rankings"
+    },
+    {
+      "label": "Executive summary",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_executive_summary",
+      "community": 149,
+      "norm_label": "executive summary"
+    },
+    {
+      "label": "The layers at a glance",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_the_layers_at_a_glance",
+      "community": 149,
+      "norm_label": "the layers at a glance"
+    },
+    {
+      "label": "Master comparison",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_master_comparison",
+      "community": 149,
+      "norm_label": "master comparison"
+    },
+    {
+      "label": "Task rankings: which tool for which job",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L79",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_task_rankings_which_tool_for_which_job",
+      "community": 149,
+      "norm_label": "task rankings: which tool for which job"
+    },
+    {
+      "label": "By layer",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L98",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_by_layer",
+      "community": 149,
+      "norm_label": "by layer"
+    },
+    {
+      "label": "Containers & local dev",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_containers_local_dev",
+      "community": 149,
+      "norm_label": "containers & local dev"
+    },
+    {
+      "label": "Kubernetes & GitOps",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_kubernetes_gitops",
+      "community": 149,
+      "norm_label": "kubernetes & gitops"
+    },
+    {
+      "label": "CI, IaC & dependency upkeep",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L140",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_ci_iac_dependency_upkeep",
+      "community": 149,
+      "norm_label": "ci, iac & dependency upkeep"
+    },
+    {
+      "label": "Serving & server management",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L160",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_serving_server_management",
+      "community": 149,
+      "norm_label": "serving & server management"
+    },
+    {
+      "label": "Observability",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L180",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_observability",
+      "community": 149,
+      "norm_label": "observability"
+    },
+    {
+      "label": "Product analytics",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L212",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_product_analytics",
+      "community": 149,
+      "norm_label": "product analytics"
+    },
+    {
+      "label": "AI for operations",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L223",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_ai_for_operations",
+      "community": 149,
+      "norm_label": "ai for operations"
+    },
+    {
+      "label": "Spotlight: do you need Kubernetes?",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L234",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_spotlight_do_you_need_kubernetes",
+      "community": 149,
+      "norm_label": "spotlight: do you need kubernetes?"
+    },
+    {
+      "label": "Graph analysis: how they relate",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L240",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_graph_analysis_how_they_relate",
+      "community": 149,
+      "norm_label": "graph analysis: how they relate"
+    },
+    {
+      "label": "Maintenance & risk signal",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L284",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_maintenance_risk_signal",
+      "community": 149,
+      "norm_label": "maintenance & risk signal"
+    },
+    {
+      "label": "Which one should you use?",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L324",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_which_one_should_you_use",
+      "community": 149,
+      "norm_label": "which one should you use?"
+    },
+    {
+      "label": "Adjacent (deliberately not listed)",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L332",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_adjacent_deliberately_not_listed",
+      "community": 149,
+      "norm_label": "adjacent (deliberately not listed)"
+    },
+    {
+      "label": "Methodology & caveats",
+      "file_type": "document",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L340",
+      "_origin": "ast",
+      "id": "public_reports_ship_and_operate_methodology_caveats",
+      "community": 149,
+      "norm_label": "methodology & caveats"
+    },
+    {
       "label": "trending-now.md",
       "file_type": "document",
       "source_file": "public/reports/trending-now.md",
@@ -22424,6 +22654,206 @@
       "norm_label": "methodology & caveats"
     },
     {
+      "label": "ship-and-operate.md",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate",
+      "community": 150,
+      "norm_label": "ship-and-operate.md"
+    },
+    {
+      "label": "Ship & Operate It Yourself \u2014 DevOps for Small Teams, Landscape & Task Rankings",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "community": 150,
+      "norm_label": "ship & operate it yourself \u2014 devops for small teams, landscape & task rankings"
+    },
+    {
+      "label": "Executive summary",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_executive_summary",
+      "community": 150,
+      "norm_label": "executive summary"
+    },
+    {
+      "label": "The layers at a glance",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_the_layers_at_a_glance",
+      "community": 150,
+      "norm_label": "the layers at a glance"
+    },
+    {
+      "label": "Master comparison",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_master_comparison",
+      "community": 150,
+      "norm_label": "master comparison"
+    },
+    {
+      "label": "Task rankings: which tool for which job",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L79",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_task_rankings_which_tool_for_which_job",
+      "community": 150,
+      "norm_label": "task rankings: which tool for which job"
+    },
+    {
+      "label": "By layer",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L98",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_by_layer",
+      "community": 150,
+      "norm_label": "by layer"
+    },
+    {
+      "label": "Containers & local dev",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_containers_local_dev",
+      "community": 150,
+      "norm_label": "containers & local dev"
+    },
+    {
+      "label": "Kubernetes & GitOps",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_kubernetes_gitops",
+      "community": 150,
+      "norm_label": "kubernetes & gitops"
+    },
+    {
+      "label": "CI, IaC & dependency upkeep",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L140",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_ci_iac_dependency_upkeep",
+      "community": 150,
+      "norm_label": "ci, iac & dependency upkeep"
+    },
+    {
+      "label": "Serving & server management",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L160",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_serving_server_management",
+      "community": 150,
+      "norm_label": "serving & server management"
+    },
+    {
+      "label": "Observability",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L180",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_observability",
+      "community": 150,
+      "norm_label": "observability"
+    },
+    {
+      "label": "Product analytics",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L212",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_product_analytics",
+      "community": 150,
+      "norm_label": "product analytics"
+    },
+    {
+      "label": "AI for operations",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L223",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_ai_for_operations",
+      "community": 150,
+      "norm_label": "ai for operations"
+    },
+    {
+      "label": "Spotlight: do you need Kubernetes?",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L234",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_spotlight_do_you_need_kubernetes",
+      "community": 150,
+      "norm_label": "spotlight: do you need kubernetes?"
+    },
+    {
+      "label": "Graph analysis: how they relate",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L240",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_graph_analysis_how_they_relate",
+      "community": 150,
+      "norm_label": "graph analysis: how they relate"
+    },
+    {
+      "label": "Maintenance & risk signal",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L284",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_maintenance_risk_signal",
+      "community": 150,
+      "norm_label": "maintenance & risk signal"
+    },
+    {
+      "label": "Which one should you use?",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L324",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_which_one_should_you_use",
+      "community": 150,
+      "norm_label": "which one should you use?"
+    },
+    {
+      "label": "Adjacent (deliberately not listed)",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L332",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_adjacent_deliberately_not_listed",
+      "community": 150,
+      "norm_label": "adjacent (deliberately not listed)"
+    },
+    {
+      "label": "Methodology & caveats",
+      "file_type": "document",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L340",
+      "_origin": "ast",
+      "id": "reports_ship_and_operate_methodology_caveats",
+      "community": 150,
+      "norm_label": "methodology & caveats"
+    },
+    {
       "label": "trending-now.md",
       "file_type": "document",
       "source_file": "reports/trending-now.md",
@@ -27024,6 +27454,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/build_index.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "scripts_reports_build_index",
+      "target": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_inject_cross_links",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
@@ -27052,17 +27493,6 @@
       "weight": 1.0,
       "source": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_rationale_104",
       "target": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_build_prompts_index",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/reports/build_index.py",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "scripts_reports_build_index",
-      "target": "users_marty_claude_projects_github_stars_analyzer_scripts_prompts_build_prompts_rationale_37",
       "confidence_score": 1.0
     },
     {
@@ -27923,7 +28353,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L220",
+      "source_location": "L221",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_build",
@@ -27933,7 +28363,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L118",
+      "source_location": "L119",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_created_date",
@@ -27943,7 +28373,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L186",
+      "source_location": "L187",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_inject_charts",
@@ -27953,7 +28383,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L136",
+      "source_location": "L137",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_make_charts",
@@ -27963,7 +28393,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L171",
+      "source_location": "L172",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_remove_stale_chart",
@@ -27973,7 +28403,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L69",
+      "source_location": "L70",
       "weight": 1.0,
       "source": "scripts_reports_build_index",
       "target": "scripts_reports_build_index_run_generators",
@@ -27983,9 +28413,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L70",
+      "source_location": "L71",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_70",
+      "source": "scripts_reports_build_index_rationale_71",
       "target": "scripts_reports_build_index_run_generators",
       "confidence_score": 1.0
     },
@@ -27994,7 +28424,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L233",
+      "source_location": "L234",
       "weight": 1.0,
       "source": "scripts_reports_build_index_build",
       "target": "scripts_reports_build_index_created_date",
@@ -28004,9 +28434,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L119",
+      "source_location": "L120",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_119",
+      "source": "scripts_reports_build_index_rationale_120",
       "target": "scripts_reports_build_index_created_date",
       "confidence_score": 1.0
     },
@@ -28015,7 +28445,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L242",
+      "source_location": "L243",
       "weight": 1.0,
       "source": "scripts_reports_build_index_build",
       "target": "scripts_reports_build_index_make_charts",
@@ -28026,7 +28456,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L156",
+      "source_location": "L157",
       "weight": 1.0,
       "source": "scripts_reports_build_index_make_charts",
       "target": "scripts_reports_build_index_remove_stale_chart",
@@ -28038,7 +28468,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L150",
+      "source_location": "L151",
       "weight": 1.0,
       "source": "scripts_reports_build_index_make_charts",
       "target": "scripts_reports_lib_svg_hbar"
@@ -28047,9 +28477,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L137",
+      "source_location": "L138",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_137",
+      "source": "scripts_reports_build_index_rationale_138",
       "target": "scripts_reports_build_index_make_charts",
       "confidence_score": 1.0
     },
@@ -28057,9 +28487,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L172",
+      "source_location": "L173",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_172",
+      "source": "scripts_reports_build_index_rationale_173",
       "target": "scripts_reports_build_index_remove_stale_chart",
       "confidence_score": 1.0
     },
@@ -28068,7 +28498,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L242",
+      "source_location": "L243",
       "weight": 1.0,
       "source": "scripts_reports_build_index_build",
       "target": "scripts_reports_build_index_inject_charts",
@@ -28078,9 +28508,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "scripts/reports/build_index.py",
-      "source_location": "L187",
+      "source_location": "L188",
       "weight": 1.0,
-      "source": "scripts_reports_build_index_rationale_187",
+      "source": "scripts_reports_build_index_rationale_188",
       "target": "scripts_reports_build_index_inject_charts",
       "confidence_score": 1.0
     },
@@ -28670,6 +29100,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/ship_and_operate.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "scripts_reports_ship_and_operate",
+      "target": "scripts_reports_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "scripts/reports/trending_now.py",
       "source_location": "L31",
       "weight": 1.0,
@@ -29092,6 +29533,26 @@
       "weight": 1.0,
       "source": "scripts_reports_security_for_builders",
       "target": "scripts_reports_security_for_builders_short",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/ship_and_operate.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "source": "scripts_reports_ship_and_operate",
+      "target": "scripts_reports_ship_and_operate_by_stars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/reports/ship_and_operate.py",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "scripts_reports_ship_and_operate",
+      "target": "scripts_reports_ship_and_operate_short",
       "confidence_score": 1.0
     },
     {
@@ -40427,6 +40888,196 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate",
+      "target": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_adjacent_deliberately_not_listed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_by_layer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_executive_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_graph_analysis_how_they_relate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L284",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_maintenance_risk_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_master_comparison",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L340",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_methodology_caveats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L234",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_spotlight_do_you_need_kubernetes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_task_rankings_which_tool_for_which_job",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_the_layers_at_a_glance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L324",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "public_reports_ship_and_operate_which_one_should_you_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L223",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_ai_for_operations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_ci_iac_dependency_upkeep",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_containers_local_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_kubernetes_gitops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_observability",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_product_analytics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/reports/ship-and-operate.md",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "public_reports_ship_and_operate_by_layer",
+      "target": "public_reports_ship_and_operate_serving_server_management",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "public/reports/trending-now.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -47027,6 +47678,196 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate",
+      "target": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_adjacent_deliberately_not_listed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_by_layer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_executive_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_graph_analysis_how_they_relate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L284",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_maintenance_risk_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_master_comparison",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L340",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_methodology_caveats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L234",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_spotlight_do_you_need_kubernetes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_task_rankings_which_tool_for_which_job",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_the_layers_at_a_glance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L324",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_ship_operate_it_yourself_devops_for_small_teams_landscape_task_rankings",
+      "target": "reports_ship_and_operate_which_one_should_you_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L223",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_ai_for_operations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_ci_iac_dependency_upkeep",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_containers_local_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_kubernetes_gitops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_observability",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_product_analytics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "reports/ship-and-operate.md",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "reports_ship_and_operate_by_layer",
+      "target": "reports_ship_and_operate_serving_server_management",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "reports/trending-now.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -47716,5 +48557,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "5be940a3052e3c462f113fb11a6d484f3315180b"
+  "built_at_commit": "a2a24707972bac61cc887d0d80c5a9694f825b44"
 }

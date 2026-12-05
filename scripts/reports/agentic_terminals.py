@@ -23,11 +23,12 @@ Output:
 
 Run: python3 scripts/reports/agentic_terminals.py
 """
-import json
 import os
 from datetime import datetime, timezone
 
-from lib import fmt_stars, CLASSIFIED, GRAPH, fmt_int, days_to_human, activity_label, make_node_for
+from lib import (
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
+    index_maps, write_meta, md_cell)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -39,7 +40,7 @@ def cell(s):
     pipe silently splits the row into an extra column — the recurring table
     corruption bug in this pipeline.
     """
-    return str(s).replace("|", "\\|")
+    return md_cell(s)
 
 
 SLUG = "agentic-terminals"
@@ -362,14 +363,9 @@ NO_REPO = [
 ]
 
 # ---- Load --------------------------------------------------------------------
-with open(CLASSIFIED) as f:
-    cl = json.load(f)
-with open(GRAPH) as f:
-    gr = json.load(f)
+cl, gr = load_data()
 
-by_name = {r["full_name"]: r for r in cl["repos"]}
-nodes_by_id = {n["id"]: n for n in gr["nodes"]}
-name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
+by_name, nodes_by_id, name_to_nodeid = index_maps(cl, gr)
 
 sel_names = list(TAXONOMY.keys())
 sel_node_ids = {name_to_nodeid[n] for n in sel_names if n in name_to_nodeid}
@@ -896,8 +892,7 @@ meta = {
     "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     "generator": "scripts/reports/agentic_terminals.py",
 }
-with open(META_OUT, "w") as f:
-    json.dump(meta, f, indent=2)
+write_meta(META_OUT, meta)
 
 print(f"Wrote {OUT}")
 print(f"Wrote {META_OUT}")

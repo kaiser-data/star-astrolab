@@ -17,11 +17,11 @@ Output:
 
 Run: python3 scripts/reports/which_claw.py
 """
-import json
 import os
 from datetime import datetime, timezone
 
-from lib import fmt_stars, CLASSIFIED, GRAPH, fmt_int, days_to_human, activity_label, make_node_for
+from lib import (
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data, write_meta)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "which-claw"
@@ -106,10 +106,7 @@ SHINES = {
 }
 
 # ---- Load --------------------------------------------------------------------
-with open(CLASSIFIED) as f:
-    cl = json.load(f)
-with open(GRAPH) as f:
-    gr = json.load(f)
+cl, gr = load_data()
 
 by_name = {r["full_name"]: r for r in cl["repos"]}
 name_to_nodeid = {n["full_name"]: n["id"] for n in gr["nodes"]}
@@ -649,8 +646,7 @@ meta = {
     "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     "generator": "scripts/reports/which_claw.py",
 }
-with open(META_OUT, "w") as f:
-    json.dump(meta, f, indent=2)
+write_meta(META_OUT, meta)
 
 print(f"Wrote {OUT}")
 print(f"Wrote {META_OUT}")

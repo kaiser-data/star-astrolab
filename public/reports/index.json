@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-05",
-  "count": 36,
+  "generated": "2026-12-06",
+  "count": 37,
   "reports": [
     {
       "slug": "trending-now",
       "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
       "file": "trending-now.md",
       "category": "AI / Trends",
-      "summary": "Measured star momentum across 32 data vintages: the 12-day movers, relative breakouts, sustained climbers, 57 new entrants, and what has gone flat.",
-      "tool_count": 107,
-      "total_stars": 7981091,
+      "summary": "Measured star momentum across 33 data vintages: the 13-day movers, relative breakouts, sustained climbers, 36 new entrants, and what has gone flat.",
+      "tool_count": 103,
+      "total_stars": 7931601,
       "categories": {
         "Risers": 2248,
         "Breakouts": 2075,
-        "New entrants": 57,
-        "Cooling": 136
+        "New entrants": 36,
+        "Cooling": 170
       },
       "top_tools": [
         {
@@ -72,10 +72,10 @@
           "value": 6925
         }
       ],
-      "chart_top_title": "Biggest star gains (12d)",
+      "chart_top_title": "Biggest star gains (13d)",
       "chart_cat_title": "Repos by movement type",
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/trending_now.py",
       "created": "2026-08-08"
     },
@@ -116,8 +116,8 @@
           "stars": 124620
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/agent_orchestration.py",
       "created": "2026-05-31"
     },
@@ -163,8 +163,8 @@
           "stars": 67864
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/charting_stack.py",
       "created": "2026-08-11"
     },
@@ -209,8 +209,8 @@
           "stars": 238298
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/claude_code_setups.py",
       "created": "2026-06-13"
     },
@@ -249,8 +249,8 @@
           "stars": 169589
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/ai_engineer_stack.py",
       "created": "2026-06-29"
     },
@@ -295,10 +295,53 @@
           "stars": 66462
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/agentic_terminals.py",
       "created": "2026-08-23"
+    },
+    {
+      "slug": "agent-threats",
+      "title": "AI Agent Threats: Attackers, Targets & Defences \u2014 Landscape & Task Rankings",
+      "file": "agent-threats.md",
+      "category": "Agents",
+      "summary": "49 tools (540,709\u2605) for AI agent threats: agents as attackers (autonomous attack frameworks and how to detect them), agents as targets (red-teaming), and agents as insiders (skill/MCP supply chain, runtime gates, sandboxes) \u2014 ranked per task.",
+      "tool_count": 49,
+      "total_stars": 540709,
+      "categories": {
+        "Agentic attack frameworks": 13,
+        "Detection, audit & threat intel": 6,
+        "Red-teaming the agent": 7,
+        "Skill & MCP supply chain": 8,
+        "Runtime boundaries": 8,
+        "Sandboxes & isolation": 7
+      },
+      "top_tools": [
+        {
+          "name": "usestrix/strix",
+          "stars": 78944
+        },
+        {
+          "name": "KeygraphHQ/shannon",
+          "stars": 52642
+        },
+        {
+          "name": "ifixai-ai/iFixAi",
+          "stars": 47591
+        },
+        {
+          "name": "mukul975/Anthropic-Cybersecurity-Skills",
+          "stars": 37113
+        },
+        {
+          "name": "vxcontrol/pentagi",
+          "stars": 35783
+        }
+      ],
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
+      "generator": "scripts/reports/agent_threats.py",
+      "created": "2026-12-06"
     },
     {
       "slug": "harness-engineering",
@@ -342,8 +385,8 @@
           "stars": 125475
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/harness_engineering.py",
       "created": "2026-10-01"
     },
@@ -386,8 +429,8 @@
           "stars": 101707
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/video_creation.py",
       "created": "2026-11-18"
     },
@@ -429,8 +472,8 @@
           "stars": 86105
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/agent_harnesses.py",
       "created": "2026-07-19"
     },
@@ -472,8 +515,8 @@
           "stars": 41018
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/knowledge_graphs.py",
       "created": "2026-12-05"
     },
@@ -521,8 +564,8 @@
           "stars": 98140
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/local_vs_infra_stack.py",
       "created": "2026-06-05"
     },
@@ -563,8 +606,8 @@
           "stars": 34942
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/mcp_tooling.py",
       "created": "2026-05-31"
     },
@@ -607,8 +650,8 @@
           "stars": 41018
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/agent_memory.py",
       "created": "2026-08-12"
     },
@@ -657,8 +700,8 @@
           "stars": 25785
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/blockchain_essentials.py",
       "created": "2026-06-03"
     },
@@ -701,8 +744,8 @@
           "stars": 40203
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/security_for_builders.py",
       "created": "2026-12-05"
     },
@@ -745,8 +788,8 @@
           "stars": 16761
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/printing_stack.py",
       "created": "2026-09-12"
     },
@@ -788,8 +831,8 @@
           "stars": 26464
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/meeting_transcription.py",
       "created": "2026-06-12"
     },
@@ -832,8 +875,8 @@
           "stars": 204033
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/agent_skills.py",
       "created": "2026-11-18"
     },
@@ -874,8 +917,8 @@
           "stars": 125475
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/ai_coding_tuis.py",
       "created": "2026-07-19"
     },
@@ -918,8 +961,8 @@
           "stars": 88455
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/browser_automation.py",
       "created": "2026-12-05"
     },
@@ -963,8 +1006,8 @@
           "stars": 84697
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/notebooklm_stack.py",
       "created": "2026-07-19"
     },
@@ -1007,8 +1050,8 @@
           "stars": 68182
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/ship_and_operate.py",
       "created": "2026-12-05"
     },
@@ -1053,8 +1096,8 @@
           "stars": 7132
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/decision_classifiers.py",
       "created": "2026-09-25"
     },
@@ -1095,8 +1138,8 @@
           "stars": 42026
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/rag_tooling.py",
       "created": "2026-05-31"
     },
@@ -1136,8 +1179,8 @@
           "stars": 19879
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/llm_evaluation.py",
       "created": "2026-05-31"
     },
@@ -1182,8 +1225,8 @@
           "stars": 54096
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/openclaw_ecosystem.py",
       "created": "2026-05-31"
     },
@@ -1225,8 +1268,8 @@
           "stars": 55855
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/voice_agents.py",
       "created": "2026-06-04"
     },
@@ -1267,8 +1310,8 @@
           "stars": 71405
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/document_extraction.py",
       "created": "2026-07-19"
     },
@@ -1310,8 +1353,8 @@
           "stars": 67820
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/finetuning_stack.py",
       "created": "2026-07-20"
     },
@@ -1354,8 +1397,8 @@
           "stars": 55855
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/jetson_inference.py",
       "created": "2026-08-23"
     },
@@ -1399,8 +1442,8 @@
           "stars": 7235
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/data_anonymization.py",
       "created": "2026-12-05"
     },
@@ -1440,8 +1483,8 @@
           "stars": 33288
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/memory_frameworks.py",
       "created": "2026-05-31"
     },
@@ -1483,8 +1526,8 @@
           "stars": 92497
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/blockchain_claws.py",
       "created": "2026-06-03"
     },
@@ -1526,8 +1569,8 @@
           "stars": 34724
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/token_savings.py",
       "created": "2026-05-31"
     },
@@ -1566,8 +1609,8 @@
           "stars": 71313
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/which_claw.py",
       "created": "2026-06-03"
     },
@@ -1605,8 +1648,8 @@
           "stars": 50533
         }
       ],
-      "snapshot": "2026-12-05T03:05:18.795Z",
-      "generated": "2026-12-05",
+      "snapshot": "2026-12-06T19:52:21.170Z",
+      "generated": "2026-12-06",
       "generator": "scripts/reports/hermes_vs_openclaw.py",
       "created": "2026-06-02"
     }

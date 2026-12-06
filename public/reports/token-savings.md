@@ -1,8 +1,8 @@
 # Token-Savings & Context-Efficiency Tooling
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/token_savings.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/token_savings.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/token-savings-top-tools.svg)
 
@@ -31,46 +31,46 @@
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 124,715 (▲802) | 79 | very active | Prompt-style skill | ~65% |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,711 (▲398) | 75 | very active | Wire-level proxy | 60–90% on dev cmds |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,502 (▲251) | 79 | very active | Code index/graph | ~70% |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 34,724 (▲97) | 80 | very active | Tool-output sandbox | 98% on tool output |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 11,993 (▲44) | 79 | very active | Measurement / observability | — (measures) |
-| [MinishLab/semble](https://github.com/MinishLab/semble) | 6,517 (▲12) | 72 | very active | Semantic code search | ~98% vs grep+read |
-| [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | 3,973 (▲5) | 80 | very active | Context layer | qualitative |
-| [HKUDS/TokenWise](https://github.com/HKUDS/TokenWise) | 2,295 (▼1) | 51 | active | Self-evolving context | up to ~50% (vendor-reported) |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 124,715 | 79 | very active | Prompt-style skill | ~65% |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,711 | 75 | very active | Wire-level proxy | 60–90% on dev cmds |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,502 | 78 | very active | Code index/graph | ~70% |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 34,724 | 80 | very active | Tool-output sandbox | 98% on tool output |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 11,993 | 79 | very active | Measurement / observability | — (measures) |
+| [MinishLab/semble](https://github.com/MinishLab/semble) | 6,517 | 72 | very active | Semantic code search | ~98% vs grep+read |
+| [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | 3,973 | 80 | very active | Context layer | qualitative |
+| [HKUDS/TokenWise](https://github.com/HKUDS/TokenWise) | 2,295 | 51 | active | Self-evolving context | up to ~50% (vendor-reported) |
 
 ### Generation & structured prompting
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [toon-format/toon](https://github.com/toon-format/toon) | 25,686 (▲10) | 73 | very active | Compact data format | ~30–50% on structured data |
+| [toon-format/toon](https://github.com/toon-format/toon) | 25,686 | 73 | very active | Compact data format | ~30–50% on structured data |
 
 ### Retrieval, RAG & documents
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | 24,214 (▲13) | 5 | stale | Optical context compression | research |
-| [bytebase/dbhub](https://github.com/bytebase/dbhub) | 4,051 (▲25) | 79 | very active | Token-efficient DB access | qualitative |
+| [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | 24,214 | 5 | stale | Optical context compression | research |
+| [bytebase/dbhub](https://github.com/bytebase/dbhub) | 4,051 | 79 | very active | Token-efficient DB access | qualitative |
 | [iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization) | 321 | 16 | stale | Data optimization (RAG) | qualitative |
 
 ### Long-running agents & memory
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 121,604 (▲779) | 95 | very active | Session compression | qualitative |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 121,604 | 95 | very active | Session compression | qualitative |
 
 ### Model & inference level
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 4,007 (▲6) | 89 | very active | Model weight compression | n/a (inference, not prompt) |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 4,007 | 89 | very active | Model weight compression | n/a (inference, not prompt) |
 
 ### Methodology / cross-cutting
 
 | Tool | ★ | Health | Activity | Mechanism | Claimed saving |
 |---|---|---|---|---|---|
-| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | 9,293 (▲4) | 15 | stale | Methodology / guide | — (educational) |
+| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | 9,293 | 14 | stale | Methodology / guide | — (educational) |
 
 ## Details
 
@@ -84,7 +84,7 @@ _Claude Code, Codex, Cursor, OpenCode, Hermes — the biggest token sink for mos
 - **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · 88,711★ · Rust · Hot · health 75 · _Wire-level proxy_ · **60–90% on dev cmds**  
   CLI proxy that intercepts common dev commands; integration-free 'install once, save everywhere'.  
   <sub>topics: agentic-coding, ai-coding, anthropic, claude-code, cli, command-line-tool</sub>
-- **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · 79,502★ · TypeScript · Hot · health 79 · _Code index/graph_ · **~70%**  
+- **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · 79,502★ · TypeScript · Hot · health 78 · _Code index/graph_ · **~70%**  
   Pre-indexed code knowledge graph for Claude Code/Codex/Cursor/OpenCode/Hermes — query instead of read.  
   <sub>topics: —</sub>
 - **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · 34,724★ · JavaScript · Rising · health 80 · _Tool-output sandbox_ · **98% on tool output**  
@@ -145,7 +145,7 @@ _A different layer: shrink the *model* for cheaper inference (doesn't reduce you
 
 _Principles that apply across every workload above._
 
-- **[jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** · 9,293★ · Python · Declining · health 15 · _Methodology / guide_ · **— (educational)**  
+- **[jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** · 9,293★ · Python · Declining · health 14 · _Methodology / guide_ · **— (educational)**  
   A guide to filling the context window with just the right info — concepts that apply to every workload above; stale.  
   <sub>topics: —</sub>
 
@@ -181,24 +181,25 @@ Low health and/or stale — verify before relying on:
 | Tool | Workload | Health | Lifecycle | Last push |
 |---|---|---|---|---|
 | [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | Retrieval, RAG & documents | 5 | Declining | 10mo ago |
-| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | Methodology / cross-cutting | 15 | Declining | 9mo ago |
+| [jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | Methodology / cross-cutting | 14 | Declining | 9mo ago |
 | [iternal-technologies-partners/blockify-agentic-data-optimization](https://github.com/iternal-technologies-partners/blockify-agentic-data-optimization) | Retrieval, RAG & documents | 16 | Declining | 7mo ago |
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 15 tools span **10 of the graph's 48 communities** — token-savings is a cross-cutting concern, not a single cluster.
+**Community clustering.** These 15 tools span **9 of the graph's 49 communities** — token-savings is a cross-cutting concern, not a single cluster.
 
-- **Community 4** (2): `rtk-ai/rtk`, `yvgude/lean-ctx`
-- **Community 21** (2): `colbymchenry/codegraph`, `mksglu/context-mode`
-- **Community 20** (2): `getagentseal/codeburn`, `JuliusBrussee/caveman`
-- **Community 10** (2): `toon-format/toon`, `vllm-project/llm-compressor`
-- **Community 0** (2): `iternal-technologies-partners/blockify-agentic-data-optimization`, `jasontang-ai/Context-Engineering`
+- **Community 3** (2): `rtk-ai/rtk`, `yvgude/lean-ctx`
+- **Community 2** (2): `colbymchenry/codegraph`, `mksglu/context-mode`
+- **Community 17** (2): `MinishLab/semble`, `bytebase/dbhub`
+- **Community 0** (2): `getagentseal/codeburn`, `JuliusBrussee/caveman`
+- **Community 10** (2): `HKUDS/TokenWise`, `thedotmack/claude-mem`
+- **Community 1** (2): `iternal-technologies-partners/blockify-agentic-data-optimization`, `jasontang-ai/Context-Engineering`
 
 **Centrality (PageRank in the full 1,071-repo graph):**
 
-- `HKUDS/TokenWise` — PageRank 0.0007
-- `mksglu/context-mode` — PageRank 0.0007
-- `yvgude/lean-ctx` — PageRank 0.0005
+- `mksglu/context-mode` — PageRank 0.0008
+- `HKUDS/TokenWise` — PageRank 0.0006
+- `yvgude/lean-ctx` — PageRank 0.0004
 - `vllm-project/llm-compressor` — PageRank 0.0004
 - `bytebase/dbhub` — PageRank 0.0004
 - `rtk-ai/rtk` — PageRank 0.0003
@@ -216,4 +217,4 @@ Low health and/or stale — verify before relying on:
 - **% savings are vendor-claimed**, measured on the projects' own workloads — not verified here. Real savings depend heavily on *your* usage pattern.
 - **Metrics** (health, lifecycle, days_since_push) are precomputed at snapshot time and may lag GitHub. Re-run after a fresh `classified.json` to refresh.
 
-<sub>Tools covered: 15 across 6 workloads · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 15 across 6 workloads · Snapshot: 2026-12-06T19:52:21.170Z</sub>

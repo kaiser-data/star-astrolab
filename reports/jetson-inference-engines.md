@@ -1,10 +1,10 @@
 # Inference Engines for the Jetson Orin Nano Super 8GB — What Actually Runs, and What Actually Helps
 
-> Engine roster derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Engine roster derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
 > **The throughput numbers in this report are measured, not quoted** — benchmark runs against a real Jetson Orin Nano Super 8GB in **MAXN_SUPER** (25W) mode on 2026-08-23, with the desktop and a voice stack running. Engine verdicts are argued against those numbers. See Methodology.
 >
-> Generated 2026-12-05 by `scripts/reports/jetson_inference.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/jetson_inference.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/jetson-inference-engines-top-tools.svg)
 
@@ -110,32 +110,32 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Engine | Class | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|
-| [ollama/ollama](https://github.com/ollama/ollama) | Edge-viable LLM runtime | Go | MIT | 189,139 (▲511) | Classic | 88 | very active | 0d ago | 18 |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | Edge-viable LLM runtime | C++ | MIT | 137,165 (▲413) | Classic | 99 | very active | 1d ago | 57 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | Datacenter-oriented runtime | Python | Apache  2.0 | 98,140 (▲230) | Classic | 98 | very active | 1d ago | 77 |
-| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | Edge-viable LLM runtime | C++ | MIT | 77,331 (▼4) | Abandoned | 7 | stale | 1.5y ago | 0 |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Speech & non-LLM runtime | C++ | MIT | 55,855 (▲153) | Classic | 99 | very active | 4d ago | 53 |
-| [exo-explore/exo](https://github.com/exo-explore/exo) | Sizing & fit | Python | Apache  2.0 | 48,686 (▲32) | Mature | 75 | very active | 28d ago | 1 |
-| [lyogavin/airllm](https://github.com/lyogavin/airllm) | Sizing & fit | Jupyter Notebook | Apache  2.0 | 43,885 (▲186) | Classic | 74 | very active | 2d ago | 8 |
-| [microsoft/BitNet](https://github.com/microsoft/BitNet) | Format & quantization | C++ | MIT | 42,602 (▲42) | Mature | 22 | slowing | 4mo ago | 0 |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Sizing & fit | Rust | MIT | 39,582 (▲77) | Hot | 89 | very active | 2d ago | 25 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | Datacenter-oriented runtime | Python | Apache  2.0 | 39,362 (▲142) | Mature | 99 | very active | 1d ago | 58 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Speech & non-LLM runtime | Python | MIT | 27,218 (▲91) | Classic | 59 | active | 9d ago | 10 |
-| [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | Edge-viable LLM runtime | C++ | Other | 26,772 (▲17) | Classic | 66 | very active | 3d ago | 8 |
-| [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | Edge-viable LLM runtime | Python | Apache  2.0 | 23,495 (▲52) | Classic | 54 | very active | 14d ago | 2 |
-| [onnx/onnx](https://github.com/onnx/onnx) | Format & quantization | Python | Apache  2.0 | 21,804 (▲17) | Classic | 81 | very active | 1d ago | 25 |
-| [alibaba/MNN](https://github.com/alibaba/MNN) | Edge-viable LLM runtime | C++ | Apache  2.0 | 16,701 (▲37) | Classic | 87 | very active | 2d ago | 26 |
-| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Speech & non-LLM runtime | C++ | Apache  2.0 | 16,418 (▲81) | Classic | 96 | very active | 2d ago | 45 |
-| [ggml-org/ggml](https://github.com/ggml-org/ggml) | Compiler & substrate | C++ | MIT | 16,318 (▲57) | Classic | 94 | very active | 1d ago | 53 |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | NVIDIA / Jetson path | Python | Other | 15,192 (▲31) | Classic | 98 | very active | 1d ago | 52 |
-| [apache/tvm](https://github.com/apache/tvm) | Compiler & substrate | Python | Apache  2.0 | 13,936 (▲4) | Classic | 79 | very active | 3d ago | 21 |
-| [NVIDIA/TensorRT](https://github.com/NVIDIA/TensorRT) | NVIDIA / Jetson path | C++ | Apache  2.0 | 13,501 (▲6) | Classic | 76 | active | 1d ago | 7 |
-| [LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) | Edge-viable LLM runtime | C++ | GNU Affero General Public  v3.0 | 12,444 (▲11) | Classic | 97 | very active | 3d ago | 46 |
-| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | Datacenter-oriented runtime | Python | Apache  2.0 | 8,166 (▲3) | Classic | 87 | very active | 1d ago | 20 |
-| [pytorch/executorch](https://github.com/pytorch/executorch) | Compiler & substrate | Python | Other | 5,209 (▲7) | Classic | 91 | very active | 1d ago | 32 |
-| [dusty-nv/jetson-containers](https://github.com/dusty-nv/jetson-containers) | NVIDIA / Jetson path | Jupyter Notebook | Other | 4,907 (▲2) | Mature | 45 | active | 5d ago | 2 |
-| [OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2) | Speech & non-LLM runtime | C++ | MIT | 4,780 (▲5) | Classic | 73 | very active | 2d ago | 20 |
-| [NVIDIA/TensorRT-Edge-LLM](https://github.com/NVIDIA/TensorRT-Edge-LLM) | NVIDIA / Jetson path | Python | Apache  2.0 | 653 (▲3) | Mature | 72 | very active | 2d ago | 3 |
+| [ollama/ollama](https://github.com/ollama/ollama) | Edge-viable LLM runtime | Go | MIT | 189,139 | Classic | 88 | very active | 2d ago | 18 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | Edge-viable LLM runtime | C++ | MIT | 137,165 | Classic | 99 | very active | 3d ago | 57 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | Datacenter-oriented runtime | Python | Apache  2.0 | 98,140 | Classic | 98 | very active | 3d ago | 77 |
+| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | Edge-viable LLM runtime | C++ | MIT | 77,331 | Abandoned | 7 | stale | 1.5y ago | 0 |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Speech & non-LLM runtime | C++ | MIT | 55,855 | Classic | 99 | very active | 6d ago | 53 |
+| [exo-explore/exo](https://github.com/exo-explore/exo) | Sizing & fit | Python | Apache  2.0 | 48,686 | Mature | 75 | very active | 1mo ago | 1 |
+| [lyogavin/airllm](https://github.com/lyogavin/airllm) | Sizing & fit | Jupyter Notebook | Apache  2.0 | 43,885 | Classic | 74 | very active | 4d ago | 8 |
+| [microsoft/BitNet](https://github.com/microsoft/BitNet) | Format & quantization | C++ | MIT | 42,602 | Mature | 22 | slowing | 4mo ago | 0 |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Sizing & fit | Rust | MIT | 39,582 | Hot | 88 | very active | 4d ago | 25 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | Datacenter-oriented runtime | Python | Apache  2.0 | 39,362 | Mature | 99 | very active | 3d ago | 58 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Speech & non-LLM runtime | Python | MIT | 27,218 | Classic | 59 | active | 11d ago | 10 |
+| [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | Edge-viable LLM runtime | C++ | Other | 26,772 | Classic | 66 | very active | 5d ago | 8 |
+| [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | Edge-viable LLM runtime | Python | Apache  2.0 | 23,495 | Classic | 54 | very active | 15d ago | 2 |
+| [onnx/onnx](https://github.com/onnx/onnx) | Format & quantization | Python | Apache  2.0 | 21,804 | Classic | 81 | very active | 3d ago | 25 |
+| [alibaba/MNN](https://github.com/alibaba/MNN) | Edge-viable LLM runtime | C++ | Apache  2.0 | 16,701 | Classic | 87 | very active | 4d ago | 26 |
+| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Speech & non-LLM runtime | C++ | Apache  2.0 | 16,418 | Classic | 96 | very active | 3d ago | 45 |
+| [ggml-org/ggml](https://github.com/ggml-org/ggml) | Compiler & substrate | C++ | MIT | 16,318 | Classic | 94 | very active | 3d ago | 53 |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | NVIDIA / Jetson path | Python | Other | 15,192 | Classic | 98 | very active | 3d ago | 52 |
+| [apache/tvm](https://github.com/apache/tvm) | Compiler & substrate | Python | Apache  2.0 | 13,936 | Classic | 79 | very active | 5d ago | 21 |
+| [NVIDIA/TensorRT](https://github.com/NVIDIA/TensorRT) | NVIDIA / Jetson path | C++ | Apache  2.0 | 13,501 | Classic | 76 | active | 3d ago | 7 |
+| [LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) | Edge-viable LLM runtime | C++ | GNU Affero General Public  v3.0 | 12,444 | Classic | 96 | very active | 4d ago | 46 |
+| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | Datacenter-oriented runtime | Python | Apache  2.0 | 8,166 | Classic | 87 | very active | 3d ago | 20 |
+| [pytorch/executorch](https://github.com/pytorch/executorch) | Compiler & substrate | Python | Other | 5,209 | Classic | 91 | very active | 3d ago | 32 |
+| [dusty-nv/jetson-containers](https://github.com/dusty-nv/jetson-containers) | NVIDIA / Jetson path | Jupyter Notebook | Other | 4,907 | Mature | 45 | active | 7d ago | 2 |
+| [OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2) | Speech & non-LLM runtime | C++ | MIT | 4,780 | Classic | 73 | very active | 3d ago | 20 |
+| [NVIDIA/TensorRT-Edge-LLM](https://github.com/NVIDIA/TensorRT-Edge-LLM) | NVIDIA / Jetson path | Python | Apache  2.0 | 653 | Mature | 72 | very active | 4d ago | 3 |
 
 **Edge-viable LLM runtime**
 
@@ -227,25 +227,27 @@ What are you running?
 
 ## Graph analysis
 
-**Community clustering.** These 26 engines span **14 of the graph's 48 communities**.
+**Community clustering.** These 26 engines span **14 of the graph's 49 communities**.
 
-- **Community 29** (5): `ggml-org/llama.cpp`, `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `LostRuins/koboldcpp`, `ggml-org/ggml`
-- **Community 10** (5): `ollama/ollama`, `nomic-ai/gpt4all`, `vllm-project/vllm`, `sgl-project/sglang`, `InternLM/lmdeploy`
-- **Community 18** (4): `NVIDIA/TensorRT-LLM`, `NVIDIA/TensorRT`, `OpenNMT/CTranslate2`, `NVIDIA/TensorRT-Edge-LLM`
-- **Community 0** (2): `exo-explore/exo`, `pytorch/executorch`
+- **Community 9** (5): `ggml-org/llama.cpp`, `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `LostRuins/koboldcpp`, `ggml-org/ggml`
+- **Community 25** (4): `NVIDIA/TensorRT-LLM`, `NVIDIA/TensorRT`, `OpenNMT/CTranslate2`, `NVIDIA/TensorRT-Edge-LLM`
+- **Community 5** (3): `nomic-ai/gpt4all`, `InternLM/lmdeploy`, `lyogavin/airllm`
+- **Community 22** (2): `ollama/ollama`, `AlexsJones/llmfit`
+- **Community 33** (2): `vllm-project/vllm`, `sgl-project/sglang`
+- **Community 6** (2): `onnx/onnx`, `pytorch/executorch`
 
-**Centrality (PageRank in the full 3,017-repo graph)**:
+**Centrality (PageRank in the full 3,051-repo graph)**:
 
 - `nomic-ai/gpt4all` — PageRank 0.0011
-- `ggml-org/ggml` — PageRank 0.0007
+- `ggml-org/ggml` — PageRank 0.0006
 - `onnx/onnx` — PageRank 0.0006
 - `dusty-nv/jetson-containers` — PageRank 0.0005
-- `pytorch/executorch` — PageRank 0.0005
 - `NVIDIA/TensorRT` — PageRank 0.0005
 - `ggml-org/whisper.cpp` — PageRank 0.0005
 - `vllm-project/vllm` — PageRank 0.0005
-- `NVIDIA/TensorRT-LLM` — PageRank 0.0005
-- `apache/tvm` — PageRank 0.0004
+- `NVIDIA/TensorRT-LLM` — PageRank 0.0004
+- `ggml-org/llama.cpp` — PageRank 0.0004
+- `pytorch/executorch` — PageRank 0.0004
 
 **Direct links between these engines:**
 
@@ -272,12 +274,12 @@ What are you running?
 | ggml-org/whisper.cpp | 99 | Classic | very active | 11 | 10% | 47 |
 | vllm-project/vllm | 98 | Classic | very active | 27 | 8% | 110 |
 | NVIDIA/TensorRT-LLM | 98 | Classic | very active | 11 | 15% | 99 |
-| LostRuins/koboldcpp | 97 | Classic | very active | 6 | 22% | 138 |
 | k2-fsa/sherpa-onnx | 96 | Classic | very active | 8 | 23% | 199 |
+| LostRuins/koboldcpp | 96 | Classic | very active | 6 | 22% | 138 |
 | ggml-org/ggml | 94 | Classic | very active | 10 | 11% | 47 |
 | pytorch/executorch | 91 | Classic | very active | 4 | 30% | 23 |
-| AlexsJones/llmfit | 89 | Hot | very active | 3 | 32% | 140 |
 | ollama/ollama | 88 | Classic | very active | 3 | 34% | 279 |
+| AlexsJones/llmfit | 88 | Hot | very active | 3 | 32% | 140 |
 | InternLM/lmdeploy | 87 | Classic | very active | 3 | 25% | 71 |
 | alibaba/MNN | 87 | Classic | very active | 3 | 27% | 64 |
 | onnx/onnx | 81 | Classic | very active | 2 | 33% | 41 |
@@ -317,4 +319,4 @@ Watch items: `nomic-ai/gpt4all` is Declining and adds nothing here. Outside the 
 - **Board identification.** Specs for the Super (67 TOPS, 102 GB/s, 7W/15W/25W) are NVIDIA's published figures for the Orin Nano Super Developer Kit; the uplift from 40 TOPS / 68 GB/s is a software unlock on identical hardware, not a new board.
 - **The gap table does not refresh** with the pipeline; its metrics and the frozen citations need a manual pass.
 
-<sub>Engines covered: 26 · Missing catalogued: 3 · Measurements: 2026-08-23 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Engines covered: 26 · Missing catalogued: 3 · Measurements: 2026-08-23 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

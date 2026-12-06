@@ -21,7 +21,9 @@ const readGuide = (slug) => {
   const p = join(ROOT, 'public/reports', `${slug}.md`); // slug is validated against the index first
   return existsSync(p) ? readFileSync(p, 'utf8') : null;
 };
-const server = createMcpServer({ getIndex, readGuide });
+// No GitHub token is configured on Vercel, so uncurated dependencies get registry
+// checks only. Set ASTROLAB_GITHUB_TOKEN to add live GitHub checks.
+const server = createMcpServer({ getIndex, readGuide, githubToken: process.env.ASTROLAB_GITHUB_TOKEN || null });
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',

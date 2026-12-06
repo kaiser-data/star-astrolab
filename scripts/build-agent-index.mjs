@@ -140,7 +140,7 @@ instead of guessing repo names.
 - Claude Code: \`claude mcp add --transport http astrolab ${SITE}/api/mcp\`
 - Local stdio server: \`npx -y github:kaiser-data/astrolab-mcp\` (https://github.com/kaiser-data/astrolab-mcp)
 - Claude.ai / Claude Desktop: Settings → Connectors → Add custom connector → paste the endpoint
-- Tools: \`find_tool\` (best pick per task), \`check_dependencies\` (maintenance risk for a list of repos),
+- Tools: \`find_tool\` (best pick per task), \`check_dependencies\` (maintenance risk for a package.json, requirements.txt, pyproject.toml or list of packages),
   \`get_repo\` (metrics, risk, alternatives, guides), \`search_repos\`, \`list_guides\`, \`get_guide\` (by section)
 
 ## Field guides (Markdown)
@@ -163,7 +163,7 @@ ${exampleGuides.map((g) => `- Example: [${g.title}](${g.url})`).join('\n')}
 ## How to use it
 
 1. To pick a tool for a task: call \`find_tool\`, or read \`reports/index.json\`, open the guide whose title matches the field and read its "Task rankings" table.
-2. Before adding a dependency: call \`check_dependencies\`, or look up its \`full_name\` in the agent index. Treat \`Declining\` / \`Abandoned\`, \`archived\`, or a low health score as a warning to report to the user. Mention \`bus_factor\` 1, but it is common and not a warning by itself.
+2. Before adding a dependency: call \`check_dependencies\` with the project's manifest, or look up its \`full_name\` in the agent index. Treat \`Declining\` / \`Abandoned\`, \`archived\`, or a low health score as a warning to report to the user. Mention \`bus_factor\` 1, but it is common and not a warning by itself.
 3. To find alternatives: use \`related\` in the agent index (or \`links[]\` in graph.json); a higher weight means more similar.
 4. Cite the guide or repo URL you used. Numbers inside guides are point-in-time and partly quoted from each project's own README. A repo missing from Astrolab is not vetted, which says nothing about its quality.
 

@@ -2,7 +2,7 @@
 
 > A hand-curated map of ~3,000 open-source GitHub projects, each scored for health and
 > lifecycle (Hot, Rising, Classic, Mature, Declining, Abandoned), linked by similarity,
-> and summarised in 37 field guides that rank the best project for each job.
+> and summarised in 38 field guides that rank the best project for each job.
 > Everything below is free to use, needs no key, and is refreshed weekly.
 
 Use it when you need to pick a library or tool, check whether a dependency is still
@@ -27,7 +27,7 @@ instead of guessing repo names.
 
 ## Project data (JSON)
 
-- [Agent index](https://star-astrolab.vercel.app/data/agent-index.json): one compact file (2.1 MB) with every repo's metrics, license, most similar repos and the guides that mention it, plus all 331 task-ranking rows. Prefer this over graph.json.
+- [Agent index](https://star-astrolab.vercel.app/data/agent-index.json): one compact file (2.1 MB) with every repo's metrics, license, most similar repos and the guides that mention it, plus all 343 task-ranking rows. Prefer this over graph.json.
 - [Graph](https://star-astrolab.vercel.app/data/graph.json): `nodes[]` with `full_name`, `description`, `stars`, `topics`, `lifecycle_stage`, `health_score` (0–100), `bus_factor`, `commits_90d`, `unique_authors_90d`, `days_since_push`, `community`, `pagerank`, `url`; `links[]` with `source`, `target`, `weight`, `shared_topics`, `shared_authors`; `communities[]`.
 - [Community summary](https://star-astrolab.vercel.app/data/graph-context.json): a compact overview of the 49 clusters, sized for a prompt.
 

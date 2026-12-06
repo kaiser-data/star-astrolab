@@ -136,7 +136,7 @@ In Claude.ai or Claude Desktop, add the URL as a custom connector.
 | Tool | What an agent gets |
 |---|---|
 | `find_tool` | Ranked first, second and third picks for a job, from the guides' ranking tables (331 rows), with live health and risk per pick |
-| `check_dependencies` | `ok` / `caution` / `avoid` for each of up to 100 repos (lifecycle, health, bus factor, last push, license, archived), plus healthier alternatives |
+| `check_dependencies` | `ok` / `caution` / `avoid` for each of up to 100 repos (lifecycle, health, last push, license, archived; bus factor as a note), plus healthier alternatives |
 | `get_repo` | One repo's metrics, risk verdict, most similar repos and the guides that cover it |
 | `search_repos` | Keyword search with lifecycle, language and min-health filters |
 | `list_guides` / `get_guide` | Guides by category; a guide's outline first, then single sections, so agents don't load 40 KB at once |

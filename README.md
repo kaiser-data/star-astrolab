@@ -112,6 +112,39 @@ any OpenAI-compatible endpoint. Optional — every other tab works without a key
 
 ![Ask AI](docs/screenshots/08-ask-ai.jpg)
 
+### Agent connector (MCP): Astrolab as a tool for any agent
+
+The same data, served to agents over MCP at `/api/mcp`. It needs no key, makes no
+LLM calls (so it costs nothing per call) and is read-only.
+
+```bash
+# Claude Code: hosted
+claude mcp add --transport http astrolab https://star-astrolab.vercel.app/api/mcp
+# Claude Code: local stdio server (npx package from kaiser-data/astrolab-mcp)
+claude mcp add astrolab -- npx -y github:kaiser-data/astrolab-mcp
+# …reading this checkout instead of the site (offline, sees unpublished changes)
+claude mcp add astrolab-local -e ASTROLAB_DIR="$PWD" -- npx -y github:kaiser-data/astrolab-mcp
+```
+
+The stdio server and the tool logic live in
+[astrolab-mcp](https://github.com/kaiser-data/astrolab-mcp).
+`scripts/lib/agent-tools.mjs` and `mcp-server.mjs` here are vendored copies for
+the hosted endpoint: change them there and copy them over.
+
+In Claude.ai or Claude Desktop, add the URL as a custom connector.
+
+| Tool | What an agent gets |
+|---|---|
+| `find_tool` | Ranked first, second and third picks for a job, from the guides' ranking tables (331 rows), with live health and risk per pick |
+| `check_dependencies` | `ok` / `caution` / `avoid` for up to 100 dependencies: pass a `package.json` / `requirements.txt` / `pyproject.toml`, package names or repos. Names are resolved via npm or PyPI (only the names are sent there); curated repos get full metrics and alternatives, others registry checks |
+| `get_repo` | One repo's metrics, risk verdict, most similar repos and the guides that cover it |
+| `search_repos` | Keyword search with lifecycle, language and min-health filters |
+| `list_guides` / `get_guide` | Guides by category; a guide's outline first, then single sections, so agents don't load 40 KB at once |
+
+Everything is served from `public/data/agent-index.json` (about 2 MB, built by
+`npm run agent-index` in `prebuild` and the weekly refresh), which also regenerates
+`public/llms.txt`. Tests: `npm run test:mcp`.
+
 ---
 
 ## Built with Astrolab

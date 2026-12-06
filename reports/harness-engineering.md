@@ -1,8 +1,8 @@
 # Harness Engineering — Ten Methods That Make an Agent Harness Good
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities). Evidence frozen 2026-10-01.
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities). Evidence frozen 2026-10-01.
 >
-> Generated 2026-12-05 by `scripts/reports/harness_engineering.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/harness_engineering.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/harness-engineering-top-tools.svg)
 
@@ -57,54 +57,54 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Method | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | 2. Small instruction budget | Shell | MIT | 332,240 (▲1,699) | Mature | 63 | active | 7d ago | 1.2y | 1 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 2. Small instruction budget | — | — | 238,298 (▲841) | Declining | 16 | stale | 7mo ago | 10mo | 0 |
-| [anthropics/skills](https://github.com/anthropics/skills) | 2. Small instruction budget | Python | — | 204,033 (▲1,339) | Mature | 49 | active | 2d ago | 1.2y | 5 |
-| [github/spec-kit](https://github.com/github/spec-kit) | 6. State on disk | Python | MIT | 153,686 (▲588) | Hot | 94 | very active | 1d ago | 1.3y | 34 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 1. Minimal loop first | TypeScript | MIT | 125,475 (▲593) | Hot | 80 | very active | 1d ago | 1.3y | 5 |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 3. Context engineering | Rust | Apache-2.0 | 88,711 (▲398) | Hot | 75 | very active | 2d ago | 10mo | 12 |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 3. Context engineering | Python | Apache-2.0 | 81,456 (▲260) | Hot | 99 | very active | 1d ago | 11mo | 39 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 6. State on disk | TypeScript | MIT | 76,357 (▲289) | Hot | 83 | very active | 1d ago | 1.3y | 11 |
-| [upstash/context7](https://github.com/upstash/context7) | 4. Lean action space | TypeScript | MIT | 65,846 (▲154) | Hot | 85 | very active | 1d ago | 1.7y | 7 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 5. External verification | Go | Apache-2.0 | 58,047 (▲632) | Hot | 98 | very active | 2d ago | 6mo | 40 |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 4. Lean action space | Rust | Apache-2.0 | 55,333 (▲569) | Hot | 79 | very active | 1d ago | 10mo | 5 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 7. Sub-agents for isolation | TypeScript | MIT | 41,188 (▲57) | Hot | 85 | very active | 1d ago | 11mo | 10 |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 5. External verification | TypeScript | Apache-2.0 | 40,480 (▲133) | Hot | 81 | very active | 3d ago | 1.7y | 8 |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 10. Observe & eval the harness | TypeScript | NOASSERTION | 38,185 (▲168) | Classic | 99 | very active | 1d ago | 3.6y | 19 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 3. Context engineering | JavaScript | NOASSERTION | 34,724 (▲97) | Rising | 80 | very active | 1d ago | 9mo | 2 |
-| [oraios/serena](https://github.com/oraios/serena) | 4. Lean action space | Python | NOASSERTION | 31,942 (▲88) | Hot | 79 | very active | 7d ago | 1.7y | 22 |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 7. Sub-agents for isolation | Python | MIT | 31,780 (▲84) | Hot | 89 | very active | 1d ago | 1.4y | 16 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 8. Guards & sandboxes | Python | Apache-2.0 | 28,703 (▲404) | Hot | 82 | very active | 2d ago | 8mo | 26 |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 6. State on disk | Shell | MIT | 28,352 (▲45) | Hot | 79 | very active | 1d ago | 11mo | 15 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 10. Observe & eval the harness | TypeScript | MIT | 27,984 (▲130) | Classic | 79 | very active | 1d ago | 3.6y | 12 |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 7. Sub-agents for isolation | Shell | MIT | 26,905 (▲43) | Mature | 54 | active | 1mo ago | 1.4y | 7 |
-| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 2. Small instruction budget | TypeScript | MIT | 25,841 (▲65) | Declining | 32 | slowing | 2mo ago | 1.3y | 1 |
-| [snarktank/ralph](https://github.com/snarktank/ralph) | 6. State on disk | TypeScript | MIT | 22,398 (▲18) | Declining | 7 | stale | 10mo ago | 11mo | 0 |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 1. Minimal loop first | Python | MIT | 20,915 (▲18) | Mature | 38 | active | 11d ago | 2.7y | 0 |
-| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 16,870 (▲18) | Classic | 88 | very active | 1d ago | 4.0y | 17 |
-| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 16,351 (▲515) | Rising | 79 | very active | 1d ago | 11mo | 1 |
-| [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | 1. Minimal loop first | JavaScript | MIT | 13,277 (▲21) | Mature | 77 | very active | 1d ago | 1.0y | 2 |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 10. Observe & eval the harness | TypeScript | MIT | 11,993 (▲44) | Hot | 79 | very active | 2d ago | 7mo | 8 |
-| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 6. State on disk | TypeScript | MIT | 11,871 (▲17) | Hot | 68 | very active | 2d ago | 5mo | 6 |
-| [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 1. Minimal loop first | Python | MIT | 10,289 (▲83) | Declining | 52 | active | 11d ago | 1.4y | 0 |
-| [modem-dev/hunk](https://github.com/modem-dev/hunk) | 5. External verification | TypeScript | MIT | 9,952 (▲21) | Hot | 76 | very active | 4d ago | 8mo | 20 |
-| [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | 10. Observe & eval the harness | Python | Apache-2.0 | 7,704 (▲112) | Hot | 93 | very active | 1d ago | 1.3y | 38 |
-| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 9. Durable runs & approvals | TypeScript | MIT | 7,096 (▲8) | Hot | 84 | very active | 2d ago | 8mo | 14 |
-| [dagger/container-use](https://github.com/dagger/container-use) | 8. Guards & sandboxes | Go | Apache-2.0 | 4,112 (▲1) | Declining | 44 | active | 1d ago | 1.5y | 1 |
-| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 10. Observe & eval the harness | Python | MIT | 3,409 (▲36) | Classic | 97 | very active | 1d ago | 3.1y | 35 |
-| [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite) | 5. External verification | TypeScript | MIT | 3,392 (▲1) | Classic | 80 | very active | 3d ago | 4.7y | 6 |
-| [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) | 3. Context engineering | Python | NOASSERTION | 3,239 (▲33) | Rising | 80 | very active | 2d ago | 9mo | 1 |
-| [VibiumDev/vibium](https://github.com/VibiumDev/vibium) | 5. External verification | Go | Apache-2.0 | 2,964 (▲1) | Hot | 84 | very active | 2d ago | 11mo | 4 |
-| [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | 4. Lean action space | Python | NOASSERTION | 2,891 (▲15) | Rising | 80 | very active | 1d ago | 9mo | 2 |
-| [Infisical/agent-vault](https://github.com/Infisical/agent-vault) | 8. Guards & sandboxes | Go | NOASSERTION | 2,588 (▲21) | Rising | 63 | active | 2d ago | 8mo | 6 |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 8. Guards & sandboxes | TypeScript | MIT | 2,166 (▲36) | Hot | 80 | very active | 2d ago | 11mo | 3 |
-| [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | 8. Guards & sandboxes | Go | Apache-2.0 | 1,904 (▲10) | Classic | 87 | very active | 1d ago | 3.3y | 21 |
-| [microsoft/waza](https://github.com/microsoft/waza) | 10. Observe & eval the harness | Go | MIT | 1,531 (▲6) | Hot | 78 | very active | 1d ago | 9mo | 3 |
-| [petergyang/human-review](https://github.com/petergyang/human-review) | 9. Durable runs & approvals | JavaScript | MIT | 1,490 (▲8) | Declining | 47 | slowing | 2mo ago | 4mo | 1 |
-| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | 3. Context engineering | Python | MIT | 1,467 (▲2) | Hot | 79 | very active | 2d ago | 1.5y | 34 |
-| [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 3. Context engineering | Swift | Apache-2.0 | 1,004 (▲3) | Hot | 77 | very active | 1d ago | 6mo | 5 |
-| [Nicolepcx/harness_engineering](https://github.com/Nicolepcx/harness_engineering) | 1. Minimal loop first | Jupyter Notebook | — | 196 (▲1) | Mature | 44 | active | 25d ago | 4mo | 2 |
-| [strands-labs/harness-optimizer](https://github.com/strands-labs/harness-optimizer) | 10. Observe & eval the harness | Python | Apache-2.0 | 70 | Declining | 43 | active | 1mo ago | 6mo | 3 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 2. Small instruction budget | Shell | MIT | 332,240 | Mature | 63 | active | 9d ago | 1.2y | 1 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 2. Small instruction budget | — | — | 238,298 | Declining | 16 | stale | 7mo ago | 10mo | 0 |
+| [anthropics/skills](https://github.com/anthropics/skills) | 2. Small instruction budget | Python | — | 204,033 | Mature | 49 | active | 4d ago | 1.2y | 5 |
+| [github/spec-kit](https://github.com/github/spec-kit) | 6. State on disk | Python | MIT | 153,686 | Hot | 94 | very active | 3d ago | 1.3y | 34 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 1. Minimal loop first | TypeScript | MIT | 125,475 | Hot | 79 | very active | 3d ago | 1.3y | 5 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 3. Context engineering | Rust | Apache-2.0 | 88,711 | Hot | 75 | very active | 4d ago | 10mo | 12 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 3. Context engineering | Python | Apache-2.0 | 81,456 | Hot | 99 | very active | 3d ago | 11mo | 39 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 6. State on disk | TypeScript | MIT | 76,357 | Hot | 83 | very active | 3d ago | 1.3y | 11 |
+| [upstash/context7](https://github.com/upstash/context7) | 4. Lean action space | TypeScript | MIT | 65,846 | Hot | 85 | very active | 3d ago | 1.7y | 7 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 5. External verification | Go | Apache-2.0 | 58,047 | Hot | 98 | very active | 3d ago | 6mo | 40 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 4. Lean action space | Rust | Apache-2.0 | 55,333 | Hot | 79 | very active | 3d ago | 11mo | 5 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 7. Sub-agents for isolation | TypeScript | MIT | 41,188 | Hot | 85 | very active | 3d ago | 11mo | 10 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 5. External verification | TypeScript | Apache-2.0 | 40,480 | Hot | 80 | very active | 5d ago | 1.7y | 8 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 10. Observe & eval the harness | TypeScript | NOASSERTION | 38,185 | Classic | 99 | very active | 3d ago | 3.6y | 19 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 3. Context engineering | JavaScript | NOASSERTION | 34,724 | Rising | 80 | very active | 3d ago | 9mo | 2 |
+| [oraios/serena](https://github.com/oraios/serena) | 4. Lean action space | Python | NOASSERTION | 31,942 | Hot | 78 | very active | 9d ago | 1.7y | 22 |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 7. Sub-agents for isolation | Python | MIT | 31,780 | Hot | 89 | very active | 3d ago | 1.4y | 16 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 8. Guards & sandboxes | Python | Apache-2.0 | 28,703 | Hot | 82 | very active | 4d ago | 8mo | 26 |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 6. State on disk | Shell | MIT | 28,352 | Hot | 79 | very active | 3d ago | 11mo | 15 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 10. Observe & eval the harness | TypeScript | MIT | 27,984 | Classic | 78 | very active | 3d ago | 3.6y | 12 |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 7. Sub-agents for isolation | Shell | MIT | 26,905 | Mature | 54 | active | 1mo ago | 1.4y | 7 |
+| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 2. Small instruction budget | TypeScript | MIT | 25,841 | Declining | 32 | slowing | 2mo ago | 1.3y | 1 |
+| [snarktank/ralph](https://github.com/snarktank/ralph) | 6. State on disk | TypeScript | MIT | 22,398 | Declining | 7 | stale | 10mo ago | 11mo | 0 |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 1. Minimal loop first | Python | MIT | 20,915 | Mature | 38 | active | 13d ago | 2.7y | 0 |
+| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 16,870 | Classic | 88 | very active | 3d ago | 4.0y | 17 |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 16,351 | Rising | 79 | very active | 3d ago | 11mo | 1 |
+| [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | 1. Minimal loop first | JavaScript | MIT | 13,277 | Mature | 77 | very active | 3d ago | 1.0y | 2 |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 10. Observe & eval the harness | TypeScript | MIT | 11,993 | Hot | 79 | very active | 3d ago | 7mo | 8 |
+| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 6. State on disk | TypeScript | MIT | 11,871 | Hot | 68 | very active | 3d ago | 6mo | 6 |
+| [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 1. Minimal loop first | Python | MIT | 10,289 | Declining | 52 | active | 13d ago | 1.4y | 0 |
+| [modem-dev/hunk](https://github.com/modem-dev/hunk) | 5. External verification | TypeScript | MIT | 9,952 | Hot | 76 | very active | 5d ago | 8mo | 20 |
+| [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | 10. Observe & eval the harness | Python | Apache-2.0 | 7,704 | Hot | 93 | very active | 3d ago | 1.3y | 38 |
+| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 9. Durable runs & approvals | TypeScript | MIT | 7,096 | Hot | 84 | very active | 3d ago | 8mo | 14 |
+| [dagger/container-use](https://github.com/dagger/container-use) | 8. Guards & sandboxes | Go | Apache-2.0 | 4,112 | Declining | 44 | active | 3d ago | 1.5y | 1 |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 10. Observe & eval the harness | Python | MIT | 3,409 | Classic | 97 | very active | 3d ago | 3.1y | 35 |
+| [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite) | 5. External verification | TypeScript | MIT | 3,392 | Classic | 79 | very active | 4d ago | 4.7y | 6 |
+| [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) | 3. Context engineering | Python | NOASSERTION | 3,239 | Rising | 80 | very active | 3d ago | 9mo | 1 |
+| [VibiumDev/vibium](https://github.com/VibiumDev/vibium) | 5. External verification | Go | Apache-2.0 | 2,964 | Hot | 84 | very active | 4d ago | 12mo | 4 |
+| [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | 4. Lean action space | Python | NOASSERTION | 2,891 | Rising | 80 | very active | 3d ago | 10mo | 2 |
+| [Infisical/agent-vault](https://github.com/Infisical/agent-vault) | 8. Guards & sandboxes | Go | NOASSERTION | 2,588 | Rising | 63 | active | 4d ago | 8mo | 6 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 8. Guards & sandboxes | TypeScript | MIT | 2,166 | Hot | 79 | very active | 3d ago | 11mo | 3 |
+| [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | 8. Guards & sandboxes | Go | Apache-2.0 | 1,904 | Classic | 87 | very active | 3d ago | 3.3y | 21 |
+| [microsoft/waza](https://github.com/microsoft/waza) | 10. Observe & eval the harness | Go | MIT | 1,531 | Hot | 78 | very active | 3d ago | 9mo | 3 |
+| [petergyang/human-review](https://github.com/petergyang/human-review) | 9. Durable runs & approvals | JavaScript | MIT | 1,490 | Declining | 47 | slowing | 2mo ago | 4mo | 1 |
+| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | 3. Context engineering | Python | MIT | 1,467 | Hot | 79 | very active | 3d ago | 1.5y | 34 |
+| [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 3. Context engineering | Swift | Apache-2.0 | 1,004 | Hot | 77 | very active | 3d ago | 6mo | 5 |
+| [Nicolepcx/harness_engineering](https://github.com/Nicolepcx/harness_engineering) | 1. Minimal loop first | Jupyter Notebook | — | 196 | Mature | 44 | active | 26d ago | 4mo | 2 |
+| [strands-labs/harness-optimizer](https://github.com/strands-labs/harness-optimizer) | 10. Observe & eval the harness | Python | Apache-2.0 | 70 | Declining | 42 | active | 1mo ago | 6mo | 3 |
 
 ## By method
 
@@ -354,33 +354,31 @@ Ten yes/no checks, one per method. A "no" is where to work next.
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 48 tools span **18 of the graph's 48 communities** — harness methods draw on very different corners of the ecosystem (context tooling, sandboxes, observability, skills).
+**Community clustering.** These 48 tools span **20 of the graph's 49 communities** — harness methods draw on very different corners of the ecosystem (context tooling, sandboxes, observability, skills).
 
-- **Community 20** (10): `haydenbleasel/ultracite`, `modem-dev/hunk`, `github/spec-kit`, `Fission-AI/OpenSpec`, `cobusgreyling/loop-engineering`, `Yeachan-Heo/oh-my-claudecode`, `triggerdotdev/trigger.dev`, `getagentseal/codeburn`, `promptfoo/promptfoo`, `UKGovernmentBEIS/inspect_ai`
-- **Community 8** (5): `earendil-works/pi`, `agentsmd/agents.md`, `repoprompt/repoprompt-ce`, `jgravelle/jcodemunch-mcp`, `snarktank/ralph`
-- **Community 3** (4): `headroomlabs-ai/headroom`, `langchain-ai/deepagents`, `VoltAgent/awesome-claude-code-subagents`, `harbor-framework/harbor`
-- **Community 9** (4): `oraios/serena`, `OthmanAdi/planning-with-files`, `backnotprop/plannotator`, `petergyang/human-review`
-- **Community 25** (3): `SWE-agent/SWE-agent`, `SWE-agent/mini-swe-agent`, `vercel-labs/agent-browser`
-- **Community 1** (3): `chunkhound/chunkhound`, `alibaba/open-code-review`, `Infisical/agent-vault`
-- **Community 5** (2): `Piebald-AI/claude-code-system-prompts`, `anthropics/skills`
-- **Community 15** (2): `Nicolepcx/harness_engineering`, `kenryu42/cc-safety-net`
-- **Community 7** (2): `obra/superpowers`, `e2b-dev/runtime`
-- **Community 17** (2): `multica-ai/andrej-karpathy-skills`, `upstash/context7`
-- **Community 21** (2): `mksglu/context-mode`, `VibiumDev/vibium`
-- **Community 14** (2): `microsoft/playwright-mcp`, `microsoft/waza`
-- **Community 13** (2): `open-multi-agent/open-multi-agent`, `langfuse/langfuse`
+- **Community 0** (9): `haydenbleasel/ultracite`, `modem-dev/hunk`, `OthmanAdi/planning-with-files`, `cobusgreyling/loop-engineering`, `Yeachan-Heo/oh-my-claudecode`, `triggerdotdev/trigger.dev`, `getagentseal/codeburn`, `promptfoo/promptfoo`, `UKGovernmentBEIS/inspect_ai`
+- **Community 4** (4): `Piebald-AI/claude-code-system-prompts`, `Infisical/agent-vault`, `open-multi-agent/open-multi-agent`, `strands-labs/harness-optimizer`
+- **Community 17** (4): `multica-ai/andrej-karpathy-skills`, `upstash/context7`, `github/spec-kit`, `Fission-AI/OpenSpec`
+- **Community 18** (4): `headroomlabs-ai/headroom`, `langchain-ai/deepagents`, `VoltAgent/awesome-claude-code-subagents`, `harbor-framework/harbor`
+- **Community 12** (3): `earendil-works/pi`, `agentsmd/agents.md`, `snarktank/ralph`
+- **Community 8** (3): `SWE-agent/SWE-agent`, `SWE-agent/mini-swe-agent`, `vercel-labs/agent-browser`
+- **Community 10** (3): `alexgreensh/token-optimizer`, `oraios/serena`, `petergyang/human-review`
+- **Community 23** (3): `repoprompt/repoprompt-ce`, `jgravelle/jcodemunch-mcp`, `alibaba/open-code-review`
+- **Community 24** (2): `Nicolepcx/harness_engineering`, `kenryu42/cc-safety-net`
+- **Community 2** (2): `mksglu/context-mode`, `VibiumDev/vibium`
+- **Community 7** (2): `microsoft/playwright-mcp`, `microsoft/waza`
 
-**Centrality (PageRank in the full 3,017-repo graph)**:
+**Centrality (PageRank in the full 3,051-repo graph)**:
 
-- `multica-ai/andrej-karpathy-skills` — PageRank 0.0010
-- `cobusgreyling/loop-engineering` — PageRank 0.0009
+- `multica-ai/andrej-karpathy-skills` — PageRank 0.0011
 - `langchain-ai/deepagents` — PageRank 0.0009
 - `kenryu42/cc-safety-net` — PageRank 0.0009
-- `mksglu/context-mode` — PageRank 0.0007
-- `microsoft/waza` — PageRank 0.0007
+- `cobusgreyling/loop-engineering` — PageRank 0.0009
+- `mksglu/context-mode` — PageRank 0.0008
 - `open-multi-agent/open-multi-agent` — PageRank 0.0006
+- `microsoft/waza` — PageRank 0.0006
 - `anthropics/skills` — PageRank 0.0006
-- `microsoft/playwright-mcp` — PageRank 0.0005
+- `e2b-dev/runtime` — PageRank 0.0006
 - `strands-labs/harness-optimizer` — PageRank 0.0005
 
 **Direct links between repos in this report** (top similarity edges):
@@ -416,20 +414,20 @@ Bus factor = commit concentration (1 = single-maintainer risk). Methods outlive 
 | open-multi-agent/open-multi-agent | 84 | Hot | very active | 2 | 39% | 35 |
 | Fission-AI/OpenSpec | 83 | Hot | very active | 2 | 48% | 63 |
 | NVIDIA/SkillSpector | 82 | Hot | very active | 2 | 49% | 26 |
-| microsoft/playwright-mcp | 81 | Hot | very active | 2 | 27% | 76 |
-| earendil-works/pi | 80 | Hot | very active | 1 | 70% | 282 |
 | mksglu/context-mode | 80 | Rising | very active | 1 | 73% | 248 |
 | alexgreensh/token-optimizer | 80 | Rising | very active | 1 | 100% | 326 |
 | jgravelle/jcodemunch-mcp | 80 | Rising | very active | 1 | 87% | 852 |
-| haydenbleasel/ultracite | 80 | Classic | very active | 1 | 91% | 401 |
-| kenryu42/cc-safety-net | 80 | Hot | very active | 1 | 87% | 106 |
+| microsoft/playwright-mcp | 80 | Hot | very active | 2 | 27% | 76 |
+| earendil-works/pi | 79 | Hot | very active | 1 | 70% | 282 |
 | chunkhound/chunkhound | 79 | Hot | very active | 2 | 31% | 46 |
-| oraios/serena | 79 | Hot | very active | 1 | 72% | 18 |
 | vercel-labs/agent-browser | 79 | Hot | very active | 1 | 55% | 124 |
+| haydenbleasel/ultracite | 79 | Classic | very active | 1 | 91% | 401 |
 | OthmanAdi/planning-with-files | 79 | Hot | very active | 1 | 57% | 132 |
+| kenryu42/cc-safety-net | 79 | Hot | very active | 1 | 87% | 106 |
 | backnotprop/plannotator | 79 | Rising | very active | 1 | 100% | 246 |
 | getagentseal/codeburn | 79 | Hot | very active | 1 | 83% | 84 |
-| promptfoo/promptfoo | 79 | Classic | very active | 1 | 66% | 435 |
+| oraios/serena | 78 | Hot | very active | 1 | 72% | 18 |
+| promptfoo/promptfoo | 78 | Classic | very active | 1 | 66% | 435 |
 | microsoft/waza | 78 | Hot | very active | 1 | 94% | 67 |
 | Piebald-AI/claude-code-system-prompts | 77 | Mature | very active | 1 | 99% | 295 |
 | repoprompt/repoprompt-ce | 77 | Hot | very active | 1 | 53% | 39 |
@@ -444,7 +442,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Methods outlive 
 | petergyang/human-review | 47 | Declining | slowing | 1 | 100% | 8 |
 | Nicolepcx/harness_engineering | 44 | Mature | active | 1 | 67% | 0 |
 | dagger/container-use | 44 | Declining | active | 1 | 100% | 14 |
-| strands-labs/harness-optimizer | 43 | Declining | active | 1 | 50% | 1 |
+| strands-labs/harness-optimizer | 42 | Declining | active | 1 | 50% | 1 |
 | SWE-agent/SWE-agent | 38 | Mature | active | 0 | 0% | 10 |
 | agentsmd/agents.md | 32 | Declining | slowing | 1 | 100% | 0 |
 | multica-ai/andrej-karpathy-skills | 16 | Declining | stale | 0 | 0% | 0 |
@@ -488,4 +486,4 @@ Bus factor = commit concentration (1 = single-maintainer risk). Methods outlive 
   - Peak Ji (Manus), *Context Engineering for AI Agents: Lessons from Building Manus* (Jul 2025) — https://medium.com/@peakji/context-engineering-for-ai-agents-lessons-from-building-manus-71883f0a67f2
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Tools covered: 48 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 48 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

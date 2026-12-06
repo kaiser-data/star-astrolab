@@ -1,8 +1,8 @@
 # RAG (Retrieval-Augmented Generation) Tooling — Landscape Report
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/rag_tooling.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/rag_tooling.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/rag-tooling-top-tools.svg)
 
@@ -38,36 +38,36 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAG framework / engine | Go | Apache-2.0 | 95,114 (▲159) | Mature | 99 | very active | 2d ago | 3.0y | 33 |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Ingestion / parsing / chunking | Python | Apache-2.0 | 93,713 (▲207) | Mature | 62 | active | 2d ago | 6.6y | 2 |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | RAG framework / engine | Python | MIT | 53,128 (▲44) | Classic | 83 | very active | 2d ago | 4.1y | 26 |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | Vector DB / search | Go | Apache-2.0 | 46,803 (▲37) | Classic | 99 | very active | 1d ago | 7.2y | 39 |
-| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | Vector DB / search | C++ | MIT | 42,026 (▲43) | Classic | 89 | very active | 1d ago | 9.8y | 37 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | RAG framework / engine | Python | MIT | 41,018 (▲60) | Mature | 79 | very active | 1d ago | 2.2y | 12 |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Novel retrieval approach | Python | MIT | 40,880 (▲33) | Hot | 76 | very active | 2d ago | 1.7y | 4 |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | RAG framework / engine | Python | MIT | 36,816 (▲30) | Mature | 72 | active | 4d ago | 2.7y | 5 |
-| [qdrant/qdrant](https://github.com/qdrant/qdrant) | Vector DB / search | Rust | Apache-2.0 | 35,877 (▲85) | Classic | 88 | very active | 1d ago | 6.5y | 19 |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | Vector DB / search | Rust | Apache-2.0 | 29,831 (▲24) | Classic | 78 | very active | 7d ago | 4.2y | 6 |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | RAG framework / engine | Python | Apache-2.0 | 27,165 (▲29) | Classic | 95 | very active | 0d ago | 7.1y | 46 |
-| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | RAG framework / engine | Python | MIT | 25,381 (▲310) | Hot | 81 | very active | 2d ago | 1.5y | 20 |
-| [pgvector/pgvector](https://github.com/pgvector/pgvector) | Vector DB / search | C | NOASSERTION | 23,921 (▲45) | Classic | 65 | very active | 1d ago | 5.6y | 2 |
-| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | Embeddings / rerankers | Python | Apache-2.0 | 19,333 (▲15) | Classic | 95 | very active | 2d ago | 7.4y | 50 |
-| [weaviate/weaviate](https://github.com/weaviate/weaviate) | Vector DB / search | Go | NOASSERTION | 16,982 (▲8) | Classic | 78 | very active | 1d ago | 10.7y | 3 |
-| [alibaba/zvec](https://github.com/alibaba/zvec) | Vector DB / search | C++ | Apache-2.0 | 16,322 (▲16) | Hot | 87 | very active | 2d ago | 1.0y | 17 |
-| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Ingestion / parsing / chunking | HTML | Apache-2.0 | 15,817 (▲10) | Classic | 98 | very active | 1d ago | 4.2y | 37 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAG framework / engine | Go | Apache-2.0 | 95,114 | Mature | 99 | very active | 3d ago | 3.0y | 33 |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Ingestion / parsing / chunking | Python | Apache-2.0 | 93,713 | Mature | 62 | active | 4d ago | 6.6y | 2 |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | RAG framework / engine | Python | MIT | 53,128 | Classic | 83 | very active | 4d ago | 4.1y | 26 |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | Vector DB / search | Go | Apache-2.0 | 46,803 | Classic | 99 | very active | 3d ago | 7.2y | 39 |
+| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | Vector DB / search | C++ | MIT | 42,026 | Classic | 89 | very active | 3d ago | 9.8y | 37 |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | RAG framework / engine | Python | MIT | 41,018 | Mature | 79 | very active | 3d ago | 2.2y | 12 |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Novel retrieval approach | Python | MIT | 40,880 | Hot | 76 | very active | 3d ago | 1.7y | 4 |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | RAG framework / engine | Python | MIT | 36,816 | Mature | 72 | active | 5d ago | 2.7y | 5 |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | Vector DB / search | Rust | Apache-2.0 | 35,877 | Classic | 87 | very active | 3d ago | 6.5y | 19 |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | Vector DB / search | Rust | Apache-2.0 | 29,831 | Classic | 77 | very active | 9d ago | 4.2y | 6 |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | RAG framework / engine | Python | Apache-2.0 | 27,165 | Classic | 95 | very active | 2d ago | 7.1y | 46 |
+| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | RAG framework / engine | Python | MIT | 25,381 | Hot | 80 | very active | 4d ago | 1.5y | 20 |
+| [pgvector/pgvector](https://github.com/pgvector/pgvector) | Vector DB / search | C | NOASSERTION | 23,921 | Classic | 65 | very active | 3d ago | 5.6y | 2 |
+| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | Embeddings / rerankers | Python | Apache-2.0 | 19,333 | Classic | 95 | very active | 3d ago | 7.4y | 50 |
+| [weaviate/weaviate](https://github.com/weaviate/weaviate) | Vector DB / search | Go | NOASSERTION | 16,982 | Classic | 78 | very active | 3d ago | 10.7y | 3 |
+| [alibaba/zvec](https://github.com/alibaba/zvec) | Vector DB / search | C++ | Apache-2.0 | 16,322 | Hot | 87 | very active | 3d ago | 1.0y | 17 |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Ingestion / parsing / chunking | HTML | Apache-2.0 | 15,817 | Classic | 98 | very active | 3d ago | 4.2y | 37 |
 | [llmware-ai/llmware](https://github.com/llmware-ai/llmware) | RAG framework / engine | Python | Apache-2.0 | 14,818 | Mature | 51 | slowing | 2mo ago | 3.2y | 1 |
-| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | Novel retrieval approach | Python | MIT | 13,855 (▲8) | Hot | 88 | very active | 2d ago | 1.5y | 33 |
-| [neuml/txtai](https://github.com/neuml/txtai) | RAG framework / engine | Python | Apache-2.0 | 13,769 (▲16) | Classic | 95 | very active | 1d ago | 6.3y | 33 |
-| [zilliztech/claude-context](https://github.com/zilliztech/claude-context) | Novel retrieval approach | TypeScript | MIT | 12,750 (▲3) | Mature | 47 | active | 11d ago | 1.5y | 2 |
-| [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) | Vector DB / search | C++ | GPL-3.0 | 12,114 (▲5) | Classic | 83 | very active | 2d ago | 9.4y | 9 |
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Vector DB / search | Rust | Apache-2.0 | 12,038 (▲32) | Classic | 97 | very active | 1d ago | 3.8y | 44 |
-| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | Vector DB / search | Rust | NOASSERTION | 10,579 (▲7) | Classic | 77 | very active | 1d ago | 3.4y | 5 |
-| [feyninc/chonkie](https://github.com/feyninc/chonkie) | Ingestion / parsing / chunking | Python | MIT | 4,860 (▲3) | Declining | 54 | active | 11d ago | 1.7y | 0 |
-| [SylphAI-Inc/AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) | RAG framework / engine | Python | MIT | 4,238 (▲2) | Mature | 53 | active | 1mo ago | 2.6y | 3 |
-| [superlinked/sie](https://github.com/superlinked/sie) | Embeddings / rerankers | Python | Apache-2.0 | 3,583 (▲10) | Classic | 80 | very active | 1d ago | 3.1y | 12 |
-| [illuin-tech/colpali](https://github.com/illuin-tech/colpali) | Embeddings / rerankers | Python | MIT | 2,864 (▲4) | Mature | 44 | slowing | 2mo ago | 2.5y | 0 |
-| [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) | RAG framework / engine | Python | Apache-2.0 | 1,043 (▲4) | Mature | 77 | very active | 3d ago | 2.9y | 5 |
-| [Bessouat40/RAGLight](https://github.com/Bessouat40/RAGLight) | RAG framework / engine | Python | MIT | 671 | Mature | 68 | active | 1mo ago | 2.0y | 1 |
+| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | Novel retrieval approach | Python | MIT | 13,855 | Hot | 88 | very active | 4d ago | 1.5y | 33 |
+| [neuml/txtai](https://github.com/neuml/txtai) | RAG framework / engine | Python | Apache-2.0 | 13,769 | Classic | 95 | very active | 3d ago | 6.3y | 33 |
+| [zilliztech/claude-context](https://github.com/zilliztech/claude-context) | Novel retrieval approach | TypeScript | MIT | 12,750 | Mature | 47 | active | 12d ago | 1.5y | 2 |
+| [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) | Vector DB / search | C++ | GPL-3.0 | 12,114 | Classic | 82 | very active | 3d ago | 9.4y | 9 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Vector DB / search | Rust | Apache-2.0 | 12,038 | Classic | 97 | very active | 3d ago | 3.8y | 44 |
+| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | Vector DB / search | Rust | NOASSERTION | 10,579 | Classic | 77 | very active | 3d ago | 3.4y | 5 |
+| [feyninc/chonkie](https://github.com/feyninc/chonkie) | Ingestion / parsing / chunking | Python | MIT | 4,860 | Declining | 54 | active | 12d ago | 1.7y | 0 |
+| [SylphAI-Inc/AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) | RAG framework / engine | Python | MIT | 4,238 | Mature | 52 | active | 1mo ago | 2.6y | 3 |
+| [superlinked/sie](https://github.com/superlinked/sie) | Embeddings / rerankers | Python | Apache-2.0 | 3,583 | Classic | 79 | very active | 3d ago | 3.1y | 12 |
+| [illuin-tech/colpali](https://github.com/illuin-tech/colpali) | Embeddings / rerankers | Python | MIT | 2,864 | Mature | 44 | slowing | 2mo ago | 2.5y | 0 |
+| [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) | RAG framework / engine | Python | Apache-2.0 | 1,043 | Mature | 77 | very active | 4d ago | 2.9y | 5 |
+| [Bessouat40/RAGLight](https://github.com/Bessouat40/RAGLight) | RAG framework / engine | Python | MIT | 671 | Mature | 67 | active | 1mo ago | 2.0y | 1 |
 | [feyninc/chonkiejs](https://github.com/feyninc/chonkiejs) | Ingestion / parsing / chunking | TypeScript | MIT | 369 | Mature | 57 | slowing | 2mo ago | 1.6y | 1 |
 
 ## By category
@@ -201,13 +201,14 @@ A cross-cutting trend — instead of a flat vector store, build a **knowledge gr
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 31 tools span **12 of the graph's 48 communities**.
+**Community clustering.** These 31 tools span **10 of the graph's 49 communities**.
 
-- **Community 1** (16): `infiniflow/ragflow`, `deepset-ai/haystack`, `llmware-ai/llmware`, `SylphAI-Inc/AdalFlow`, `Bessouat40/RAGLight`, `chroma-core/chroma`, `weaviate/weaviate`, `pgvector/pgvector`, `alibaba/zvec`, `milvus-io/milvus`, `lancedb/lancedb`, `neuml/txtai`, `manticoresoftware/manticoresearch`, `illuin-tech/colpali`, `VectifyAI/PageIndex`, `StarTrail-org/LEANN`
-- **Community 19** (2): `run-llama/llama_index`, `Unstructured-IO/unstructured`
-- **Community 11** (2): `HKUDS/LightRAG`, `HKUDS/RAG-Anything`
-- **Community 4** (2): `FalkorDB/GraphRAG-SDK`, `FalkorDB/FalkorDB`
-- **Community 37** (2): `feyninc/chonkie`, `feyninc/chonkiejs`
+- **Community 35** (10): `deepset-ai/haystack`, `llmware-ai/llmware`, `SylphAI-Inc/AdalFlow`, `Bessouat40/RAGLight`, `neuml/txtai`, `feyninc/chonkie`, `feyninc/chonkiejs`, `illuin-tech/colpali`, `VectifyAI/PageIndex`, `StarTrail-org/LEANN`
+- **Community 23** (8): `infiniflow/ragflow`, `qdrant/qdrant`, `weaviate/weaviate`, `pgvector/pgvector`, `alibaba/zvec`, `milvus-io/milvus`, `lancedb/lancedb`, `manticoresoftware/manticoresearch`
+- **Community 41** (3): `run-llama/llama_index`, `Unstructured-IO/unstructured`, `superlinked/sie`
+- **Community 10** (2): `HKUDS/LightRAG`, `HKUDS/RAG-Anything`
+- **Community 3** (2): `FalkorDB/GraphRAG-SDK`, `FalkorDB/FalkorDB`
+- **Community 4** (2): `chroma-core/chroma`, `zilliztech/claude-context`
 
 **Centrality (PageRank in the full 1,071-repo graph)** — most 'hub-like' RAG tools in your ecosystem:
 
@@ -219,8 +220,8 @@ A cross-cutting trend — instead of a flat vector store, build a **knowledge gr
 - `chroma-core/chroma` — PageRank 0.0005
 - `run-llama/llama_index` — PageRank 0.0005
 - `FalkorDB/FalkorDB` — PageRank 0.0004
+- `HKUDS/LightRAG` — PageRank 0.0004
 - `FalkorDB/GraphRAG-SDK` — PageRank 0.0004
-- `weaviate/weaviate` — PageRank 0.0004
 
 **Direct links between RAG tools** (top similarity edges where both endpoints are in this report):
 
@@ -255,26 +256,26 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | neuml/txtai | 95 | Classic | very active | 4 | 24% | 69 |
 | huggingface/sentence-transformers | 95 | Classic | very active | 8 | 21% | 74 |
 | facebookresearch/faiss | 89 | Classic | very active | 3 | 19% | 30 |
-| qdrant/qdrant | 88 | Classic | very active | 3 | 28% | 122 |
 | StarTrail-org/LEANN | 88 | Hot | very active | 6 | 17% | 31 |
+| qdrant/qdrant | 87 | Classic | very active | 3 | 28% | 122 |
 | alibaba/zvec | 87 | Hot | very active | 3 | 26% | 16 |
 | run-llama/llama_index | 83 | Classic | very active | 2 | 31% | 498 |
-| manticoresoftware/manticoresearch | 83 | Classic | very active | 2 | 37% | 65 |
-| HKUDS/RAG-Anything | 81 | Hot | very active | 2 | 30% | 24 |
-| superlinked/sie | 80 | Classic | very active | 1 | 59% | 61 |
+| manticoresoftware/manticoresearch | 82 | Classic | very active | 2 | 37% | 65 |
+| HKUDS/RAG-Anything | 80 | Hot | very active | 2 | 30% | 24 |
 | HKUDS/LightRAG | 79 | Mature | very active | 1 | 82% | 86 |
-| chroma-core/chroma | 78 | Classic | very active | 2 | 35% | 137 |
+| superlinked/sie | 79 | Classic | very active | 1 | 59% | 61 |
 | weaviate/weaviate | 78 | Classic | very active | 1 | 95% | 622 |
 | FalkorDB/GraphRAG-SDK | 77 | Mature | very active | 1 | 60% | 35 |
+| chroma-core/chroma | 77 | Classic | very active | 2 | 35% | 137 |
 | FalkorDB/FalkorDB | 77 | Classic | very active | 1 | 59% | 98 |
 | VectifyAI/PageIndex | 76 | Hot | very active | 1 | 50% | 44 |
 | microsoft/graphrag | 72 | Mature | active | 2 | 45% | 44 |
-| Bessouat40/RAGLight | 68 | Mature | active | 1 | 100% | 45 |
+| Bessouat40/RAGLight | 67 | Mature | active | 1 | 100% | 45 |
 | pgvector/pgvector | 65 | Classic | very active | 1 | 99% | 0 |
 | PaddlePaddle/PaddleOCR | 62 | Mature | active | 1 | 67% | 34 |
 | feyninc/chonkiejs | 57 | Mature | slowing | 1 | 100% | 8 |
 | feyninc/chonkie | 54 | Declining | active | 0 | 0% | 45 |
-| SylphAI-Inc/AdalFlow | 53 | Mature | active | 1 | 74% | 8 |
+| SylphAI-Inc/AdalFlow | 52 | Mature | active | 1 | 74% | 8 |
 | llmware-ai/llmware | 51 | Mature | slowing | 1 | 100% | 4 |
 | zilliztech/claude-context | 47 | Mature | active | 1 | 92% | 0 |
 | illuin-tech/colpali | 44 | Mature | slowing | 0 | 0% | 23 |
@@ -324,4 +325,4 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 | [`airweave-ai/airweave`](https://github.com/airweave-ai/airweave) | RAG framework / engine | Archived upstream; last in the dataset 2026-08-28. Context-retrieval layer that syncs apps/DBs into agent-queryable knowledge. | 2026-08-28 |
 | [`marqo-ai/marqo`](https://github.com/marqo-ai/marqo) | Vector DB / search | Archived upstream; last in the dataset 2026-11-23 (5,025★). End-to-end vector search that bundled embedding inference (text + image). | 2026-11-23 |
 
-<sub>Tools covered: 31 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 31 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

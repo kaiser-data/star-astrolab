@@ -1,8 +1,8 @@
 # LLM-Driven 3D Modelling for 3D Printing — Landscape Report
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/printing_stack.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/printing_stack.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/3d-printing-stack-top-tools.svg)
 
@@ -44,41 +44,41 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Generative 3D (image→mesh) | Python | GPL-3.0 | 149,821 (▲470) | Classic | 80 | very active | 1d ago | 3.9y | 17 |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Agent bridge / viewer | Python | GPL-3.0 | 37,056 (▲613) | Hot | 62 | very active | 2d ago | 1.7y | 19 |
-| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Code-CAD authoring | C++ | LGPL-2.1 | 36,027 (▲124) | Classic | 97 | very active | 1d ago | 14.2y | 29 |
-| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Generative 3D (image→mesh) | Python | Apache-2.0 | 22,608 (▲440) | Rising | 62 | very active | 4d ago | 4mo | 2 |
-| [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | Print prep & slicing | C++ | AGPL-3.0 | 16,761 (▲44) | Classic | 78 | very active | 1d ago | 4.4y | 16 |
-| [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Generative 3D (image→mesh) | Python | NOASSERTION | 15,657 (▲37) | Abandoned | 3 | stale | 1.1y ago | 1.9y | 0 |
-| [isl-org/Open3D](https://github.com/isl-org/Open3D) | Mesh validation & repair | C++ | NOASSERTION | 14,281 (▲13) | Mature | 49 | active | 2d ago | 10.0y | 2 |
-| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generative 3D (image→mesh) | Python | MIT | 13,398 (▲80) | Declining | 19 | slowing | 4mo ago | 1.0y | 0 |
-| [openscad/openscad](https://github.com/openscad/openscad) | Code-CAD authoring | C++ | NOASSERTION | 10,803 (▲31) | Classic | 65 | very active | 2d ago | 16.1y | 22 |
-| [prusa3d/PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Print prep & slicing | C++ | AGPL-3.0 | 9,544 (▲12) | Classic | 89 | very active | 3d ago | 10.8y | 8 |
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Agent bridge / viewer | Rust | GPL-3.0 | 7,891 | Hot | 70 | very active | 0d ago | 2d | 11 |
-| [NVIDIA/warp](https://github.com/NVIDIA/warp) | Implicit / SDF modelling | Python | Apache-2.0 | 7,395 (▲16) | Classic | 77 | very active | 2d ago | 4.7y | 11 |
-| [wjakob/instant-meshes](https://github.com/wjakob/instant-meshes) | Mesh validation & repair | C++ | NOASSERTION | 6,327 (▲9) | Abandoned | 4 | stale | 4.9y ago | 11.2y | 0 |
-| [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | Code-CAD authoring | Python | NOASSERTION | 6,206 (▲11) | Classic | 61 | very active | 4d ago | 8.1y | 10 |
-| [cnr-isti-vclab/meshlab](https://github.com/cnr-isti-vclab/meshlab) | Mesh validation & repair | C++ | GPL-3.0 | 5,947 (▲4) | Mature | 36 | active | 1mo ago | 10.1y | 0 |
-| [f3d-app/f3d](https://github.com/f3d-app/f3d) | Agent bridge / viewer | C++ | BSD-3-Clause | 5,131 (▲8) | Classic | 83 | very active | 2d ago | 6.8y | 19 |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Agent bridge / viewer | Python | MIT | 4,821 | Hot | 73 | very active | 0d ago | 1mo | 7 |
-| [TencentARC/InstantMesh](https://github.com/TencentARC/InstantMesh) | Generative 3D (image→mesh) | Python | Apache-2.0 | 4,637 (▲3) | Abandoned | 4 | stale | 1.9y ago | 2.7y | 0 |
-| [gumyr/build123d](https://github.com/gumyr/build123d) | Code-CAD authoring | Python | Apache-2.0 | 3,953 (▲46) | Classic | 71 | very active | 5d ago | 4.4y | 8 |
-| [mikedh/trimesh](https://github.com/mikedh/trimesh) | Mesh validation & repair | Python | MIT | 3,741 (▲8) | Classic | 77 | very active | 2d ago | 13.4y | 21 |
-| [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | Agent bridge / viewer | Python | MIT | 3,585 (▲44) | Classic | 61 | very active | 5d ago | 3.0y | 13 |
-| [TencentARC/Pixal3D](https://github.com/TencentARC/Pixal3D) | Generative 3D (image→mesh) | Python | MIT | 2,719 (▲12) | Declining | 25 | slowing | 3mo ago | 6mo | 0 |
-| [BelfrySCAD/BOSL2](https://github.com/BelfrySCAD/BOSL2) | Parametric component library | OpenSCAD | BSD-2-Clause | 2,487 (▲3) | Classic | 80 | very active | 2d ago | 7.6y | 7 |
-| [elalish/manifold](https://github.com/elalish/manifold) | Mesh validation & repair | C++ | Apache-2.0 | 2,462 (▲5) | Classic | 85 | very active | 2d ago | 7.8y | 8 |
-| [fogleman/sdf](https://github.com/fogleman/sdf) | Implicit / SDF modelling | Python | MIT | 2,029 (▲5) | Mature | 28 | slowing | 2mo ago | 5.9y | 0 |
-| [Ultimaker/CuraEngine](https://github.com/Ultimaker/CuraEngine) | Print prep & slicing | C++ | AGPL-3.0 | 1,861 | Classic | 68 | very active | 2d ago | 13.8y | 5 |
-| [nophead/NopSCADlib](https://github.com/nophead/NopSCADlib) | Parametric component library | OpenSCAD | GPL-3.0 | 1,688 (▲1) | Classic | 54 | very active | 5d ago | 7.5y | 2 |
-| [libfive/libfive](https://github.com/libfive/libfive) | Implicit / SDF modelling | C++ | — | 1,688 (▲1) | Mature | 43 | active | 1mo ago | 11.0y | 4 |
-| [KittyCAD/modeling-app](https://github.com/KittyCAD/modeling-app) | Code-CAD authoring | TypeScript | MIT | 1,353 (▲3) | Classic | 97 | very active | 1d ago | 3.9y | 17 |
-| [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) | Mesh validation & repair | C++ | GPL-3.0 | 1,000 (▲2) | Declining | 14 | stale | 10mo ago | 6.4y | 0 |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Generative 3D (image→mesh) | Python | GPL-3.0 | 149,821 | Classic | 80 | very active | 3d ago | 3.9y | 17 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Agent bridge / viewer | Python | GPL-3.0 | 37,056 | Hot | 62 | very active | 4d ago | 1.8y | 19 |
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Code-CAD authoring | C++ | LGPL-2.1 | 36,027 | Classic | 97 | very active | 3d ago | 14.2y | 29 |
+| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Generative 3D (image→mesh) | Python | Apache-2.0 | 22,608 | Rising | 62 | very active | 5d ago | 4mo | 2 |
+| [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | Print prep & slicing | C++ | AGPL-3.0 | 16,761 | Classic | 78 | very active | 3d ago | 4.4y | 16 |
+| [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Generative 3D (image→mesh) | Python | NOASSERTION | 15,657 | Abandoned | 3 | stale | 1.1y ago | 1.9y | 0 |
+| [isl-org/Open3D](https://github.com/isl-org/Open3D) | Mesh validation & repair | C++ | NOASSERTION | 14,281 | Mature | 49 | active | 4d ago | 10.0y | 2 |
+| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generative 3D (image→mesh) | Python | MIT | 13,398 | Declining | 19 | slowing | 4mo ago | 1.0y | 0 |
+| [openscad/openscad](https://github.com/openscad/openscad) | Code-CAD authoring | C++ | NOASSERTION | 10,803 | Classic | 65 | very active | 4d ago | 16.1y | 22 |
+| [prusa3d/PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Print prep & slicing | C++ | AGPL-3.0 | 9,544 | Classic | 89 | very active | 4d ago | 10.8y | 8 |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Agent bridge / viewer | Rust | GPL-3.0 | 7,891 | Hot | 70 | very active | 2d ago | 4d | 11 |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | Implicit / SDF modelling | Python | Apache-2.0 | 7,395 | Classic | 77 | very active | 4d ago | 4.7y | 11 |
+| [wjakob/instant-meshes](https://github.com/wjakob/instant-meshes) | Mesh validation & repair | C++ | NOASSERTION | 6,327 | Abandoned | 4 | stale | 4.9y ago | 11.2y | 0 |
+| [CadQuery/cadquery](https://github.com/CadQuery/cadquery) | Code-CAD authoring | Python | NOASSERTION | 6,206 | Classic | 61 | very active | 6d ago | 8.1y | 10 |
+| [cnr-isti-vclab/meshlab](https://github.com/cnr-isti-vclab/meshlab) | Mesh validation & repair | C++ | GPL-3.0 | 5,947 | Mature | 36 | active | 1mo ago | 10.1y | 0 |
+| [f3d-app/f3d](https://github.com/f3d-app/f3d) | Agent bridge / viewer | C++ | BSD-3-Clause | 5,131 | Classic | 82 | very active | 3d ago | 6.8y | 19 |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Agent bridge / viewer | Python | MIT | 4,821 | Hot | 72 | very active | 2d ago | 1mo | 7 |
+| [TencentARC/InstantMesh](https://github.com/TencentARC/InstantMesh) | Generative 3D (image→mesh) | Python | Apache-2.0 | 4,637 | Abandoned | 4 | stale | 1.9y ago | 2.7y | 0 |
+| [gumyr/build123d](https://github.com/gumyr/build123d) | Code-CAD authoring | Python | Apache-2.0 | 3,953 | Classic | 70 | very active | 7d ago | 4.4y | 8 |
+| [mikedh/trimesh](https://github.com/mikedh/trimesh) | Mesh validation & repair | Python | MIT | 3,741 | Classic | 77 | very active | 4d ago | 13.4y | 21 |
+| [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | Agent bridge / viewer | Python | MIT | 3,585 | Classic | 61 | very active | 7d ago | 3.0y | 13 |
+| [TencentARC/Pixal3D](https://github.com/TencentARC/Pixal3D) | Generative 3D (image→mesh) | Python | MIT | 2,719 | Declining | 25 | slowing | 3mo ago | 7mo | 0 |
+| [BelfrySCAD/BOSL2](https://github.com/BelfrySCAD/BOSL2) | Parametric component library | OpenSCAD | BSD-2-Clause | 2,487 | Classic | 79 | very active | 3d ago | 7.6y | 7 |
+| [elalish/manifold](https://github.com/elalish/manifold) | Mesh validation & repair | C++ | Apache-2.0 | 2,462 | Classic | 84 | very active | 3d ago | 7.8y | 8 |
+| [fogleman/sdf](https://github.com/fogleman/sdf) | Implicit / SDF modelling | Python | MIT | 2,029 | Mature | 28 | slowing | 2mo ago | 5.9y | 0 |
+| [Ultimaker/CuraEngine](https://github.com/Ultimaker/CuraEngine) | Print prep & slicing | C++ | AGPL-3.0 | 1,861 | Classic | 67 | very active | 3d ago | 13.8y | 5 |
+| [nophead/NopSCADlib](https://github.com/nophead/NopSCADlib) | Parametric component library | OpenSCAD | GPL-3.0 | 1,688 | Classic | 54 | very active | 6d ago | 7.5y | 2 |
+| [libfive/libfive](https://github.com/libfive/libfive) | Implicit / SDF modelling | C++ | — | 1,688 | Mature | 43 | active | 1mo ago | 11.0y | 4 |
+| [KittyCAD/modeling-app](https://github.com/KittyCAD/modeling-app) | Code-CAD authoring | TypeScript | MIT | 1,353 | Classic | 97 | very active | 3d ago | 3.9y | 17 |
+| [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) | Mesh validation & repair | C++ | GPL-3.0 | 1,000 | Declining | 14 | stale | 10mo ago | 6.4y | 0 |
 | [BOMWiki/partmode](https://github.com/BOMWiki/partmode) | Code-CAD authoring | JavaScript | AGPL-3.0 | 436 | Declining | 23 | slowing | 3mo ago | 4mo | 0 |
-| [pyvista/pymeshfix](https://github.com/pyvista/pymeshfix) | Mesh validation & repair | C++ | GPL-3.0 | 412 (▲1) | Mature | 52 | active | 1mo ago | 10.2y | 3 |
-| [3MFConsortium/lib3mf](https://github.com/3MFConsortium/lib3mf) | Print prep & slicing | C | BSD-2-Clause | 322 | Mature | 41 | active | 2d ago | 11.6y | 0 |
-| [gumyr/cq_warehouse](https://github.com/gumyr/cq_warehouse) | Parametric component library | Python | Apache-2.0 | 159 (▲1) | Mature | 40 | active | 1mo ago | 5.4y | 2 |
-| [meshy-dev/meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) | Agent bridge / viewer | JavaScript | MIT | 138 (▲5) | Hot | 67 | very active | 2d ago | 8mo | 4 |
+| [pyvista/pymeshfix](https://github.com/pyvista/pymeshfix) | Mesh validation & repair | C++ | GPL-3.0 | 412 | Mature | 52 | active | 1mo ago | 10.2y | 3 |
+| [3MFConsortium/lib3mf](https://github.com/3MFConsortium/lib3mf) | Print prep & slicing | C | BSD-2-Clause | 322 | Mature | 41 | active | 3d ago | 11.6y | 0 |
+| [gumyr/cq_warehouse](https://github.com/gumyr/cq_warehouse) | Parametric component library | Python | Apache-2.0 | 159 | Mature | 40 | active | 1mo ago | 5.4y | 2 |
+| [meshy-dev/meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) | Agent bridge / viewer | JavaScript | MIT | 138 | Hot | 67 | very active | 4d ago | 8mo | 4 |
 
 ## Best tool per task
 
@@ -272,30 +272,27 @@ No repair layer, because the class of defect cannot occur. The trade is that for
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 35 tools span **14 of the graph's 48 communities**.
+**Community clustering.** These 35 tools span **15 of the graph's 49 communities**.
 
-- **Community 2** (8): `openscad/openscad`, `FreeCAD/FreeCAD`, `nophead/NopSCADlib`, `cnr-isti-vclab/meshlab`, `cnr-isti-vclab/PyMeshLab`, `isl-org/Open3D`, `OrcaSlicer/OrcaSlicer`, `f3d-app/f3d`
-- **Community 24** (7): `CadQuery/cadquery`, `gumyr/build123d`, `BOMWiki/partmode`, `gumyr/cq_warehouse`, `fogleman/sdf`, `Tencent-Hunyuan/Hunyuan3D-2`, `mikedh/trimesh`
-- **Community 23** (3): `TencentARC/Pixal3D`, `TencentARC/InstantMesh`, `Comfy-Org/ComfyUI`
-- **Community 21** (2): `BelfrySCAD/BOSL2`, `Ultimaker/CuraEngine`
-- **Community 1** (2): `libfive/libfive`, `wrong-nebula/forma`
-- **Community 14** (2): `microsoft/TRELLIS.2`, `EL4CTEO/blender-skills`
-- **Community 9** (2): `img2threejs/img2threejs`, `meshy-dev/meshy-3d-agent`
-- **Community 4** (2): `elalish/manifold`, `pyvista/pymeshfix`
-- **Community 7** (2): `wjakob/instant-meshes`, `prusa3d/PrusaSlicer`
+- **Community 14** (10): `openscad/openscad`, `FreeCAD/FreeCAD`, `nophead/NopSCADlib`, `libfive/libfive`, `cnr-isti-vclab/meshlab`, `cnr-isti-vclab/PyMeshLab`, `isl-org/Open3D`, `OrcaSlicer/OrcaSlicer`, `3MFConsortium/lib3mf`, `f3d-app/f3d`
+- **Community 17** (8): `CadQuery/cadquery`, `gumyr/build123d`, `BOMWiki/partmode`, `gumyr/cq_warehouse`, `fogleman/sdf`, `Tencent-Hunyuan/Hunyuan3D-2`, `mikedh/trimesh`, `neka-nat/freecad-mcp`
+- **Community 2** (2): `BelfrySCAD/BOSL2`, `Ultimaker/CuraEngine`
+- **Community 47** (2): `TencentARC/Pixal3D`, `TencentARC/InstantMesh`
+- **Community 3** (2): `elalish/manifold`, `pyvista/pymeshfix`
+- **Community 13** (2): `wjakob/instant-meshes`, `prusa3d/PrusaSlicer`
 
 **Centrality (PageRank in the full graph)** — the most hub-like tools of this set:
 
 - `NVIDIA/warp` — PageRank 0.0007
 - `pyvista/pymeshfix` — PageRank 0.0007
-- `wrong-nebula/forma` — PageRank 0.0006
-- `gumyr/build123d` — PageRank 0.0005
+- `gumyr/build123d` — PageRank 0.0004
 - `fogleman/sdf` — PageRank 0.0004
 - `gumyr/cq_warehouse` — PageRank 0.0004
-- `neka-nat/freecad-mcp` — PageRank 0.0004
-- `openscad/openscad` — PageRank 0.0004
+- `openscad/openscad` — PageRank 0.0003
+- `neka-nat/freecad-mcp` — PageRank 0.0003
 - `TencentARC/Pixal3D` — PageRank 0.0003
 - `TencentARC/InstantMesh` — PageRank 0.0003
+- `cnr-isti-vclab/meshlab` — PageRank 0.0003
 
 **Direct links** (similarity edges where both endpoints are in this report):
 
@@ -340,17 +337,17 @@ Bus factor = commit concentration (1 = single-maintainer risk).
 | KittyCAD/modeling-app | 97 | Classic | very active | 5 | 15% | 362 |
 | FreeCAD/FreeCAD | 97 | Classic | very active | 6 | 12% | 137 |
 | prusa3d/PrusaSlicer | 89 | Classic | very active | 3 | 24% | 190 |
-| elalish/manifold | 85 | Classic | very active | 2 | 48% | 28 |
-| f3d-app/f3d | 83 | Classic | very active | 2 | 44% | 77 |
-| BelfrySCAD/BOSL2 | 80 | Classic | very active | 1 | 73% | 31 |
+| elalish/manifold | 84 | Classic | very active | 2 | 48% | 28 |
+| f3d-app/f3d | 82 | Classic | very active | 2 | 44% | 77 |
 | Comfy-Org/ComfyUI | 80 | Classic | very active | 2 | 43% | 168 |
+| BelfrySCAD/BOSL2 | 79 | Classic | very active | 1 | 73% | 31 |
 | OrcaSlicer/OrcaSlicer | 78 | Classic | very active | 1 | 76% | 86 |
 | NVIDIA/warp | 77 | Classic | very active | 1 | 66% | 57 |
 | mikedh/trimesh | 77 | Classic | very active | 1 | 55% | 497 |
-| EL4CTEO/blender-skills | 73 | Hot | very active | 1 | 81% | 11 |
-| gumyr/build123d | 71 | Classic | very active | 1 | 89% | 16 |
+| EL4CTEO/blender-skills | 72 | Hot | very active | 1 | 81% | 11 |
+| gumyr/build123d | 70 | Classic | very active | 1 | 89% | 16 |
 | wrong-nebula/forma | 70 | Hot | very active | 1 | 75% | 5 |
-| Ultimaker/CuraEngine | 68 | Classic | very active | 2 | 31% | 5 |
+| Ultimaker/CuraEngine | 67 | Classic | very active | 2 | 31% | 5 |
 | meshy-dev/meshy-3d-agent | 67 | Hot | very active | 1 | 67% | 13 |
 | openscad/openscad | 65 | Classic | very active | 1 | 52% | 12 |
 | img2threejs/img2threejs | 62 | Rising | very active | 1 | 89% | 8 |
@@ -429,4 +426,4 @@ Ready-to-paste build prompts generated from this report's stack — the tools ab
 - **Printing figures** are conventional starting points for FDM at 0.4 mm, not measurements from your printer. Calibrate with test coupons before trusting a tolerance.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and lag GitHub's current state. In this set especially, low health frequently means *finished* — see above.
 
-<sub>Tools covered: 35 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 35 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

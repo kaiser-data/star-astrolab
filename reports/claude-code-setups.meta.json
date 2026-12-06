@@ -39,8 +39,8 @@
       "stars": 238298
     }
   ],
-  "snapshot": "2026-12-05T03:05:18.795Z",
-  "generated": "2026-12-05",
+  "snapshot": "2026-12-06T19:52:21.170Z",
+  "generated": "2026-12-06",
   "generator": "scripts/reports/claude_code_setups.py",
   "created": "2026-06-13"
 }

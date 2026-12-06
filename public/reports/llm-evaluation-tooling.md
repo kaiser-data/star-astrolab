@@ -1,8 +1,8 @@
 # LLM Evaluation Tooling — Landscape Report
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/llm_evaluation.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/llm_evaluation.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/llm-evaluation-tooling-top-tools.svg)
 
@@ -26,35 +26,35 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Observability + eval platform | TypeScript | NOASSERTION | 38,185 (▲168) | Classic | 99 | very active | 1d ago | 3.6y | 19 |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Observability + eval platform | Python | Apache-2.0 | 29,072 (▲38) | Classic | 83 | very active | 1d ago | 8.5y | 18 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Evaluation framework | TypeScript | MIT | 27,984 (▲130) | Classic | 79 | very active | 1d ago | 3.6y | 12 |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | Observability + eval platform | Java | Apache-2.0 | 23,568 (▲38) | Classic | 99 | very active | 0d ago | 3.6y | 34 |
-| [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | Evaluation framework | Python | Apache-2.0 | 19,879 (▲140) | Classic | 76 | very active | 1d ago | 3.3y | 4 |
-| [openai/evals](https://github.com/openai/evals) | Evaluation framework | Python | NOASSERTION | 19,829 (▲10) | Declining | 15 | stale | 7mo ago | 3.9y | 0 |
-| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | Benchmark / leaderboard | Python | MIT | 14,581 (▲22) | Mature | 58 | active | 1mo ago | 6.3y | 6 |
-| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Evaluation framework | Python | NOASSERTION | 12,535 (▲45) | Classic | 93 | very active | 1d ago | 4.1y | 40 |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Safety / red-team | Python | Apache-2.0 | 10,302 (▲47) | Classic | 82 | very active | 1d ago | 3.6y | 15 |
-| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | Observability + eval platform | Python | Apache-2.0 | 7,564 (▲3) | Classic | 74 | very active | 3d ago | 3.3y | 11 |
-| [langwatch/langwatch](https://github.com/langwatch/langwatch) | Observability + eval platform | TypeScript | Apache-2.0 | 5,063 (▲5) | Classic | 84 | very active | 1d ago | 3.2y | 5 |
-| [truera/trulens](https://github.com/truera/trulens) | Evaluation framework | Python | MIT | 3,714 (▲6) | Classic | 94 | very active | 1d ago | 6.1y | 31 |
-| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Evaluation framework | Python | MIT | 3,409 (▲36) | Classic | 97 | very active | 1d ago | 3.1y | 35 |
-| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Safety / red-team | Python | Apache-2.0 | 3,133 (▲2) | Hot | 55 | very active | 9d ago | 1.8y | 9 |
-| [huggingface/lighteval](https://github.com/huggingface/lighteval) | Benchmark / leaderboard | Python | MIT | 2,594 (▼1) | Mature | 51 | active | 17d ago | 2.9y | 6 |
-| [IBM/AssetOpsBench](https://github.com/IBM/AssetOpsBench) | Benchmark / leaderboard | Python | Apache-2.0 | 2,561 (▲22) | Hot | 61 | very active | 2d ago | 1.6y | 6 |
-| [vllm-project/guidellm](https://github.com/vllm-project/guidellm) | Benchmark / leaderboard | Python | Apache-2.0 | 1,824 (▲8) | Mature | 83 | very active | 1d ago | 2.5y | 25 |
-| [pinchbench/skill](https://github.com/pinchbench/skill) | Benchmark / leaderboard | Python | MIT | 1,389 (▲1) | Declining | 41 | slowing | 5mo ago | 9mo | 0 |
-| [LiveBench/LiveBench](https://github.com/LiveBench/LiveBench) | Benchmark / leaderboard | Python | Apache-2.0 | 1,361 (▲3) | Mature | 59 | very active | 0d ago | 2.5y | 3 |
-| [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | Evaluation framework | Python | MIT | 1,263 | Hot | 79 | very active | 2d ago | 1.8y | 13 |
-| [cvs-health/uqlm](https://github.com/cvs-health/uqlm) | Safety / red-team | Python | Apache-2.0 | 1,215 (▲1) | Mature | 67 | very active | 26d ago | 1.6y | 3 |
-| [langchain-ai/agentevals](https://github.com/langchain-ai/agentevals) | Evaluation framework | Python | MIT | 767 (▲1) | Declining | 23 | slowing | 4mo ago | 1.8y | 0 |
-| [comet-ml/opik-openclaw](https://github.com/comet-ml/opik-openclaw) | Observability + eval platform | TypeScript | Apache-2.0 | 724 (▲2) | Rising | 64 | active | 11d ago | 9mo | 3 |
-| [KRLabsOrg/LettuceDetect](https://github.com/KRLabsOrg/LettuceDetect) | Safety / red-team | Python | MIT | 626 (▲1) | Hot | 74 | very active | 2d ago | 1.8y | 7 |
-| [rhesis-ai/rhesis](https://github.com/rhesis-ai/rhesis) | Evaluation framework | Python | NOASSERTION | 408 | Mature | 79 | very active | 1d ago | 2.2y | 4 |
-| [strands-agents/evals](https://github.com/strands-agents/evals) | Evaluation framework | Python | Apache-2.0 | 271 (▲8) | Hot | 80 | very active | 2d ago | 1.3y | 15 |
-| [supabase/evals](https://github.com/supabase/evals) | Benchmark / leaderboard | TypeScript | Apache-2.0 | 156 | Hot | 72 | very active | 1d ago | 7mo | 11 |
-| [finos-labs/Open-Financial-LLMs-Leaderboard](https://github.com/finos-labs/Open-Financial-LLMs-Leaderboard) | Benchmark / leaderboard | JavaScript | — | 37 | Declining | 0 | stale | 11mo ago | 2.3y | 0 |
-| [jszheng21/RACE](https://github.com/jszheng21/RACE) | Benchmark / leaderboard | Python | Apache-2.0 | 16 | Abandoned | 10 | stale | 2.1y ago | 2.4y | 0 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Observability + eval platform | TypeScript | NOASSERTION | 38,185 | Classic | 99 | very active | 3d ago | 3.6y | 19 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Observability + eval platform | Python | Apache-2.0 | 29,072 | Classic | 82 | very active | 3d ago | 8.5y | 18 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Evaluation framework | TypeScript | MIT | 27,984 | Classic | 78 | very active | 3d ago | 3.6y | 12 |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | Observability + eval platform | Java | Apache-2.0 | 23,568 | Classic | 99 | very active | 2d ago | 3.6y | 34 |
+| [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | Evaluation framework | Python | Apache-2.0 | 19,879 | Classic | 75 | very active | 3d ago | 3.3y | 4 |
+| [openai/evals](https://github.com/openai/evals) | Evaluation framework | Python | NOASSERTION | 19,829 | Declining | 14 | stale | 7mo ago | 3.9y | 0 |
+| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | Benchmark / leaderboard | Python | MIT | 14,581 | Mature | 58 | active | 1mo ago | 6.3y | 6 |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Evaluation framework | Python | NOASSERTION | 12,535 | Classic | 93 | very active | 3d ago | 4.1y | 40 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Safety / red-team | Python | Apache-2.0 | 10,302 | Classic | 82 | very active | 3d ago | 3.6y | 15 |
+| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | Observability + eval platform | Python | Apache-2.0 | 7,564 | Classic | 74 | very active | 4d ago | 3.3y | 11 |
+| [langwatch/langwatch](https://github.com/langwatch/langwatch) | Observability + eval platform | TypeScript | Apache-2.0 | 5,063 | Classic | 83 | very active | 3d ago | 3.2y | 5 |
+| [truera/trulens](https://github.com/truera/trulens) | Evaluation framework | Python | MIT | 3,714 | Classic | 94 | very active | 3d ago | 6.1y | 31 |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Evaluation framework | Python | MIT | 3,409 | Classic | 97 | very active | 3d ago | 3.1y | 35 |
+| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Safety / red-team | Python | Apache-2.0 | 3,133 | Hot | 55 | very active | 11d ago | 1.8y | 9 |
+| [huggingface/lighteval](https://github.com/huggingface/lighteval) | Benchmark / leaderboard | Python | MIT | 2,594 | Mature | 51 | active | 19d ago | 2.9y | 6 |
+| [IBM/AssetOpsBench](https://github.com/IBM/AssetOpsBench) | Benchmark / leaderboard | Python | Apache-2.0 | 2,561 | Hot | 61 | very active | 4d ago | 1.6y | 6 |
+| [vllm-project/guidellm](https://github.com/vllm-project/guidellm) | Benchmark / leaderboard | Python | Apache-2.0 | 1,824 | Mature | 83 | very active | 3d ago | 2.5y | 25 |
+| [pinchbench/skill](https://github.com/pinchbench/skill) | Benchmark / leaderboard | Python | MIT | 1,389 | Declining | 41 | slowing | 5mo ago | 9mo | 0 |
+| [LiveBench/LiveBench](https://github.com/LiveBench/LiveBench) | Benchmark / leaderboard | Python | Apache-2.0 | 1,361 | Mature | 59 | very active | 2d ago | 2.5y | 3 |
+| [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | Evaluation framework | Python | MIT | 1,263 | Hot | 79 | very active | 3d ago | 1.8y | 13 |
+| [cvs-health/uqlm](https://github.com/cvs-health/uqlm) | Safety / red-team | Python | Apache-2.0 | 1,215 | Mature | 67 | very active | 28d ago | 1.6y | 3 |
+| [langchain-ai/agentevals](https://github.com/langchain-ai/agentevals) | Evaluation framework | Python | MIT | 767 | Declining | 23 | slowing | 4mo ago | 1.8y | 0 |
+| [comet-ml/opik-openclaw](https://github.com/comet-ml/opik-openclaw) | Observability + eval platform | TypeScript | Apache-2.0 | 724 | Rising | 63 | active | 13d ago | 9mo | 3 |
+| [KRLabsOrg/LettuceDetect](https://github.com/KRLabsOrg/LettuceDetect) | Safety / red-team | Python | MIT | 626 | Hot | 74 | very active | 4d ago | 1.8y | 7 |
+| [rhesis-ai/rhesis](https://github.com/rhesis-ai/rhesis) | Evaluation framework | Python | NOASSERTION | 408 | Mature | 79 | very active | 3d ago | 2.2y | 4 |
+| [strands-agents/evals](https://github.com/strands-agents/evals) | Evaluation framework | Python | Apache-2.0 | 271 | Hot | 79 | very active | 4d ago | 1.4y | 15 |
+| [supabase/evals](https://github.com/supabase/evals) | Benchmark / leaderboard | TypeScript | Apache-2.0 | 156 | Hot | 72 | very active | 3d ago | 7mo | 11 |
+| [finos-labs/Open-Financial-LLMs-Leaderboard](https://github.com/finos-labs/Open-Financial-LLMs-Leaderboard) | Benchmark / leaderboard | JavaScript | — | 37 | Declining | 0 | stale | 12mo ago | 2.3y | 0 |
+| [jszheng21/RACE](https://github.com/jszheng21/RACE) | Benchmark / leaderboard | Python | Apache-2.0 | 16 | Abandoned | 10 | stale | 2.2y ago | 2.4y | 0 |
 
 ## By category
 
@@ -176,25 +176,26 @@ _Adversarial testing, vulnerability scanning, and hallucination / uncertainty de
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 29 tools span **16 of the graph's 48 communities** — evaluation tooling co-locates with the broader LLM-app / agent-infra clusters rather than forming an isolated island.
+**Community clustering.** These 29 tools span **16 of the graph's 49 communities** — evaluation tooling co-locates with the broader LLM-app / agent-infra clusters rather than forming an isolated island.
 
-- **Community 13** (7): `langfuse/langfuse`, `mlflow/mlflow`, `comet-ml/opik`, `comet-ml/opik-openclaw`, `rhesis-ai/rhesis`, `Arize-ai/phoenix`, `truera/trulens`
-- **Community 21** (3): `traceloop/openllmetry`, `confident-ai/deepeval`, `confident-ai/deepteam`
-- **Community 3** (3): `langchain-ai/openevals`, `langchain-ai/agentevals`, `openai/evals`
-- **Community 20** (2): `promptfoo/promptfoo`, `UKGovernmentBEIS/inspect_ai`
-- **Community 0** (2): `LiveBench/LiveBench`, `pinchbench/skill`
-- **Community 4** (2): `IBM/AssetOpsBench`, `cvs-health/uqlm`
+- **Community 36** (6): `langfuse/langfuse`, `mlflow/mlflow`, `comet-ml/opik`, `comet-ml/opik-openclaw`, `Arize-ai/phoenix`, `truera/trulens`
+- **Community 2** (3): `traceloop/openllmetry`, `confident-ai/deepeval`, `confident-ai/deepteam`
+- **Community 18** (3): `langchain-ai/openevals`, `langchain-ai/agentevals`, `openai/evals`
+- **Community 4** (2): `rhesis-ai/rhesis`, `strands-agents/evals`
+- **Community 0** (2): `promptfoo/promptfoo`, `UKGovernmentBEIS/inspect_ai`
+- **Community 1** (2): `LiveBench/LiveBench`, `pinchbench/skill`
+- **Community 3** (2): `IBM/AssetOpsBench`, `cvs-health/uqlm`
 
 **Centrality (PageRank in the full 1,071-repo graph)** — how 'hub-like' each tool is within your starred ecosystem:
 
 - `huggingface/lighteval` — PageRank 0.0008
-- `strands-agents/evals` — PageRank 0.0006
+- `strands-agents/evals` — PageRank 0.0007
+- `NVIDIA/garak` — PageRank 0.0005
 - `langfuse/langfuse` — PageRank 0.0004
 - `comet-ml/opik` — PageRank 0.0004
 - `langchain-ai/openevals` — PageRank 0.0004
 - `vllm-project/guidellm` — PageRank 0.0004
 - `supabase/evals` — PageRank 0.0004
-- `NVIDIA/garak` — PageRank 0.0003
 
 **Direct links between eval tools** (similarity edges where both endpoints are in this report):
 
@@ -222,20 +223,20 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | UKGovernmentBEIS/inspect_ai | 97 | Classic | very active | 5 | 24% | 17 |
 | truera/trulens | 94 | Classic | very active | 4 | 22% | 128 |
 | Arize-ai/phoenix | 93 | Classic | very active | 4 | 18% | 929 |
-| langwatch/langwatch | 84 | Classic | very active | 2 | 34% | 461 |
-| mlflow/mlflow | 83 | Classic | very active | 2 | 35% | 181 |
+| langwatch/langwatch | 83 | Classic | very active | 2 | 34% | 461 |
 | vllm-project/guidellm | 83 | Mature | very active | 2 | 36% | 20 |
+| mlflow/mlflow | 82 | Classic | very active | 2 | 35% | 181 |
 | NVIDIA/garak | 82 | Classic | very active | 2 | 44% | 34 |
-| strands-agents/evals | 80 | Hot | very active | 2 | 32% | 42 |
 | langchain-ai/openevals | 79 | Hot | very active | 2 | 37% | 49 |
 | rhesis-ai/rhesis | 79 | Mature | very active | 1 | 69% | 197 |
-| promptfoo/promptfoo | 79 | Classic | very active | 1 | 66% | 435 |
-| confident-ai/deepeval | 76 | Classic | very active | 1 | 72% | 64 |
+| strands-agents/evals | 79 | Hot | very active | 2 | 32% | 42 |
+| promptfoo/promptfoo | 78 | Classic | very active | 1 | 66% | 435 |
+| confident-ai/deepeval | 75 | Classic | very active | 1 | 72% | 64 |
 | traceloop/openllmetry | 74 | Classic | very active | 2 | 29% | 265 |
 | KRLabsOrg/LettuceDetect | 74 | Hot | very active | 2 | 49% | 13 |
 | supabase/evals | 72 | Hot | very active | 3 | 28% | 0 |
 | cvs-health/uqlm | 67 | Mature | very active | 1 | 87% | 47 |
-| comet-ml/opik-openclaw | 64 | Rising | active | 1 | 60% | 26 |
+| comet-ml/opik-openclaw | 63 | Rising | active | 1 | 60% | 26 |
 | IBM/AssetOpsBench | 61 | Hot | very active | 1 | 70% | 0 |
 | LiveBench/LiveBench | 59 | Mature | very active | 1 | 68% | 0 |
 | EleutherAI/lm-evaluation-harness | 58 | Mature | active | 2 | 38% | 19 |
@@ -243,7 +244,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | huggingface/lighteval | 51 | Mature | active | 2 | 30% | 15 |
 | pinchbench/skill | 41 | Declining | slowing | 0 | 0% | 14 |
 | langchain-ai/agentevals | 23 | Declining | slowing | 0 | 0% | 12 |
-| openai/evals | 15 | Declining | stale | 0 | 0% | 0 |
+| openai/evals | 14 | Declining | stale | 0 | 0% | 0 |
 | jszheng21/RACE | 10 | Abandoned | stale | 0 | 0% | 0 |
 | finos-labs/Open-Financial-LLMs-Leaderboard | 0 | Declining | stale | 0 | 0% | 0 |
 
@@ -274,4 +275,4 @@ Several widely-used evaluation tools are **not** in this dataset — worth knowi
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity.
 
-<sub>Tools covered: 29 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 29 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

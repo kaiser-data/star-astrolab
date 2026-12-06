@@ -1,8 +1,8 @@
 # Claude Code Superpowers — Setup Strategies from Your Stars
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/claude_code_setups.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/claude_code_setups.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/claude-code-setups-top-tools.svg)
 
@@ -65,66 +65,66 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Harness / coding agent | TypeScript | MIT | 395,623 (▲148) | Hot | 84 | very active | 1d ago | 1.0y | 10 |
-| [obra/superpowers](https://github.com/obra/superpowers) | Skills framework | Shell | MIT | 332,240 (▲1,699) | Mature | 63 | active | 7d ago | 1.2y | 1 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Skills framework | JavaScript | MIT | 315,919 (▲2,451) | Hot | 79 | very active | 3d ago | 10mo | 5 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Harness / coding agent | Python | MIT | 268,082 (▲868) | Hot | 80 | very active | 1d ago | 1.4y | 12 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Config / setup kit | — | — | 238,298 (▲841) | Declining | 16 | stale | 7mo ago | 10mo | 0 |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | Harness / coding agent | TypeScript | MIT | 230,877 (▲681) | Hot | 84 | very active | 1d ago | 1.6y | 15 |
-| [anthropics/skills](https://github.com/anthropics/skills) | Skills framework | Python | — | 204,033 (▲1,339) | Mature | 49 | active | 2d ago | 1.2y | 5 |
-| [ollama/ollama](https://github.com/ollama/ollama) | Local runtime | Go | MIT | 189,139 (▲511) | Classic | 88 | very active | 0d ago | 3.4y | 18 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Config / setup kit | Rust | MIT | 158,992 (▲777) | Hot | 79 | very active | 2d ago | 1.3y | 25 |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Harness / coding agent | TypeScript | — | 158,140 (▲525) | Hot | 79 | very active | 0d ago | 1.8y | 3 |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Code-graph / retrieval | Python | Apache-2.0 | 156,695 (▲1,347) | Hot | 91 | very active | 1d ago | 8mo | 24 |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Config / setup kit | — | GPL-3.0 | 145,010 (▲69) | Declining | 39 | active | 1mo ago | 1.8y | 2 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Config / setup kit | TypeScript | MIT | 143,385 (▲292) | Rising | 80 | very active | 1d ago | 8mo | 2 |
-| [openai/codex](https://github.com/openai/codex) | Harness / coding agent | Rust | Apache-2.0 | 137,256 (▲369) | Hot | 83 | very active | 1d ago | 1.6y | 35 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | Harness / coding agent | TypeScript | MIT | 125,475 (▲593) | Hot | 80 | very active | 1d ago | 1.3y | 5 |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Token-saver / compression | Go | Apache-2.0 | 124,715 (▲802) | Hot | 79 | very active | 3d ago | 8mo | 13 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Memory / context | TypeScript | Apache-2.0 | 121,604 (▲779) | Hot | 95 | very active | 1d ago | 1.3y | 31 |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Harness / coding agent | TypeScript | Apache-2.0 | 109,565 (▲133) | Hot | 95 | very active | 1d ago | 1.6y | 14 |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | MCP ecosystem | — | MIT | 98,781 (▲115) | Mature | 60 | very active | 1d ago | 2.0y | 12 |
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code-graph / retrieval | TypeScript | MIT | 95,332 (▲341) | Hot | 74 | very active | 10d ago | 8mo | 17 |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | MCP ecosystem | TypeScript | NOASSERTION | 92,497 (▲120) | Mature | 80 | very active | 5d ago | 2.0y | 2 |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Token-saver / compression | Rust | Apache-2.0 | 88,711 (▲398) | Hot | 75 | very active | 2d ago | 10mo | 12 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Harness / coding agent | Python | MIT | 86,105 (▲105) | Hot | 89 | very active | 1d ago | 1.6y | 47 |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Harness / coding agent | TypeScript | MIT | 82,829 (▲131) | Hot | 79 | very active | 2d ago | 1.5y | 9 |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Token-saver / compression | Python | Apache-2.0 | 81,456 (▲260) | Hot | 99 | very active | 1d ago | 11mo | 39 |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Harness / coding agent | Python | MIT | 81,288 (▲179) | Mature | 72 | active | 20d ago | 1.4y | 18 |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Skills framework | Python | — | 80,937 (▲242) | Declining | 24 | slowing | 2mo ago | 1.1y | 0 |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | Code-graph / retrieval | TypeScript | MIT | 79,502 (▲251) | Hot | 79 | very active | 1d ago | 10mo | 3 |
-| [cline/cline](https://github.com/cline/cline) | Harness / coding agent | TypeScript | Apache-2.0 | 72,051 (▲45) | Mature | 88 | very active | 1d ago | 2.4y | 20 |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Token-saver / compression | TypeScript | NOASSERTION | 71,313 (▲84) | Mature | 77 | very active | 2d ago | 1.0y | 2 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Memory / context | Python | Apache-2.0 | 70,015 (▲293) | Classic | 88 | very active | 7d ago | 3.5y | 25 |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Config / setup kit | HTML | MIT | 69,637 (▲102) | Mature | 63 | very active | 2d ago | 1.1y | 1 |
-| [upstash/context7](https://github.com/upstash/context7) | MCP ecosystem | TypeScript | MIT | 65,846 (▲154) | Hot | 85 | very active | 1d ago | 1.7y | 7 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | Local runtime | Python | NOASSERTION | 64,438 (▲257) | Classic | 84 | very active | 1d ago | 3.4y | 15 |
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Memory / context | Python | MIT | 60,808 (▲44) | Hot | 76 | very active | 4d ago | 8mo | 25 |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Skills framework | Python | MIT | 59,462 (▲402) | Hot | 74 | very active | 5d ago | 1.1y | 13 |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Config / setup kit | Python | NOASSERTION | 59,336 (▲235) | Mature | 60 | very active | 1d ago | 1.6y | 1 |
-| [aaif-goose/goose](https://github.com/aaif-goose/goose) | Harness / coding agent | Rust | Apache-2.0 | 57,283 (▲119) | Mature | 84 | very active | 1d ago | 2.3y | 28 |
-| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | Config / setup kit | Jupyter Notebook | MIT | 55,627 (▲181) | Classic | 50 | very active | 14d ago | 3.3y | 6 |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Code-graph / retrieval | C | MIT | 49,565 (▲189) | Hot | 76 | very active | 1d ago | 9mo | 10 |
-| [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | Code-graph / retrieval | TypeScript | NOASSERTION | 49,049 (▲43) | Hot | 98 | very active | 1d ago | 1.3y | 56 |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Config / setup kit | Python | MIT | 47,807 (▲72) | Hot | 70 | very active | 14d ago | 1.1y | 9 |
-| [wshobson/agents](https://github.com/wshobson/agents) | Skills framework | Python | MIT | 43,195 (▲112) | Hot | 67 | very active | 2d ago | 1.4y | 23 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Harness / coding agent | TypeScript | MIT | 41,188 (▲57) | Hot | 85 | very active | 1d ago | 11mo | 10 |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Observability / evals | TypeScript | NOASSERTION | 38,185 (▲168) | Classic | 99 | very active | 1d ago | 3.6y | 19 |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Config / setup kit | Python | MIT | 34,764 (▲281) | Hot | 71 | very active | 1d ago | 1.4y | 44 |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Skills framework | Python | MIT | 30,878 (▲184) | Hot | 85 | very active | 2d ago | 1.1y | 11 |
-| [toon-format/toon](https://github.com/toon-format/toon) | Token-saver / compression | TypeScript | MIT | 25,686 (▲10) | Hot | 73 | very active | 3d ago | 1.1y | 5 |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | Observability / evals | Java | Apache-2.0 | 23,568 (▲38) | Classic | 99 | very active | 0d ago | 3.6y | 34 |
-| [memvid/memvid](https://github.com/memvid/memvid) | Memory / context | Rust | Apache-2.0 | 17,450 (▲10) | Declining | 41 | slowing | 4mo ago | 1.5y | 0 |
-| [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | Config / setup kit | JavaScript | MIT | 13,277 (▲21) | Mature | 77 | very active | 1d ago | 1.0y | 2 |
-| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Observability / evals | Python | NOASSERTION | 12,535 (▲45) | Classic | 93 | very active | 1d ago | 4.1y | 40 |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | Token-saver / compression | TypeScript | MIT | 11,993 (▲44) | Hot | 79 | very active | 2d ago | 7mo | 8 |
-| [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | Memory / context | Go | MIT | 8,402 (▲41) | Hot | 79 | very active | 11d ago | 9mo | 3 |
-| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | Observability / evals | Python | Apache-2.0 | 7,564 (▲3) | Classic | 74 | very active | 3d ago | 3.3y | 11 |
-| [MinishLab/semble](https://github.com/MinishLab/semble) | Token-saver / compression | Python | MIT | 6,517 (▲12) | Hot | 72 | very active | 6d ago | 8mo | 4 |
-| [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) | Memory / context | Python | AGPL-3.0 | 4,827 (▲42) | Mature | 79 | very active | 2d ago | 2.0y | 9 |
-| [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | Config / setup kit | Python | MIT | 2,754 (▲2) | Mature | 48 | active | 12d ago | 1.4y | 1 |
-| [patoles/agent-flow](https://github.com/patoles/agent-flow) | Observability / evals | TypeScript | Apache-2.0 | 1,827 (▲4) | Rising | 66 | active | 14d ago | 8mo | 5 |
-| [ingo-eichhorst/Irrlicht](https://github.com/ingo-eichhorst/Irrlicht) | Observability / evals | Go | MIT | 105 (▲1) | Hot | 80 | very active | 3d ago | 1.2y | 6 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Harness / coding agent | TypeScript | MIT | 395,623 | Hot | 84 | very active | 3d ago | 1.0y | 10 |
+| [obra/superpowers](https://github.com/obra/superpowers) | Skills framework | Shell | MIT | 332,240 | Mature | 63 | active | 9d ago | 1.2y | 1 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Skills framework | JavaScript | MIT | 315,919 | Hot | 78 | very active | 5d ago | 10mo | 5 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Harness / coding agent | Python | MIT | 268,082 | Hot | 80 | very active | 3d ago | 1.4y | 12 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Config / setup kit | — | — | 238,298 | Declining | 16 | stale | 7mo ago | 10mo | 0 |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | Harness / coding agent | TypeScript | MIT | 230,877 | Hot | 84 | very active | 3d ago | 1.6y | 15 |
+| [anthropics/skills](https://github.com/anthropics/skills) | Skills framework | Python | — | 204,033 | Mature | 49 | active | 4d ago | 1.2y | 5 |
+| [ollama/ollama](https://github.com/ollama/ollama) | Local runtime | Go | MIT | 189,139 | Classic | 88 | very active | 2d ago | 3.4y | 18 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Config / setup kit | Rust | MIT | 158,992 | Hot | 79 | very active | 3d ago | 1.3y | 25 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Harness / coding agent | TypeScript | — | 158,140 | Hot | 78 | very active | 2d ago | 1.8y | 3 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Code-graph / retrieval | Python | Apache-2.0 | 156,695 | Hot | 91 | very active | 3d ago | 8mo | 24 |
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Config / setup kit | — | GPL-3.0 | 145,010 | Declining | 39 | active | 1mo ago | 1.8y | 2 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Config / setup kit | TypeScript | MIT | 143,385 | Rising | 79 | very active | 3d ago | 9mo | 2 |
+| [openai/codex](https://github.com/openai/codex) | Harness / coding agent | Rust | Apache-2.0 | 137,256 | Hot | 83 | very active | 3d ago | 1.7y | 35 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | Harness / coding agent | TypeScript | MIT | 125,475 | Hot | 79 | very active | 3d ago | 1.3y | 5 |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Token-saver / compression | Go | Apache-2.0 | 124,715 | Hot | 79 | very active | 5d ago | 8mo | 13 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Memory / context | TypeScript | Apache-2.0 | 121,604 | Hot | 95 | very active | 3d ago | 1.3y | 31 |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Harness / coding agent | TypeScript | Apache-2.0 | 109,565 | Hot | 94 | very active | 3d ago | 1.6y | 14 |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | MCP ecosystem | — | MIT | 98,781 | Mature | 60 | very active | 3d ago | 2.0y | 12 |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code-graph / retrieval | TypeScript | MIT | 95,332 | Hot | 74 | very active | 12d ago | 8mo | 17 |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | MCP ecosystem | TypeScript | NOASSERTION | 92,497 | Mature | 79 | very active | 6d ago | 2.0y | 2 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Token-saver / compression | Rust | Apache-2.0 | 88,711 | Hot | 75 | very active | 4d ago | 10mo | 12 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Harness / coding agent | Python | MIT | 86,105 | Hot | 89 | very active | 3d ago | 1.6y | 47 |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Harness / coding agent | TypeScript | MIT | 82,829 | Hot | 78 | very active | 3d ago | 1.5y | 9 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Token-saver / compression | Python | Apache-2.0 | 81,456 | Hot | 99 | very active | 3d ago | 11mo | 39 |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Harness / coding agent | Python | MIT | 81,288 | Mature | 72 | active | 21d ago | 1.4y | 18 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Skills framework | Python | — | 80,937 | Declining | 24 | slowing | 2mo ago | 1.1y | 0 |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | Code-graph / retrieval | TypeScript | MIT | 79,502 | Hot | 78 | very active | 3d ago | 10mo | 3 |
+| [cline/cline](https://github.com/cline/cline) | Harness / coding agent | TypeScript | Apache-2.0 | 72,051 | Mature | 88 | very active | 3d ago | 2.4y | 20 |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Token-saver / compression | TypeScript | NOASSERTION | 71,313 | Mature | 77 | very active | 3d ago | 1.0y | 2 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Memory / context | Python | Apache-2.0 | 70,015 | Classic | 88 | very active | 9d ago | 3.5y | 25 |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Config / setup kit | HTML | MIT | 69,637 | Mature | 63 | very active | 4d ago | 1.1y | 1 |
+| [upstash/context7](https://github.com/upstash/context7) | MCP ecosystem | TypeScript | MIT | 65,846 | Hot | 85 | very active | 3d ago | 1.7y | 7 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | Local runtime | Python | NOASSERTION | 64,438 | Classic | 84 | very active | 3d ago | 3.4y | 15 |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Memory / context | Python | MIT | 60,808 | Hot | 76 | very active | 6d ago | 8mo | 25 |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Skills framework | Python | MIT | 59,462 | Hot | 74 | very active | 6d ago | 1.1y | 13 |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Config / setup kit | Python | NOASSERTION | 59,336 | Mature | 60 | very active | 3d ago | 1.6y | 1 |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | Harness / coding agent | Rust | Apache-2.0 | 57,283 | Mature | 84 | very active | 3d ago | 2.3y | 28 |
+| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | Config / setup kit | Jupyter Notebook | MIT | 55,627 | Classic | 50 | very active | 16d ago | 3.3y | 6 |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Code-graph / retrieval | C | MIT | 49,565 | Hot | 76 | very active | 3d ago | 9mo | 10 |
+| [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | Code-graph / retrieval | TypeScript | NOASSERTION | 49,049 | Hot | 98 | very active | 3d ago | 1.3y | 56 |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Config / setup kit | Python | MIT | 47,807 | Hot | 70 | very active | 16d ago | 1.1y | 9 |
+| [wshobson/agents](https://github.com/wshobson/agents) | Skills framework | Python | MIT | 43,195 | Hot | 67 | very active | 4d ago | 1.4y | 23 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Harness / coding agent | TypeScript | MIT | 41,188 | Hot | 85 | very active | 3d ago | 11mo | 10 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | Observability / evals | TypeScript | NOASSERTION | 38,185 | Classic | 99 | very active | 3d ago | 3.6y | 19 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Config / setup kit | Python | MIT | 34,764 | Hot | 71 | very active | 3d ago | 1.4y | 44 |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | Skills framework | Python | MIT | 30,878 | Hot | 85 | very active | 4d ago | 1.1y | 11 |
+| [toon-format/toon](https://github.com/toon-format/toon) | Token-saver / compression | TypeScript | MIT | 25,686 | Hot | 73 | very active | 5d ago | 1.1y | 5 |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | Observability / evals | Java | Apache-2.0 | 23,568 | Classic | 99 | very active | 2d ago | 3.6y | 34 |
+| [memvid/memvid](https://github.com/memvid/memvid) | Memory / context | Rust | Apache-2.0 | 17,450 | Declining | 41 | slowing | 4mo ago | 1.5y | 0 |
+| [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | Config / setup kit | JavaScript | MIT | 13,277 | Mature | 77 | very active | 3d ago | 1.0y | 2 |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Observability / evals | Python | NOASSERTION | 12,535 | Classic | 93 | very active | 3d ago | 4.1y | 40 |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | Token-saver / compression | TypeScript | MIT | 11,993 | Hot | 79 | very active | 3d ago | 7mo | 8 |
+| [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) | Memory / context | Go | MIT | 8,402 | Hot | 79 | very active | 13d ago | 9mo | 3 |
+| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | Observability / evals | Python | Apache-2.0 | 7,564 | Classic | 74 | very active | 4d ago | 3.3y | 11 |
+| [MinishLab/semble](https://github.com/MinishLab/semble) | Token-saver / compression | Python | MIT | 6,517 | Hot | 72 | very active | 8d ago | 8mo | 4 |
+| [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) | Memory / context | Python | AGPL-3.0 | 4,827 | Mature | 79 | very active | 4d ago | 2.0y | 9 |
+| [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) | Config / setup kit | Python | MIT | 2,754 | Mature | 48 | active | 13d ago | 1.4y | 1 |
+| [patoles/agent-flow](https://github.com/patoles/agent-flow) | Observability / evals | TypeScript | Apache-2.0 | 1,827 | Rising | 66 | active | 16d ago | 8mo | 5 |
+| [ingo-eichhorst/Irrlicht](https://github.com/ingo-eichhorst/Irrlicht) | Observability / evals | Go | MIT | 105 | Hot | 79 | very active | 5d ago | 1.3y | 6 |
 
 ## By layer
 
@@ -355,31 +355,31 @@ _Run open models locally or proxy many models behind one endpoint — the cost f
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 60 tools span **17 of the graph's 48 communities** — the Claude-Code ecosystem is spread across agent-framework, memory, retrieval, and observability neighborhoods rather than forming one tidy cluster.
+**Community clustering.** These 60 tools span **19 of the graph's 49 communities** — the Claude-Code ecosystem is spread across agent-framework, memory, retrieval, and observability neighborhoods rather than forming one tidy cluster.
 
-- **Community 9** (8): `affaan-m/ECC`, `ComposioHQ/awesome-claude-skills`, `wshobson/agents`, `alirezarezvani/claude-skills`, `davila7/claude-code-templates`, `thedotmack/claude-mem`, `Egonex-AI/Understand-Anything`, `patoles/agent-flow`
-- **Community 3** (6): `openai/codex`, `mem0ai/mem0`, `MemPalace/mempalace`, `basicmachines-co/basic-memory`, `headroomlabs-ai/headroom`, `BerriAI/litellm`
-- **Community 13** (6): `NousResearch/hermes-agent`, `x1xhlol/system-prompts-and-models-of-ai-tools`, `code-yeongyu/oh-my-openagent`, `langfuse/langfuse`, `comet-ml/opik`, `Arize-ai/phoenix`
-- **Community 21** (6): `K-Dense-AI/scientific-agent-skills`, `garrytan/gstack`, `hesreallyhim/awesome-claude-code`, `colbymchenry/codegraph`, `modelcontextprotocol/servers`, `traceloop/openllmetry`
-- **Community 17** (5): `cline/cline`, `multica-ai/andrej-karpathy-skills`, `MinishLab/semble`, `punkpeye/awesome-mcp-servers`, `upstash/context7`
-- **Community 20** (5): `ruvnet/ruflo`, `Yeachan-Heo/oh-my-claudecode`, `JuliusBrussee/caveman`, `getagentseal/codeburn`, `abhigyanpatwari/GitNexus`
-- **Community 10** (5): `shareAI-lab/learn-claude-code`, `centminmod/my-claude-code-setup`, `luongnv89/claude-howto`, `toon-format/toon`, `ollama/ollama`
-- **Community 5** (4): `anthropics/claude-code`, `anthropics/skills`, `Piebald-AI/claude-code-system-prompts`, `anthropics/claude-cookbooks`
-- **Community 8** (4): `anomalyco/opencode`, `earendil-works/pi`, `Graphify-Labs/graphify`, `DeusData/codebase-memory-mcp`
-- **Community 4** (3): `Gentleman-Programming/engram`, `rtk-ai/rtk`, `ingo-eichhorst/Irrlicht`
-- **Community 1** (2): `aaif-goose/goose`, `memvid/memvid`
+- **Community 0** (7): `ruvnet/ruflo`, `Yeachan-Heo/oh-my-claudecode`, `wshobson/agents`, `JuliusBrussee/caveman`, `getagentseal/codeburn`, `abhigyanpatwari/GitNexus`, `Egonex-AI/Understand-Anything`
+- **Community 4** (6): `aaif-goose/goose`, `NousResearch/hermes-agent`, `Piebald-AI/claude-code-system-prompts`, `mem0ai/mem0`, `MemPalace/mempalace`, `code-yeongyu/oh-my-openagent`
+- **Community 2** (6): `K-Dense-AI/scientific-agent-skills`, `garrytan/gstack`, `hesreallyhim/awesome-claude-code`, `colbymchenry/codegraph`, `modelcontextprotocol/servers`, `traceloop/openllmetry`
+- **Community 18** (5): `anomalyco/opencode`, `openai/codex`, `basicmachines-co/basic-memory`, `headroomlabs-ai/headroom`, `BerriAI/litellm`
+- **Community 36** (5): `cline/cline`, `x1xhlol/system-prompts-and-models-of-ai-tools`, `langfuse/langfuse`, `comet-ml/opik`, `Arize-ai/phoenix`
+- **Community 17** (5): `multica-ai/andrej-karpathy-skills`, `shanraisshan/claude-code-best-practice`, `MinishLab/semble`, `punkpeye/awesome-mcp-servers`, `upstash/context7`
+- **Community 5** (4): `shareAI-lab/learn-claude-code`, `centminmod/my-claude-code-setup`, `luongnv89/claude-howto`, `toon-format/toon`
+- **Community 10** (4): `affaan-m/ECC`, `davila7/claude-code-templates`, `thedotmack/claude-mem`, `patoles/agent-flow`
+- **Community 23** (4): `ComposioHQ/awesome-claude-skills`, `alirezarezvani/claude-skills`, `Graphify-Labs/graphify`, `DeusData/codebase-memory-mcp`
+- **Community 19** (3): `anthropics/claude-code`, `anthropics/skills`, `anthropics/claude-cookbooks`
+- **Community 3** (3): `Gentleman-Programming/engram`, `rtk-ai/rtk`, `ingo-eichhorst/Irrlicht`
 
-**Centrality (PageRank in the full 3,017-repo graph)** — the most 'hub-like' setup tools in your ecosystem:
+**Centrality (PageRank in the full 3,051-repo graph)** — the most 'hub-like' setup tools in your ecosystem:
 
-- `hesreallyhim/awesome-claude-code` — PageRank 0.0023
+- `hesreallyhim/awesome-claude-code` — PageRank 0.0029
 - `garrytan/gstack` — PageRank 0.0014
 - `shanraisshan/claude-code-best-practice` — PageRank 0.0011
+- `multica-ai/andrej-karpathy-skills` — PageRank 0.0011
 - `affaan-m/ECC` — PageRank 0.0010
-- `multica-ai/andrej-karpathy-skills` — PageRank 0.0010
-- `NousResearch/hermes-agent` — PageRank 0.0010
-- `punkpeye/awesome-mcp-servers` — PageRank 0.0009
-- `MemPalace/mempalace` — PageRank 0.0008
-- `modelcontextprotocol/servers` — PageRank 0.0006
+- `punkpeye/awesome-mcp-servers` — PageRank 0.0010
+- `NousResearch/hermes-agent` — PageRank 0.0009
+- `MemPalace/mempalace` — PageRank 0.0007
+- `modelcontextprotocol/servers` — PageRank 0.0007
 - `anthropics/skills` — PageRank 0.0006
 
 **Direct links between these tools** (top similarity edges where both endpoints are in this report):
@@ -411,8 +411,8 @@ Bus factor = commit concentration (1 = single-maintainer risk). This ecosystem m
 | langfuse/langfuse | 99 | Classic | very active | 5 | 18% | 755 |
 | comet-ml/opik | 99 | Classic | very active | 6 | 14% | 689 |
 | abhigyanpatwari/GitNexus | 98 | Hot | very active | 14 | 8% | 1123 |
-| google-gemini/gemini-cli | 95 | Hot | very active | 4 | 15% | 706 |
 | thedotmack/claude-mem | 95 | Hot | very active | 4 | 16% | 433 |
+| google-gemini/gemini-cli | 94 | Hot | very active | 4 | 15% | 706 |
 | Arize-ai/phoenix | 93 | Classic | very active | 4 | 18% | 929 |
 | Graphify-Labs/graphify | 91 | Hot | very active | 4 | 24% | 270 |
 | bytedance/deer-flow | 89 | Hot | very active | 11 | 10% | 3 |
@@ -428,19 +428,19 @@ Bus factor = commit concentration (1 = single-maintainer risk). This ecosystem m
 | BerriAI/litellm | 84 | Classic | very active | 2 | 37% | 1613 |
 | openai/codex | 83 | Hot | very active | 3 | 36% | 1362 |
 | NousResearch/hermes-agent | 80 | Hot | very active | 2 | 35% | 64 |
-| earendil-works/pi | 80 | Hot | very active | 1 | 70% | 282 |
-| garrytan/gstack | 80 | Rising | very active | 1 | 99% | 29 |
-| modelcontextprotocol/servers | 80 | Mature | very active | 1 | 98% | 36 |
-| ingo-eichhorst/Irrlicht | 80 | Hot | very active | 1 | 55% | 50 |
-| anthropics/claude-code | 79 | Hot | very active | 1 | 97% | 276 |
-| ruvnet/ruflo | 79 | Hot | very active | 1 | 58% | 1764 |
-| affaan-m/ECC | 79 | Hot | very active | 1 | 89% | 19 |
+| earendil-works/pi | 79 | Hot | very active | 1 | 70% | 282 |
+| garrytan/gstack | 79 | Rising | very active | 1 | 99% | 29 |
 | farion1231/cc-switch | 79 | Hot | very active | 1 | 51% | 103 |
 | Gentleman-Programming/engram | 79 | Hot | very active | 1 | 94% | 135 |
 | basicmachines-co/basic-memory | 79 | Mature | very active | 1 | 73% | 93 |
 | JuliusBrussee/caveman | 79 | Hot | very active | 1 | 77% | 63 |
 | getagentseal/codeburn | 79 | Hot | very active | 1 | 83% | 84 |
-| colbymchenry/codegraph | 79 | Hot | very active | 1 | 95% | 38 |
+| modelcontextprotocol/servers | 79 | Mature | very active | 1 | 98% | 36 |
+| ingo-eichhorst/Irrlicht | 79 | Hot | very active | 1 | 55% | 50 |
+| anthropics/claude-code | 78 | Hot | very active | 1 | 97% | 276 |
+| ruvnet/ruflo | 78 | Hot | very active | 1 | 58% | 1764 |
+| affaan-m/ECC | 78 | Hot | very active | 1 | 89% | 19 |
+| colbymchenry/codegraph | 78 | Hot | very active | 1 | 95% | 38 |
 | Piebald-AI/claude-code-system-prompts | 77 | Mature | very active | 1 | 99% | 295 |
 | code-yeongyu/oh-my-openagent | 77 | Mature | very active | 1 | 98% | 387 |
 | MemPalace/mempalace | 76 | Hot | very active | 1 | 54% | 20 |
@@ -486,4 +486,4 @@ Bus factor = commit concentration (1 = single-maintainer risk). This ecosystem m
 - **The three-strategy table is opinionated**, built only from repos in your stars — it is a starting point, not a benchmark. Validate model-tier and token-saver claims against your own `langfuse`/`codeburn` traces.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Tools covered: 60 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 60 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

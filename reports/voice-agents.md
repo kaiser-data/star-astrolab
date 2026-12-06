@@ -1,8 +1,8 @@
 # Voice AI Agents — Landscape Report
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/voice_agents.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/voice_agents.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/voice-agents-top-tools.svg)
 
@@ -42,35 +42,35 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Voice cloning / studio | Python | AGPL-3.0 | 122,272 (▲1,474) | Hot | 80 | very active | 1d ago | 7mo | 4 |
-| [openai/whisper](https://github.com/openai/whisper) | Speech-to-text / ASR | Python | MIT | 114,109 (▲278) | Mature | 27 | slowing | 3mo ago | 4.2y | 0 |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | Voice cloning / studio | Python | MIT | 61,763 (▲166) | Hot | 75 | very active | 1d ago | 10mo | 5 |
-| [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Voice cloning / studio | Python | NOASSERTION | 60,259 (▲4) | Declining | 16 | stale | 9mo ago | 7.5y | 0 |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Speech-to-text / ASR | C++ | MIT | 55,855 (▲153) | Classic | 99 | very active | 4d ago | 4.2y | 53 |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | Voice-capable runtime / serving | Go | MIT | 50,679 (▲51) | Classic | 79 | very active | 1d ago | 3.7y | 4 |
-| [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | Text-to-speech / TTS | Python | MPL-2.0 | 46,296 (▲8) | Abandoned | 10 | stale | 2.3y ago | 6.5y | 0 |
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Text-to-speech / TTS | Python | Apache-2.0 | 43,563 (▲243) | Mature | 61 | active | 26d ago | 1.2y | 5 |
-| [suno-ai/bark](https://github.com/suno-ai/bark) | Text-to-speech / TTS | Jupyter Notebook | MIT | 39,417 (▼2) | Abandoned | 5 | stale | 2.3y ago | 3.7y | 0 |
-| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Text-to-speech / TTS | Python | MIT | 28,435 (▲177) | Declining | 36 | active | 1mo ago | 1.6y | 1 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Speech-to-text / ASR | Python | MIT | 27,218 (▲91) | Classic | 59 | active | 9d ago | 3.8y | 10 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Speech-to-text / ASR | Python | BSD-2-Clause | 26,464 (▲165) | Classic | 66 | active | 14d ago | 4.0y | 4 |
-| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Realtime voice-agent framework | Python | BSD-2-Clause | 17,588 (▲54) | Mature | 84 | very active | 1d ago | 2.9y | 22 |
-| [livekit/agents](https://github.com/livekit/agents) | Realtime voice-agent framework | Python | Apache-2.0 | 15,462 (▲49) | Classic | 99 | very active | 1d ago | 3.1y | 53 |
-| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Text-to-speech / TTS | Python | Apache-2.0 | 14,858 (▲72) | Declining | 17 | stale | 8mo ago | 10mo | 0 |
-| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | Realtime voice-agent framework | Python | NOASSERTION | 11,250 | Mature | 78 | very active | 2d ago | 2.5y | 14 |
-| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Speech-to-text / ASR | Python | Apache-2.0 | 10,267 (▲3) | Classic | 67 | very active | 23d ago | 3.3y | 6 |
-| [neuphonic/neutts](https://github.com/neuphonic/neutts) | Text-to-speech / TTS | Python | NOASSERTION | 6,349 (▲2) | Declining | 25 | slowing | 4mo ago | 1.2y | 0 |
-| [gradio-app/fastrtc](https://github.com/gradio-app/fastrtc) | Realtime voice-agent framework | JavaScript | MIT | 4,641 (▼1) | Mature | 40 | active | 1mo ago | 2.2y | 1 |
-| [QwenLM/Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) | Speech-LLM / omni model | Jupyter Notebook | Apache-2.0 | 4,128 (▲3) | Declining | 21 | stale | 7mo ago | 1.2y | 0 |
-| [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | Text-to-speech / TTS | Python | Apache-2.0 | 4,062 (▲1) | Classic | 69 | very active | 17d ago | 3.3y | 6 |
-| [Azure-Samples/cognitive-services-speech-sdk](https://github.com/Azure-Samples/cognitive-services-speech-sdk) | Voice-capable runtime / serving | C# | MIT | 3,459 (▲1) | Classic | 60 | active | 17d ago | 8.6y | 6 |
-| [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | Realtime voice-agent framework | JavaScript | Apache-2.0 | 3,331 (▲22) | Hot | 88 | very active | 3d ago | 4mo | 20 |
-| [DigitalPhonetics/IMS-Toucan](https://github.com/DigitalPhonetics/IMS-Toucan) | Text-to-speech / TTS | Python | Apache-2.0 | 2,213 (▼1) | Declining | 14 | stale | 10mo ago | 5.3y | 0 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Voice cloning / studio | Python | AGPL-3.0 | 122,272 | Hot | 80 | very active | 3d ago | 8mo | 4 |
+| [openai/whisper](https://github.com/openai/whisper) | Speech-to-text / ASR | Python | MIT | 114,109 | Mature | 27 | slowing | 3mo ago | 4.2y | 0 |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | Voice cloning / studio | Python | MIT | 61,763 | Hot | 75 | very active | 3d ago | 10mo | 5 |
+| [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Voice cloning / studio | Python | NOASSERTION | 60,259 | Declining | 16 | stale | 9mo ago | 7.5y | 0 |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Speech-to-text / ASR | C++ | MIT | 55,855 | Classic | 99 | very active | 6d ago | 4.2y | 53 |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | Voice-capable runtime / serving | Go | MIT | 50,679 | Classic | 79 | very active | 3d ago | 3.7y | 4 |
+| [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | Text-to-speech / TTS | Python | MPL-2.0 | 46,296 | Abandoned | 10 | stale | 2.3y ago | 6.6y | 0 |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Text-to-speech / TTS | Python | Apache-2.0 | 43,563 | Mature | 59 | active | 28d ago | 1.2y | 5 |
+| [suno-ai/bark](https://github.com/suno-ai/bark) | Text-to-speech / TTS | Jupyter Notebook | MIT | 39,417 | Abandoned | 5 | stale | 2.3y ago | 3.7y | 0 |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Text-to-speech / TTS | Python | MIT | 28,435 | Declining | 36 | active | 1mo ago | 1.6y | 1 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Speech-to-text / ASR | Python | MIT | 27,218 | Classic | 59 | active | 11d ago | 3.8y | 10 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Speech-to-text / ASR | Python | BSD-2-Clause | 26,464 | Classic | 66 | active | 15d ago | 4.0y | 4 |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Realtime voice-agent framework | Python | BSD-2-Clause | 17,588 | Mature | 84 | very active | 3d ago | 2.9y | 22 |
+| [livekit/agents](https://github.com/livekit/agents) | Realtime voice-agent framework | Python | Apache-2.0 | 15,462 | Classic | 99 | very active | 3d ago | 3.1y | 53 |
+| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Text-to-speech / TTS | Python | Apache-2.0 | 14,858 | Declining | 17 | stale | 8mo ago | 10mo | 0 |
+| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | Realtime voice-agent framework | Python | NOASSERTION | 11,250 | Mature | 78 | very active | 3d ago | 2.5y | 14 |
+| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Speech-to-text / ASR | Python | Apache-2.0 | 10,267 | Classic | 67 | very active | 25d ago | 3.3y | 6 |
+| [neuphonic/neutts](https://github.com/neuphonic/neutts) | Text-to-speech / TTS | Python | NOASSERTION | 6,349 | Declining | 25 | slowing | 4mo ago | 1.2y | 0 |
+| [gradio-app/fastrtc](https://github.com/gradio-app/fastrtc) | Realtime voice-agent framework | JavaScript | MIT | 4,641 | Mature | 39 | active | 1mo ago | 2.2y | 1 |
+| [QwenLM/Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) | Speech-LLM / omni model | Jupyter Notebook | Apache-2.0 | 4,128 | Declining | 21 | stale | 7mo ago | 1.2y | 0 |
+| [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | Text-to-speech / TTS | Python | Apache-2.0 | 4,062 | Classic | 69 | very active | 18d ago | 3.3y | 6 |
+| [Azure-Samples/cognitive-services-speech-sdk](https://github.com/Azure-Samples/cognitive-services-speech-sdk) | Voice-capable runtime / serving | C# | MIT | 3,459 | Classic | 60 | active | 19d ago | 8.6y | 6 |
+| [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | Realtime voice-agent framework | JavaScript | Apache-2.0 | 3,331 | Hot | 88 | very active | 4d ago | 4mo | 20 |
+| [DigitalPhonetics/IMS-Toucan](https://github.com/DigitalPhonetics/IMS-Toucan) | Text-to-speech / TTS | Python | Apache-2.0 | 2,213 | Declining | 14 | stale | 10mo ago | 5.3y | 0 |
 | [alexpinel/Dot](https://github.com/alexpinel/Dot) | Voice-capable runtime / serving | JavaScript | GPL-3.0 | 1,914 | Abandoned | 1 | stale | 2.0y ago | 2.7y | 0 |
-| [Kieirra/murmure](https://github.com/Kieirra/murmure) | Speech-to-text / ASR | TypeScript | AGPL-3.0 | 1,178 (▲1) | Mature | 76 | very active | 3d ago | 1.1y | 2 |
+| [Kieirra/murmure](https://github.com/Kieirra/murmure) | Speech-to-text / ASR | TypeScript | AGPL-3.0 | 1,178 | Mature | 76 | very active | 5d ago | 1.2y | 2 |
 | [Macoron/whisper.unity](https://github.com/Macoron/whisper.unity) | Speech-to-text / ASR | C# | MIT | 762 | Abandoned | 5 | stale | 1.6y ago | 3.7y | 0 |
-| [lucidrains/voicebox-pytorch](https://github.com/lucidrains/voicebox-pytorch) | Text-to-speech / TTS | Python | MIT | 707 | Abandoned | 6 | stale | 2.2y ago | 3.3y | 0 |
-| [Picovoice/picollm](https://github.com/Picovoice/picollm) | Voice-capable runtime / serving | Python | Apache-2.0 | 320 (▲1) | Mature | 57 | active | 22d ago | 2.7y | 3 |
+| [lucidrains/voicebox-pytorch](https://github.com/lucidrains/voicebox-pytorch) | Text-to-speech / TTS | Python | MIT | 707 | Abandoned | 6 | stale | 2.2y ago | 3.4y | 0 |
+| [Picovoice/picollm](https://github.com/Picovoice/picollm) | Voice-capable runtime / serving | Python | Apache-2.0 | 320 | Mature | 57 | active | 24d ago | 2.7y | 3 |
 
 ## By category
 
@@ -202,27 +202,26 @@ These are the projects that make something a *voice agent* rather than a model. 
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 29 tools span **11 of the graph's 48 communities** — voice work is spread across the speech-model, agent-framework, and local-runtime neighborhoods rather than forming one tidy cluster.
+**Community clustering.** These 29 tools span **12 of the graph's 49 communities** — voice work is spread across the speech-model, agent-framework, and local-runtime neighborhoods rather than forming one tidy cluster.
 
-- **Community 23** (6): `gradio-app/fastrtc`, `coqui-ai/TTS`, `OpenBMB/VoxCPM`, `DigitalPhonetics/IMS-Toucan`, `lucidrains/voicebox-pytorch`, `CorentinJ/Real-Time-Voice-Cloning`
-- **Community 29** (6): `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `KoljaB/RealtimeSTT`, `Macoron/whisper.unity`, `KoljaB/RealtimeTTS`
-- **Community 3** (4): `pipecat-ai/pipecat`, `livekit/agents`, `TEN-framework/ten-framework`, `openai/whisper`
-- **Community 7** (3): `QwenLM/Qwen3-TTS`, `QwenLM/Qwen3-Omni`, `mudler/LocalAI`
-- **Community 20** (3): `jamiepine/voicebox`, `debpalash/VoiceStudio`, `alexpinel/Dot`
-- **Community 0** (2): `resemble-ai/chatterbox`, `neuphonic/neutts`
+- **Community 6** (6): `gradio-app/fastrtc`, `coqui-ai/TTS`, `OpenBMB/VoxCPM`, `DigitalPhonetics/IMS-Toucan`, `lucidrains/voicebox-pytorch`, `CorentinJ/Real-Time-Voice-Cloning`
+- **Community 9** (6): `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `KoljaB/RealtimeSTT`, `Macoron/whisper.unity`, `KoljaB/RealtimeTTS`
+- **Community 18** (4): `pipecat-ai/pipecat`, `livekit/agents`, `TEN-framework/ten-framework`, `openai/whisper`
+- **Community 1** (4): `resemble-ai/chatterbox`, `QwenLM/Qwen3-TTS`, `neuphonic/neutts`, `QwenLM/Qwen3-Omni`
+- **Community 23** (2): `jamiepine/voicebox`, `debpalash/VoiceStudio`
 
-**Centrality (PageRank in the full 3,017-repo graph)** — most 'hub-like' voice tools in your ecosystem:
+**Centrality (PageRank in the full 3,051-repo graph)** — most 'hub-like' voice tools in your ecosystem:
 
 - `m-bain/whisperX` — PageRank 0.0009
-- `CorentinJ/Real-Time-Voice-Cloning` — PageRank 0.0006
+- `CorentinJ/Real-Time-Voice-Cloning` — PageRank 0.0005
 - `ggml-org/whisper.cpp` — PageRank 0.0005
 - `KoljaB/RealtimeSTT` — PageRank 0.0005
 - `mudler/LocalAI` — PageRank 0.0005
-- `KoljaB/RealtimeTTS` — PageRank 0.0005
-- `Macoron/whisper.unity` — PageRank 0.0005
+- `Macoron/whisper.unity` — PageRank 0.0004
+- `KoljaB/RealtimeTTS` — PageRank 0.0004
 - `lucidrains/voicebox-pytorch` — PageRank 0.0004
-- `DigitalPhonetics/IMS-Toucan` — PageRank 0.0004
 - `SYSTRAN/faster-whisper` — PageRank 0.0004
+- `DigitalPhonetics/IMS-Toucan` — PageRank 0.0004
 
 **Direct links between voice tools** (top similarity edges where both endpoints are in this report):
 
@@ -241,7 +240,7 @@ These are the projects that make something a *voice agent* rather than a model. 
 - `OpenBMB/VoxCPM` ⇄ `CorentinJ/Real-Time-Voice-Cloning` (w=0.300) — topics: python, pytorch, tts, voice-cloning
 - `CorentinJ/Real-Time-Voice-Cloning` ⇄ `coqui-ai/TTS` (w=0.300) — topics: deep-learning, pytorch, tts, voice-cloning
 - `lucidrains/voicebox-pytorch` ⇄ `DigitalPhonetics/IMS-Toucan` (w=0.272) — topics: deep-learning, text-to-speech
-- …and 4 more.
+- …and 3 more.
 
 ## Maintenance & risk signal
 
@@ -261,11 +260,11 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | KoljaB/RealtimeTTS | 69 | Classic | very active | 1 | 79% | 72 |
 | KoljaB/RealtimeSTT | 67 | Classic | very active | 1 | 76% | 48 |
 | m-bain/whisperX | 66 | Classic | active | 1 | 50% | 44 |
-| OpenBMB/VoxCPM | 61 | Mature | active | 2 | 29% | 14 |
 | Azure-Samples/cognitive-services-speech-sdk | 60 | Classic | active | 2 | 40% | 107 |
 | SYSTRAN/faster-whisper | 59 | Classic | active | 2 | 38% | 21 |
+| OpenBMB/VoxCPM | 59 | Mature | active | 2 | 29% | 14 |
 | Picovoice/picollm | 57 | Mature | active | 1 | 88% | 6 |
-| gradio-app/fastrtc | 40 | Mature | active | 1 | 100% | 22 |
+| gradio-app/fastrtc | 39 | Mature | active | 1 | 100% | 22 |
 | resemble-ai/chatterbox | 36 | Declining | active | 1 | 100% | 1 |
 | openai/whisper | 27 | Mature | slowing | 0 | 0% | 13 |
 | neuphonic/neutts | 25 | Declining | slowing | 0 | 0% | 0 |
@@ -319,4 +318,4 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 | [`microsoft/foundry-local`](https://github.com/microsoft/foundry-local) | Voice-capable runtime / serving | Repo returns 404 on GitHub since late Nov 2026; last in the dataset 2026-11-16 (2,654★). Microsoft's local runtime bundling Whisper speech-to-text. | 2026-11-16 |
 | [`supertone-inc/supertonic`](https://github.com/supertone-inc/supertonic) | Text-to-speech / TTS | Archived upstream 2026-09 and renamed to `supertone-oss-archive/supertonic`; last in the dataset 2026-09-06. Lightning-fast on-device multilingual TTS via ONNX — still usable, no longer developed. | 2026-09-06 |
 
-<sub>Tools covered: 29 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 29 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

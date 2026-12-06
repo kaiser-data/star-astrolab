@@ -1,8 +1,8 @@
 # Terminal AI Coding Agents (TUIs) — Best Picks, Advantages & Disadvantages
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities). Pros/cons and task rankings are additionally backed by external evidence (Terminal-Bench 2.1, 2026 head-to-head comparisons) — see Methodology.
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities). Pros/cons and task rankings are additionally backed by external evidence (Terminal-Bench 2.1, 2026 head-to-head comparisons) — see Methodology.
 >
-> Generated 2026-12-05 by `scripts/reports/ai_coding_tuis.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/ai_coding_tuis.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/ai-coding-tuis-top-tools.svg)
 
@@ -37,39 +37,39 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | Terminal coding agent | TypeScript | MIT | 230,877 (▲681) | Hot | 84 | very active | 1d ago | 1.6y | 15 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Multi-CLI glue | Rust | MIT | 158,992 (▲777) | Hot | 79 | very active | 2d ago | 1.3y | 25 |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Terminal coding agent | TypeScript | — | 158,140 (▲525) | Hot | 79 | very active | 0d ago | 1.8y | 3 |
-| [openai/codex](https://github.com/openai/codex) | Terminal coding agent | Rust | Apache-2.0 | 137,256 (▲369) | Hot | 83 | very active | 1d ago | 1.6y | 35 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | Terminal coding agent | TypeScript | MIT | 125,475 (▲593) | Hot | 80 | very active | 1d ago | 1.3y | 5 |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Terminal coding agent | TypeScript | Apache-2.0 | 109,565 (▲133) | Hot | 95 | very active | 1d ago | 1.6y | 14 |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Session / token ops | Rust | Apache-2.0 | 88,711 (▲398) | Hot | 75 | very active | 2d ago | 10mo | 12 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Multi-CLI glue | Python | NOASSERTION | 76,171 (▲1,500) | Hot | 77 | very active | 1d ago | 10mo | 5 |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Terminal coding agent | TypeScript | NOASSERTION | 71,313 (▲84) | Mature | 77 | very active | 2d ago | 1.0y | 2 |
-| [aaif-goose/goose](https://github.com/aaif-goose/goose) | Terminal coding agent | Rust | Apache-2.0 | 57,283 (▲119) | Mature | 84 | very active | 1d ago | 2.3y | 28 |
-| [Aider-AI/aider](https://github.com/Aider-AI/aider) | Terminal coding agent | Python | Apache-2.0 | 50,357 (▲36) | Declining | 21 | stale | 6mo ago | 3.6y | 0 |
-| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | TUI building blocks | Go | MIT | 46,010 (▲64) | Classic | 82 | very active | 2d ago | 6.9y | 22 |
-| [yetone/magpie](https://github.com/yetone/magpie) | Session / token ops | Go | MIT | 45,756 | Rising | 73 | very active | 0d ago | 2mo | 2 |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Terminal coding agent | Rust | MIT | 41,213 (▼7) | Rising | 80 | very active | 1d ago | 10mo | 2 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Session / token ops | JavaScript | NOASSERTION | 34,724 (▲97) | Rising | 80 | very active | 1d ago | 9mo | 2 |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | Terminal coding agent | TypeScript | Apache-2.0 | 31,104 (▲51) | Hot | 87 | very active | 1d ago | 1.4y | 16 |
-| [charmbracelet/crush](https://github.com/charmbracelet/crush) | Terminal coding agent | Go | NOASSERTION | 29,270 (▲28) | Hot | 78 | very active | 1d ago | 1.5y | 12 |
-| [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | Terminal coding agent | TypeScript | Apache-2.0 | 14,438 (▲53) | Mature | 62 | very active | 1d ago | 2.4y | 1 |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | Session / token ops | TypeScript | MIT | 11,993 (▲44) | Hot | 79 | very active | 2d ago | 7mo | 8 |
-| [github/copilot-cli](https://github.com/github/copilot-cli) | Terminal coding agent | Python | NOASSERTION | 11,500 (▲14) | Classic | 71 | very active | 1d ago | 3.9y | 6 |
-| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | TUI building blocks | Go | MIT | 9,092 (▲9) | Classic | 90 | very active | 3d ago | 6.9y | 33 |
-| [UfoMiao/zcf](https://github.com/UfoMiao/zcf) | Multi-CLI glue | TypeScript | MIT | 6,060 (▼3) | Mature | 76 | very active | 14d ago | 1.4y | 2 |
-| [dagger/container-use](https://github.com/dagger/container-use) | Safety / isolation | Go | Apache-2.0 | 4,112 (▲1) | Declining | 44 | active | 1d ago | 1.5y | 1 |
-| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Safety / isolation | Rust | AGPL-3.0 | 2,794 (▲3) | Rising | 79 | very active | 2d ago | 10mo | 2 |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Safety / isolation | TypeScript | MIT | 2,166 (▲36) | Hot | 80 | very active | 2d ago | 11mo | 3 |
-| [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | Safety / isolation | TypeScript | MIT | 1,471 (▲13) | Rising | 62 | active | 1mo ago | 9mo | 7 |
-| [ctxrs/ctx](https://github.com/ctxrs/ctx) | Session / token ops | Rust | Apache-2.0 | 1,214 (▲18) | Rising | 80 | very active | 2d ago | 9mo | 1 |
-| [terryso/claude-auto-resume](https://github.com/terryso/claude-auto-resume) | Session / token ops | Shell | MIT | 819 (▼1) | Declining | 17 | stale | 6mo ago | 1.4y | 0 |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | Terminal coding agent | TypeScript | MIT | 230,877 | Hot | 84 | very active | 3d ago | 1.6y | 15 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Multi-CLI glue | Rust | MIT | 158,992 | Hot | 79 | very active | 3d ago | 1.3y | 25 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Terminal coding agent | TypeScript | — | 158,140 | Hot | 78 | very active | 2d ago | 1.8y | 3 |
+| [openai/codex](https://github.com/openai/codex) | Terminal coding agent | Rust | Apache-2.0 | 137,256 | Hot | 83 | very active | 3d ago | 1.7y | 35 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | Terminal coding agent | TypeScript | MIT | 125,475 | Hot | 79 | very active | 3d ago | 1.3y | 5 |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | Terminal coding agent | TypeScript | Apache-2.0 | 109,565 | Hot | 94 | very active | 3d ago | 1.6y | 14 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Session / token ops | Rust | Apache-2.0 | 88,711 | Hot | 75 | very active | 4d ago | 10mo | 12 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Multi-CLI glue | Python | NOASSERTION | 76,171 | Hot | 77 | very active | 3d ago | 10mo | 5 |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Terminal coding agent | TypeScript | NOASSERTION | 71,313 | Mature | 77 | very active | 3d ago | 1.0y | 2 |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | Terminal coding agent | Rust | Apache-2.0 | 57,283 | Mature | 84 | very active | 3d ago | 2.3y | 28 |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | Terminal coding agent | Python | Apache-2.0 | 50,357 | Declining | 20 | stale | 6mo ago | 3.6y | 0 |
+| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | TUI building blocks | Go | MIT | 46,010 | Classic | 82 | very active | 3d ago | 6.9y | 22 |
+| [yetone/magpie](https://github.com/yetone/magpie) | Session / token ops | Go | MIT | 45,756 | Rising | 73 | very active | 2d ago | 2mo | 2 |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Terminal coding agent | Rust | MIT | 41,213 | Rising | 79 | very active | 3d ago | 10mo | 2 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Session / token ops | JavaScript | NOASSERTION | 34,724 | Rising | 80 | very active | 3d ago | 9mo | 2 |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | Terminal coding agent | TypeScript | Apache-2.0 | 31,104 | Hot | 87 | very active | 3d ago | 1.4y | 16 |
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | Terminal coding agent | Go | NOASSERTION | 29,270 | Hot | 78 | very active | 3d ago | 1.5y | 12 |
+| [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | Terminal coding agent | TypeScript | Apache-2.0 | 14,438 | Mature | 62 | very active | 3d ago | 2.4y | 1 |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | Session / token ops | TypeScript | MIT | 11,993 | Hot | 79 | very active | 3d ago | 7mo | 8 |
+| [github/copilot-cli](https://github.com/github/copilot-cli) | Terminal coding agent | Python | NOASSERTION | 11,500 | Classic | 71 | very active | 3d ago | 3.9y | 6 |
+| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | TUI building blocks | Go | MIT | 9,092 | Classic | 90 | very active | 5d ago | 6.9y | 33 |
+| [UfoMiao/zcf](https://github.com/UfoMiao/zcf) | Multi-CLI glue | TypeScript | MIT | 6,060 | Mature | 76 | very active | 16d ago | 1.4y | 2 |
+| [dagger/container-use](https://github.com/dagger/container-use) | Safety / isolation | Go | Apache-2.0 | 4,112 | Declining | 44 | active | 3d ago | 1.5y | 1 |
+| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Safety / isolation | Rust | AGPL-3.0 | 2,794 | Rising | 79 | very active | 4d ago | 10mo | 2 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Safety / isolation | TypeScript | MIT | 2,166 | Hot | 79 | very active | 3d ago | 11mo | 3 |
+| [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | Safety / isolation | TypeScript | MIT | 1,471 | Rising | 62 | active | 1mo ago | 9mo | 7 |
+| [ctxrs/ctx](https://github.com/ctxrs/ctx) | Session / token ops | Rust | Apache-2.0 | 1,214 | Rising | 79 | very active | 4d ago | 9mo | 1 |
+| [terryso/claude-auto-resume](https://github.com/terryso/claude-auto-resume) | Session / token ops | Shell | MIT | 819 | Declining | 17 | stale | 7mo ago | 1.4y | 0 |
 | [zamalali/langchain-code](https://github.com/zamalali/langchain-code) | Multi-CLI glue | Python | Apache-2.0 | 440 | Abandoned | 3 | stale | 1.0y ago | 1.3y | 0 |
 | [aniketkarne/ClaudeNightsWatch](https://github.com/aniketkarne/ClaudeNightsWatch) | Session / token ops | Shell | MIT | 371 | Declining | 41 | active | 1mo ago | 1.4y | 1 |
-| [evrendom/opaline](https://github.com/evrendom/opaline) | Session / token ops | TypeScript | Apache-2.0 | 311 | Rising | 78 | very active | 1d ago | 9mo | 1 |
+| [evrendom/opaline](https://github.com/evrendom/opaline) | Session / token ops | TypeScript | Apache-2.0 | 311 | Rising | 78 | very active | 3d ago | 9mo | 1 |
 | [rsrohan99/tig](https://github.com/rsrohan99/tig) | Terminal coding agent | Python | — | 150 | Abandoned | 5 | stale | 1.6y ago | 1.6y | 0 |
-| [BA-CalderonMorales/terminal-jarvis](https://github.com/BA-CalderonMorales/terminal-jarvis) | Multi-CLI glue | Rust | MIT | 138 | Mature | 77 | very active | 11d ago | 1.3y | 1 |
+| [BA-CalderonMorales/terminal-jarvis](https://github.com/BA-CalderonMorales/terminal-jarvis) | Multi-CLI glue | Rust | MIT | 138 | Mature | 77 | very active | 13d ago | 1.3y | 1 |
 
 ## Advantages & disadvantages — agent by agent
 
@@ -240,31 +240,31 @@ The June 2026 Terminal-Bench 2.1 snapshot makes one thing unambiguous — the ag
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 33 tools span **17 of the graph's 48 communities**.
+**Community clustering.** These 33 tools span **18 of the graph's 49 communities**.
 
-- **Community 16** (4): `charmbracelet/crush`, `dagger/container-use`, `charmbracelet/bubbletea`, `charmbracelet/bubbles`
-- **Community 21** (4): `CodebuffAI/freebuff`, `mksglu/context-mode`, `sheeki03/tirith`, `BA-CalderonMorales/terminal-jarvis`
-- **Community 8** (3): `anomalyco/opencode`, `earendil-works/pi`, `evrendom/opaline`
-- **Community 20** (3): `github/copilot-cli`, `getagentseal/codeburn`, `ctxrs/ctx`
-- **Community 10** (2): `Aider-AI/aider`, `terryso/claude-auto-resume`
-- **Community 13** (2): `code-yeongyu/oh-my-openagent`, `yetone/magpie`
-- **Community 24** (2): `codewhale-hq/Codewhale`, `UfoMiao/zcf`
-- **Community 4** (2): `rtk-ai/rtk`, `Alishahryar1/free-claude-code`
-- **Community 9** (2): `aniketkarne/ClaudeNightsWatch`, `affaan-m/agentshield`
-- **Community 15** (2): `kenryu42/cc-safety-net`, `farion1231/cc-switch`
+- **Community 2** (4): `CodebuffAI/freebuff`, `mksglu/context-mode`, `sheeki03/tirith`, `BA-CalderonMorales/terminal-jarvis`
+- **Community 4** (3): `aaif-goose/goose`, `code-yeongyu/oh-my-openagent`, `yetone/magpie`
+- **Community 13** (3): `charmbracelet/crush`, `charmbracelet/bubbletea`, `charmbracelet/bubbles`
+- **Community 17** (3): `github/copilot-cli`, `codewhale-hq/Codewhale`, `UfoMiao/zcf`
+- **Community 18** (2): `anomalyco/opencode`, `openai/codex`
+- **Community 5** (2): `Aider-AI/aider`, `terryso/claude-auto-resume`
+- **Community 1** (2): `QwenLM/qwen-code`, `rsrohan99/tig`
+- **Community 3** (2): `rtk-ai/rtk`, `Alishahryar1/free-claude-code`
+- **Community 21** (2): `ctxrs/ctx`, `aniketkarne/ClaudeNightsWatch`
+- **Community 24** (2): `kenryu42/cc-safety-net`, `farion1231/cc-switch`
 
-**Centrality (PageRank in the full 3,017-repo graph)** — most 'hub-like' terminal-coding tools in your ecosystem:
+**Centrality (PageRank in the full 3,051-repo graph)** — most 'hub-like' terminal-coding tools in your ecosystem:
 
-- `CodebuffAI/freebuff` — PageRank 0.0020
+- `CodebuffAI/freebuff` — PageRank 0.0026
 - `kenryu42/cc-safety-net` — PageRank 0.0009
+- `mksglu/context-mode` — PageRank 0.0008
 - `UfoMiao/zcf` — PageRank 0.0007
-- `mksglu/context-mode` — PageRank 0.0007
+- `sheeki03/tirith` — PageRank 0.0007
 - `charmbracelet/bubbles` — PageRank 0.0006
-- `sheeki03/tirith` — PageRank 0.0006
 - `QwenLM/qwen-code` — PageRank 0.0006
 - `codewhale-hq/Codewhale` — PageRank 0.0006
 - `charmbracelet/bubbletea` — PageRank 0.0005
-- `affaan-m/agentshield` — PageRank 0.0005
+- `anthropics/claude-code` — PageRank 0.0005
 
 **Direct links between these tools** (top similarity edges where both endpoints are in this report):
 
@@ -281,22 +281,22 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| google-gemini/gemini-cli | 95 | Hot | very active | 4 | 15% | 706 |
+| google-gemini/gemini-cli | 94 | Hot | very active | 4 | 15% | 706 |
 | charmbracelet/bubbles | 90 | Classic | very active | 10 | 13% | 39 |
 | QwenLM/qwen-code | 87 | Hot | very active | 3 | 24% | 879 |
 | anomalyco/opencode | 84 | Hot | very active | 2 | 34% | 906 |
 | aaif-goose/goose | 84 | Mature | very active | 2 | 36% | 168 |
 | openai/codex | 83 | Hot | very active | 3 | 36% | 1362 |
 | charmbracelet/bubbletea | 82 | Classic | very active | 3 | 33% | 86 |
-| earendil-works/pi | 80 | Hot | very active | 1 | 70% | 282 |
-| codewhale-hq/Codewhale | 80 | Rising | very active | 1 | 98% | 142 |
 | mksglu/context-mode | 80 | Rising | very active | 1 | 73% | 248 |
-| ctxrs/ctx | 80 | Rising | very active | 1 | 100% | 78 |
-| kenryu42/cc-safety-net | 80 | Hot | very active | 1 | 87% | 106 |
-| anthropics/claude-code | 79 | Hot | very active | 1 | 97% | 276 |
+| earendil-works/pi | 79 | Hot | very active | 1 | 70% | 282 |
+| codewhale-hq/Codewhale | 79 | Rising | very active | 1 | 98% | 142 |
 | getagentseal/codeburn | 79 | Hot | very active | 1 | 83% | 84 |
+| ctxrs/ctx | 79 | Rising | very active | 1 | 100% | 78 |
 | sheeki03/tirith | 79 | Rising | very active | 1 | 53% | 91 |
+| kenryu42/cc-safety-net | 79 | Hot | very active | 1 | 87% | 106 |
 | farion1231/cc-switch | 79 | Hot | very active | 1 | 51% | 103 |
+| anthropics/claude-code | 78 | Hot | very active | 1 | 97% | 276 |
 | charmbracelet/crush | 78 | Hot | very active | 1 | 58% | 203 |
 | evrendom/opaline | 78 | Rising | very active | 1 | 100% | 45 |
 | code-yeongyu/oh-my-openagent | 77 | Mature | very active | 1 | 98% | 387 |
@@ -310,7 +310,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | affaan-m/agentshield | 62 | Rising | active | 1 | 79% | 6 |
 | dagger/container-use | 44 | Declining | active | 1 | 100% | 14 |
 | aniketkarne/ClaudeNightsWatch | 41 | Declining | active | 1 | 100% | 0 |
-| Aider-AI/aider | 21 | Declining | stale | 0 | 0% | 93 |
+| Aider-AI/aider | 20 | Declining | stale | 0 | 0% | 93 |
 | terryso/claude-auto-resume | 17 | Declining | stale | 0 | 0% | 0 |
 | rsrohan99/tig | 5 | Abandoned | stale | 0 | 0% | 0 |
 | zamalali/langchain-code | 3 | Abandoned | stale | 0 | 0% | 0 |
@@ -339,4 +339,4 @@ Watch items: `gemini-cli` is deprecated upstream (Antigravity CLI replaced it, J
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity; frozen benchmark citations need manual review as new models/agents ship.
 
-<sub>Tools covered: 33 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 33 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

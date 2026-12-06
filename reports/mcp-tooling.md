@@ -1,8 +1,8 @@
 # MCP (Model Context Protocol) Tooling — Landscape Report
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities).
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
 >
-> Generated 2026-12-05 by `scripts/reports/mcp_tooling.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/mcp_tooling.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/mcp-tooling-top-tools.svg)
 
@@ -37,45 +37,45 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Project | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Learning / reference | — | MIT | 98,781 (▲115) | Mature | 60 | very active | 1d ago | 2.0y | 12 |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | SDK / framework | TypeScript | NOASSERTION | 92,497 (▲120) | Mature | 80 | very active | 5d ago | 2.0y | 2 |
-| [upstash/context7](https://github.com/upstash/context7) | Server · code intelligence | TypeScript | MIT | 65,846 (▲154) | Hot | 85 | very active | 1d ago | 1.7y | 7 |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Server · browser/web | TypeScript | Apache-2.0 | 40,480 (▲133) | Hot | 81 | very active | 3d ago | 1.7y | 8 |
-| [github/github-mcp-server](https://github.com/github/github-mcp-server) | Server · dev-tooling | Go | MIT | 34,942 (▲76) | Hot | 81 | very active | 1d ago | 1.8y | 28 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Server · code intelligence | JavaScript | NOASSERTION | 34,724 (▲97) | Rising | 80 | very active | 1d ago | 9mo | 2 |
-| [oraios/serena](https://github.com/oraios/serena) | Server · code intelligence | Python | NOASSERTION | 31,942 (▲88) | Hot | 79 | very active | 7d ago | 1.7y | 22 |
-| [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | SDK / framework | Python | Apache-2.0 | 28,871 (▲53) | Mature | 79 | very active | 1d ago | 2.0y | 21 |
-| [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | Server · dev-tooling | TypeScript | MIT | 23,342 (▲11) | Hot | 79 | very active | 1d ago | 1.5y | 4 |
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | Server · browser/web | TypeScript | MIT | 19,157 (▲597) | Hot | 82 | very active | 1d ago | 1.9y | 16 |
-| [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | Learning / reference | Jupyter Notebook | MIT | 17,798 (▲23) | Mature | 65 | very active | 1d ago | 1.7y | 2 |
-| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | Gateway / control plane | Go | Apache-2.0 | 17,053 (▲33) | Mature | 93 | very active | 1d ago | 2.5y | 24 |
-| [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | SDK / framework | TypeScript | NOASSERTION | 13,862 (▲13) | Mature | 74 | very active | 5d ago | 2.2y | 26 |
-| [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | Server · browser/web | TypeScript | MIT | 12,573 (▲8) | Declining | 7 | stale | 11mo ago | 1.5y | 0 |
-| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | SDK / framework | Python | MIT | 12,033 (▲2) | Declining | 4 | stale | 1.0y ago | 1.7y | 0 |
-| [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | Client / host | TypeScript | NOASSERTION | 11,420 (▲28) | Mature | 80 | very active | 4d ago | 2.2y | 1 |
-| [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) | Server · game/platform | TypeScript | Apache-2.0 | 11,100 (▲95) | Hot | 77 | very active | 4d ago | 1.7y | 10 |
-| [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | SDK / framework | TypeScript | MIT | 11,050 (▲22) | Hot | 84 | very active | 0d ago | 1.7y | 13 |
-| [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) | Server · game/platform | JavaScript | MIT | 6,876 (▲48) | Declining | 15 | stale | 7mo ago | 1.8y | 0 |
-| [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | Gateway / control plane | TypeScript | NOASSERTION | 6,336 (▲14) | Hot | 90 | very active | 2d ago | 5mo | 33 |
-| [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | Learning / reference | — | MIT | 4,423 (▲1) | Mature | 23 | slowing | 4mo ago | 2.0y | 0 |
-| [bytebase/dbhub](https://github.com/bytebase/dbhub) | Server · database/data | TypeScript | MIT | 4,051 (▲25) | Hot | 79 | very active | 3d ago | 1.7y | 8 |
-| [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | Server · code intelligence | Rust | Apache-2.0 | 3,973 (▲5) | Hot | 80 | very active | 2d ago | 8mo | 3 |
-| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Server · game/platform | GDScript | MIT | 3,861 (▲84) | Hot | 80 | very active | 2d ago | 7mo | 7 |
-| [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | Server · docs/research | Python | Apache-2.0 | 3,324 (▲9) | Mature | 66 | active | 20d ago | 2.0y | 1 |
-| [brightdata/brightdata-mcp](https://github.com/brightdata/brightdata-mcp) | Server · browser/web | JavaScript | MIT | 2,800 (▲59) | Hot | 78 | very active | 2d ago | 1.6y | 5 |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Learning / reference | — | MIT | 98,781 | Mature | 60 | very active | 3d ago | 2.0y | 12 |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | SDK / framework | TypeScript | NOASSERTION | 92,497 | Mature | 79 | very active | 6d ago | 2.0y | 2 |
+| [upstash/context7](https://github.com/upstash/context7) | Server · code intelligence | TypeScript | MIT | 65,846 | Hot | 85 | very active | 3d ago | 1.7y | 7 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Server · browser/web | TypeScript | Apache-2.0 | 40,480 | Hot | 80 | very active | 5d ago | 1.7y | 8 |
+| [github/github-mcp-server](https://github.com/github/github-mcp-server) | Server · dev-tooling | Go | MIT | 34,942 | Hot | 81 | very active | 3d ago | 1.8y | 28 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | Server · code intelligence | JavaScript | NOASSERTION | 34,724 | Rising | 80 | very active | 3d ago | 9mo | 2 |
+| [oraios/serena](https://github.com/oraios/serena) | Server · code intelligence | Python | NOASSERTION | 31,942 | Hot | 78 | very active | 9d ago | 1.7y | 22 |
+| [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | SDK / framework | Python | Apache-2.0 | 28,871 | Mature | 79 | very active | 3d ago | 2.0y | 21 |
+| [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | Server · dev-tooling | TypeScript | MIT | 23,342 | Hot | 79 | very active | 3d ago | 1.5y | 4 |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | Server · browser/web | TypeScript | MIT | 19,157 | Hot | 82 | very active | 3d ago | 1.9y | 16 |
+| [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | Learning / reference | Jupyter Notebook | MIT | 17,798 | Mature | 65 | very active | 3d ago | 1.7y | 2 |
+| [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | Gateway / control plane | Go | Apache-2.0 | 17,053 | Mature | 93 | very active | 3d ago | 2.5y | 24 |
+| [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | SDK / framework | TypeScript | NOASSERTION | 13,862 | Mature | 73 | very active | 6d ago | 2.2y | 26 |
+| [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | Server · browser/web | TypeScript | MIT | 12,573 | Declining | 7 | stale | 11mo ago | 1.5y | 0 |
+| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | SDK / framework | Python | MIT | 12,033 | Declining | 4 | stale | 1.0y ago | 1.7y | 0 |
+| [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | Client / host | TypeScript | NOASSERTION | 11,420 | Mature | 79 | very active | 6d ago | 2.2y | 1 |
+| [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) | Server · game/platform | TypeScript | Apache-2.0 | 11,100 | Hot | 77 | very active | 5d ago | 1.7y | 10 |
+| [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | SDK / framework | TypeScript | MIT | 11,050 | Hot | 84 | very active | 2d ago | 1.7y | 13 |
+| [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) | Server · game/platform | JavaScript | MIT | 6,876 | Declining | 15 | stale | 7mo ago | 1.8y | 0 |
+| [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | Gateway / control plane | TypeScript | NOASSERTION | 6,336 | Hot | 90 | very active | 3d ago | 5mo | 33 |
+| [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | Learning / reference | — | MIT | 4,423 | Mature | 23 | slowing | 4mo ago | 2.0y | 0 |
+| [bytebase/dbhub](https://github.com/bytebase/dbhub) | Server · database/data | TypeScript | MIT | 4,051 | Hot | 79 | very active | 5d ago | 1.7y | 8 |
+| [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | Server · code intelligence | Rust | Apache-2.0 | 3,973 | Hot | 80 | very active | 3d ago | 8mo | 3 |
+| [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | Server · game/platform | GDScript | MIT | 3,861 | Hot | 80 | very active | 4d ago | 7mo | 7 |
+| [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | Server · docs/research | Python | Apache-2.0 | 3,324 | Mature | 66 | active | 22d ago | 2.0y | 1 |
+| [brightdata/brightdata-mcp](https://github.com/brightdata/brightdata-mcp) | Server · browser/web | JavaScript | MIT | 2,800 | Hot | 78 | very active | 3d ago | 1.6y | 5 |
 | [Kochava-Studios/witsy](https://github.com/Kochava-Studios/witsy) | Client / host | TypeScript | AGPL-3.0 | 2,046 | Declining | 35 | stale | 7mo ago | 2.6y | 0 |
-| [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) | Server · game/platform | C# | MIT | 2,022 (▲1) | Declining | 50 | active | 1mo ago | 1.7y | 3 |
-| [ravitemer/mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) | Client / host | Lua | MIT | 1,795 (▲1) | Declining | 12 | stale | 10mo ago | 1.8y | 0 |
-| [getsentry/toolkit](https://github.com/getsentry/toolkit) | Server · dev-tooling | TypeScript | NOASSERTION | 985 (▲8) | Hot | 76 | very active | 1d ago | 1.7y | 14 |
+| [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) | Server · game/platform | C# | MIT | 2,022 | Declining | 50 | active | 1mo ago | 1.7y | 3 |
+| [ravitemer/mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) | Client / host | Lua | MIT | 1,795 | Declining | 12 | stale | 10mo ago | 1.8y | 0 |
+| [getsentry/toolkit](https://github.com/getsentry/toolkit) | Server · dev-tooling | TypeScript | NOASSERTION | 985 | Hot | 76 | very active | 3d ago | 1.7y | 14 |
 | [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Server · code intelligence | JavaScript | MIT | 885 | Declining | 34 | stale | 6mo ago | 2.0y | 0 |
-| [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) | Server · dev-tooling | Java | NOASSERTION | 698 (▲1) | Hot | 81 | very active | 1d ago | 1.6y | 16 |
-| [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) | Server · docs/research | TypeScript | MIT | 653 (▲2) | Declining | 21 | stale | 6mo ago | 1.5y | 0 |
-| [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) | Server · game/platform | GDScript | NOASSERTION | 649 (▼1) | Rising | 67 | active | 3d ago | 9mo | 3 |
-| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | Server · game/platform | TypeScript | MIT | 551 (▲4) | Mature | 57 | active | 7d ago | 10mo | 1 |
+| [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) | Server · dev-tooling | Java | NOASSERTION | 698 | Hot | 81 | very active | 3d ago | 1.6y | 16 |
+| [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) | Server · docs/research | TypeScript | MIT | 653 | Declining | 21 | stale | 6mo ago | 1.5y | 0 |
+| [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) | Server · game/platform | GDScript | NOASSERTION | 649 | Rising | 66 | active | 5d ago | 9mo | 3 |
+| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | Server · game/platform | TypeScript | MIT | 551 | Mature | 56 | active | 8d ago | 10mo | 1 |
 | [reading-plus-ai/mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration) | Server · database/data | Python | MIT | 543 | Abandoned | 1 | stale | 1.7y ago | 2.0y | 0 |
 | [VectifyAI/pageindex-mcp](https://github.com/VectifyAI/pageindex-mcp) | Server · docs/research | TypeScript | MIT | 412 | Declining | 53 | active | 1mo ago | 1.3y | 2 |
-| [neo4j/mcp](https://github.com/neo4j/mcp) | Server · database/data | Go | NOASSERTION | 310 (▲1) | Hot | 83 | very active | 1d ago | 1.3y | 7 |
-| [aipotheosis-labs/gate22](https://github.com/aipotheosis-labs/gate22) | Gateway / control plane | TypeScript | Apache-2.0 | 181 | Declining | 2 | stale | 11mo ago | 1.3y | 0 |
+| [neo4j/mcp](https://github.com/neo4j/mcp) | Server · database/data | Go | NOASSERTION | 310 | Hot | 83 | very active | 3d ago | 1.3y | 7 |
+| [aipotheosis-labs/gate22](https://github.com/aipotheosis-labs/gate22) | Gateway / control plane | TypeScript | Apache-2.0 | 181 | Declining | 2 | stale | 12mo ago | 1.3y | 0 |
 
 ## By category
 
@@ -251,7 +251,7 @@ _Where the ecosystem is catalogued and taught._
 A maturity signal — major vendors shipping **first-party** MCP servers in your stars:
 
 - **Upstash** — [upstash/context7](https://github.com/upstash/context7) · 65,846★ · health 85
-- **Microsoft** — [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · 40,480★ · health 81
+- **Microsoft** — [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · 40,480★ · health 80
 - **GitHub** — [github/github-mcp-server](https://github.com/github/github-mcp-server) · 34,942★ · health 81
 - **Microsoft (edu)** — [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) · 17,798★ · health 65
 - **Google** — [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) · 17,053★ · health 93
@@ -261,29 +261,30 @@ A maturity signal — major vendors shipping **first-party** MCP servers in your
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 39 projects span **16 of the graph's 48 communities** — MCP tooling is woven through the whole agent-infra landscape rather than sitting in one bucket.
+**Community clustering.** These 39 projects span **17 of the graph's 49 communities** — MCP tooling is woven through the whole agent-infra landscape rather than sitting in one bucket.
 
-- **Community 17** (14): `PrefectHQ/fastmcp`, `mcp-use/mcp-use`, `apify/apify-mcp-server`, `github/github-mcp-server`, `upstash/context7`, `shaneholloman/mcp-knowledge-graph`, `modelcontextprotocol/typescript-sdk`, `modelcontextprotocol/inspector`, `hustcc/mcp-mermaid`, `Coding-Solo/godot-mcp`, `hi-godot/godot-ai`, `youichi-uda/godot-mcp-pro`, `tugcantopaloglu/godot-mcp`, `punkpeye/awesome-mcp-servers`
-- **Community 8** (3): `tadata-org/fastapi_mcp`, `hangwin/mcp-chrome`, `CoderGamester/mcp-unity`
-- **Community 24** (3): `googleapis/mcp-toolbox`, `bytebase/dbhub`, `czlonkowski/n8n-mcp`
-- **Community 9** (3): `oraios/serena`, `mobile-next/mobile-mcp`, `wong2/awesome-mcp-servers`
-- **Community 20** (2): `oomol-lab/open-connector`, `getsentry/toolkit`
-- **Community 14** (2): `microsoft/playwright-mcp`, `microsoft/mcp-for-beginners`
-- **Community 26** (2): `brightdata/brightdata-mcp`, `VectifyAI/pageindex-mcp`
-- **Community 21** (2): `mksglu/context-mode`, `modelcontextprotocol/servers`
+- **Community 17** (11): `apify/apify-mcp-server`, `bytebase/dbhub`, `github/github-mcp-server`, `czlonkowski/n8n-mcp`, `upstash/context7`, `shaneholloman/mcp-knowledge-graph`, `modelcontextprotocol/typescript-sdk`, `modelcontextprotocol/inspector`, `hustcc/mcp-mermaid`, `Coding-Solo/godot-mcp`, `punkpeye/awesome-mcp-servers`
+- **Community 23** (3): `tadata-org/fastapi_mcp`, `oomol-lab/open-connector`, `CoderGamester/mcp-unity`
+- **Community 4** (3): `Kochava-Studios/witsy`, `aipotheosis-labs/gate22`, `googleapis/mcp-toolbox`
+- **Community 12** (3): `hangwin/mcp-chrome`, `brightdata/brightdata-mcp`, `VectifyAI/pageindex-mcp`
+- **Community 24** (3): `hi-godot/godot-ai`, `youichi-uda/godot-mcp-pro`, `tugcantopaloglu/godot-mcp`
+- **Community 7** (2): `microsoft/playwright-mcp`, `microsoft/mcp-for-beginners`
+- **Community 18** (2): `getsentry/toolkit`, `blazickjp/arxiv-mcp-server`
+- **Community 2** (2): `mksglu/context-mode`, `modelcontextprotocol/servers`
+- **Community 21** (2): `mobile-next/mobile-mcp`, `wong2/awesome-mcp-servers`
 
 **Centrality (PageRank in the full 1,071-repo graph)** — most 'hub-like' MCP projects in your ecosystem:
 
 - `microsoft/mcp-for-beginners` — PageRank 0.0016
 - `apify/apify-mcp-server` — PageRank 0.0011
 - `modelcontextprotocol/typescript-sdk` — PageRank 0.0010
-- `punkpeye/awesome-mcp-servers` — PageRank 0.0009
-- `mksglu/context-mode` — PageRank 0.0007
-- `modelcontextprotocol/servers` — PageRank 0.0006
+- `punkpeye/awesome-mcp-servers` — PageRank 0.0010
+- `mksglu/context-mode` — PageRank 0.0008
+- `modelcontextprotocol/servers` — PageRank 0.0007
 - `github/github-mcp-server` — PageRank 0.0006
 - `SonarSource/sonarqube-mcp-server` — PageRank 0.0006
 - `microsoft/playwright-mcp` — PageRank 0.0005
-- `yvgude/lean-ctx` — PageRank 0.0005
+- `yvgude/lean-ctx` — PageRank 0.0004
 
 **Direct links between MCP projects** (top similarity edges where both endpoints are in this report):
 
@@ -316,27 +317,27 @@ Bus factor = commit concentration (1 = single-maintainer risk). MCP servers are 
 | mcp-use/mcp-use | 84 | Hot | very active | 2 | 48% | 1866 |
 | neo4j/mcp | 83 | Hot | very active | 2 | 45% | 34 |
 | apify/apify-mcp-server | 82 | Hot | very active | 2 | 32% | 200 |
-| microsoft/playwright-mcp | 81 | Hot | very active | 2 | 27% | 76 |
 | github/github-mcp-server | 81 | Hot | very active | 2 | 32% | 89 |
 | SonarSource/sonarqube-mcp-server | 81 | Hot | very active | 2 | 29% | 48 |
+| microsoft/playwright-mcp | 80 | Hot | very active | 2 | 27% | 76 |
 | mksglu/context-mode | 80 | Rising | very active | 1 | 73% | 248 |
 | yvgude/lean-ctx | 80 | Hot | very active | 1 | 96% | 269 |
-| modelcontextprotocol/servers | 80 | Mature | very active | 1 | 98% | 36 |
-| modelcontextprotocol/inspector | 80 | Mature | very active | 1 | 100% | 81 |
 | hi-godot/godot-ai | 80 | Hot | very active | 1 | 59% | 117 |
 | PrefectHQ/fastmcp | 79 | Mature | very active | 1 | 71% | 157 |
 | bytebase/dbhub | 79 | Hot | very active | 1 | 88% | 24 |
 | czlonkowski/n8n-mcp | 79 | Hot | very active | 1 | 96% | 324 |
-| oraios/serena | 79 | Hot | very active | 1 | 72% | 18 |
+| modelcontextprotocol/servers | 79 | Mature | very active | 1 | 98% | 36 |
+| modelcontextprotocol/inspector | 79 | Mature | very active | 1 | 100% | 81 |
 | brightdata/brightdata-mcp | 78 | Hot | very active | 1 | 96% | 31 |
+| oraios/serena | 78 | Hot | very active | 1 | 72% | 18 |
 | mobile-next/mobile-mcp | 77 | Hot | very active | 1 | 82% | 71 |
 | getsentry/toolkit | 76 | Hot | very active | 1 | 63% | 53 |
-| modelcontextprotocol/typescript-sdk | 74 | Mature | very active | 1 | 50% | 201 |
-| youichi-uda/godot-mcp-pro | 67 | Rising | active | 1 | 82% | 23 |
+| modelcontextprotocol/typescript-sdk | 73 | Mature | very active | 1 | 50% | 201 |
 | blazickjp/arxiv-mcp-server | 66 | Mature | active | 1 | 100% | 14 |
+| youichi-uda/godot-mcp-pro | 66 | Rising | active | 1 | 82% | 23 |
 | microsoft/mcp-for-beginners | 65 | Mature | very active | 1 | 91% | 0 |
 | punkpeye/awesome-mcp-servers | 60 | Mature | very active | 1 | 89% | 0 |
-| tugcantopaloglu/godot-mcp | 57 | Mature | active | 1 | 100% | 5 |
+| tugcantopaloglu/godot-mcp | 56 | Mature | active | 1 | 100% | 5 |
 | VectifyAI/pageindex-mcp | 53 | Declining | active | 1 | 50% | 21 |
 | CoderGamester/mcp-unity | 50 | Declining | active | 1 | 50% | 10 |
 | Kochava-Studios/witsy | 35 | Declining | stale | 0 | 0% | 173 |
@@ -370,7 +371,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). MCP servers are 
 
 - **Source**: `data/classified.json` + `public/data/graph.json`. No external calls; fully reproducible.
 - **Selection**: word-boundary scan for `mcp` / 'model context protocol' across name/description/topics/README, then manual curation into roles + server domains. Many repos *mention* MCP support (agents, IDEs, gateways like litellm/Portkey) but aren't MCP-specific tools — those were excluded to keep the list about MCP itself.
-- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. MCP moves *very* fast — treat ages/stars as a `2026-12-05` snapshot.
+- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. MCP moves *very* fast — treat ages/stars as a `2026-12-06` snapshot.
 - Re-run after a fresh `classified.json` to refresh.
 
 ### Retired from the scored set
@@ -383,4 +384,4 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 | [`browserbase/mcp-server-browserbase`](https://github.com/browserbase/mcp-server-browserbase) | Server · browser/web | Archived upstream; last in the dataset 2026-07-20. Let LLMs control a cloud browser via Browserbase + Stagehand. | 2026-07-20 |
 | [`storybookjs/mcp`](https://github.com/storybookjs/mcp) | Server · dev-tooling | Archived upstream 2026-09; last in the dataset 2026-09-06. Storybook's MCP server for component-driven workflows. | 2026-09-06 |
 
-<sub>Projects covered: 39 (25 servers) · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Projects covered: 39 (25 servers) · Snapshot: 2026-12-06T19:52:21.170Z</sub>

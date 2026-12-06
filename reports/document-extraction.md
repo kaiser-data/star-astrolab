@@ -1,8 +1,8 @@
 # Document Extraction Frameworks — Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,017 starred repos (snapshot `2026-12-05T03:05:18.795Z`), cross-referenced with the repo-similarity graph (3,017 nodes / 10,032 edges, 48 communities). Task rankings are additionally backed by external benchmarks (OmniDocBench, opendataloader-bench) — see Methodology.
+> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities). Task rankings are additionally backed by external benchmarks (OmniDocBench, opendataloader-bench) — see Methodology.
 >
-> Generated 2026-12-05 by `scripts/reports/document_extraction.py` (regenerate any time — no API cost).
+> Generated 2026-12-06 by `scripts/reports/document_extraction.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/document-extraction-top-tools.svg)
 
@@ -39,32 +39,32 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Conversion framework | Python | MIT | 199,674 (▲560) | Mature | 72 | very active | 2d ago | 2.1y | 21 |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | OCR / layout model | Python | Apache-2.0 | 93,713 (▲207) | Mature | 62 | active | 2d ago | 6.6y | 2 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Conversion framework | Python | NOASSERTION | 84,697 (▲148) | Mature | 80 | very active | 1d ago | 2.8y | 7 |
-| [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | OCR / layout model | C++ | Apache-2.0 | 77,773 (▲43) | Classic | 71 | very active | 2d ago | 12.3y | 6 |
-| [docling-project/docling](https://github.com/docling-project/docling) | Conversion framework | Python | MIT | 71,405 (▲175) | Mature | 97 | very active | 1d ago | 2.4y | 50 |
-| [datalab-to/marker](https://github.com/datalab-to/marker) | Conversion framework | Python | Apache-2.0 | 41,176 (▲41) | Classic | 72 | very active | 1d ago | 3.1y | 12 |
-| [google/langextract](https://github.com/google/langextract) | Structured field extraction | Python | Apache-2.0 | 39,462 (▲52) | Hot | 71 | very active | 4d ago | 1.4y | 12 |
-| [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | VLM document parser | Python | MIT | 24,214 (▲13) | Declining | 5 | stale | 10mo ago | 1.1y | 0 |
-| [allenai/olmocr](https://github.com/allenai/olmocr) | VLM document parser | Python | Apache-2.0 | 19,870 (▼1) | Declining | 32 | stale | 8mo ago | 2.2y | 0 |
-| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Conversion framework | HTML | Apache-2.0 | 15,817 (▲10) | Classic | 98 | very active | 1d ago | 4.2y | 37 |
-| [getomni-ai/zerox](https://github.com/getomni-ai/zerox) | VLM document parser | TypeScript | MIT | 12,248 (▼2) | Abandoned | 3 | stale | 1.5y ago | 2.4y | 0 |
-| [facebookresearch/nougat](https://github.com/facebookresearch/nougat) | VLM document parser | Python | MIT | 10,102 (▼2) | Abandoned | 5 | stale | 1.8y ago | 3.5y | 0 |
-| [xberg-io/xberg](https://github.com/xberg-io/xberg) | Conversion framework | Rust | MIT | 9,656 (▲20) | Hot | 80 | very active | 1d ago | 1.8y | 6 |
-| [studio-dots-ai/dots.ocr](https://github.com/studio-dots-ai/dots.ocr) | VLM document parser | Python | MIT | 9,257 (▲3) | Declining | 13 | stale | 8mo ago | 1.4y | 0 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Conversion framework | Python | MIT | 199,674 | Mature | 71 | very active | 4d ago | 2.1y | 21 |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | OCR / layout model | Python | Apache-2.0 | 93,713 | Mature | 62 | active | 4d ago | 6.6y | 2 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Conversion framework | Python | NOASSERTION | 84,697 | Mature | 80 | very active | 3d ago | 2.8y | 7 |
+| [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | OCR / layout model | C++ | Apache-2.0 | 77,773 | Classic | 71 | very active | 3d ago | 12.3y | 6 |
+| [docling-project/docling](https://github.com/docling-project/docling) | Conversion framework | Python | MIT | 71,405 | Mature | 97 | very active | 3d ago | 2.4y | 50 |
+| [datalab-to/marker](https://github.com/datalab-to/marker) | Conversion framework | Python | Apache-2.0 | 41,176 | Classic | 72 | very active | 3d ago | 3.1y | 12 |
+| [google/langextract](https://github.com/google/langextract) | Structured field extraction | Python | Apache-2.0 | 39,462 | Hot | 71 | very active | 5d ago | 1.4y | 12 |
+| [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | VLM document parser | Python | MIT | 24,214 | Declining | 5 | stale | 10mo ago | 1.1y | 0 |
+| [allenai/olmocr](https://github.com/allenai/olmocr) | VLM document parser | Python | Apache-2.0 | 19,870 | Declining | 32 | stale | 8mo ago | 2.2y | 0 |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Conversion framework | HTML | Apache-2.0 | 15,817 | Classic | 98 | very active | 3d ago | 4.2y | 37 |
+| [getomni-ai/zerox](https://github.com/getomni-ai/zerox) | VLM document parser | TypeScript | MIT | 12,248 | Abandoned | 3 | stale | 1.6y ago | 2.4y | 0 |
+| [facebookresearch/nougat](https://github.com/facebookresearch/nougat) | VLM document parser | Python | MIT | 10,102 | Abandoned | 5 | stale | 1.8y ago | 3.5y | 0 |
+| [xberg-io/xberg](https://github.com/xberg-io/xberg) | Conversion framework | Rust | MIT | 9,656 | Hot | 80 | very active | 3d ago | 1.8y | 6 |
+| [studio-dots-ai/dots.ocr](https://github.com/studio-dots-ai/dots.ocr) | VLM document parser | Python | MIT | 9,257 | Declining | 13 | stale | 8mo ago | 1.4y | 0 |
 | [bytedance/Dolphin](https://github.com/bytedance/Dolphin) | VLM document parser | Python | NOASSERTION | 9,063 | Declining | 14 | stale | 8mo ago | 1.6y | 0 |
-| [Yuliang-Liu/MonkeyOCR](https://github.com/Yuliang-Liu/MonkeyOCR) | VLM document parser | Python | Apache-2.0 | 6,660 (▲1) | Declining | 45 | active | 18d ago | 1.5y | 1 |
-| [python-openxml/python-docx](https://github.com/python-openxml/python-docx) | Format-specific / serving | Python | MIT | 5,783 | Mature | 27 | slowing | 4mo ago | 13.1y | 0 |
-| [deepseek-ai/DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) | VLM document parser | Python | Apache-2.0 | 3,570 (▲2) | Declining | 5 | stale | 10mo ago | 10mo | 0 |
-| [opendatalab/DocLayout-YOLO](https://github.com/opendatalab/DocLayout-YOLO) | OCR / layout model | Python | AGPL-3.0 | 2,324 (▲1) | Mature | 33 | active | 1mo ago | 2.1y | 0 |
-| [run-llama/semtools](https://github.com/run-llama/semtools) | Conversion framework | Rust | MIT | 1,892 | Mature | 54 | active | 5d ago | 1.3y | 2 |
-| [landing-ai/ade-python](https://github.com/landing-ai/ade-python) | Structured field extraction | Python | Apache-2.0 | 1,047 (▲2) | Mature | 68 | active | 17d ago | 1.2y | 5 |
+| [Yuliang-Liu/MonkeyOCR](https://github.com/Yuliang-Liu/MonkeyOCR) | VLM document parser | Python | Apache-2.0 | 6,660 | Declining | 45 | active | 20d ago | 1.5y | 1 |
+| [python-openxml/python-docx](https://github.com/python-openxml/python-docx) | Format-specific / serving | Python | MIT | 5,783 | Mature | 26 | slowing | 4mo ago | 13.2y | 0 |
+| [deepseek-ai/DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) | VLM document parser | Python | Apache-2.0 | 3,570 | Declining | 5 | stale | 10mo ago | 10mo | 0 |
+| [opendatalab/DocLayout-YOLO](https://github.com/opendatalab/DocLayout-YOLO) | OCR / layout model | Python | AGPL-3.0 | 2,324 | Mature | 33 | active | 1mo ago | 2.1y | 0 |
+| [run-llama/semtools](https://github.com/run-llama/semtools) | Conversion framework | Rust | MIT | 1,892 | Mature | 54 | active | 7d ago | 1.3y | 2 |
+| [landing-ai/ade-python](https://github.com/landing-ai/ade-python) | Structured field extraction | Python | Apache-2.0 | 1,047 | Mature | 68 | active | 19d ago | 1.2y | 5 |
 | [adithya-s-k/marker-api](https://github.com/adithya-s-k/marker-api) | Format-specific / serving | Python | GPL-3.0 | 979 | Abandoned | 2 | stale | 2.1y ago | 2.6y | 0 |
-| [docling-project/docling-mcp](https://github.com/docling-project/docling-mcp) | Format-specific / serving | Python | MIT | 807 | Mature | 72 | active | 12d ago | 1.7y | 9 |
+| [docling-project/docling-mcp](https://github.com/docling-project/docling-mcp) | Format-specific / serving | Python | MIT | 807 | Mature | 72 | active | 13d ago | 1.7y | 9 |
 | [567-labs/instructor-js](https://github.com/567-labs/instructor-js) | Structured field extraction | TypeScript | MIT | 805 | Abandoned | 7 | stale | 1.9y ago | 2.9y | 0 |
-| [AstraBert/PdfItDown](https://github.com/AstraBert/PdfItDown) | Format-specific / serving | Rust | MIT | 253 | Declining | 42 | slowing | 4mo ago | 1.9y | 0 |
-| [JoshData/pdf-redactor](https://github.com/JoshData/pdf-redactor) | Format-specific / serving | Python | CC0-1.0 | 213 | Abandoned | 2 | stale | 2.5y ago | 10.1y | 0 |
+| [AstraBert/PdfItDown](https://github.com/AstraBert/PdfItDown) | Format-specific / serving | Rust | MIT | 253 | Declining | 42 | slowing | 5mo ago | 1.9y | 0 |
+| [JoshData/pdf-redactor](https://github.com/JoshData/pdf-redactor) | Format-specific / serving | Python | CC0-1.0 | 213 | Abandoned | 2 | stale | 2.5y ago | 10.2y | 0 |
 
 ## Task rankings — which framework for which job
 
@@ -199,25 +199,24 @@ Two years ago document extraction meant a *pipeline of specialist models* (layou
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 26 tools span **10 of the graph's 48 communities**.
+**Community clustering.** These 26 tools span **11 of the graph's 49 communities**.
 
-- **Community 19** (11): `opendatalab/MinerU`, `docling-project/docling`, `datalab-to/marker`, `Unstructured-IO/unstructured`, `run-llama/semtools`, `opendatalab/DocLayout-YOLO`, `getomni-ai/zerox`, `bytedance/Dolphin`, `landing-ai/ade-python`, `adithya-s-k/marker-api`, `docling-project/docling-mcp`
-- **Community 0** (5): `allenai/olmocr`, `studio-dots-ai/dots.ocr`, `Yuliang-Liu/MonkeyOCR`, `python-openxml/python-docx`, `JoshData/pdf-redactor`
-- **Community 14** (2): `microsoft/markitdown`, `xberg-io/xberg`
-- **Community 38** (2): `deepseek-ai/DeepSeek-OCR`, `deepseek-ai/DeepSeek-OCR-2`
+- **Community 41** (11): `opendatalab/MinerU`, `docling-project/docling`, `datalab-to/marker`, `Unstructured-IO/unstructured`, `run-llama/semtools`, `opendatalab/DocLayout-YOLO`, `getomni-ai/zerox`, `bytedance/Dolphin`, `landing-ai/ade-python`, `adithya-s-k/marker-api`, `docling-project/docling-mcp`
+- **Community 1** (5): `allenai/olmocr`, `studio-dots-ai/dots.ocr`, `Yuliang-Liu/MonkeyOCR`, `python-openxml/python-docx`, `JoshData/pdf-redactor`
+- **Community 37** (2): `deepseek-ai/DeepSeek-OCR`, `deepseek-ai/DeepSeek-OCR-2`
 
-**Centrality (PageRank in the full 3,017-repo graph)** — most 'hub-like' extraction tools in your ecosystem:
+**Centrality (PageRank in the full 3,051-repo graph)** — most 'hub-like' extraction tools in your ecosystem:
 
 - `opendatalab/MinerU` — PageRank 0.0005
 - `datalab-to/marker` — PageRank 0.0004
-- `run-llama/semtools` — PageRank 0.0004
 - `docling-project/docling` — PageRank 0.0004
+- `run-llama/semtools` — PageRank 0.0004
 - `bytedance/Dolphin` — PageRank 0.0004
 - `docling-project/docling-mcp` — PageRank 0.0004
 - `google/langextract` — PageRank 0.0003
 - `PaddlePaddle/PaddleOCR` — PageRank 0.0003
-- `microsoft/markitdown` — PageRank 0.0003
 - `deepseek-ai/DeepSeek-OCR-2` — PageRank 0.0003
+- `facebookresearch/nougat` — PageRank 0.0003
 
 **Direct links between extraction tools** (top similarity edges where both endpoints are in this report):
 
@@ -246,9 +245,9 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | docling-project/docling | 97 | Mature | very active | 11 | 18% | 247 |
 | opendatalab/MinerU | 80 | Mature | very active | 1 | 91% | 212 |
 | xberg-io/xberg | 80 | Hot | very active | 1 | 89% | 135 |
-| microsoft/markitdown | 72 | Mature | very active | 1 | 58% | 25 |
 | datalab-to/marker | 72 | Classic | very active | 2 | 43% | 74 |
 | docling-project/docling-mcp | 72 | Mature | active | 2 | 26% | 27 |
+| microsoft/markitdown | 71 | Mature | very active | 1 | 58% | 25 |
 | tesseract-ocr/tesseract | 71 | Classic | very active | 1 | 95% | 38 |
 | google/langextract | 71 | Hot | very active | 1 | 79% | 21 |
 | landing-ai/ade-python | 68 | Mature | active | 2 | 47% | 62 |
@@ -258,7 +257,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | AstraBert/PdfItDown | 42 | Declining | slowing | 0 | 0% | 36 |
 | opendatalab/DocLayout-YOLO | 33 | Mature | active | 0 | 0% | 0 |
 | allenai/olmocr | 32 | Declining | stale | 0 | 0% | 44 |
-| python-openxml/python-docx | 27 | Mature | slowing | 0 | 0% | 0 |
+| python-openxml/python-docx | 26 | Mature | slowing | 0 | 0% | 0 |
 | bytedance/Dolphin | 14 | Declining | stale | 0 | 0% | 0 |
 | studio-dots-ai/dots.ocr | 13 | Declining | stale | 0 | 0% | 0 |
 | 567-labs/instructor-js | 7 | Abandoned | stale | 0 | 0% | 18 |
@@ -290,4 +289,4 @@ Watch items: `nougat` is effectively frozen (use `MinerU`/`marker` instead); `ze
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity; benchmark citations are frozen text and need manual review on major model releases.
 
-<sub>Tools covered: 26 · Snapshot: 2026-12-05T03:05:18.795Z</sub>
+<sub>Tools covered: 26 · Snapshot: 2026-12-06T19:52:21.170Z</sub>

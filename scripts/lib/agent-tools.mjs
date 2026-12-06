@@ -1,6 +1,7 @@
-// Astrolab agent tools: pure functions over public/data/agent-index.json.
-// Shared by the hosted connector (api/mcp.mjs) and the local one (scripts/mcp-stdio.mjs).
-// No I/O here: callers pass the parsed index and a readGuide(slug) -> markdown|null.
+// Astrolab agent tools: pure functions over Astrolab's agent-index.json.
+// Source of truth for the tool logic. star-astrolab vendors a copy for its hosted
+// /api/mcp (scripts/lib/agent-tools.mjs there): change it here, then copy it over.
+// No I/O here: callers pass the parsed index and a readGuide(slug) -> markdown|null (or a Promise of it).
 
 const STOP = new Set(
   'a an and are as at be best by can do for from good how i in into is it me my need of on or pick quick should the to tool tools use using want what which with without you your'.split(' '),
@@ -90,6 +91,9 @@ function lookup(index) {
       if (!byShort.has(s)) byShort.set(s, []);
       byShort.get(s).push(r);
     }
+    // Most-starred first: a guide's bare "marker" means datalab-to/marker (41k★),
+    // not an unrelated tk04/Marker that the same guide also lists.
+    for (const list of byShort.values()) list.sort((a, b) => b.stars - a.stars);
     c = { byName, byShort, guides: new Map(index.guides.map((g) => [g.slug, g])) };
     indexCache.set(index, c);
   }
@@ -351,10 +355,10 @@ function splitSections(md) {
   return parts.map((p) => ({ heading: p.heading, text: p.lines.join('\n').trim() })).filter((p) => p.text);
 }
 
-function getGuide(index, readGuide, { slug, section }) {
+async function getGuide(index, readGuide, { slug, section }) {
   const g = lookup(index).guides.get(String(slug || '').toLowerCase());
   if (!g) throw new Error(`unknown guide "${slug}". Call list_guides for valid slugs.`);
-  const md = readGuide(g.slug);
+  const md = await readGuide(g.slug);
   if (md == null) throw new Error(`guide "${g.slug}" is listed but its file is missing`);
   const parts = splitSections(md);
   if (section === 'all') return { text: md };

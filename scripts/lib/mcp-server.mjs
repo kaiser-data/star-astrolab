@@ -42,7 +42,7 @@ export function createMcpServer({ getIndex, readGuide }) {
           if (!tool) return err(id, -32602, `Unknown tool: ${params.name}`);
           const index = await getIndex();
           try {
-            const result = tool.run(index, readGuide, params.arguments || {});
+            const result = await tool.run(index, readGuide, params.arguments || {});
             const text = typeof result.text === 'string' && Object.keys(result).length === 1 ? result.text : JSON.stringify(result);
             return ok(id, { content: [{ type: 'text', text }], isError: false });
           } catch (e) {

@@ -120,9 +120,16 @@ LLM calls (so it costs nothing per call) and is read-only.
 ```bash
 # Claude Code: hosted
 claude mcp add --transport http astrolab https://star-astrolab.vercel.app/api/mcp
-# Claude Code: local, from this checkout (works offline, sees unpublished changes)
-claude mcp add astrolab-local -- node "$PWD/scripts/mcp-stdio.mjs"
+# Claude Code: local stdio server (npx package from kaiser-data/astrolab-mcp)
+claude mcp add astrolab -- npx -y github:kaiser-data/astrolab-mcp
+# …reading this checkout instead of the site (offline, sees unpublished changes)
+claude mcp add astrolab-local -e ASTROLAB_DIR="$PWD" -- npx -y github:kaiser-data/astrolab-mcp
 ```
+
+The stdio server and the tool logic live in
+[astrolab-mcp](https://github.com/kaiser-data/astrolab-mcp).
+`scripts/lib/agent-tools.mjs` and `mcp-server.mjs` here are vendored copies for
+the hosted endpoint: change them there and copy them over.
 
 In Claude.ai or Claude Desktop, add the URL as a custom connector.
 

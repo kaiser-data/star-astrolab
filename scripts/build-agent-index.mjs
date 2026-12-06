@@ -138,6 +138,7 @@ instead of guessing repo names.
 
 - Endpoint: \`${SITE}/api/mcp\` (MCP Streamable HTTP, stateless, no auth)
 - Claude Code: \`claude mcp add --transport http astrolab ${SITE}/api/mcp\`
+- Local stdio server: \`npx -y github:kaiser-data/astrolab-mcp\` (https://github.com/kaiser-data/astrolab-mcp)
 - Claude.ai / Claude Desktop: Settings → Connectors → Add custom connector → paste the endpoint
 - Tools: \`find_tool\` (best pick per task), \`check_dependencies\` (maintenance risk for a list of repos),
   \`get_repo\` (metrics, risk, alternatives, guides), \`search_repos\`, \`list_guides\`, \`get_guide\` (by section)

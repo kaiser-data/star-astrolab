@@ -1,12 +1,11 @@
-// End-to-end test of the Astrolab agent connector: spawns the stdio server, speaks
-// MCP to it, and checks every tool against the local data. Also checks the HTTP
-// handler (api/mcp.mjs) in-process.
+// End-to-end test of the hosted Astrolab connector: speaks MCP to the server core
+// over the real local data, then checks the HTTP handler (api/mcp.mjs) in-process.
+// The stdio/npx server lives in kaiser-data/astrolab-mcp.
 // Usage: node scripts/test-mcp.mjs   (needs public/data/agent-index.json: npm run agent-index)
 
-import { spawn } from 'node:child_process';
-import { createInterface } from 'node:readline';
 import { readFileSync } from 'node:fs';
 import { parseTaskRankings, normaliseRepoRef } from './lib/agent-tools.mjs';
+import { createMcpServer } from './lib/mcp-server.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -31,22 +30,13 @@ ok('index has repos, guides and task rows', index.repos.length > 1000 && index.g
   `${index.repos.length} repos, ${index.guides.length} guides, ${index.tasks.length} tasks`);
 ok('every guide with a ranking table yields rows', new Set(index.tasks.map((t) => t.guide)).size >= 20, `${new Set(index.tasks.map((t) => t.guide)).size} guides`);
 
-console.log('== stdio server ==');
-const child = spawn(process.execPath, ['scripts/mcp-stdio.mjs'], { stdio: ['pipe', 'pipe', 'inherit'] });
-const pending = new Map();
-createInterface({ input: child.stdout }).on('line', (l) => {
-  const m = JSON.parse(l);
-  pending.get(m.id)?.(m);
-  pending.delete(m.id);
+console.log('== MCP server over the real data (in-process, same core as /api/mcp) ==');
+const server = createMcpServer({
+  getIndex: () => index,
+  readGuide: (slug) => { try { return readFileSync(`public/reports/${slug}.md`, 'utf8'); } catch { return null; } },
 });
 let nextId = 1;
-const rpc = (method, params) =>
-  new Promise((resolve, reject) => {
-    const id = nextId++;
-    pending.set(id, resolve);
-    child.stdin.write(JSON.stringify({ jsonrpc: '2.0', id, method, params }) + '\n');
-    setTimeout(() => reject(new Error(`timeout: ${method}`)), 5000);
-  });
+const rpc = async (method, params) => server.handleMessage({ jsonrpc: '2.0', id: nextId++, method, params });
 const call = async (name, args) => {
   const r = await rpc('tools/call', { name, arguments: args });
   const text = r.result?.content?.[0]?.text ?? '';
@@ -59,7 +49,7 @@ try {
   const init = await rpc('initialize', { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'test', version: '0' } });
   ok('initialize echoes protocol', init.result?.protocolVersion === '2025-06-18');
   ok('initialize has instructions', /find_tool/.test(init.result?.instructions || ''));
-  child.stdin.write(JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) + '\n');
+  ok('notification gets no reply', (await server.handleMessage({ jsonrpc: '2.0', method: 'notifications/initialized' })) === null);
 
   const list = await rpc('tools/list', {});
   const names = list.result.tools.map((t) => t.name);
@@ -97,9 +87,7 @@ try {
   const unknown = await rpc('nope/method', {});
   ok('unknown method → -32601', unknown.error?.code === -32601);
 } catch (e) {
-  ok('stdio session', false, e.message);
-} finally {
-  child.kill();
+  ok('MCP session', false, e.message);
 }
 
 console.log('== HTTP handler ==');

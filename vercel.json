@@ -9,6 +9,10 @@
     "api/ask.mjs": {
       "includeFiles": "public/data/graph-context.json",
       "maxDuration": 60
+    },
+    "api/mcp.mjs": {
+      "includeFiles": "{public/data/agent-index.json,public/reports/*.md}",
+      "maxDuration": 15
     }
   },
   "rewrites": [

@@ -83,6 +83,7 @@ jobs:
         run: |
           set -o pipefail
           python3 scripts/reports/build_index.py | tee build.log
+          node scripts/build-agent-index.mjs
           {
             echo "drift<<DRIFT_EOF"
             grep -E '^  ⚠ .*WARNING' build.log | sed 's/^  ⚠ /- /' || true
@@ -93,7 +94,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898270+github-actions[bot]@users.noreply.github.com"
-          git add data/ public/data/ public/reports/ reports/ src/data/sample-all.json
+          git add data/ public/data/ public/reports/ public/llms.txt reports/ src/data/sample-all.json
           if git diff --cached --quiet; then
             echo "No changes — dataset already current."
           else

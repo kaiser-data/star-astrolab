@@ -1,25 +1,35 @@
 # GitHub Astrolab
 
-> A hand-curated map of ~2,600 open-source GitHub projects, each scored for health and
+> A hand-curated map of ~3,000 open-source GitHub projects, each scored for health and
 > lifecycle (Hot, Rising, Classic, Mature, Declining, Abandoned), linked by similarity,
-> and summarised in field guides that rank the best project for each job.
-> Everything below is static, free to fetch, and refreshed weekly. No key needed.
+> and summarised in 37 field guides that rank the best project for each job.
+> Everything below is free to use, needs no key, and is refreshed weekly.
 
 Use it when you need to pick a library or tool, check whether a dependency is still
 maintained, or ground a recommendation in projects a human has already vetted,
 instead of guessing repo names.
 
+## Connector (MCP), the easiest way in
+
+- Endpoint: `https://star-astrolab.vercel.app/api/mcp` (MCP Streamable HTTP, stateless, no auth)
+- Claude Code: `claude mcp add --transport http astrolab https://star-astrolab.vercel.app/api/mcp`
+- Local stdio server: `npx -y github:kaiser-data/astrolab-mcp` (https://github.com/kaiser-data/astrolab-mcp)
+- Claude.ai / Claude Desktop: Settings → Connectors → Add custom connector → paste the endpoint
+- Tools: `find_tool` (best pick per task), `check_dependencies` (maintenance risk for a list of repos),
+  `get_repo` (metrics, risk, alternatives, guides), `search_repos`, `list_guides`, `get_guide` (by section)
+
 ## Field guides (Markdown)
 
 - [Guide index](https://star-astrolab.vercel.app/reports/index.json): every guide with slug, title, category, summary, tool count and top tools. Fetch this first.
 - Each guide: `https://star-astrolab.vercel.app/reports/<slug>.md` (plain Markdown). Most have a "Task rankings" table (first, second, third pick per task, with evidence) and a "Maintenance & risk" section.
-- Example: [Agent Skills — how to write, measure, slim down and secure them](https://star-astrolab.vercel.app/reports/agent-skills.md)
-- Example: [RAG tooling](https://star-astrolab.vercel.app/reports/rag-tooling.md)
+- Example: [Agent Skills — How to Write, Measure, Slim Down and Secure Them](https://star-astrolab.vercel.app/reports/agent-skills.md)
+- Example: [RAG (Retrieval-Augmented Generation) Tooling — Landscape Report](https://star-astrolab.vercel.app/reports/rag-tooling.md)
 
 ## Project data (JSON)
 
+- [Agent index](https://star-astrolab.vercel.app/data/agent-index.json): one compact file (2.1 MB) with every repo's metrics, license, most similar repos and the guides that mention it, plus all 331 task-ranking rows. Prefer this over graph.json.
 - [Graph](https://star-astrolab.vercel.app/data/graph.json): `nodes[]` with `full_name`, `description`, `stars`, `topics`, `lifecycle_stage`, `health_score` (0–100), `bus_factor`, `commits_90d`, `unique_authors_90d`, `days_since_push`, `community`, `pagerank`, `url`; `links[]` with `source`, `target`, `weight`, `shared_topics`, `shared_authors`; `communities[]`.
-- [Community summary](https://star-astrolab.vercel.app/data/graph-context.json): a compact overview of the 39 clusters, sized for a prompt.
+- [Community summary](https://star-astrolab.vercel.app/data/graph-context.json): a compact overview of the 49 clusters, sized for a prompt.
 
 ## Build recipes (Markdown)
 
@@ -28,10 +38,10 @@ instead of guessing repo names.
 
 ## How to use it
 
-1. To pick a tool for a task: read `reports/index.json`, open the guide whose title matches the field, read its "Task rankings" table.
-2. Before adding a dependency: look up its `full_name` in `data/graph.json`; treat `Declining` / `Abandoned`, a low `health_score`, or `bus_factor` 1 as a warning to report to the user.
-3. To find alternatives: follow `links[]` from that node; higher `weight` means more similar.
-4. Cite the guide or repo URL you used. Numbers inside guides are point-in-time and partly quoted from each project's own README.
+1. To pick a tool for a task: call `find_tool`, or read `reports/index.json`, open the guide whose title matches the field and read its "Task rankings" table.
+2. Before adding a dependency: call `check_dependencies`, or look up its `full_name` in the agent index. Treat `Declining` / `Abandoned`, `archived`, a low health score, or `bus_factor` 1 as a warning to report to the user.
+3. To find alternatives: use `related` in the agent index (or `links[]` in graph.json); a higher weight means more similar.
+4. Cite the guide or repo URL you used. Numbers inside guides are point-in-time and partly quoted from each project's own README. A repo missing from Astrolab is not vetted, which says nothing about its quality.
 
 ## Source
 

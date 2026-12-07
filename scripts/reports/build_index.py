@@ -66,6 +66,7 @@ GENERATORS = [
     "agent_threats.py",
     "knowledge_graphs.py",
     "ship_and_operate.py",
+    "learning_ai_engineering.py",
 ]
 
 def run_generators():

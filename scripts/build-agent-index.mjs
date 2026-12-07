@@ -63,6 +63,8 @@ for (const g of guideIndex.reports) {
     tool_count: g.tool_count ?? null,
     top_tools: (g.top_tools || []).slice(0, 5).map((t) => t.name),
     url: `${SITE}/reports/${g.slug}.md`,
+    // Set by learning guides: which repos are teaching material, and whether it dates.
+    ...(g.learning ? { learning: g.learning } : {}),
   });
   for (const m of md.matchAll(/\b([A-Za-z0-9][\w.-]*\/[\w.-]*[A-Za-z0-9_])\b/g)) {
     const name = m[1];

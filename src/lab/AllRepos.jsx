@@ -3,29 +3,48 @@ import { useGraph, STAGE_COLOR } from './GraphProvider';
 
 const ALL_STAGES = ['Hot', 'Rising', 'Classic', 'Mature', 'Declining', 'Abandoned'];
 
+// Searchable text for one project, built once per dataset.
+function haystackOf(r) {
+  return [
+    r.full_name,
+    r.description,
+    (r.topics ?? []).join(' '),
+    r.one_liner,
+    r.primary_language,
+    (r.audience ?? []).join(' '),
+    (r.domain_tags ?? []).join(' '),
+    (r.key_concepts ?? []).join(' '),
+  ].filter(Boolean).join(' ').toLowerCase();
+}
+
 export default function AllRepos({ onSelect }) {
   const { status, nodes = [] } = useGraph();
   const [q, setQ] = useState('');
   const [stages, setStages] = useState(new Set(ALL_STAGES));
   const [sortKey, setSortKey] = useState('stars');
+  const [lang, setLang] = useState('');
+
+  // Languages with their project counts, most common first.
+  const languages = useMemo(() => {
+    const counts = new Map();
+    for (const r of nodes) if (r.primary_language) counts.set(r.primary_language, (counts.get(r.primary_language) ?? 0) + 1);
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, [nodes]);
+  const haystacks = useMemo(() => new Map(nodes.map((r) => [r.id, haystackOf(r)])), [nodes]);
 
   const repos = useMemo(() => (status === 'ready' ? nodes : []), [status, nodes]);
 
   const filtered = useMemo(() => {
     const ql = q.trim().toLowerCase();
-    let list = repos.filter((r) => stages.has(r.lifecycle_stage));
-    if (ql) {
+    // Every word must appear somewhere (name, description, subjects, language…),
+    // not necessarily next to each other: "voice transcription" finds a project
+    // with "voice" in its description and "transcription" in its topics.
+    const words = ql.split(/\s+/).filter(Boolean);
+    let list = repos.filter((r) => stages.has(r.lifecycle_stage) && (!lang || r.primary_language === lang));
+    if (words.length) {
       list = list.filter((r) => {
-        const haystack = [
-          r.full_name,
-          r.description,
-          (r.topics ?? []).join(' '),
-          r.one_liner,
-          (r.audience ?? []).join(' '),
-          (r.domain_tags ?? []).join(' '),
-          (r.key_concepts ?? []).join(' '),
-        ].filter(Boolean).join(' ').toLowerCase();
-        return haystack.includes(ql);
+        const h = haystacks.get(r.id) ?? '';
+        return words.every((w) => h.includes(w));
       });
     }
     list.sort((a, b) => {
@@ -40,8 +59,21 @@ export default function AllRepos({ onSelect }) {
         default: return b.stars - a.stars;
       }
     });
+    if (ql) {
+      // Name matches first: exact repo or owner/repo, then the query inside the name.
+      const rank = (r) => {
+        const name = r.full_name.toLowerCase();
+        if (name === ql || name.split('/')[1] === ql) return 0;
+        if (name.includes(ql)) return 1;
+        return 2;
+      };
+      list = list.map((r, i) => [rank(r), i, r]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).map((x) => x[2]);
+    }
     return list;
-  }, [repos, q, stages, sortKey]);
+  }, [repos, q, stages, lang, sortKey, haystacks]);
+
+  const filtersActive = q || lang || stages.size !== ALL_STAGES.length;
+  const clearAll = () => { setQ(''); setLang(''); setStages(new Set(ALL_STAGES)); };
 
   const toggleStage = (s) => {
     setStages((prev) => {
@@ -60,10 +92,21 @@ export default function AllRepos({ onSelect }) {
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search by name, description or subject…"
+          aria-label="Search projects"
           className="flex-1 min-w-[260px] px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700 focus:outline-none focus:border-blue-500"
         />
         <select
+          value={lang}
+          onChange={(e) => setLang(e.target.value)}
+          aria-label="Programming language"
+          className="px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700"
+        >
+          <option value="">All languages</option>
+          {languages.map(([l, n]) => <option key={l} value={l}>{l} ({n})</option>)}
+        </select>
+        <select
           value={sortKey}
+          aria-label="Sort order"
           onChange={(e) => setSortKey(e.target.value)}
           className="px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700"
         >
@@ -103,9 +146,20 @@ export default function AllRepos({ onSelect }) {
         </button>
       </div>
 
-      <div className="text-xs text-gray-400 mb-3">
-        {filtered.length} of {repos.length} repos · click any to open detail
+      <div className="text-xs text-gray-400 mb-3 flex items-center gap-3">
+        <span aria-live="polite">{filtered.length.toLocaleString('en-US')} of {repos.length.toLocaleString('en-US')} projects · click any to open it</span>
+        {filtersActive && filtered.length > 0 && (
+          <button onClick={clearAll} className="text-blue-400 hover:text-blue-300 underline">clear filters</button>
+        )}
       </div>
+
+      {filtered.length === 0 && (
+        <div className="bg-gray-900 border border-gray-700 rounded-lg p-6 text-center">
+          <p className="text-gray-200 mb-1">No projects match{q ? <> “{q.trim()}”</> : null}{lang ? <> in {lang}</> : null}.</p>
+          <p className="text-gray-400 text-sm mb-4">Try fewer words, another language, or more stages of life.</p>
+          <button onClick={clearAll} className="px-4 py-2 bg-white hover:bg-gray-200 rounded-md text-sm font-medium text-black">Clear search and filters</button>
+        </div>
+      )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3 max-h-[60vh] overflow-y-auto overscroll-contain pr-2 layer">
         {filtered.map((r) => (
@@ -124,10 +178,10 @@ export default function AllRepos({ onSelect }) {
             <div className="text-xs text-gray-400 mt-1 line-clamp-2">{r.one_liner ?? r.description}</div>
             <div className="flex flex-wrap gap-3 mt-2 text-xs text-gray-500">
               <span>★ {r.stars?.toLocaleString()}</span>
-              <span>health {r.health_score}</span>
-              <span>a90 {r.unique_authors_90d}</span>
-              <span>c90 {r.commits_90d}</span>
-              {r.language && <span className="text-gray-400">{r.language}</span>}
+              <span>Health {r.health_score}/100</span>
+              <span title="Different people who changed the code in the last 90 days">{r.unique_authors_90d} contributors (90 days)</span>
+              <span title="Changes to the code in the last 90 days">{r.commits_90d} commits (90 days)</span>
+              {r.primary_language && <span className="text-gray-400">{r.primary_language}</span>}
             </div>
           </button>
         ))}

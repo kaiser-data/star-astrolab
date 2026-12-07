@@ -52,12 +52,51 @@ function MetricRow({ label, a, b, fmt = (x) => x }) {
   );
 }
 
-export default function Comparator({ initialA, initialB }) {
+// A text box that suggests project names as you type (native <datalist>, so it
+// stays keyboard- and screen-reader-friendly). It only commits a value once the
+// text is an exact project name, so a half-typed name never shows a comparison.
+function ProjectPicker({ id, label, value, onChange, names, nameSet }) {
+  const [text, setText] = useState(value);
+  React.useEffect(() => { setText(value); }, [value]);
+  return (
+    <label className="block">
+      <span className="block text-xs text-gray-400 mb-1">{label}</span>
+      <input
+        id={id}
+        list="compare-project-names"
+        value={text}
+        placeholder="Type to search, e.g. ollama"
+        autoComplete="off"
+        spellCheck={false}
+        onChange={(e) => {
+          const t = e.target.value;
+          setText(t);
+          if (nameSet.has(t)) onChange(t);
+          else if (!t) onChange('');
+        }}
+        className="w-full px-3 py-2 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:border-blue-500"
+      />
+      {text && !nameSet.has(text) && (
+        <span className="block text-[11px] text-gray-500 mt-1">
+          {names.some((n) => n.toLowerCase().includes(text.toLowerCase())) ? 'Pick a project from the suggestions.' : 'No project by that name.'}
+        </span>
+      )}
+    </label>
+  );
+}
+
+export default function Comparator({ initialA, initialB, onPairChange }) {
   const { status, nodes = [], links = [] } = useGraph();
   const repoOptions = useMemo(() => (status === 'ready' ? nodes.map(n => n.full_name).sort() : []), [status, nodes]);
 
+  const nameSet = useMemo(() => new Set(repoOptions), [repoOptions]);
   const [a, setA] = useState(initialA ?? '');
   const [b, setB] = useState(initialB ?? '');
+  // Keep the URL in step with the pair on screen, so a copied link reopens it.
+  const pick = (which, v) => {
+    if (which === 'a') setA(v); else setB(v);
+    onPairChange?.(which === 'a' ? v : a, which === 'b' ? v : b);
+  };
   React.useEffect(() => { if (initialA) setA(initialA); }, [initialA]);
   React.useEffect(() => { if (initialB) setB(initialB); }, [initialB]);
 
@@ -77,14 +116,11 @@ export default function Comparator({ initialA, initialB }) {
     <div className="bg-gray-800 rounded-lg p-5">
       <h2 className="text-xl font-bold text-white mb-3">Compare two projects</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-5">
-        <select value={a} onChange={(e) => setA(e.target.value)} className="px-3 py-2 bg-gray-700 text-white rounded-lg border border-gray-600">
-          <option value="">Pick the first project…</option>
-          {repoOptions.map((n) => <option key={n} value={n}>{n}</option>)}
-        </select>
-        <select value={b} onChange={(e) => setB(e.target.value)} className="px-3 py-2 bg-gray-700 text-white rounded-lg border border-gray-600">
-          <option value="">Pick the second project…</option>
-          {repoOptions.map((n) => <option key={n} value={n}>{n}</option>)}
-        </select>
+        <ProjectPicker id="compare-a" label="First project" value={a} onChange={(v) => pick('a', v)} names={repoOptions} nameSet={nameSet} />
+        <ProjectPicker id="compare-b" label="Second project" value={b} onChange={(v) => pick('b', v)} names={repoOptions} nameSet={nameSet} />
+        <datalist id="compare-project-names">
+          {repoOptions.map((n) => <option key={n} value={n} />)}
+        </datalist>
       </div>
       {!result && <div className="text-gray-500 text-sm">Pick two different projects to compare.</div>}
       {result && (
@@ -96,7 +132,7 @@ export default function Comparator({ initialA, initialB }) {
           </div>
           <MetricRow label="Stars" a={result.a.stars} b={result.b.stars} fmt={(x) => x?.toLocaleString()} />
           <MetricRow label="Stage of life" a={result.a.lifecycle_stage} b={result.b.lifecycle_stage} />
-          <MetricRow label="Health" a={result.a.health_score} b={result.b.health_score} />
+          <MetricRow label="Health" a={result.a.health_score} b={result.b.health_score} fmt={(x) => `${x}/100`} />
           <MetricRow label="Age (days)" a={result.a.age_days} b={result.b.age_days} fmt={(x) => x?.toLocaleString()} />
           <MetricRow label="Days since last update" a={result.a.days_since_push} b={result.b.days_since_push} />
           <MetricRow label="Changes, last 3 months" a={result.a.commits_90d} b={result.b.commits_90d} />

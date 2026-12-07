@@ -478,6 +478,8 @@ write_meta(META_OUT, {
     "summary": (f"{len(present)} courses, books and from-scratch repos ({fmt_int(total_stars)}★) "
                 "for learning AI engineering — foundations, how LLMs work, building with LLMs, "
                 "agents, coding agents and production — with a starting point for each goal."),
+    # Lets the agent connector judge these as teaching material, not as dependencies.
+    "learning": {n: "finished" if n in TIMELESS else "evolving" for n in present},
     "tool_count": len(present),
     "total_stars": total_stars,
     "categories": {c: len(cats.get(c, [])) for c in STAGE_ORDER},

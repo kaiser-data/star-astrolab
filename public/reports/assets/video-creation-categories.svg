@@ -13,23 +13,23 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Tools per category</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Narration (TTS)</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">11</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">10</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Generated b-roll</text>
-<path d="M244,67 h277.5 q4,0 4,4 v10 q0,4 -4,4 h-277.5 z" class="bar"/>
-<text x="531.5" y="76.0" class="val" dominant-baseline="central">9</text>
+<path d="M244,67 h305.6 q4,0 4,4 v10 q0,4 -4,4 h-305.6 z" class="bar"/>
+<text x="559.6" y="76.0" class="val" dominant-baseline="central">9</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">Edit &amp; render</text>
-<path d="M244,94 h277.5 q4,0 4,4 v10 q0,4 -4,4 h-277.5 z" class="bar"/>
-<text x="531.5" y="103.0" class="val" dominant-baseline="central">9</text>
+<path d="M244,94 h305.6 q4,0 4,4 v10 q0,4 -4,4 h-305.6 z" class="bar"/>
+<text x="559.6" y="103.0" class="val" dominant-baseline="central">9</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">Agentic pipeline</text>
-<path d="M244,121 h246.2 q4,0 4,4 v10 q0,4 -4,4 h-246.2 z" class="bar"/>
-<text x="500.2" y="130.0" class="val" dominant-baseline="central">8</text>
+<path d="M244,121 h271.2 q4,0 4,4 v10 q0,4 -4,4 h-271.2 z" class="bar"/>
+<text x="525.2" y="130.0" class="val" dominant-baseline="central">8</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">Real footage</text>
-<path d="M244,148 h121.1 q4,0 4,4 v10 q0,4 -4,4 h-121.1 z" class="bar"/>
-<text x="375.1" y="157.0" class="val" dominant-baseline="central">4</text>
+<path d="M244,148 h133.6 q4,0 4,4 v10 q0,4 -4,4 h-133.6 z" class="bar"/>
+<text x="387.6" y="157.0" class="val" dominant-baseline="central">4</text>
 <text x="236" y="184.0" class="lbl" text-anchor="end" dominant-baseline="central">Listening &amp; QA</text>
-<path d="M244,175 h121.1 q4,0 4,4 v10 q0,4 -4,4 h-121.1 z" class="bar"/>
-<text x="375.1" y="184.0" class="val" dominant-baseline="central">4</text>
+<path d="M244,175 h133.6 q4,0 4,4 v10 q0,4 -4,4 h-133.6 z" class="bar"/>
+<text x="387.6" y="184.0" class="val" dominant-baseline="central">4</text>
 <text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">Music &amp; sound</text>
-<path d="M244,202 h89.8 q4,0 4,4 v10 q0,4 -4,4 h-89.8 z" class="bar"/>
-<text x="343.8" y="211.0" class="val" dominant-baseline="central">3</text>
+<path d="M244,202 h99.2 q4,0 4,4 v10 q0,4 -4,4 h-99.2 z" class="bar"/>
+<text x="353.2" y="211.0" class="val" dominant-baseline="central">3</text>
 </svg>

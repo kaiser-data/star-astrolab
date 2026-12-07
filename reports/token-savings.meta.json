@@ -3,9 +3,9 @@
   "title": "Token-Savings & Context-Efficiency Tooling",
   "file": "token-savings.md",
   "category": "AI / Efficiency",
-  "summary": "15 token-savings tools (541,606\u2605), organized by workload \u2014 coding agents/codebases, generation/prompting, retrieval/RAG, long-running memory, and model-level. Includes a stacking guide and risk flags.",
+  "summary": "15 token-savings tools (543,802\u2605), organized by workload \u2014 coding agents/codebases, generation/prompting, retrieval/RAG, long-running memory, and model-level. Includes a stacking guide and risk flags.",
   "tool_count": 15,
-  "total_stars": 541606,
+  "total_stars": 543802,
   "categories": {
     "Coding": 8,
     "Generation": 1,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "JuliusBrussee/caveman",
-      "stars": 124715
+      "stars": 125406
     },
     {
       "name": "thedotmack/claude-mem",
-      "stars": 121604
+      "stars": 122122
     },
     {
       "name": "rtk-ai/rtk",
-      "stars": 88711
+      "stars": 89032
     },
     {
       "name": "colbymchenry/codegraph",
-      "stars": 79502
+      "stars": 79741
     },
     {
       "name": "mksglu/context-mode",
-      "stars": 34724
+      "stars": 35015
     }
   ],
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-07T17:50:33.275Z",
+  "generated": "2026-12-07",
   "generator": "scripts/reports/token_savings.py",
-  "created": "2026-05-31"
+  "created": "2026-12-07"
 }

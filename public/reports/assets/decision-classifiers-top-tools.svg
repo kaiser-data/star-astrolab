@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">BoundaryML/baml</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">9,616</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">9,650</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">guardrails-ai/guardrails</text>
-<path d="M244,67 h270.2 q4,0 4,4 v10 q0,4 -4,4 h-270.2 z" class="bar"/>
-<text x="524.2" y="76.0" class="val" dominant-baseline="central">7,664</text>
+<path d="M244,67 h269.6 q4,0 4,4 v10 q0,4 -4,4 h-269.6 z" class="bar"/>
+<text x="523.6" y="76.0" class="val" dominant-baseline="central">7,675</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">NVIDIA-NeMo/Guardrails</text>
 <path d="M244,94 h269.0 q4,0 4,4 v10 q0,4 -4,4 h-269.0 z" class="bar"/>
-<text x="523.0" y="103.0" class="val" dominant-baseline="central">7,632</text>
+<text x="523.0" y="103.0" class="val" dominant-baseline="central">7,658</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">mizorewww/laya-mlx</text>
-<path d="M244,121 h251.5 q4,0 4,4 v10 q0,4 -4,4 h-251.5 z" class="bar"/>
-<text x="505.5" y="130.0" class="val" dominant-baseline="central">7,142</text>
+<path d="M244,121 h250.7 q4,0 4,4 v10 q0,4 -4,4 h-250.7 z" class="bar"/>
+<text x="504.7" y="130.0" class="val" dominant-baseline="central">7,146</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">katanemo/plano</text>
-<path d="M244,148 h251.1 q4,0 4,4 v10 q0,4 -4,4 h-251.1 z" class="bar"/>
-<text x="505.1" y="157.0" class="val" dominant-baseline="central">7,132</text>
+<path d="M244,148 h250.5 q4,0 4,4 v10 q0,4 -4,4 h-250.5 z" class="bar"/>
+<text x="504.5" y="157.0" class="val" dominant-baseline="central">7,138</text>
 </svg>

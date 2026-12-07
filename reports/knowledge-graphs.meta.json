@@ -3,9 +3,9 @@
   "title": "Knowledge Graphs & Ontologies for AI \u2014 Landscape & Task Rankings",
   "file": "knowledge-graphs.md",
   "category": "AI / RAG",
-  "summary": "39 knowledge-graph and ontology tools (711,809\u2605) in six layers \u2014 code graphs for coding agents, GraphRAG, graph memory, ontologies, graph databases and data catalogs \u2014 ranked per task.",
+  "summary": "39 knowledge-graph and ontology tools (715,350\u2605) in six layers \u2014 code graphs for coding agents, GraphRAG, graph memory, ontologies, graph databases and data catalogs \u2014 ranked per task.",
   "tool_count": 39,
-  "total_stars": 711809,
+  "total_stars": 715350,
   "categories": {
     "Code knowledge graph": 11,
     "GraphRAG & document-to-graph": 5,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "Graphify-Labs/graphify",
-      "stars": 156695
+      "stars": 158099
     },
     {
       "name": "Egonex-AI/Understand-Anything",
-      "stars": 95332
+      "stars": 95775
     },
     {
       "name": "colbymchenry/codegraph",
-      "stars": 79502
+      "stars": 79741
     },
     {
       "name": "DeusData/codebase-memory-mcp",
-      "stars": 49565
+      "stars": 49751
     },
     {
       "name": "HKUDS/LightRAG",
-      "stars": 41018
+      "stars": 41062
     }
   ],
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-07T17:50:33.275Z",
+  "generated": "2026-12-07",
   "generator": "scripts/reports/knowledge_graphs.py",
-  "created": "2026-12-05"
+  "created": "2026-12-07"
 }

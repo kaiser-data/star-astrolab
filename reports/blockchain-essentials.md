@@ -1,8 +1,8 @@
 # Blockchain Repos You Need to Know — A Field Guide
 
-> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges).
+> Derived from **kaiser-data**'s 3,074 starred repos (snapshot `2026-12-07T17:50:33.275Z`), cross-referenced with the repo-similarity graph (3,074 nodes / 10,306 edges).
 >
-> Generated 2026-12-06 by `scripts/reports/blockchain_essentials.py` (regenerate any time — no API cost).
+> Generated 2026-12-07 by `scripts/reports/blockchain_essentials.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/blockchain-essentials-top-tools.svg)
 
@@ -17,19 +17,19 @@ Ranked by a composite of momentum, 90-day commit velocity, lifecycle stage and r
 
 | Repo | Layer-fit | ★ | Lifecycle | Momentum (★/30d) | Commits (90d) |
 |---|---|---|---|---|---|
-| [eliza](https://github.com/elizaOS/eliza) | 🔥 AI × finance / trading | 19,952 | 🟢 Mature | 1,190 | 6,239 |
-| [nethermind](https://github.com/NethermindEth/nethermind) | Execution clients (nodes) | 1,632 | 🔵 Classic | 18 | 2,627 |
-| [ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 🔥 Agentic payments (x402) | 6,677 | 🔥 Hot | 1,636 | 325 |
-| [foundry](https://github.com/foundry-rs/foundry) | Dev toolkits | 10,798 | 🔵 Classic | 211 | 1,624 |
-| [agave](https://github.com/anza-xyz/agave) | Solana | 2,012 | 🟢 Mature | 101 | 1,215 |
-| [reth](https://github.com/paradigmxyz/reth) | Execution clients (nodes) | 5,871 | 🔵 Classic | 143 | 1,051 |
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 🔥 AI × finance / trading | 124,620 | 🟢 Mature | 11,210 | 241 |
-| [hardhat](https://github.com/NomicFoundation/hardhat) | Dev toolkits | 8,529 | 🔵 Classic | 101 | 825 |
+| [eliza](https://github.com/elizaOS/eliza) | 🔥 AI × finance / trading | 19,958 | 🟢 Mature | 1,189 | 6,791 |
+| [nethermind](https://github.com/NethermindEth/nethermind) | Execution clients (nodes) | 1,633 | 🔵 Classic | 18 | 2,647 |
+| [ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 🔥 Agentic payments (x402) | 6,677 | 🔥 Hot | 1,631 | 319 |
+| [foundry](https://github.com/foundry-rs/foundry) | Dev toolkits | 10,798 | 🔵 Classic | 211 | 1,637 |
+| [agave](https://github.com/anza-xyz/agave) | Solana | 2,011 | 🟢 Mature | 101 | 1,196 |
+| [reth](https://github.com/paradigmxyz/reth) | Execution clients (nodes) | 5,874 | 🔵 Classic | 143 | 1,061 |
+| [hardhat](https://github.com/NomicFoundation/hardhat) | Dev toolkits | 8,531 | 🔵 Classic | 101 | 866 |
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 🔥 AI × finance / trading | 125,704 | 🟢 Mature | 11,293 | 230 |
 
 **Two trends to watch:**
 
 1. **Agentic payments (x402).** `coinbase/x402` (payments over HTTP) + `ClawRouter` (USDC on Base & Solana) + `x402scan` — agent-to-agent stablecoin settlement, brand-new and accelerating. The most genuinely *novel* movement here.
-2. **Autonomous AI trading.** `TauricResearch/TradingAgents` (124,620★) and `HKUDS/AI-Trader` are high-momentum, and `elizaOS/eliza` ships at enormous velocity (6,239 commits/90d).
+2. **Autonomous AI trading.** `TauricResearch/TradingAgents` (125,704★) and `HKUDS/AI-Trader` are high-momentum, and `elizaOS/eliza` ships at enormous velocity (6,791 commits/90d).
 
 **Quiet but foundational:** Rust is taking over the client/tooling layer — `agave`, `reth`, `foundry` all show very high 90-day commit counts despite mature/low momentum. High build activity, not hype.
 
@@ -40,33 +40,33 @@ _What you write contracts in._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [solidity](https://github.com/argotorg/solidity) | 25,785 | 🔵 Classic | 84 | C++ | The Solidity compiler & language (ex ethereum/solidity). |
-| [vyper](https://github.com/vyperlang/vyper) | 5,189 | 🔵 Classic | 76 | Python | Pythonic contract language; security-minded alternative. |
+| [solidity](https://github.com/argotorg/solidity) | 25,782 (▼3) | 🔵 Classic | 84 | C++ | The Solidity compiler & language (ex ethereum/solidity). |
+| [vyper](https://github.com/vyperlang/vyper) | 5,188 (▼1) | 🔵 Classic | 78 | Python | Pythonic contract language; security-minded alternative. |
 
 ### Dev toolkits
 _Build, test, fuzz, deploy._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [foundry](https://github.com/foundry-rs/foundry) | 10,798 | 🔵 Classic | 84 | Rust | Forge/Cast/Anvil — the dominant Rust-based Solidity toolchain. |
-| [hardhat](https://github.com/NomicFoundation/hardhat) | 8,529 | 🔵 Classic | 78 | TypeScript | The established JS/TS dev environment. |
+| [foundry](https://github.com/foundry-rs/foundry) | 10,798 | 🔵 Classic | 90 | Rust | Forge/Cast/Anvil — the dominant Rust-based Solidity toolchain. |
+| [hardhat](https://github.com/NomicFoundation/hardhat) | 8,531 (▲2) | 🔵 Classic | 84 | TypeScript | The established JS/TS dev environment. |
 
 ### Contract libraries & standards
 _Don't reinvent ERC-20/721; reuse audited code._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,375 | 🔵 Classic | 79 | Solidity | The standard audited token/access/proxy library. |
-| [solmate](https://github.com/transmissions11/solmate) | 4,292 | ⚫ Abandoned | 6 | Solidity | Minimalist, modern contract primitives. |
-| [solady](https://github.com/Vectorized/solady) | 3,400 | 🟢 Mature | 48 | Solidity | Gas-optimized Solidity building blocks. |
+| [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,378 (▲3) | 🔵 Classic | 81 | Solidity | The standard audited token/access/proxy library. |
+| [solmate](https://github.com/transmissions11/solmate) | 4,291 (▼1) | ⚫ Abandoned | 6 | Solidity | Minimalist, modern contract primitives. |
+| [solady](https://github.com/Vectorized/solady) | 3,401 (▲1) | 🟢 Mature | 48 | Solidity | Gas-optimized Solidity building blocks. |
 
 ### Security & analysis
 _Catch bugs before mainnet._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [slither](https://github.com/crytic/slither) | 6,426 | 🟢 Mature | 50 | Python | The go-to static analyzer for contract vulnerabilities. |
-| [echidna](https://github.com/crytic/echidna) | 3,207 | 🔵 Classic | 72 | Haskell | Property-based fuzzer for smart contracts. |
+| [slither](https://github.com/crytic/slither) | 6,422 (▼4) | 🟢 Mature | 50 | Python | The go-to static analyzer for contract vulnerabilities. |
+| [echidna](https://github.com/crytic/echidna) | 3,208 (▲1) | 🔵 Classic | 72 | Haskell | Property-based fuzzer for smart contracts. |
 
 ### Client libraries (TS/JS)
 _Talk to chains from apps._
@@ -74,35 +74,35 @@ _Talk to chains from apps._
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
 | [ethers.js](https://github.com/ethers-io/ethers.js) | 8,728 | 🟢 Mature | 26 | TypeScript | The long-time standard JS/TS library. |
-| [wagmi](https://github.com/wevm/wagmi) | 6,772 | 🔵 Classic | 74 | TypeScript | React hooks for Ethereum (pairs with viem). |
-| [viem](https://github.com/wevm/viem) | 3,636 | 🔵 Classic | 85 | TypeScript | Modern, type-safe Ethereum client — default for new TS apps. |
-| [rainbowkit](https://github.com/rainbow-me/rainbowkit) | 2,836 | 🟢 Mature | 46 | MDX | Drop-in wallet-connection UX for dApps. |
+| [wagmi](https://github.com/wevm/wagmi) | 6,772 | 🔵 Classic | 75 | TypeScript | React hooks for Ethereum (pairs with viem). |
+| [viem](https://github.com/wevm/viem) | 3,634 (▼2) | 🔵 Classic | 85 | TypeScript | Modern, type-safe Ethereum client — default for new TS apps. |
+| [rainbowkit](https://github.com/rainbow-me/rainbowkit) | 2,836 | 🟢 Mature | 42 | MDX | Drop-in wallet-connection UX for dApps. |
 
 ### Execution clients (nodes)
 _The chain itself._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [go-ethereum](https://github.com/ethereum/go-ethereum) | 51,493 | 🔵 Classic | 99 | Go | geth — the reference Ethereum node (Go). |
-| [reth](https://github.com/paradigmxyz/reth) | 5,871 | 🔵 Classic | 90 | Rust | Modern, fast Rust client (rising alternative). |
-| [nethermind](https://github.com/NethermindEth/nethermind) | 1,632 | 🔵 Classic | 85 | C# | High-perf .NET client, strong on tooling. |
+| [go-ethereum](https://github.com/ethereum/go-ethereum) | 51,506 (▲13) | 🔵 Classic | 100 | Go | geth — the reference Ethereum node (Go). |
+| [reth](https://github.com/paradigmxyz/reth) | 5,874 (▲3) | 🔵 Classic | 90 | Rust | Modern, fast Rust client (rising alternative). |
+| [nethermind](https://github.com/NethermindEth/nethermind) | 1,633 (▲1) | 🔵 Classic | 85 | C# | High-perf .NET client, strong on tooling. |
 
 ### Oracles, AA & wallets
 _Price feeds, smart accounts, custody._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [chainlink](https://github.com/smartcontractkit/chainlink) | 8,251 | 🔵 Classic | 97 | Go | Price feeds you need to value positions. |
+| [chainlink](https://github.com/smartcontractkit/chainlink) | 8,249 (▼2) | 🔵 Classic | 98 | Go | Price feeds you need to value positions. |
 | [safe-smart-account](https://github.com/safe-fndn/safe-smart-account) | 2,196 | 🟢 Mature | 44 | TypeScript | Safe multisig — treasury/custody standard. |
-| [account-abstraction](https://github.com/eth-infinitism/account-abstraction) | 1,943 | 🟠 Declining | 13 | TypeScript | Reference ERC-4337 account-abstraction. |
+| [account-abstraction](https://github.com/eth-infinitism/account-abstraction) | 1,944 (▲1) | 🟠 Declining | 13 | TypeScript | Reference ERC-4337 account-abstraction. |
 
 ### Indexing & on-chain data
 _Turn raw chain state into queries._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [blockscout](https://github.com/blockscout/blockscout) | 4,786 | 🔵 Classic | 80 | Elixir | Open EVM explorer; exposes an MCP server for agents. |
-| [graph-node](https://github.com/graphprotocol/graph-node) | 3,169 | 🔵 Classic | 73 | Rust | The Graph — index chains into queryable subgraphs. |
+| [blockscout](https://github.com/blockscout/blockscout) | 4,787 (▲1) | 🔵 Classic | 80 | Elixir | Open EVM explorer; exposes an MCP server for agents. |
+| [graph-node](https://github.com/graphprotocol/graph-node) | 3,166 (▼3) | 🔵 Classic | 73 | Rust | The Graph — index chains into queryable subgraphs. |
 
 ### DeFi protocol references
 _Read the canonical contracts._
@@ -110,7 +110,7 @@ _Read the canonical contracts._
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
 | [v3-core](https://github.com/Uniswap/v3-core) | 5,073 | 🟢 Mature | 41 | TypeScript | The concentrated-liquidity AMM still everywhere. |
-| [v4-core](https://github.com/Uniswap/v4-core) | 2,560 | 🟢 Mature | 42 | Solidity | Latest AMM/DEX core (hooks). |
+| [v4-core](https://github.com/Uniswap/v4-core) | 2,559 (▼1) | 🟢 Mature | 42 | Solidity | Latest AMM/DEX core (hooks). |
 | [comet](https://github.com/compound-finance/comet) | 317 | 🟢 Mature | 23 | TypeScript | Compound III lending. |
 
 ### Solana
@@ -118,18 +118,18 @@ _The largest non-EVM L1._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [anchor](https://github.com/otter-sec/anchor) | 5,175 | 🔵 Classic | 95 | Rust | The standard Solana smart-contract framework. |
+| [anchor](https://github.com/otter-sec/anchor) | 5,174 (▼1) | 🔵 Classic | 95 | Rust | The standard Solana smart-contract framework. |
 | [solana-web3.js](https://github.com/solana-foundation/solana-web3.js) | 2,779 | 🔵 Classic | 80 | TypeScript | JS SDK for Solana. |
-| [agave](https://github.com/anza-xyz/agave) | 2,012 | 🟢 Mature | 97 | Rust | The Solana validator client. |
+| [agave](https://github.com/anza-xyz/agave) | 2,011 (▼1) | 🟢 Mature | 97 | Rust | The Solana validator client. |
 
 ### Zero-knowledge
 _Proofs, privacy, scaling._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [risc0](https://github.com/risc0/risc0) | 2,219 | 🔵 Classic | 65 | C++ | General-purpose zkVM. |
-| [sp1](https://github.com/succinctlabs/sp1) | 1,775 | 🔵 Classic | 81 | Rust | Performant RISC-V zkVM. |
-| [circom](https://github.com/iden3/circom) | 1,707 | 🟢 Mature | 43 | WebAssembly | Circuit compiler for zk-SNARKs. |
+| [risc0](https://github.com/risc0/risc0) | 2,222 (▲3) | 🔵 Classic | 65 | C++ | General-purpose zkVM. |
+| [sp1](https://github.com/succinctlabs/sp1) | 1,779 (▲4) | 🔵 Classic | 81 | Rust | Performant RISC-V zkVM. |
+| [circom](https://github.com/iden3/circom) | 1,708 (▲1) | 🟢 Mature | 43 | WebAssembly | Circuit compiler for zk-SNARKs. |
 
 ### 🔥 Agentic payments (x402)
 _AI agents settling on-chain — the breakout trend._
@@ -137,18 +137,18 @@ _AI agents settling on-chain — the breakout trend._
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
 | [ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 6,677 | 🔥 Hot | 85 | TypeScript | Agent LLM router with USDC payments on Base & Solana via x402. |
-| [x402scan](https://github.com/Merit-Systems/x402scan) | 405 | 🟢 Mature | 59 | TypeScript | x402 ecosystem explorer. |
-| [x402](https://github.com/coinbase/x402) | 188 | 🟠 Declining | 41 | TypeScript | The payments-over-HTTP protocol everyone's building on. |
+| [x402scan](https://github.com/Merit-Systems/x402scan) | 408 (▲3) | 🟢 Mature | 59 | TypeScript | x402 ecosystem explorer. |
+| [x402](https://github.com/coinbase/x402) | 189 (▲1) | 🟠 Declining | 41 | TypeScript | The payments-over-HTTP protocol everyone's building on. |
 
 ### 🔥 AI × finance / trading
 _Where crypto meets the agent stack._
 
 | Repo | ★ | Lifecycle | Health | Lang | Role |
 |---|---|---|---|---|---|
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124,620 | 🟢 Mature | 79 | TypeScript | Multi-agent LLM trading framework. |
-| [OpenBB](https://github.com/openbq-org/OpenBB) | 76,025 | 🔵 Classic | 79 | Python | Financial data platform 'for analysts, quants & AI agents'. |
-| [AI-Trader](https://github.com/HKUDS/AI-Trader) | 23,476 | 🟠 Declining | 21 | Python | Fully-automated agent-native trading. |
-| [eliza](https://github.com/elizaOS/eliza) | 19,952 | 🟢 Mature | 80 | Java | Crypto-native agent OS (wallet/chain plugins). |
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 125,704 (▲1,084) | 🟢 Mature | 79 | TypeScript | Multi-agent LLM trading framework. |
+| [OpenBB](https://github.com/openbq-org/OpenBB) | 76,137 (▲112) | 🔵 Classic | 78 | Python | Financial data platform 'for analysts, quants & AI agents'. |
+| [AI-Trader](https://github.com/HKUDS/AI-Trader) | 23,509 (▲33) | 🟠 Declining | 21 | Python | Fully-automated agent-native trading. |
+| [eliza](https://github.com/elizaOS/eliza) | 19,958 (▲6) | 🟢 Mature | 80 | TypeScript | Crypto-native agent OS (wallet/chain plugins). |
 
 ### Referenced but not in the live dataset
 
@@ -175,4 +175,4 @@ If you're ramping on EVM/DeFi development, in order:
 - **Curation is editorial** — the layer map is hand-built; inclusion means 'worth knowing', not 'exhaustive'. Repo names reflect post-redirect owners (e.g. `argotorg/solidity`, `otter-sec/anchor`, `safe-fndn/...`).
 - **Stars ≠ endorsement to run in production**, especially anything touching funds — audit first.
 
-<sub>Essential repos mapped: 37 across 13 layers · Snapshot: 2026-12-06T19:52:21.170Z · regenerate via scripts/reports/blockchain_essentials.py</sub>
+<sub>Essential repos mapped: 37 across 13 layers · Snapshot: 2026-12-07T17:50:33.275Z · regenerate via scripts/reports/blockchain_essentials.py</sub>

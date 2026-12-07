@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Genymobile/scrcpy</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">156,493</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">156,799</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Comfy-Org/ComfyUI</text>
-<path d="M244,67 h325.3 q4,0 4,4 v10 q0,4 -4,4 h-325.3 z" class="bar"/>
-<text x="579.3" y="76.0" class="val" dominant-baseline="central">149,821</text>
+<path d="M244,67 h325.9 q4,0 4,4 v10 q0,4 -4,4 h-325.9 z" class="bar"/>
+<text x="579.9" y="76.0" class="val" dominant-baseline="central">150,354</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">harry0703/MoneyPrinterTurbo</text>
-<path d="M244,94 h320.1 q4,0 4,4 v10 q0,4 -4,4 h-320.1 z" class="bar"/>
-<text x="574.1" y="103.0" class="val" dominant-baseline="central">147,458</text>
-<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">debpalash/VoiceStudio</text>
-<path d="M244,121 h264.8 q4,0 4,4 v10 q0,4 -4,4 h-264.8 z" class="bar"/>
-<text x="518.8" y="130.0" class="val" dominant-baseline="central">122,272</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">microsoft/playwright</text>
-<path d="M244,148 h219.6 q4,0 4,4 v10 q0,4 -4,4 h-219.6 z" class="bar"/>
-<text x="473.6" y="157.0" class="val" dominant-baseline="central">101,707</text>
+<path d="M244,94 h321.2 q4,0 4,4 v10 q0,4 -4,4 h-321.2 z" class="bar"/>
+<text x="575.2" y="103.0" class="val" dominant-baseline="central">148,223</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">microsoft/playwright</text>
+<path d="M244,121 h219.8 q4,0 4,4 v10 q0,4 -4,4 h-219.8 z" class="bar"/>
+<text x="473.8" y="130.0" class="val" dominant-baseline="central">102,014</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">OpenCut-app/OpenCut</text>
+<path d="M244,148 h215.5 q4,0 4,4 v10 q0,4 -4,4 h-215.5 z" class="bar"/>
+<text x="469.5" y="157.0" class="val" dominant-baseline="central">100,035</text>
 </svg>

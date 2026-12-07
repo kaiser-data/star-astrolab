@@ -1,8 +1,8 @@
 # Browser Automation for AI Agents — Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
+> Derived from **kaiser-data**'s 3,074 starred repos (snapshot `2026-12-07T17:50:33.275Z`), cross-referenced with the repo-similarity graph (3,074 nodes / 10,306 edges, 45 communities).
 >
-> Generated 2026-12-06 by `scripts/reports/browser_automation.py` (regenerate any time — no API cost).
+> Generated 2026-12-07 by `scripts/reports/browser_automation.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/browser-automation-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- **33 tools** in your stars (**1,316,657★** combined), in seven layers:
+- **33 tools** in your stars (**1,324,680★** combined), in seven layers:
   - **Browser engine & driver** (4): `playwright`, `lightpanda`, `obscura`, `moli`
   - **Agent control layer (MCP / CLI)** (7): `chrome-devtools-mcp`, `agent-browser`, `playwright-mcp`, `OpenCLI`, `mcp-chrome`, `pinchtab`, `dev-browser`
   - **LLM browser agent** (7): `browser-use`, `stagehand`, `skyvern`, `browser-use/web-ui`, `BrowserOS`, `nanobrowser`, `magentic-ui`
@@ -43,39 +43,39 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Scraping & crawling for LLMs | TypeScript | AGPL-3.0 | 216,234 | Mature | 71 | very active | 3d ago | 2.6y | 11 |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | LLM browser agent | Python | MIT | 122,701 | Mature | 79 | very active | 3d ago | 2.1y | 5 |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scraping & crawling for LLMs | Python | BSD-3-Clause | 107,859 | Mature | 80 | very active | 3d ago | 2.1y | 19 |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | Browser engine & driver | TypeScript | Apache-2.0 | 101,707 | Classic | 80 | very active | 3d ago | 7.1y | 12 |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Scraping & crawling for LLMs | Python | Apache-2.0 | 88,455 | Mature | 79 | very active | 6d ago | 2.6y | 8 |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Agent control layer (MCP / CLI) | TypeScript | Apache-2.0 | 60,362 | Hot | 89 | very active | 3d ago | 1.2y | 29 |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Agent control layer (MCP / CLI) | Rust | Apache-2.0 | 55,333 | Hot | 79 | very active | 3d ago | 11mo | 5 |
-| [cypress-io/cypress](https://github.com/cypress-io/cypress) | Testing & QA | TypeScript | MIT | 51,070 | Classic | 79 | very active | 3d ago | 11.8y | 8 |
-| [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Browser engine & driver | Zig | AGPL-3.0 | 42,870 | Classic | 79 | very active | 3d ago | 3.8y | 11 |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Agent control layer (MCP / CLI) | TypeScript | Apache-2.0 | 40,480 | Hot | 80 | very active | 5d ago | 1.7y | 8 |
-| [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) | Browser engine & driver | Rust | Apache-2.0 | 38,781 | Hot | 77 | very active | 3d ago | 7mo | 14 |
-| [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | Stealth & anti-bot | Python | MIT | 35,361 | Hot | 75 | very active | 3d ago | 9mo | 14 |
-| [trycua/cua](https://github.com/trycua/cua) | Computer use (beyond the browser) | Rust | MIT | 34,021 | Hot | 81 | very active | 3d ago | 1.8y | 6 |
-| [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Scraping & crawling for LLMs | Python | MIT | 33,050 | Mature | 71 | slowing | 2mo ago | 2.9y | 5 |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Agent control layer (MCP / CLI) | JavaScript | Apache-2.0 | 31,582 | Hot | 79 | very active | 29d ago | 8mo | 24 |
-| [apify/crawlee](https://github.com/apify/crawlee) | Scraping & crawling for LLMs | TypeScript | Apache-2.0 | 26,657 | Classic | 89 | very active | 3d ago | 10.3y | 24 |
-| [browserbase/stagehand](https://github.com/browserbase/stagehand) | LLM browser agent | TypeScript | MIT | 26,239 | Mature | 82 | very active | 3d ago | 2.7y | 10 |
-| [lexmount/moli](https://github.com/lexmount/moli) | Browser engine & driver | Rust | Apache-2.0 | 24,857 | Hot | 76 | very active | 3d ago | 3mo | 3 |
-| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | LLM browser agent | Python | AGPL-3.0 | 23,605 | Mature | 83 | very active | 3d ago | 2.8y | 6 |
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | Scraping & crawling for LLMs | TypeScript | MIT | 19,157 | Hot | 82 | very active | 3d ago | 1.9y | 16 |
-| [browser-use/web-ui](https://github.com/browser-use/web-ui) | LLM browser agent | Python | MIT | 16,675 | Declining | 40 | active | 7d ago | 1.9y | 1 |
-| [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) | Stealth & anti-bot | Python | MIT | 16,387 | Classic | 53 | active | 1mo ago | 6.5y | 5 |
-| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) | LLM browser agent | Rust | AGPL-3.0 | 14,567 | Hot | 84 | very active | 3d ago | 1.6y | 6 |
-| [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) | LLM browser agent | TypeScript | Apache-2.0 | 14,463 | Hot | 59 | very active | 13d ago | 1.9y | 3 |
-| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | Computer use (beyond the browser) | Python | Apache-2.0 | 13,106 | Mature | 77 | very active | 3d ago | 2.2y | 6 |
-| [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | Agent control layer (MCP / CLI) | TypeScript | MIT | 12,573 | Declining | 7 | stale | 11mo ago | 1.5y | 0 |
-| [pinchtab/pinchtab](https://github.com/pinchtab/pinchtab) | Agent control layer (MCP / CLI) | Go | MIT | 10,632 | Hot | 79 | very active | 12d ago | 9mo | 4 |
-| [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | LLM browser agent | Python | MIT | 10,135 | Declining | 48 | active | 4d ago | 1.6y | 1 |
-| [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | Agent control layer (MCP / CLI) | TypeScript | MIT | 6,764 | Mature | 61 | active | 1mo ago | 1.0y | 1 |
-| [microsoft/fara](https://github.com/microsoft/fara) | Computer use (beyond the browser) | Python | MIT | 6,263 | Declining | 27 | slowing | 2mo ago | 1.1y | 0 |
-| [antiwork/shortest](https://github.com/antiwork/shortest) | Testing & QA | TypeScript | MIT | 5,709 | Mature | 42 | active | 7d ago | 2.2y | 1 |
-| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | Testing & QA | TypeScript | Apache-2.0 | 5,248 | Hot | 98 | very active | 6d ago | 5mo | 40 |
-| [Anakin-Inc/anakin](https://github.com/Anakin-Inc/anakin) | Scraping & crawling for LLMs | Go | AGPL-3.0 | 3,754 | Declining | 27 | slowing | 3mo ago | 8mo | 0 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Scraping & crawling for LLMs | TypeScript | AGPL-3.0 | 217,907 (▲1,673) | Mature | 76 | very active | 0d ago | 2.6y | 12 |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | LLM browser agent | Python | MIT | 122,970 (▲269) | Mature | 79 | very active | 0d ago | 2.1y | 4 |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Scraping & crawling for LLMs | Python | BSD-3-Clause | 108,419 (▲560) | Mature | 80 | very active | 0d ago | 2.2y | 22 |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Browser engine & driver | TypeScript | Apache-2.0 | 102,014 (▲307) | Classic | 80 | very active | 0d ago | 7.1y | 12 |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Scraping & crawling for LLMs | Python | Apache-2.0 | 88,609 (▲154) | Mature | 79 | very active | 7d ago | 2.6y | 8 |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Agent control layer (MCP / CLI) | TypeScript | Apache-2.0 | 61,680 (▲1,318) | Hot | 94 | very active | 0d ago | 1.2y | 30 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Agent control layer (MCP / CLI) | Rust | Apache-2.0 | 55,798 (▲465) | Hot | 79 | very active | 0d ago | 11mo | 5 |
+| [cypress-io/cypress](https://github.com/cypress-io/cypress) | Testing & QA | TypeScript | MIT | 51,086 (▲16) | Classic | 80 | very active | 0d ago | 11.8y | 10 |
+| [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Browser engine & driver | Zig | AGPL-3.0 | 42,941 (▲71) | Classic | 84 | very active | 0d ago | 3.8y | 11 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Agent control layer (MCP / CLI) | TypeScript | Apache-2.0 | 40,676 (▲196) | Hot | 81 | very active | 0d ago | 1.7y | 8 |
+| [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) | Browser engine & driver | Rust | Apache-2.0 | 39,215 (▲434) | Hot | 78 | very active | 1d ago | 7mo | 6 |
+| [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | Stealth & anti-bot | Python | MIT | 35,611 (▲250) | Hot | 75 | very active | 2d ago | 9mo | 14 |
+| [trycua/cua](https://github.com/trycua/cua) | Computer use (beyond the browser) | Rust | MIT | 34,884 (▲863) | Hot | 81 | very active | 0d ago | 1.8y | 6 |
+| [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Scraping & crawling for LLMs | Python | MIT | 33,099 (▲49) | Mature | 68 | slowing | 2mo ago | 2.9y | 4 |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Agent control layer (MCP / CLI) | JavaScript | Apache-2.0 | 32,071 (▲489) | Hot | 83 | very active | 0d ago | 8mo | 32 |
+| [apify/crawlee](https://github.com/apify/crawlee) | Scraping & crawling for LLMs | TypeScript | Apache-2.0 | 26,702 (▲45) | Classic | 89 | very active | 0d ago | 10.3y | 26 |
+| [browserbase/stagehand](https://github.com/browserbase/stagehand) | LLM browser agent | TypeScript | MIT | 26,283 (▲44) | Mature | 82 | very active | 0d ago | 2.7y | 11 |
+| [lexmount/moli](https://github.com/lexmount/moli) | Browser engine & driver | Rust | Apache-2.0 | 24,970 (▲113) | Rising | 76 | very active | 0d ago | 3mo | 1 |
+| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | LLM browser agent | Python | AGPL-3.0 | 23,627 (▲22) | Mature | 84 | very active | 0d ago | 2.8y | 6 |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | Scraping & crawling for LLMs | TypeScript | MIT | 19,668 (▲511) | Hot | 82 | very active | 0d ago | 1.9y | 15 |
+| [browser-use/web-ui](https://github.com/browser-use/web-ui) | LLM browser agent | Python | MIT | 16,681 (▲6) | Declining | 40 | active | 7d ago | 1.9y | 1 |
+| [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) | Stealth & anti-bot | Python | MIT | 16,425 (▲38) | Classic | 53 | active | 1mo ago | 6.5y | 5 |
+| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) | LLM browser agent | Rust | AGPL-3.0 | 14,619 (▲52) | Hot | 84 | very active | 0d ago | 1.6y | 6 |
+| [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) | LLM browser agent | TypeScript | Apache-2.0 | 14,502 (▲39) | Hot | 60 | very active | 3d ago | 1.9y | 3 |
+| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | Computer use (beyond the browser) | Python | Apache-2.0 | 13,135 (▲29) | Mature | 77 | very active | 0d ago | 2.2y | 7 |
+| [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | Agent control layer (MCP / CLI) | TypeScript | MIT | 12,576 (▲3) | Declining | 7 | stale | 11mo ago | 1.5y | 0 |
+| [pinchtab/pinchtab](https://github.com/pinchtab/pinchtab) | Agent control layer (MCP / CLI) | Go | MIT | 10,636 (▲4) | Hot | 79 | very active | 13d ago | 9mo | 4 |
+| [microsoft/magentic-ui](https://github.com/microsoft/magentic-ui) | LLM browser agent | Python | MIT | 10,133 (▼2) | Declining | 48 | active | 5d ago | 1.6y | 1 |
+| [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | Agent control layer (MCP / CLI) | TypeScript | MIT | 6,770 (▲6) | Declining | 59 | active | 1mo ago | 1.0y | 1 |
+| [microsoft/fara](https://github.com/microsoft/fara) | Computer use (beyond the browser) | Python | MIT | 6,259 (▼4) | Declining | 27 | slowing | 2mo ago | 1.1y | 0 |
+| [antiwork/shortest](https://github.com/antiwork/shortest) | Testing & QA | TypeScript | MIT | 5,711 (▲2) | Mature | 42 | active | 8d ago | 2.2y | 1 |
+| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | Testing & QA | TypeScript | Apache-2.0 | 5,256 (▲8) | Hot | 99 | very active | 0d ago | 5mo | 39 |
+| [Anakin-Inc/anakin](https://github.com/Anakin-Inc/anakin) | Scraping & crawling for LLMs | Go | AGPL-3.0 | 3,747 (▼7) | Declining | 27 | slowing | 3mo ago | 8mo | 0 |
 
 ## Task rankings: which tool for which job
 
@@ -102,16 +102,16 @@ Ranked picks per task. Dataset metrics say who is *healthy*; the notes say why a
 
 _The browser itself. Chromium via Playwright is the safe default; the new agent-native engines trade compatibility for speed and memory._
 
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** · 101,707★ · TypeScript · Classic  
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** · 102,014★ · TypeScript · Classic  
   The reference automation driver: Chromium, Firefox and WebKit from one API, auto-waiting, tracing. Most agent tools sit on top of it.  
   <sub>topics: playwright, testing, automation, webkit, firefox, e2e-testing, web, chrome</sub>
-- **[lightpanda-io/browser](https://github.com/lightpanda-io/browser)** · 42,870★ · Zig · Classic  
+- **[lightpanda-io/browser](https://github.com/lightpanda-io/browser)** · 42,941★ · Zig · Classic  
   A new headless browser written in Zig, not a Chromium fork; claims ~9× faster and ~16× lighter than headless Chrome on crawls. CDP-compatible.  
   <sub>topics: browser, cdp, headless, playwright, puppeteer, zig, browser-automation, lightpanda</sub>
-- **[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** · 38,781★ · Rust · Hot  
+- **[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** · 39,215★ · Rust · Hot  
   Rust headless engine with V8 and a CDP endpoint for Puppeteer/Playwright, aimed at scraping and agents; screenshots, screencasts, PDF export.  
   <sub>topics: antidetect, antidetect-browser, browser, browser-automation, cdp, headless, playwright, puppeteer</sub>
-- **[lexmount/moli](https://github.com/lexmount/moli)** · 24,857★ · Rust · Hot  
+- **[lexmount/moli](https://github.com/lexmount/moli)** · 24,970★ · Rust · Rising  
   Rust headless browser for agents built 'structure first, pixels on demand' — serves the page as structure and renders only when asked.  
   <sub>topics: browser, rust, servo, browser-automation, playwright, ai-agents, ai-tools, cloud-browser</sub>
 
@@ -119,25 +119,25 @@ _The browser itself. Chromium via Playwright is the safe default; the new agent-
 
 _The interface between an agent and a browser: MCP servers, CLIs and skills. Most return a structured snapshot so the model acts on element refs, not pixels._
 
-- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · 60,362★ · TypeScript · Hot  
+- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · 61,680★ · TypeScript · Hot  
   Chrome DevTools for coding agents: performance traces, network, console and DOM — the debugging view of a page, over MCP.  
   <sub>topics: mcp-server, puppeteer, chrome-devtools, browser, chrome, debugging, devtools, mcp</sub>
-- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 55,333★ · Rust · Hot  
+- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 55,798★ · Rust · Hot  
   Native Rust CLI: `snapshot` returns the page as compact text with element refs, then the agent acts one command at a time from the shell.  
   <sub>topics: —</sub>
-- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · 40,480★ · TypeScript · Hot  
+- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · 40,676★ · TypeScript · Hot  
   Official Playwright MCP server: the agent acts on the accessibility tree, not screenshots — fast, deterministic, no vision model needed.  
   <sub>topics: mcp, playwright</sub>
-- **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · 31,582★ · JavaScript · Hot  
+- **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** · 32,071★ · JavaScript · Hot  
   Turns websites into deterministic CLIs via adapters, and runs browser automation on your logged-in Chrome; ships agent skills.  
   <sub>topics: ai-agent, ai-agents, ai-tools, cli, browser-automation, browser-use, playwright</sub>
-- **[hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome)** · 12,573★ · TypeScript · Declining  
+- **[hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome)** · 12,576★ · TypeScript · Declining  
   Chrome-extension MCP server exposing your real, logged-in browser to an agent.  
   <sub>topics: —</sub>
-- **[pinchtab/pinchtab](https://github.com/pinchtab/pinchtab)** · 10,632★ · Go · Hot  
+- **[pinchtab/pinchtab](https://github.com/pinchtab/pinchtab)** · 10,636★ · Go · Hot  
   Small Go HTTP server/daemon giving agents token-efficient control of Chrome, with multi-instance orchestration and stealth options.  
   <sub>topics: browser-automation, cdp, golang, headless-chrome, orchestrator, stealth, web-scraping</sub>
-- **[SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser)** · 6,764★ · TypeScript · Mature  
+- **[SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser)** · 6,770★ · TypeScript · Declining  
   Claude skill: the agent drives Chrome with short Puppeteer scripts; pages persist between calls, snapshots give stable element refs.  
   <sub>topics: claude-code, playwright, skills</sub>
 
@@ -145,25 +145,25 @@ _The interface between an agent and a browser: MCP servers, CLIs and skills. Mos
 
 _Give it a goal; an LLM plans and performs the clicks. Powerful on sites you don't control, but slower and less predictable than a script._
 
-- **[browser-use/browser-use](https://github.com/browser-use/browser-use)** · 122,701★ · Python · Mature  
+- **[browser-use/browser-use](https://github.com/browser-use/browser-use)** · 122,970★ · Python · Mature  
   The default open browser-agent library: an LLM reads the page and acts, Python-first, with a hosted cloud and an 'ultrafast' numbered-element mode.  
   <sub>topics: llm, ai-agents, ai-tools, browser-automation, python, browser-use, playwright, browser-agent</sub>
-- **[browserbase/stagehand](https://github.com/browserbase/stagehand)** · 26,239★ · TypeScript · Mature  
+- **[browserbase/stagehand](https://github.com/browserbase/stagehand)** · 26,283★ · TypeScript · Mature  
   TypeScript SDK mixing code and natural language: `act`, `extract`, `observe` on top of Playwright, so you script the stable parts and let the LLM do the rest.  
   <sub>topics: agents, ai, playwright, ai-agents, browser-agent, browser-automation, cdp, cloud-browser</sub>
-- **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** · 23,605★ · Python · Mature  
+- **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** · 23,627★ · Python · Mature  
   Workflow automation for browser tasks (forms, portals, procurement) using vision + LLMs, with a workflow builder.  
   <sub>topics: api, automation, browser, computer, gpt, llm, playwright, python</sub>
-- **[browser-use/web-ui](https://github.com/browser-use/web-ui)** · 16,675★ · Python · Declining  
+- **[browser-use/web-ui](https://github.com/browser-use/web-ui)** · 16,681★ · Python · Declining  
   Gradio web UI around browser-use for running an agent in a browser without code.  
   <sub>topics: ai-agent, browser-automation, browser-use-box, cloud-browser</sub>
-- **[browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS)** · 14,567★ · Rust · Hot  
+- **[browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS)** · 14,619★ · Rust · Hot  
   A Chromium-based browser built for agents: connects Claude Code, Codex, Cursor and others to your logged-in sessions.  
   <sub>topics: browser, browseros, chromium, linux, macos, windows, agent, llm</sub>
-- **[nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)** · 14,463★ · TypeScript · Hot  
+- **[nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)** · 14,502★ · TypeScript · Hot  
   Chrome extension running a multi-agent web automator inside your real, logged-in browser; bring your own model key.  
   <sub>topics: chrome-extension, agent, ai-agents, ai-tools, automation, browser-use, web-automation, manus</sub>
-- **[microsoft/magentic-ui](https://github.com/microsoft/magentic-ui)** · 10,135★ · Python · Declining  
+- **[microsoft/magentic-ui](https://github.com/microsoft/magentic-ui)** · 10,133★ · Python · Declining  
   Microsoft research prototype of a human-in-the-loop web agent that works across the browser and local files.  
   <sub>topics: agents, ai, ai-ux, autogen, browser-use, computer-use-agent, ui, cua</sub>
 
@@ -171,13 +171,13 @@ _Give it a goal; an LLM plans and performs the clicks. Powerful on sites you don
 
 _Computer-use agents operate whole desktops. Needed when the task crosses apps; always run them in a sandboxed VM._
 
-- **[trycua/cua](https://github.com/trycua/cua)** · 34,021★ · Rust · Hot  
+- **[trycua/cua](https://github.com/trycua/cua)** · 34,884★ · Rust · Hot  
   Open infrastructure for computer-use agents: cross-OS sandboxes (macOS/Linux/Windows VMs), drivers and benchmarks.  
   <sub>topics: apple, cua, lume, macos, virtualization, virtualization-framework, swift, ai-agent</sub>
-- **[simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)** · 13,106★ · Python · Mature  
+- **[simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)** · 13,135★ · Python · Mature  
   Open computer-use agent framework that operates whole desktops through screenshots and actions.  
   <sub>topics: agent-computer-interface, ai-agents, computer-automation, gui-agents, memory, mllm, planning, retrieval-augmented-generation</sub>
-- **[microsoft/fara](https://github.com/microsoft/fara)** · 6,263★ · Python · Declining  
+- **[microsoft/fara](https://github.com/microsoft/fara)** · 6,259★ · Python · Declining  
   Microsoft's small computer-use agent models (Fara) for acting on screens directly.  
   <sub>topics: agent, browser-use, computer-use, computer-use-agent, cua</sub>
 
@@ -185,25 +185,25 @@ _Computer-use agents operate whole desktops. Needed when the task crosses apps; 
 
 _Getting web content into LLMs: crawl, render if needed, convert to markdown or JSON. The workhorse layer behind RAG and research agents._
 
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · 216,234★ · TypeScript · Mature  
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · 217,907★ · TypeScript · Mature  
   Turn websites into LLM-ready markdown/JSON: crawl, scrape, search and extract via API or self-hosted; the most-adopted option.  
   <sub>topics: ai, crawler, markdown, scraper, html-to-markdown, llm, scraping, web-crawler</sub>
-- **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** · 107,859★ · Python · Mature  
+- **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** · 108,419★ · Python · Mature  
   Python scraping framework from single requests to full crawls, with adaptive selectors that survive site changes and built-in stealth fetchers.  
   <sub>topics: crawler, crawling, crawling-python, playwright, python, scraping, selectors, stealth</sub>
-- **[unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)** · 88,455★ · Python · Mature  
+- **[unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)** · 88,609★ · Python · Mature  
   Open-source, LLM-friendly crawler and scraper in Python: async, markdown output, extraction strategies; also a hosted API.  
   <sub>topics: ai, ai-agents, crawler, data-extraction, llm, markdown, mcp, open-source</sub>
-- **[ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai)** · 33,050★ · Python · Mature  
+- **[ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai)** · 33,099★ · Python · Mature  
   Describe what you want, an LLM builds the scraping pipeline as a graph; good for one-off structured extraction.  
   <sub>topics: scraping, scraping-python, llm, web-crawler, web-scraping, ai-scraping, crawler, markdown</sub>
-- **[apify/crawlee](https://github.com/apify/crawlee)** · 26,657★ · TypeScript · Classic  
+- **[apify/crawlee](https://github.com/apify/crawlee)** · 26,702★ · TypeScript · Classic  
   Node.js crawling and browser-automation library (Playwright/Puppeteer/HTTP) with queues, retries, proxy rotation and storage.  
   <sub>topics: web-scraping, web-crawling, npm, headless-chrome, puppeteer, automation, apify, scraping</sub>
-- **[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** · 19,157★ · TypeScript · Hot  
+- **[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** · 19,668★ · TypeScript · Hot  
   MCP server exposing Apify's thousands of ready-made scrapers (social media, search, maps) to agents.  
   <sub>topics: agents, ai, mcp, mcp-server</sub>
-- **[Anakin-Inc/anakin](https://github.com/Anakin-Inc/anakin)** · 3,754★ · Go · Declining  
+- **[Anakin-Inc/anakin](https://github.com/Anakin-Inc/anakin)** · 3,747★ · Go · Declining  
   Open-source scraping API that turns pages into markdown or structured JSON, with anti-detection.  
   <sub>topics: ai, anti-detect, golang, markdown, open-source, playwright, scraper, self-hosted</sub>
 
@@ -211,10 +211,10 @@ _Getting web content into LLMs: crawl, render if needed, convert to markdown or 
 
 _Tools that make automation look like a person. Legitimate for testing your own defences or allowed automation; check terms before using them anywhere else._
 
-- **[CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)** · 35,361★ · Python · Hot  
+- **[CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)** · 35,611★ · Python · Hot  
   Chromium with fingerprints patched at the C++ source level and `humanize` input; a drop-in Playwright/Puppeteer replacement that passes common bot checks.  
   <sub>topics: anti-detect, bot-detection, browser-automation, chromium, cloudflare, fingerprint, playwright, recaptcha</sub>
-- **[FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr)** · 16,387★ · Python · Classic  
+- **[FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr)** · 16,425★ · Python · Classic  
   Proxy server that solves Cloudflare's browser challenge with a real browser and hands back the cookies.  
   <sub>topics: puppeteer, cloudflare, proxy, chrome, chromium, docker, server, api</sub>
 
@@ -222,13 +222,13 @@ _Tools that make automation look like a person. Legitimate for testing your own 
 
 _Testing your own app. AI helps write and repair tests; deterministic runners still execute them._
 
-- **[cypress-io/cypress](https://github.com/cypress-io/cypress)** · 51,070★ · TypeScript · Classic  
+- **[cypress-io/cypress](https://github.com/cypress-io/cypress)** · 51,086★ · TypeScript · Classic  
   Established end-to-end testing for anything in a browser; the incumbent the AI test tools are compared against.  
   <sub>topics: cypress, end-to-end-testing, component-testing, testing-framework, ai-testing, automated-testing, automation, browser-automation</sub>
-- **[antiwork/shortest](https://github.com/antiwork/shortest)** · 5,709★ · TypeScript · Mature  
+- **[antiwork/shortest](https://github.com/antiwork/shortest)** · 5,711★ · TypeScript · Mature  
   QA tests written in natural language and executed by an AI agent on Playwright.  
   <sub>topics: anthropic, automation, chromium, e2e-testing, e2e-tests, end-to-end-testing, javascript, nextjs</sub>
-- **[TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli)** · 5,248★ · TypeScript · Hot  
+- **[TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli)** · 5,256★ · TypeScript · Hot  
   AI-generated and AI-run automated tests from the terminal (the CLI for TestSprite's hosted service).  
   <sub>topics: ai, cli, e2e-testing, playwright, qa, test-automation, testing</sub>
 
@@ -243,33 +243,33 @@ How an agent *sees* the page decides cost and reliability more than which model 
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 33 tools span **9 of the graph's 49 communities**.
+**Community clustering.** These 33 tools span **10 of the graph's 45 communities**.
 
-- **Community 28** (10): `lightpanda-io/browser`, `h4ckf0r0day/obscura`, `lexmount/moli`, `jackwener/OpenCLI`, `browser-use/browser-use`, `browserbase/stagehand`, `nanobrowser/nanobrowser`, `browser-use/web-ui`, `CloakHQ/CloakBrowser`, `FlareSolverr/FlareSolverr`
-- **Community 7** (9): `microsoft/playwright`, `microsoft/playwright-mcp`, `microsoft/magentic-ui`, `trycua/cua`, `simular-ai/Agent-S`, `microsoft/fara`, `cypress-io/cypress`, `antiwork/shortest`, `TestSprite/testsprite-cli`
-- **Community 12** (6): `hangwin/mcp-chrome`, `firecrawl/firecrawl`, `unclecode/crawl4ai`, `D4Vinci/Scrapling`, `ScrapeGraphAI/Scrapegraph-ai`, `Anakin-Inc/anakin`
-- **Community 17** (3): `ChromeDevTools/chrome-devtools-mcp`, `apify/crawlee`, `apify/apify-mcp-server`
+- **Community 27** (10): `lightpanda-io/browser`, `h4ckf0r0day/obscura`, `lexmount/moli`, `jackwener/OpenCLI`, `browser-use/browser-use`, `browserbase/stagehand`, `nanobrowser/nanobrowser`, `browser-use/web-ui`, `CloakHQ/CloakBrowser`, `FlareSolverr/FlareSolverr`
+- **Community 16** (9): `microsoft/playwright`, `microsoft/playwright-mcp`, `microsoft/magentic-ui`, `trycua/cua`, `simular-ai/Agent-S`, `microsoft/fara`, `cypress-io/cypress`, `antiwork/shortest`, `TestSprite/testsprite-cli`
+- **Community 9** (5): `firecrawl/firecrawl`, `unclecode/crawl4ai`, `D4Vinci/Scrapling`, `ScrapeGraphAI/Scrapegraph-ai`, `Anakin-Inc/anakin`
+- **Community 22** (3): `ChromeDevTools/chrome-devtools-mcp`, `apify/crawlee`, `apify/apify-mcp-server`
 
-**Centrality (PageRank in the full 3,051-repo graph):**
+**Centrality (PageRank in the full 3,074-repo graph):**
 
 - `apify/apify-mcp-server` — PageRank 0.0011
 - `microsoft/playwright` — PageRank 0.0007
 - `browser-use/browser-use` — PageRank 0.0006
-- `microsoft/playwright-mcp` — PageRank 0.0005
+- `ScrapeGraphAI/Scrapegraph-ai` — PageRank 0.0005
 - `Anakin-Inc/anakin` — PageRank 0.0005
-- `firecrawl/firecrawl` — PageRank 0.0005
-- `ScrapeGraphAI/Scrapegraph-ai` — PageRank 0.0004
+- `microsoft/playwright-mcp` — PageRank 0.0005
+- `firecrawl/firecrawl` — PageRank 0.0004
 - `microsoft/fara` — PageRank 0.0004
 - `browser-use/web-ui` — PageRank 0.0004
-- `unclecode/crawl4ai` — PageRank 0.0004
+- `vercel-labs/agent-browser` — PageRank 0.0004
 
 **Direct links between tools in this report** (top similarity edges):
 
 - `microsoft/playwright-mcp` ⇄ `microsoft/playwright` (w=1.279) — topics: playwright; authors: yury-s, dependabot[bot], pavelfeldman
-- `browser-use/web-ui` ⇄ `browser-use/browser-use` (w=1.055) — topics: browser-automation, cloud-browser; authors: reformedot
+- `browser-use/web-ui` ⇄ `browser-use/browser-use` (w=1.155) — topics: browser-automation, cloud-browser; authors: reformedot
 - `microsoft/fara` ⇄ `microsoft/magentic-ui` (w=0.781) — topics: browser-use, computer-use-agent, cua
 - `ScrapeGraphAI/Scrapegraph-ai` ⇄ `firecrawl/firecrawl` (w=0.625) — topics: scraping, llm, web-crawler, web-scraping
-- `apify/apify-mcp-server` ⇄ `apify/crawlee` (w=0.601) — authors: B4nan
+- `apify/apify-mcp-server` ⇄ `apify/crawlee` (w=0.600) — authors: B4nan
 - `h4ckf0r0day/obscura` ⇄ `lightpanda-io/browser` (w=0.545) — topics: browser, browser-automation, cdp, headless
 - `antiwork/shortest` ⇄ `microsoft/playwright` (w=0.450) — topics: automation, chromium, e2e-testing, end-to-end-testing
 - `browserbase/stagehand` ⇄ `browser-use/browser-use` (w=0.409) — topics: playwright, ai-agents, browser-agent, browser-automation
@@ -278,7 +278,7 @@ How an agent *sees* the page decides cost and reliability more than which model 
 - `firecrawl/firecrawl` ⇄ `unclecode/crawl4ai` (w=0.346) — topics: ai, crawler, markdown, scraper
 - `nanobrowser/nanobrowser` ⇄ `browser-use/browser-use` (w=0.321) — topics: ai-agents, ai-tools, browser-use, web-automation
 - `cypress-io/cypress` ⇄ `antiwork/shortest` (w=0.319) — topics: end-to-end-testing, testing-framework, automation, e2e-testing
-- `TestSprite/testsprite-cli` ⇄ `microsoft/playwright` (w=0.311) — topics: e2e-testing, playwright, test-automation, testing; authors: dependabot[bot]
+- `TestSprite/testsprite-cli` ⇄ `microsoft/playwright` (w=0.312) — topics: e2e-testing, playwright, test-automation, testing; authors: dependabot[bot]
 - `browserbase/stagehand` ⇄ `nanobrowser/nanobrowser` (w=0.309) — topics: playwright, ai-agents, browser-agent, browser-automation
 - …and 25 more.
 
@@ -288,32 +288,32 @@ Bus factor = commit concentration (1 = single-maintainer risk, 0 = no commits in
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| TestSprite/testsprite-cli | 98 | Hot | very active | 8 | 12% | 19 |
-| ChromeDevTools/chrome-devtools-mcp | 89 | Hot | very active | 3 | 19% | 67 |
+| TestSprite/testsprite-cli | 99 | Hot | very active | 8 | 16% | 20 |
+| ChromeDevTools/chrome-devtools-mcp | 94 | Hot | very active | 4 | 24% | 67 |
 | apify/crawlee | 89 | Classic | very active | 3 | 25% | 143 |
+| lightpanda-io/browser | 84 | Classic | very active | 2 | 48% | 36 |
+| Skyvern-AI/skyvern | 84 | Mature | very active | 2 | 32% | 162 |
 | browseros-ai/BrowserOS | 84 | Hot | very active | 2 | 45% | 316 |
-| Skyvern-AI/skyvern | 83 | Mature | very active | 2 | 35% | 162 |
-| browserbase/stagehand | 82 | Mature | very active | 2 | 43% | 83 |
-| apify/apify-mcp-server | 82 | Hot | very active | 2 | 32% | 200 |
-| trycua/cua | 81 | Hot | very active | 2 | 45% | 1259 |
-| microsoft/playwright | 80 | Classic | very active | 1 | 55% | 171 |
-| microsoft/playwright-mcp | 80 | Hot | very active | 2 | 27% | 76 |
-| D4Vinci/Scrapling | 80 | Mature | very active | 1 | 81% | 56 |
-| lightpanda-io/browser | 79 | Classic | very active | 1 | 53% | 35 |
-| vercel-labs/agent-browser | 79 | Hot | very active | 1 | 55% | 124 |
-| jackwener/OpenCLI | 79 | Hot | very active | 2 | 48% | 117 |
+| jackwener/OpenCLI | 83 | Hot | very active | 2 | 45% | 117 |
+| browserbase/stagehand | 82 | Mature | very active | 2 | 42% | 83 |
+| apify/apify-mcp-server | 82 | Hot | very active | 2 | 30% | 202 |
+| microsoft/playwright-mcp | 81 | Hot | very active | 2 | 26% | 76 |
+| trycua/cua | 81 | Hot | very active | 2 | 47% | 1275 |
+| microsoft/playwright | 80 | Classic | very active | 1 | 53% | 171 |
+| D4Vinci/Scrapling | 80 | Mature | very active | 1 | 78% | 57 |
+| cypress-io/cypress | 80 | Classic | very active | 1 | 57% | 412 |
+| vercel-labs/agent-browser | 79 | Hot | very active | 1 | 58% | 124 |
 | pinchtab/pinchtab | 79 | Hot | very active | 1 | 90% | 37 |
-| browser-use/browser-use | 79 | Mature | very active | 1 | 67% | 160 |
+| browser-use/browser-use | 79 | Mature | very active | 1 | 64% | 160 |
 | unclecode/crawl4ai | 79 | Mature | very active | 1 | 57% | 24 |
-| cypress-io/cypress | 79 | Classic | very active | 1 | 62% | 412 |
-| h4ckf0r0day/obscura | 77 | Hot | very active | 1 | 85% | 21 |
-| simular-ai/Agent-S | 77 | Mature | very active | 1 | 75% | 23 |
-| lexmount/moli | 76 | Hot | very active | 1 | 95% | 42 |
-| CloakHQ/CloakBrowser | 75 | Hot | very active | 1 | 71% | 33 |
-| firecrawl/firecrawl | 71 | Mature | very active | 1 | 50% | 35 |
-| ScrapeGraphAI/Scrapegraph-ai | 71 | Mature | slowing | 2 | 36% | 460 |
-| SawyerHood/dev-browser | 61 | Mature | active | 1 | 100% | 15 |
-| nanobrowser/nanobrowser | 59 | Hot | very active | 1 | 94% | 16 |
+| h4ckf0r0day/obscura | 78 | Hot | very active | 1 | 83% | 21 |
+| simular-ai/Agent-S | 77 | Mature | very active | 1 | 65% | 27 |
+| lexmount/moli | 76 | Rising | very active | 1 | 100% | 42 |
+| firecrawl/firecrawl | 76 | Mature | very active | 2 | 43% | 35 |
+| CloakHQ/CloakBrowser | 75 | Hot | very active | 1 | 72% | 33 |
+| ScrapeGraphAI/Scrapegraph-ai | 68 | Mature | slowing | 2 | 36% | 460 |
+| nanobrowser/nanobrowser | 60 | Hot | very active | 1 | 94% | 16 |
+| SawyerHood/dev-browser | 59 | Declining | active | 1 | 100% | 15 |
 | FlareSolverr/FlareSolverr | 53 | Classic | active | 1 | 67% | 73 |
 | microsoft/magentic-ui | 48 | Declining | active | 1 | 100% | 10 |
 | antiwork/shortest | 42 | Mature | active | 1 | 100% | 12 |
@@ -322,7 +322,7 @@ Bus factor = commit concentration (1 = single-maintainer risk, 0 = no commits in
 | Anakin-Inc/anakin | 27 | Declining | slowing | 0 | — | 2 |
 | hangwin/mcp-chrome | 7 | Declining | stale | 0 | — | 7 |
 
-Watch items (declining, abandoned or no push in 90+ days): `Anakin-Inc/anakin` (Declining, 3mo since push), `browser-use/web-ui` (Declining, 7d since push), `hangwin/mcp-chrome` (Declining, 11mo since push), `microsoft/fara` (Declining, 2mo since push), `microsoft/magentic-ui` (Declining, 4d since push). Prefer the maintained alternative in the same layer.
+Watch items (declining, abandoned or no push in 90+ days): `Anakin-Inc/anakin` (Declining, 3mo since push), `SawyerHood/dev-browser` (Declining, 1mo since push), `browser-use/web-ui` (Declining, 7d since push), `hangwin/mcp-chrome` (Declining, 11mo since push), `microsoft/fara` (Declining, 2mo since push), `microsoft/magentic-ui` (Declining, 5d since push). Prefer the maintained alternative in the same layer.
 
 ## Which one should you use?
 
@@ -335,12 +335,12 @@ Watch items (declining, abandoned or no push in 90+ days): `Anakin-Inc/anakin` (
 
 ## Adjacent (deliberately not listed)
 
-- **browser-use/jev-ultrafast** (24,848★) — merged into browser-use as its 'ultrafast' mode; the repo stays up as the original experiment
-- **imputnet/helium** (23,326★) — a privacy-focused browser for *people*, not an automation tool
-- **atlas-engineer/nyxt** (11,090★) — a programmable hacker's browser for people, not an agent runtime
-- **assafelovic/gpt-researcher** (31,050★) — deep-research agent that *uses* scraping; covered as a research agent, not a browser tool
-- **firecrawl/open-lovable** (29,002★) — clones websites into React apps — a firecrawl demo, not automation
-- **proxifly/free-proxy-list** (7,150★) — a free proxy list; free proxies are slow, unreliable and often logged — not recommended
+- **browser-use/jev-ultrafast** (24,887★) — merged into browser-use as its 'ultrafast' mode; the repo stays up as the original experiment
+- **imputnet/helium** (23,442★) — a privacy-focused browser for *people*, not an automation tool
+- **atlas-engineer/nyxt** (11,096★) — a programmable hacker's browser for people, not an agent runtime
+- **assafelovic/gpt-researcher** (31,093★) — deep-research agent that *uses* scraping; covered as a research agent, not a browser tool
+- **firecrawl/open-lovable** (29,010★) — clones websites into React apps — a firecrawl demo, not automation
+- **proxifly/free-proxy-list** (7,172★) — a free proxy list; free proxies are slow, unreliable and often logged — not recommended
 
 ## Methodology & caveats
 
@@ -350,4 +350,4 @@ Watch items (declining, abandoned or no push in 90+ days): `Anakin-Inc/anakin` (
 - **Responsible use**: automating sites you don't own can breach their terms or the law (and CAPTCHAs exist to stop it). This report lists stealth tools for completeness, not as a recommendation.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Tools covered: 33 · Snapshot: 2026-12-06T19:52:21.170Z</sub>
+<sub>Tools covered: 33 · Snapshot: 2026-12-07T17:50:33.275Z</sub>

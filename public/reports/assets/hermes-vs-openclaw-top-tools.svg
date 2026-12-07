@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">openclaw/openclaw</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">395,623</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">395,792</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">NousResearch/hermes-agent</text>
-<path d="M244,67 h229.1 q4,0 4,4 v10 q0,4 -4,4 h-229.1 z" class="bar"/>
-<text x="483.1" y="76.0" class="val" dominant-baseline="central">268,082</text>
+<path d="M244,67 h229.8 q4,0 4,4 v10 q0,4 -4,4 h-229.8 z" class="bar"/>
+<text x="483.8" y="76.0" class="val" dominant-baseline="central">268,955</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">bytedance/deer-flow</text>
 <path d="M244,94 h70.9 q4,0 4,4 v10 q0,4 -4,4 h-70.9 z" class="bar"/>
-<text x="324.9" y="103.0" class="val" dominant-baseline="central">86,105</text>
+<text x="324.9" y="103.0" class="val" dominant-baseline="central">86,226</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">code-yeongyu/oh-my-openagent</text>
 <path d="M244,121 h58.0 q4,0 4,4 v10 q0,4 -4,4 h-58.0 z" class="bar"/>
-<text x="312.0" y="130.0" class="val" dominant-baseline="central">71,313</text>
+<text x="312.0" y="130.0" class="val" dominant-baseline="central">71,354</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">HKUDS/nanobot</text>
-<path d="M244,148 h39.9 q4,0 4,4 v10 q0,4 -4,4 h-39.9 z" class="bar"/>
-<text x="293.9" y="157.0" class="val" dominant-baseline="central">50,533</text>
+<path d="M244,148 h40.0 q4,0 4,4 v10 q0,4 -4,4 h-40.0 z" class="bar"/>
+<text x="294.0" y="157.0" class="val" dominant-baseline="central">50,614</text>
 </svg>

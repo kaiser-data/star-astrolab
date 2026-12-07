@@ -1,8 +1,8 @@
 # Build Your Own NotebookLM — The Repo Stack for a Source-Grounded Notebook Clone
 
-> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
+> Derived from **kaiser-data**'s 3,074 starred repos (snapshot `2026-12-07T17:50:33.275Z`), cross-referenced with the repo-similarity graph (3,074 nodes / 10,306 edges, 45 communities).
 >
-> Generated 2026-12-06 by `scripts/reports/notebooklm_stack.py` (regenerate any time — no API cost).
+> Generated 2026-12-07 by `scripts/reports/notebooklm_stack.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/notebooklm-stack-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- **Goal**: everything needed to build (and demo) your own NotebookLM — a source-grounded notebook with cited answers, an *Audio Overview* podcast generator, live voice interaction, and a mind-map view — from **33 repos already in your stars** (**1,523,092★** combined).
+- **Goal**: everything needed to build (and demo) your own NotebookLM — a source-grounded notebook with cited answers, an *Audio Overview* podcast generator, live voice interaction, and a mind-map view — from **33 repos already in your stars** (**1,527,487★** combined).
   - **Clone / reference app** (5): `anything-llm`, `DeepTutor`, `open-notebook`, `notebooklm-py`, `Dot`
   - **Source ingestion & parsing** (6): `yt-dlp`, `markitdown`, `MinerU`, `docling`, `unstructured`, `reader`
   - **Grounded retrieval & citations** (6): `llama_index`, `LightRAG`, `PageIndex`, `LEANN`, `lancedb`, `chonkie`
@@ -42,39 +42,39 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Source ingestion & parsing | Python | Unlicense | 212,679 | Classic | 82 | very active | 3d ago | 6.1y | 16 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Source ingestion & parsing | Python | MIT | 199,674 | Mature | 71 | very active | 4d ago | 2.1y | 21 |
-| [openai/whisper](https://github.com/openai/whisper) | Audio/video understanding (STT) | Python | MIT | 114,109 | Mature | 27 | slowing | 3mo ago | 4.2y | 0 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Wow-factor add-on | Python | MIT | 86,105 | Hot | 89 | very active | 3d ago | 1.6y | 47 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Source ingestion & parsing | Python | NOASSERTION | 84,697 | Mature | 80 | very active | 3d ago | 2.8y | 7 |
-| [docling-project/docling](https://github.com/docling-project/docling) | Source ingestion & parsing | Python | MIT | 71,405 | Mature | 97 | very active | 3d ago | 2.4y | 50 |
-| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | Clone / reference app | JavaScript | MIT | 68,893 | Classic | 83 | very active | 12d ago | 3.5y | 19 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Clone / reference app | Python | Apache-2.0 | 65,414 | Hot | 78 | very active | 3d ago | 11mo | 13 |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | Grounded retrieval & citations | Python | MIT | 53,128 | Classic | 83 | very active | 4d ago | 4.1y | 26 |
-| [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | Audio Overview (TTS / podcast) | Python | MPL-2.0 | 46,296 | Abandoned | 10 | stale | 2.3y ago | 6.6y | 0 |
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Audio Overview (TTS / podcast) | Python | Apache-2.0 | 43,563 | Mature | 59 | active | 28d ago | 1.2y | 5 |
-| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | Clone / reference app | TypeScript | MIT | 42,459 | Mature | 78 | very active | 2d ago | 2.1y | 17 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Grounded retrieval & citations | Python | MIT | 41,018 | Mature | 79 | very active | 3d ago | 2.2y | 12 |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Grounded retrieval & citations | Python | MIT | 40,880 | Hot | 76 | very active | 3d ago | 1.7y | 4 |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Mind map / knowledge graph | Python | MIT | 36,816 | Mature | 72 | active | 5d ago | 2.7y | 5 |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | Mind map / knowledge graph | Python | Apache-2.0 | 33,829 | Classic | 80 | very active | 3d ago | 3.3y | 7 |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | Mind map / knowledge graph | Python | Apache-2.0 | 33,288 | Mature | 81 | very active | 3d ago | 2.3y | 12 |
-| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Audio Overview (TTS / podcast) | Python | MIT | 28,435 | Declining | 36 | active | 1mo ago | 1.6y | 1 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Audio/video understanding (STT) | Python | MIT | 27,218 | Classic | 59 | active | 11d ago | 3.8y | 10 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Audio/video understanding (STT) | Python | BSD-2-Clause | 26,464 | Classic | 66 | active | 15d ago | 4.0y | 4 |
-| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Wow-factor add-on | Rust | NOASSERTION | 22,650 | Mature | 80 | very active | 3d ago | 2.5y | 4 |
-| [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | Clone / reference app | Python | MIT | 20,467 | Hot | 79 | very active | 3d ago | 11mo | 9 |
-| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Interactive voice mode | Python | BSD-2-Clause | 17,588 | Mature | 84 | very active | 3d ago | 2.9y | 22 |
-| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Source ingestion & parsing | HTML | Apache-2.0 | 15,817 | Classic | 98 | very active | 3d ago | 4.2y | 37 |
-| [livekit/agents](https://github.com/livekit/agents) | Interactive voice mode | Python | Apache-2.0 | 15,462 | Classic | 99 | very active | 3d ago | 3.1y | 53 |
-| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Audio Overview (TTS / podcast) | Python | Apache-2.0 | 14,858 | Declining | 17 | stale | 8mo ago | 10mo | 0 |
-| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | Grounded retrieval & citations | Python | MIT | 13,855 | Hot | 88 | very active | 4d ago | 1.5y | 33 |
-| [jina-ai/reader](https://github.com/jina-ai/reader) | Source ingestion & parsing | TypeScript | Apache-2.0 | 12,305 | Mature | 45 | active | 5d ago | 2.7y | 1 |
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Grounded retrieval & citations | Rust | Apache-2.0 | 12,038 | Classic | 97 | very active | 3d ago | 3.8y | 44 |
-| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Interactive voice mode | Python | Apache-2.0 | 10,267 | Classic | 67 | very active | 25d ago | 3.3y | 6 |
-| [feyninc/chonkie](https://github.com/feyninc/chonkie) | Grounded retrieval & citations | Python | MIT | 4,860 | Declining | 54 | active | 12d ago | 1.7y | 0 |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Source ingestion & parsing | Python | Unlicense | 213,630 (▲951) | Classic | 83 | very active | 1d ago | 6.1y | 17 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Source ingestion & parsing | Python | MIT | 200,232 (▲558) | Mature | 71 | very active | 5d ago | 2.1y | 21 |
+| [openai/whisper](https://github.com/openai/whisper) | Audio/video understanding (STT) | Python | MIT | 114,372 (▲263) | Mature | 27 | slowing | 3mo ago | 4.2y | 0 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Wow-factor add-on | Python | MIT | 86,226 (▲121) | Hot | 89 | very active | 0d ago | 1.6y | 64 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Source ingestion & parsing | Python | NOASSERTION | 84,837 (▲140) | Mature | 80 | very active | 0d ago | 2.8y | 7 |
+| [docling-project/docling](https://github.com/docling-project/docling) | Source ingestion & parsing | Python | MIT | 71,582 (▲177) | Mature | 97 | very active | 0d ago | 2.4y | 53 |
+| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | Clone / reference app | JavaScript | MIT | 68,983 (▲90) | Classic | 89 | very active | 0d ago | 3.5y | 24 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Clone / reference app | Python | Apache-2.0 | 66,160 (▲746) | Hot | 78 | very active | 1d ago | 11mo | 13 |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | Grounded retrieval & citations | Python | MIT | 53,179 (▲51) | Classic | 83 | very active | 1d ago | 4.1y | 26 |
+| [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | Audio Overview (TTS / podcast) | Python | MPL-2.0 | 46,322 (▲26) | Abandoned | 10 | stale | 2.3y ago | 6.6y | 0 |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Audio Overview (TTS / podcast) | Python | Apache-2.0 | 43,728 (▲165) | Mature | 59 | active | 28d ago | 1.2y | 5 |
+| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | Clone / reference app | TypeScript | MIT | 42,576 (▲117) | Mature | 78 | very active | 1d ago | 2.1y | 17 |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Grounded retrieval & citations | Python | MIT | 41,062 (▲44) | Mature | 79 | very active | 0d ago | 2.2y | 11 |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Grounded retrieval & citations | Python | MIT | 40,908 (▲28) | Hot | 76 | very active | 0d ago | 1.7y | 4 |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Mind map / knowledge graph | Python | MIT | 36,949 (▲133) | Mature | 73 | active | 0d ago | 2.7y | 5 |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | Mind map / knowledge graph | Python | Apache-2.0 | 33,881 (▲52) | Classic | 81 | very active | 0d ago | 3.3y | 8 |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | Mind map / knowledge graph | Python | Apache-2.0 | 33,372 (▲84) | Mature | 81 | very active | 0d ago | 2.3y | 12 |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Audio Overview (TTS / podcast) | Python | MIT | 28,547 (▲112) | Declining | 35 | active | 1mo ago | 1.6y | 1 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Audio/video understanding (STT) | Python | MIT | 27,316 (▲98) | Classic | 59 | active | 12d ago | 3.8y | 10 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Audio/video understanding (STT) | Python | BSD-2-Clause | 26,571 (▲107) | Classic | 71 | active | 16d ago | 4.0y | 4 |
+| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Wow-factor add-on | Rust | NOASSERTION | 22,698 (▲48) | Mature | 80 | very active | 0d ago | 2.5y | 4 |
+| [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | Clone / reference app | Python | MIT | 20,515 (▲48) | Hot | 78 | very active | 1d ago | 11mo | 9 |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | Interactive voice mode | Python | BSD-2-Clause | 17,647 (▲59) | Mature | 84 | very active | 0d ago | 2.9y | 14 |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | Source ingestion & parsing | HTML | Apache-2.0 | 15,825 (▲8) | Classic | 99 | very active | 0d ago | 4.2y | 36 |
+| [livekit/agents](https://github.com/livekit/agents) | Interactive voice mode | Python | Apache-2.0 | 15,510 (▲48) | Classic | 99 | very active | 0d ago | 3.1y | 52 |
+| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Audio Overview (TTS / podcast) | Python | Apache-2.0 | 14,953 (▲95) | Declining | 17 | stale | 8mo ago | 10mo | 0 |
+| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | Grounded retrieval & citations | Python | MIT | 13,854 (▼1) | Hot | 87 | very active | 5d ago | 1.5y | 29 |
+| [jina-ai/reader](https://github.com/jina-ai/reader) | Source ingestion & parsing | TypeScript | Apache-2.0 | 12,314 (▲9) | Mature | 45 | active | 1d ago | 2.7y | 1 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Grounded retrieval & citations | Rust | Apache-2.0 | 12,051 (▲13) | Classic | 97 | very active | 0d ago | 3.8y | 37 |
+| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Interactive voice mode | Python | Apache-2.0 | 10,270 (▲3) | Classic | 67 | very active | 26d ago | 3.3y | 5 |
+| [feyninc/chonkie](https://github.com/feyninc/chonkie) | Grounded retrieval & citations | Python | MIT | 4,861 (▲1) | Declining | 53 | active | 13d ago | 1.7y | 0 |
 | [gradio-app/fastrtc](https://github.com/gradio-app/fastrtc) | Interactive voice mode | JavaScript | MIT | 4,641 | Mature | 39 | active | 1mo ago | 2.2y | 1 |
-| [alexpinel/Dot](https://github.com/alexpinel/Dot) | Clone / reference app | JavaScript | GPL-3.0 | 1,914 | Abandoned | 1 | stale | 2.0y ago | 2.7y | 0 |
+| [alexpinel/Dot](https://github.com/alexpinel/Dot) | Clone / reference app | JavaScript | GPL-3.0 | 1,915 (▲1) | Abandoned | 1 | stale | 2.0y ago | 2.7y | 0 |
 
 ## By category
 
@@ -82,19 +82,19 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 _Working implementations of the notebook-LLM shape. Read their source before designing yours — `open-notebook` in particular is the map._
 
-- **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** · 68,893★ · JavaScript · Classic  
+- **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** · 68,983★ · JavaScript · Classic  
   All-in-one private 'chat with your documents' app — the closest mature product shape to a notebook LLM.  
   <sub>topics: rag, localai, vector-database, llm, ai-agents, multimodal, agent-harness, agentic-ai</sub>
-- **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** · 65,414★ · Python · Hot  
+- **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** · 66,160★ · Python · Hot  
   Agent-native personalized tutoring over documents — a 'NotebookLM as teacher' angle worth stealing.  
   <sub>topics: ai-tutor, deepresearch, interactive-learning, multi-agent-systems, rag, ai-agents, cli-tool, clawbot</sub>
-- **[lfnovo/open-notebook](https://github.com/lfnovo/open-notebook)** · 42,459★ · TypeScript · Mature  
+- **[lfnovo/open-notebook](https://github.com/lfnovo/open-notebook)** · 42,576★ · TypeScript · Mature  
   An actual OSS NotebookLM implementation — notebooks, sources, podcast generation. Study it before writing a line.  
   <sub>topics: assistant, learning, note-taking, notebook, notes-app, self-learning</sub>
-- **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** · 20,467★ · Python · Hot  
+- **[teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)** · 20,515★ · Python · Hot  
   Unofficial Python API for the real NotebookLM — benchmark your clone against the original programmatically.  
   <sub>topics: python, sdk, skills, google-notebooklm, notebooklm, notebooklm-api, python-api, agentic-skill</sub>
-- **[alexpinel/Dot](https://github.com/alexpinel/Dot)** · 1,914★ · JavaScript · Abandoned  
+- **[alexpinel/Dot](https://github.com/alexpinel/Dot)** · 1,915★ · JavaScript · Abandoned  
   Tiny fully-local docs+RAG+TTS desktop app — proof the whole loop runs on one laptop.  
   <sub>topics: embeddings, llm, local, rag, standalone, standalone-app, document-chat, faiss</sub>
 
@@ -102,22 +102,22 @@ _Working implementations of the notebook-LLM shape. Read their source before des
 
 _The 'add source' button. NotebookLM's magic starts with accepting *anything*; these tools normalize PDFs, Office docs, URLs, and media into clean text._
 
-- **[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)** · 212,679★ · Python · Classic  
+- **[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)** · 213,630★ · Python · Classic  
   The YouTube/audio/video downloader — feeds media sources into your STT stage.  
   <sub>topics: youtube-dl, python, sponsorblock, yt-dlp, youtube-downloader, cli, downloader</sub>
-- **[microsoft/markitdown](https://github.com/microsoft/markitdown)** · 199,674★ · Python · Mature  
+- **[microsoft/markitdown](https://github.com/microsoft/markitdown)** · 200,232★ · Python · Mature  
   One converter for Office/PDF/anything → Markdown; the fastest path to 'add any source'.  
   <sub>topics: langchain, openai, autogen-extension, autogen, markdown, microsoft-office, pdf</sub>
-- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** · 84,697★ · Python · Mature  
+- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** · 84,837★ · Python · Mature  
   Heavy-duty PDF/Office → LLM-ready markdown/JSON with layout understanding for hard documents.  
   <sub>topics: extract-data, layout-analysis, ocr, parser, pdf, pdf-converter, python, document-analysis</sub>
-- **[docling-project/docling](https://github.com/docling-project/docling)** · 71,405★ · Python · Mature  
+- **[docling-project/docling](https://github.com/docling-project/docling)** · 71,582★ · Python · Mature  
   IBM's document conversion for gen-AI — tables, layout, OCR; the quality choice for PDF sources.  
   <sub>topics: ai, convert, documents, pdf, tables, document-parser, document-parsing, docx</sub>
-- **[Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured)** · 15,817★ · HTML · Classic  
+- **[Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured)** · 15,825★ · HTML · Classic  
   Production ETL for messy documents → clean, chunk-ready elements.  
   <sub>topics: deep-learning, document-parsing, machine-learning, nlp, ocr, information-retrieval, data-pipelines, ml</sub>
-- **[jina-ai/reader](https://github.com/jina-ai/reader)** · 12,305★ · TypeScript · Mature  
+- **[jina-ai/reader](https://github.com/jina-ai/reader)** · 12,314★ · TypeScript · Mature  
   Any URL → LLM-friendly text via r.jina.ai — instant 'add a website as source'.  
   <sub>topics: llm, proxy</sub>
 
@@ -125,22 +125,22 @@ _The 'add source' button. NotebookLM's magic starts with accepting *anything*; t
 
 _The core contract of a notebook LLM: answers cite the exact source passage. Retrieval must preserve provenance, not just find relevant chunks._
 
-- **[run-llama/llama_index](https://github.com/run-llama/llama_index)** · 53,128★ · Python · Classic  
+- **[run-llama/llama_index](https://github.com/run-llama/llama_index)** · 53,179★ · Python · Classic  
   Document-agent framework with citation query engines — the reference toolkit for source-grounded answers.  
   <sub>topics: agents, application, data, fine-tuning, framework, llamaindex, llm, rag</sub>
-- **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** · 41,018★ · Python · Mature  
+- **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** · 41,062★ · Python · Mature  
   Fast GraphRAG over chunks — multi-hop answers across sources, still simple to run.  
   <sub>topics: knowledge-graph, large-language-models, retrieval-augmented-generation, genai, graphrag, llm, rag, gpt</sub>
-- **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** · 40,880★ · Python · Hot  
+- **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** · 40,908★ · Python · Hot  
   Vectorless reasoning-based retrieval over a document tree — page-level citations fall out naturally.  
   <sub>topics: agentic-ai, agents, ai, ai-agents, context-engineering, llm, rag, reasoning</sub>
-- **[StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN)** · 13,855★ · Python · Hot  
+- **[StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN)** · 13,854★ · Python · Hot  
   ~97% smaller index — the trick that makes a fully-local notebook on a laptop plausible.  
   <sub>topics: ai, faiss, langchain, llama-index, llm, localstorage, offline-first, ollama</sub>
-- **[lancedb/lancedb](https://github.com/lancedb/lancedb)** · 12,038★ · Rust · Classic  
+- **[lancedb/lancedb](https://github.com/lancedb/lancedb)** · 12,051★ · Rust · Classic  
   Embedded serverless vector DB — zero-ops storage that ships inside your app.  
   <sub>topics: approximate-nearest-neighbor-search, image-search, nearest-neighbor-search, recommender-system, search-engine, semantic-search, similarity-search, vector-database</sub>
-- **[feyninc/chonkie](https://github.com/feyninc/chonkie)** · 4,860★ · Python · Declining  
+- **[feyninc/chonkie](https://github.com/feyninc/chonkie)** · 4,861★ · Python · Declining  
   Lightweight chunking with many strategies — the quality lever for retrieval and citation granularity.  
   <sub>topics: rag, chonkie, chunker, chunking-algorithm, retrieval-systems, semantic-chunker, similarity-search, text-splitter</sub>
 
@@ -148,16 +148,16 @@ _The core contract of a notebook LLM: answers cite the exact source passage. Ret
 
 _The feature that made NotebookLM famous. An LLM writes a two-host dialogue from the sources; TTS renders each host with a distinct voice._
 
-- **[coqui-ai/TTS](https://github.com/coqui-ai/TTS)** · 46,296★ · Python · Abandoned  
+- **[coqui-ai/TTS](https://github.com/coqui-ai/TTS)** · 46,322★ · Python · Abandoned  
   Battle-tested TTS toolkit (XTTS voice cloning) — huge ecosystem, but check the maintenance signal below.  
   <sub>topics: python, text-to-speech, deep-learning, speech, pytorch, tts, vocoder, tacotron</sub>
-- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** · 43,563★ · Python · Mature  
+- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** · 43,728★ · Python · Mature  
   Tokenizer-free multilingual TTS with creative voice design — distinctive hosts nobody else's demo has.  
   <sub>topics: audio, deeplearning, minicpm, python, pytorch, speech, speech-synthesis, text-to-speech</sub>
-- **[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)** · 28,435★ · Python · Declining  
+- **[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)** · 28,547★ · Python · Declining  
   SoTA open TTS with emotion control — the two-host podcast voice pair.  
   <sub>topics: —</sub>
-- **[QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** · 14,858★ · Python · Declining  
+- **[QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** · 14,953★ · Python · Declining  
   Open TTS model series from Qwen — strong multilingual coverage for non-English Audio Overviews.  
   <sub>topics: —</sub>
 
@@ -165,13 +165,13 @@ _The feature that made NotebookLM famous. An LLM writes a two-host dialogue from
 
 _Podcasts, lectures, and YouTube links as *input* sources — plus word-level timestamps so audio can be cited like a page number._
 
-- **[openai/whisper](https://github.com/openai/whisper)** · 114,109★ · Python · Mature  
+- **[openai/whisper](https://github.com/openai/whisper)** · 114,372★ · Python · Mature  
   The reference open speech recognition — turns audio/video sources into searchable text.  
   <sub>topics: —</sub>
-- **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** · 27,218★ · Python · Classic  
+- **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** · 27,316★ · Python · Classic  
   CTranslate2 Whisper, ~4x faster — the practical engine for bulk source transcription.  
   <sub>topics: deep-learning, inference, quantization, speech-recognition, speech-to-text, transformer, whisper, openai</sub>
-- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** · 26,464★ · Python · Classic  
+- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** · 26,571★ · Python · Classic  
   Word-level timestamps + diarization — the ingredient for clickable, second-accurate audio citations.  
   <sub>topics: asr, speech, speech-recognition, speech-to-text, whisper</sub>
 
@@ -179,13 +179,13 @@ _Podcasts, lectures, and YouTube links as *input* sources — plus word-level ti
 
 _NotebookLM lets you 'join' the audio overview. These realtime voice frameworks make interruption and follow-up questions feel live._
 
-- **[pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)** · 17,588★ · Python · Mature  
+- **[pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)** · 17,647★ · Python · Mature  
   Voice/multimodal conversation pipelines — the frame for 'interrupt the podcast and ask a question'.  
   <sub>topics: ai, real-time, voice, voice-assistant, chatbot-framework, chatbots</sub>
-- **[livekit/agents](https://github.com/livekit/agents)** · 15,462★ · Python · Classic  
+- **[livekit/agents](https://github.com/livekit/agents)** · 15,510★ · Python · Classic  
   Realtime voice agents on WebRTC — production-grade live rooms for your notebook.  
   <sub>topics: ai, real-time, voice, video, agents, openai</sub>
-- **[KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)** · 10,267★ · Python · Classic  
+- **[KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)** · 10,270★ · Python · Classic  
   Low-latency streaming STT with voice-activity detection — makes barge-in feel instant.  
   <sub>topics: python, realtime, speech-to-text</sub>
 - **[gradio-app/fastrtc](https://github.com/gradio-app/fastrtc)** · 4,641★ · JavaScript · Mature  
@@ -196,13 +196,13 @@ _NotebookLM lets you 'join' the audio overview. These realtime voice frameworks 
 
 _NotebookLM renders mind maps of your sources; a knowledge graph over extracted entities gives you the same view — and a navigable one._
 
-- **[microsoft/graphrag](https://github.com/microsoft/graphrag)** · 36,816★ · Python · Mature  
+- **[microsoft/graphrag](https://github.com/microsoft/graphrag)** · 36,949★ · Python · Mature  
   Entity graph + community summaries over a corpus — auto-generated topic maps per notebook.  
   <sub>topics: graphrag, rag, llm, llms, gpt, gpt-4, gpt4</sub>
-- **[topoteretes/cognee](https://github.com/topoteretes/cognee)** · 33,829★ · Python · Classic  
+- **[topoteretes/cognee](https://github.com/topoteretes/cognee)** · 33,881★ · Python · Classic  
   AI memory platform building a queryable graph — notebook memory that persists across sessions.  
   <sub>topics: ai, cognitive-architecture, vector-database, ai-agents, graph-database, ai-memory, cognitive-memory, knowledge</sub>
-- **[getzep/graphiti](https://github.com/getzep/graphiti)** · 33,288★ · Python · Mature  
+- **[getzep/graphiti](https://github.com/getzep/graphiti)** · 33,372★ · Python · Mature  
   Real-time knowledge graphs over your sources — the live mind-map data structure.  
   <sub>topics: agents, graph, llms, rag</sub>
 
@@ -210,10 +210,10 @@ _NotebookLM renders mind maps of your sources; a knowledge graph over extracted 
 
 _Add-ons the original doesn't have — the reason a jury remembers *your* clone._
 
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** · 86,105★ · Python · Hot  
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** · 86,226★ · Python · Hot  
   Deep-research superagent that already ships podcast creation — 'research the web, then generate the episode'.  
   <sub>topics: agent, agentic, agentic-framework, agentic-workflow, ai, ai-agents, deep-research, langchain</sub>
-- **[screenpipe/screenpipe](https://github.com/screenpipe/screenpipe)** · 22,650★ · Rust · Mature  
+- **[screenpipe/screenpipe](https://github.com/screenpipe/screenpipe)** · 22,698★ · Rust · Mature  
   Records everything you see/say/hear — ambient auto-captured sources no cloud NotebookLM can offer.  
   <sub>topics: ai, computer-vision, llm, machine-learning, multimodal, agents, agi, audio-recording</sub>
 
@@ -367,43 +367,40 @@ _All-open, self-hosted models; managed API spend optional. The anti-cloud pitch 
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 33 tools span **15 of the graph's 49 communities**.
+**Community clustering.** These 33 tools span **14 of the graph's 45 communities**.
 
-- **Community 35** (5): `Mintplex-Labs/anything-llm`, `VectifyAI/PageIndex`, `StarTrail-org/LEANN`, `feyninc/chonkie`, `getzep/graphiti`
-- **Community 41** (5): `opendatalab/MinerU`, `docling-project/docling`, `Unstructured-IO/unstructured`, `run-llama/llama_index`, `bytedance/deer-flow`
-- **Community 6** (3): `OpenBMB/VoxCPM`, `coqui-ai/TTS`, `gradio-app/fastrtc`
-- **Community 18** (3): `openai/whisper`, `pipecat-ai/pipecat`, `livekit/agents`
-- **Community 9** (3): `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `KoljaB/RealtimeSTT`
-- **Community 24** (2): `lfnovo/open-notebook`, `yt-dlp/yt-dlp`
-- **Community 10** (2): `HKUDS/DeepTutor`, `HKUDS/LightRAG`
-- **Community 7** (2): `microsoft/markitdown`, `microsoft/graphrag`
-- **Community 1** (2): `resemble-ai/chatterbox`, `QwenLM/Qwen3-TTS`
+- **Community 24** (5): `Mintplex-Labs/anything-llm`, `run-llama/llama_index`, `VectifyAI/PageIndex`, `StarTrail-org/LEANN`, `topoteretes/cognee`
+- **Community 12** (5): `feyninc/chonkie`, `OpenBMB/VoxCPM`, `coqui-ai/TTS`, `gradio-app/fastrtc`, `getzep/graphiti`
+- **Community 38** (4): `opendatalab/MinerU`, `docling-project/docling`, `Unstructured-IO/unstructured`, `bytedance/deer-flow`
+- **Community 14** (4): `jina-ai/reader`, `openai/whisper`, `pipecat-ai/pipecat`, `livekit/agents`
+- **Community 17** (3): `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `KoljaB/RealtimeSTT`
+- **Community 25** (2): `lfnovo/open-notebook`, `yt-dlp/yt-dlp`
+- **Community 4** (2): `HKUDS/DeepTutor`, `HKUDS/LightRAG`
+- **Community 16** (2): `microsoft/markitdown`, `microsoft/graphrag`
 
-**Centrality (PageRank in the full 3,051-repo graph)** — most 'hub-like' picks in your ecosystem:
+**Centrality (PageRank in the full 3,074-repo graph)** — most 'hub-like' picks in your ecosystem:
 
 - `m-bain/whisperX` — PageRank 0.0009
 - `VectifyAI/PageIndex` — PageRank 0.0007
-- `microsoft/graphrag` — PageRank 0.0006
-- `KoljaB/RealtimeSTT` — PageRank 0.0005
+- `KoljaB/RealtimeSTT` — PageRank 0.0006
+- `microsoft/graphrag` — PageRank 0.0005
 - `opendatalab/MinerU` — PageRank 0.0005
 - `run-llama/llama_index` — PageRank 0.0005
-- `jina-ai/reader` — PageRank 0.0004
-- `docling-project/docling` — PageRank 0.0004
-- `HKUDS/LightRAG` — PageRank 0.0004
 - `StarTrail-org/LEANN` — PageRank 0.0004
+- `jina-ai/reader` — PageRank 0.0004
+- `SYSTRAN/faster-whisper` — PageRank 0.0004
+- `docling-project/docling` — PageRank 0.0004
 
 **Direct links between stack picks** (top similarity edges where both endpoints are in this report):
 
 - `HKUDS/DeepTutor` ⇄ `HKUDS/LightRAG` (w=0.603) — topics: rag
-- `livekit/agents` ⇄ `pipecat-ai/pipecat` (w=0.438) — topics: ai, real-time, voice; authors: neil-sarvam, dsnegiii
+- `livekit/agents` ⇄ `pipecat-ai/pipecat` (w=0.479) — topics: ai, real-time, voice; authors: neil-sarvam, github-actions[bot], pylrn
 - `OpenBMB/VoxCPM` ⇄ `coqui-ai/TTS` (w=0.370) — topics: python, pytorch, speech, speech-synthesis
 - `m-bain/whisperX` ⇄ `SYSTRAN/faster-whisper` (w=0.350) — topics: speech-recognition, speech-to-text, whisper
-- `Unstructured-IO/unstructured` ⇄ `docling-project/docling` (w=0.254) — topics: document-parsing, pdf-to-text, pdf, pdf-to-json; authors: chuenchen309, chrikrah
+- `Unstructured-IO/unstructured` ⇄ `docling-project/docling` (w=0.253) — topics: document-parsing, pdf-to-text, pdf, pdf-to-json; authors: chuenchen309, chrikrah
 - `VectifyAI/PageIndex` ⇄ `Mintplex-Labs/anything-llm` (w=0.227) — topics: agentic-ai, ai-agents, llm, rag
 - `KoljaB/RealtimeSTT` ⇄ `gradio-app/fastrtc` (w=0.222) — topics: python, speech-to-text
-- `VectifyAI/PageIndex` ⇄ `topoteretes/cognee` (w=0.198) — topics: ai, ai-agents, context-engineering, vector-database
 - `StarTrail-org/LEANN` ⇄ `alexpinel/Dot` (w=0.148) — topics: faiss, langchain, llm, rag
-- `Mintplex-Labs/anything-llm` ⇄ `alexpinel/Dot` (w=0.121) — topics: rag, llm
 
 ## Maintenance & risk signal
 
@@ -411,35 +408,35 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| livekit/agents | 99 | Classic | very active | 12 | 9% | 386 |
-| Unstructured-IO/unstructured | 98 | Classic | very active | 6 | 21% | 258 |
-| docling-project/docling | 97 | Mature | very active | 11 | 18% | 247 |
-| lancedb/lancedb | 97 | Classic | very active | 8 | 21% | 579 |
-| bytedance/deer-flow | 89 | Hot | very active | 11 | 10% | 3 |
-| StarTrail-org/LEANN | 88 | Hot | very active | 6 | 17% | 31 |
-| pipecat-ai/pipecat | 84 | Mature | very active | 2 | 45% | 127 |
-| Mintplex-Labs/anything-llm | 83 | Classic | very active | 2 | 34% | 40 |
+| Unstructured-IO/unstructured | 99 | Classic | very active | 6 | 24% | 258 |
+| livekit/agents | 99 | Classic | very active | 9 | 12% | 386 |
+| docling-project/docling | 97 | Mature | very active | 12 | 14% | 247 |
+| lancedb/lancedb | 97 | Classic | very active | 6 | 15% | 581 |
+| Mintplex-Labs/anything-llm | 89 | Classic | very active | 3 | 21% | 40 |
+| bytedance/deer-flow | 89 | Hot | very active | 18 | 6% | 3 |
+| StarTrail-org/LEANN | 87 | Hot | very active | 6 | 16% | 31 |
+| pipecat-ai/pipecat | 84 | Mature | very active | 2 | 42% | 128 |
+| yt-dlp/yt-dlp | 83 | Classic | very active | 2 | 31% | 140 |
 | run-llama/llama_index | 83 | Classic | very active | 2 | 31% | 498 |
-| yt-dlp/yt-dlp | 82 | Classic | very active | 2 | 33% | 139 |
 | getzep/graphiti | 81 | Mature | very active | 2 | 47% | 206 |
+| topoteretes/cognee | 81 | Classic | very active | 2 | 49% | 164 |
 | opendatalab/MinerU | 80 | Mature | very active | 1 | 91% | 212 |
-| topoteretes/cognee | 80 | Classic | very active | 2 | 43% | 163 |
-| screenpipe/screenpipe | 80 | Mature | very active | 1 | 60% | 521 |
-| teng-lin/notebooklm-py | 79 | Hot | very active | 1 | 73% | 33 |
-| HKUDS/LightRAG | 79 | Mature | very active | 1 | 82% | 86 |
+| screenpipe/screenpipe | 80 | Mature | very active | 1 | 60% | 526 |
+| HKUDS/LightRAG | 79 | Mature | very active | 1 | 87% | 87 |
 | lfnovo/open-notebook | 78 | Mature | very active | 1 | 56% | 45 |
 | HKUDS/DeepTutor | 78 | Hot | very active | 1 | 67% | 93 |
-| VectifyAI/PageIndex | 76 | Hot | very active | 1 | 50% | 44 |
-| microsoft/graphrag | 72 | Mature | active | 2 | 45% | 44 |
-| microsoft/markitdown | 71 | Mature | very active | 1 | 58% | 25 |
-| KoljaB/RealtimeSTT | 67 | Classic | very active | 1 | 76% | 48 |
-| m-bain/whisperX | 66 | Classic | active | 1 | 50% | 44 |
+| teng-lin/notebooklm-py | 78 | Hot | very active | 1 | 73% | 34 |
+| VectifyAI/PageIndex | 76 | Hot | very active | 1 | 56% | 46 |
+| microsoft/graphrag | 73 | Mature | active | 2 | 45% | 44 |
+| microsoft/markitdown | 71 | Mature | very active | 1 | 57% | 25 |
+| m-bain/whisperX | 71 | Classic | active | 2 | 46% | 44 |
+| KoljaB/RealtimeSTT | 67 | Classic | very active | 1 | 77% | 48 |
 | OpenBMB/VoxCPM | 59 | Mature | active | 2 | 29% | 14 |
 | SYSTRAN/faster-whisper | 59 | Classic | active | 2 | 38% | 21 |
-| feyninc/chonkie | 54 | Declining | active | 0 | 0% | 45 |
+| feyninc/chonkie | 53 | Declining | active | 0 | 0% | 45 |
 | jina-ai/reader | 45 | Mature | active | 1 | 100% | 0 |
 | gradio-app/fastrtc | 39 | Mature | active | 1 | 100% | 22 |
-| resemble-ai/chatterbox | 36 | Declining | active | 1 | 100% | 1 |
+| resemble-ai/chatterbox | 35 | Declining | active | 1 | 100% | 1 |
 | openai/whisper | 27 | Mature | slowing | 0 | 0% | 13 |
 | QwenLM/Qwen3-TTS | 17 | Declining | stale | 0 | 0% | 0 |
 | coqui-ai/TTS | 10 | Abandoned | stale | 0 | 0% | 98 |
@@ -462,13 +459,13 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 ## Adjacent (deliberately not listed as stack picks)
 
-- **infiniflow/ragflow** (95,114★) — batteries-included RAG *engine* — covered in the RAG-tooling report; too opinionated to embed in your own app shell
-- **open-webui/open-webui** (160,252★) — general chat UI over Ollama/OpenAI — a chat product, not a source-grounded notebook
-- **qdrant/qdrant** (35,877★) — excellent vector DB, but a server to operate — `lancedb` keeps the demo self-contained (see RAG report for the full DB landscape)
-- **jamiepine/voicebox** (61,763★) — voice *studio* app — covered in the voice-agents report
-- **Zackriya-Solutions/meetily** (33,259★) — meeting assistant — covered in the meeting-transcription report
-- **suno-ai/bark** (39,417★) — generative audio pioneer, now largely superseded by the TTS picks above
-- **NirDiamant/RAG_Techniques** (30,651★) — tutorial collection — great study material, not a dependency
+- **infiniflow/ragflow** (95,276★) — batteries-included RAG *engine* — covered in the RAG-tooling report; too opinionated to embed in your own app shell
+- **open-webui/open-webui** (160,462★) — general chat UI over Ollama/OpenAI — a chat product, not a source-grounded notebook
+- **qdrant/qdrant** (35,916★) — excellent vector DB, but a server to operate — `lancedb` keeps the demo self-contained (see RAG report for the full DB landscape)
+- **jamiepine/voicebox** (61,960★) — voice *studio* app — covered in the voice-agents report
+- **Zackriya-Solutions/meetily** (33,334★) — meeting assistant — covered in the meeting-transcription report
+- **suno-ai/bark** (39,415★) — generative audio pioneer, now largely superseded by the TTS picks above
+- **NirDiamant/RAG_Techniques** (30,678★) — tutorial collection — great study material, not a dependency
 
 ## Methodology & caveats
 
@@ -486,4 +483,4 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 |---|---|---|---|
 | [`supertone-inc/supertonic`](https://github.com/supertone-inc/supertonic) | Audio Overview (TTS / podcast) | Archived upstream 2026-09 and renamed to `supertone-oss-archive/supertonic`; last in the dataset 2026-09-06. On-device ONNX TTS — still usable, no longer developed. | 2026-09-06 |
 
-<sub>Tools covered: 33 · Snapshot: 2026-12-06T19:52:21.170Z</sub>
+<sub>Tools covered: 33 · Snapshot: 2026-12-07T17:50:33.275Z</sub>

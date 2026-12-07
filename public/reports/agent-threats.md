@@ -1,8 +1,8 @@
 # AI Agent Threats: Attackers, Targets & Defences — Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,051 starred repos (snapshot `2026-12-06T19:52:21.170Z`), cross-referenced with the repo-similarity graph (3,051 nodes / 10,177 edges, 49 communities).
+> Derived from **kaiser-data**'s 3,074 starred repos (snapshot `2026-12-07T17:50:33.275Z`), cross-referenced with the repo-similarity graph (3,074 nodes / 10,306 edges, 45 communities).
 >
-> Generated 2026-12-06 by `scripts/reports/agent_threats.py` (regenerate any time — no API cost).
+> Generated 2026-12-07 by `scripts/reports/agent_threats.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/agent-threats-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- **49 tools** in your stars (**540,709★** combined), grouped by three threats and six layers:
+- **49 tools** in your stars (**544,363★** combined), grouped by three threats and six layers:
   - **Agentic attack frameworks** (13): `strix`, `shannon`, `Anthropic-Cybersecurity-Skills`, `pentagi`, `agent-zero`, `PentestGPT`, `hexstrike-ai`, `Decepticon`, `T3MP3ST`, `redamon`, `PentesterFlow/agent`, `redcell`, `AgentHound`
   - **Detection, audit & threat intel** (6): `iFixAi`, `bla`, `attack_range`, `ADR`, `agentic-attack-detections`, `atlas-data`
   - **Red-teaming the agent** (7): `promptfoo`, `garak`, `AI-Infra-Guard`, `PyRIT`, `PurpleLlama`, `deepteam`, `agentic_security`
@@ -41,55 +41,55 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [usestrix/strix](https://github.com/usestrix/strix) | Agentic attack frameworks | Python | Apache-2.0 | 78,944 | Hot | 79 | very active | 3d ago | 1.3y | 10 |
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Agentic attack frameworks | TypeScript | AGPL-3.0 | 52,642 | Hot | 74 | very active | 4d ago | 1.2y | 3 |
-| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | Detection, audit & threat intel | Python | Apache-2.0 | 47,591 | Hot | 80 | very active | 6d ago | 7mo | 20 |
-| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | Agentic attack frameworks | Python | Apache-2.0 | 37,113 | Declining | 33 | slowing | 3mo ago | 9mo | 0 |
-| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Agentic attack frameworks | Go | MIT | 35,783 | Mature | 72 | very active | 1d ago | 1.9y | 2 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Skill & MCP supply chain | Python | Apache-2.0 | 28,703 | Hot | 82 | very active | 4d ago | 8mo | 26 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Red-teaming the agent | TypeScript | MIT | 27,984 | Classic | 78 | very active | 3d ago | 3.6y | 12 |
-| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Sandboxes & isolation | TypeScript | Apache-2.0 | 23,143 | Hot | 69 | very active | 3d ago | 8mo | 15 |
-| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | Agentic attack frameworks | Python | NOASSERTION | 20,046 | Mature | 79 | very active | 3d ago | 2.5y | 4 |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandboxes & isolation | Go | Apache-2.0 | 18,139 | Hot | 78 | very active | 3d ago | 11mo | 19 |
-| [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | Agentic attack frameworks | Python | MIT | 16,758 | Mature | 28 | slowing | 4mo ago | 3.8y | 0 |
-| [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | Sandboxes & isolation | Python | Apache-2.0 | 15,150 | Classic | 79 | very active | 2d ago | 3.8y | 10 |
-| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Agentic attack frameworks | Python | MIT | 14,196 | Declining | 24 | slowing | 4mo ago | 1.4y | 0 |
-| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | Sandboxes & isolation | Go | NOASSERTION | 13,546 | Hot | 98 | very active | 3d ago | 8mo | 40 |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Red-teaming the agent | Python | Apache-2.0 | 10,302 | Classic | 82 | very active | 3d ago | 3.6y | 15 |
-| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Red-teaming the agent | Python | Apache-2.0 | 7,870 | Hot | 99 | very active | 4d ago | 2.0y | 33 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Agentic attack frameworks | Python | Apache-2.0 | 7,677 | Mature | 80 | very active | 0d ago | 1.5y | 2 |
-| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Runtime boundaries | Python | NOASSERTION | 7,632 | Classic | 81 | very active | 3d ago | 3.6y | 12 |
-| [qybaihe/bla](https://github.com/qybaihe/bla) | Detection, audit & threat intel | TypeScript | MIT | 7,588 | Hot | 80 | very active | 5d ago | 1mo | 7 |
-| [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | Agentic attack frameworks | TypeScript | AGPL-3.0 | 7,193 | Declining | 41 | slowing | 2mo ago | 5mo | 1 |
-| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | Runtime boundaries | Python | MIT | 6,649 | Hot | 79 | very active | 3d ago | 9mo | 4 |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Red-teaming the agent | Python | MIT | 5,264 | Mature | 99 | very active | 3d ago | 3.0y | 39 |
-| [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) | Runtime boundaries | Python | Apache-2.0 | 4,942 | Hot | 93 | very active | 3d ago | 1.6y | 25 |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Skill & MCP supply chain | Python | Apache-2.0 | 4,797 | Hot | 84 | very active | 3d ago | 5mo | 12 |
-| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Red-teaming the agent | Python | NOASSERTION | 4,504 | Mature | 47 | active | 2d ago | 3.0y | 4 |
-| [samugit83/redamon](https://github.com/samugit83/redamon) | Agentic attack frameworks | Python | MIT | 3,645 | Rising | 79 | very active | 3d ago | 11mo | 1 |
-| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Skill & MCP supply chain | Python | Apache-2.0 | 3,308 | Hot | 83 | very active | 3d ago | 1.7y | 9 |
-| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Red-teaming the agent | Python | Apache-2.0 | 3,133 | Hot | 55 | very active | 11d ago | 1.8y | 9 |
-| [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | Skill & MCP supply chain | Python | NOASSERTION | 2,798 | Hot | 80 | very active | 3d ago | 10mo | 14 |
-| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Runtime boundaries | Rust | AGPL-3.0 | 2,794 | Rising | 79 | very active | 4d ago | 10mo | 2 |
-| [splunk/attack_range](https://github.com/splunk/attack_range) | Detection, audit & threat intel | Python | Apache-2.0 | 2,595 | Mature | 53 | active | 4d ago | 7.6y | 2 |
-| [perplexityai/SPACE](https://github.com/perplexityai/SPACE) | Sandboxes & isolation | Rust | Apache-2.0 | 2,176 | Hot | 60 | very active | 0d ago | 2mo | 5 |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Runtime boundaries | TypeScript | MIT | 2,166 | Hot | 79 | very active | 3d ago | 11mo | 3 |
-| [uber/ADR](https://github.com/uber/ADR) | Detection, audit & threat intel | Python | Apache-2.0 | 2,160 | Hot | 63 | very active | 12d ago | 7mo | 18 |
-| [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | Red-teaming the agent | Python | Apache-2.0 | 2,064 | Mature | 65 | very active | 4d ago | 2.7y | 21 |
-| [PentesterFlow/agent](https://github.com/PentesterFlow/agent) | Agentic attack frameworks | TypeScript | Apache-2.0 | 1,476 | Declining | 43 | slowing | 3mo ago | 6mo | 0 |
-| [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | Skill & MCP supply chain | TypeScript | MIT | 1,471 | Rising | 62 | active | 1mo ago | 9mo | 7 |
-| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection, audit & threat intel | Python | MIT | 1,262 | Hot | 79 | very active | 0d ago | 17d | 8 |
-| [splx-ai/agentic-radar](https://github.com/splx-ai/agentic-radar) | Skill & MCP supply chain | Python | Apache-2.0 | 1,080 | Declining | 43 | active | 23d ago | 1.8y | 2 |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Skill & MCP supply chain | Rust | MIT | 991 | Hot | 91 | very active | 3d ago | 14d | 28 |
-| [strands-agents/box](https://github.com/strands-agents/box) | Sandboxes & isolation | Rust | Apache-2.0 | 725 | Hot | 88 | very active | 1d ago | 2mo | 18 |
-| [chainguard-dev/malcontent](https://github.com/chainguard-dev/malcontent) | Skill & MCP supply chain | Go | Apache-2.0 | 694 | Mature | 84 | very active | 0d ago | 2.8y | 16 |
-| [martian56/redcell](https://github.com/martian56/redcell) | Agentic attack frameworks | Python | MIT | 511 | Hot | 76 | very active | 0d ago | 4mo | 3 |
-| [adithyan-ak/AgentHound](https://github.com/adithyan-ak/AgentHound) | Agentic attack frameworks | Go | Apache-2.0 | 469 | Rising | 58 | active | 5d ago | 8mo | 2 |
+| [usestrix/strix](https://github.com/usestrix/strix) | Agentic attack frameworks | Python | Apache-2.0 | 79,476 (▲532) | Hot | 79 | very active | 0d ago | 1.3y | 10 |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Agentic attack frameworks | TypeScript | AGPL-3.0 | 52,751 (▲109) | Hot | 74 | very active | 5d ago | 1.2y | 3 |
+| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | Detection, audit & threat intel | Python | Apache-2.0 | 47,543 (▼48) | Hot | 79 | very active | 6d ago | 7mo | 20 |
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | Agentic attack frameworks | Python | Apache-2.0 | 37,256 (▲143) | Declining | 33 | slowing | 3mo ago | 9mo | 0 |
+| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Agentic attack frameworks | Go | MIT | 35,851 (▲68) | Mature | 72 | very active | 2d ago | 1.9y | 2 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Skill & MCP supply chain | Python | Apache-2.0 | 29,095 (▲392) | Hot | 82 | very active | 3d ago | 8mo | 26 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Red-teaming the agent | TypeScript | MIT | 28,112 (▲128) | Classic | 84 | very active | 0d ago | 3.6y | 14 |
+| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Sandboxes & isolation | TypeScript | Apache-2.0 | 23,161 (▲18) | Hot | 72 | very active | 0d ago | 8mo | 17 |
+| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | Agentic attack frameworks | Python | NOASSERTION | 20,077 (▲31) | Mature | 79 | very active | 0d ago | 2.5y | 4 |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandboxes & isolation | Go | Apache-2.0 | 18,219 (▲80) | Hot | 78 | very active | 0d ago | 11mo | 18 |
+| [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | Agentic attack frameworks | Python | MIT | 16,776 (▲18) | Mature | 27 | slowing | 4mo ago | 3.8y | 0 |
+| [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | Sandboxes & isolation | Python | Apache-2.0 | 15,161 (▲11) | Classic | 79 | very active | 0d ago | 3.8y | 10 |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Agentic attack frameworks | Python | MIT | 14,253 (▲57) | Declining | 24 | slowing | 4mo ago | 1.4y | 0 |
+| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | Sandboxes & isolation | Go | NOASSERTION | 13,568 (▲22) | Hot | 98 | very active | 0d ago | 8mo | 33 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Red-teaming the agent | Python | Apache-2.0 | 10,343 (▲41) | Classic | 77 | very active | 3d ago | 3.6y | 16 |
+| [qybaihe/bla](https://github.com/qybaihe/bla) | Detection, audit & threat intel | TypeScript | MIT | 8,449 (▲861) | Hot | 85 | very active | 1d ago | 1mo | 4 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Agentic attack frameworks | Python | Apache-2.0 | 8,350 (▲673) | Mature | 79 | very active | 0d ago | 1.5y | 2 |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Red-teaming the agent | Python | Apache-2.0 | 7,901 (▲31) | Hot | 99 | very active | 5d ago | 2.0y | 33 |
+| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Runtime boundaries | Python | NOASSERTION | 7,658 (▲26) | Classic | 81 | very active | 0d ago | 3.6y | 12 |
+| [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | Agentic attack frameworks | TypeScript | AGPL-3.0 | 7,218 (▲25) | Declining | 34 | slowing | 3mo ago | 5mo | 0 |
+| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | Runtime boundaries | Python | MIT | 6,650 (▲1) | Hot | 79 | very active | 1d ago | 9mo | 4 |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Red-teaming the agent | Python | MIT | 5,296 (▲32) | Mature | 99 | very active | 0d ago | 3.0y | 44 |
+| [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) | Runtime boundaries | Python | Apache-2.0 | 4,962 (▲20) | Hot | 93 | very active | 0d ago | 1.6y | 27 |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Skill & MCP supply chain | Python | Apache-2.0 | 4,855 (▲58) | Hot | 83 | very active | 0d ago | 5mo | 18 |
+| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Red-teaming the agent | Python | NOASSERTION | 4,507 (▲3) | Mature | 47 | active | 3d ago | 3.0y | 4 |
+| [samugit83/redamon](https://github.com/samugit83/redamon) | Agentic attack frameworks | Python | MIT | 3,657 (▲12) | Rising | 79 | very active | 4d ago | 11mo | 1 |
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Skill & MCP supply chain | Python | Apache-2.0 | 3,324 (▲16) | Hot | 83 | very active | 0d ago | 1.7y | 8 |
+| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Red-teaming the agent | Python | Apache-2.0 | 3,139 (▲6) | Hot | 55 | very active | 12d ago | 1.8y | 9 |
+| [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | Skill & MCP supply chain | Python | NOASSERTION | 2,808 (▲10) | Hot | 80 | very active | 4d ago | 10mo | 14 |
+| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Runtime boundaries | Rust | AGPL-3.0 | 2,790 (▼4) | Rising | 79 | very active | 1d ago | 10mo | 2 |
+| [splunk/attack_range](https://github.com/splunk/attack_range) | Detection, audit & threat intel | Python | Apache-2.0 | 2,595 | Mature | 53 | active | 0d ago | 7.6y | 2 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Runtime boundaries | TypeScript | MIT | 2,193 (▲27) | Hot | 79 | very active | 0d ago | 11mo | 3 |
+| [perplexityai/SPACE](https://github.com/perplexityai/SPACE) | Sandboxes & isolation | Rust | Apache-2.0 | 2,178 (▲2) | Hot | 60 | very active | 0d ago | 2mo | 6 |
+| [uber/ADR](https://github.com/uber/ADR) | Detection, audit & threat intel | Python | Apache-2.0 | 2,163 (▲3) | Hot | 62 | very active | 13d ago | 7mo | 16 |
+| [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | Red-teaming the agent | Python | Apache-2.0 | 2,065 (▲1) | Mature | 66 | very active | 0d ago | 2.7y | 16 |
+| [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | Skill & MCP supply chain | TypeScript | MIT | 1,492 (▲21) | Rising | 61 | active | 1mo ago | 9mo | 7 |
+| [PentesterFlow/agent](https://github.com/PentesterFlow/agent) | Agentic attack frameworks | TypeScript | Apache-2.0 | 1,475 (▼1) | Declining | 43 | slowing | 3mo ago | 6mo | 0 |
+| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection, audit & threat intel | Python | MIT | 1,414 (▲152) | Hot | 78 | very active | 1d ago | 18d | 9 |
+| [splx-ai/agentic-radar](https://github.com/splx-ai/agentic-radar) | Skill & MCP supply chain | Python | Apache-2.0 | 1,080 | Declining | 42 | active | 24d ago | 1.8y | 2 |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Skill & MCP supply chain | Rust | MIT | 1,056 (▲65) | Hot | 92 | very active | 0d ago | 15d | 29 |
+| [strands-agents/box](https://github.com/strands-agents/box) | Sandboxes & isolation | Rust | Apache-2.0 | 734 (▲9) | Hot | 88 | very active | 0d ago | 2mo | 18 |
+| [chainguard-dev/malcontent](https://github.com/chainguard-dev/malcontent) | Skill & MCP supply chain | Go | Apache-2.0 | 694 | Mature | 83 | very active | 0d ago | 2.8y | 16 |
+| [martian56/redcell](https://github.com/martian56/redcell) | Agentic attack frameworks | Python | MIT | 511 | Hot | 76 | very active | 1d ago | 4mo | 3 |
+| [adithyan-ak/AgentHound](https://github.com/adithyan-ak/AgentHound) | Agentic attack frameworks | Go | Apache-2.0 | 469 | Rising | 57 | active | 6d ago | 8mo | 2 |
 | [GreyhavenHQ/greywall](https://github.com/GreyhavenHQ/greywall) | Sandboxes & isolation | Go | Apache-2.0 | 320 | Declining | 47 | active | 1mo ago | 9mo | 0 |
-| [AGGIB/Stroq](https://github.com/AGGIB/Stroq) | Runtime boundaries | TypeScript | Apache-2.0 | 259 | Hot | 78 | very active | 4d ago | 3mo | 7 |
-| [gebruder/wirken](https://github.com/gebruder/wirken) | Runtime boundaries | Rust | MIT | 222 | Rising | 79 | very active | 3d ago | 8mo | 1 |
-| [mitre-atlas/atlas-data](https://github.com/mitre-atlas/atlas-data) | Detection, audit & threat intel | Python | NOASSERTION | 213 | Mature | 56 | active | 9d ago | 4.9y | 1 |
-| [aegisora-ai/aegisora](https://github.com/aegisora-ai/aegisora) | Runtime boundaries | TypeScript | MIT | 21 | Hot | 74 | very active | 3d ago | 4mo | 5 |
+| [AGGIB/Stroq](https://github.com/AGGIB/Stroq) | Runtime boundaries | TypeScript | Apache-2.0 | 261 (▲2) | Hot | 78 | very active | 5d ago | 3mo | 7 |
+| [gebruder/wirken](https://github.com/gebruder/wirken) | Runtime boundaries | Rust | MIT | 222 | Rising | 79 | very active | 2d ago | 8mo | 1 |
+| [mitre-atlas/atlas-data](https://github.com/mitre-atlas/atlas-data) | Detection, audit & threat intel | Python | NOASSERTION | 214 (▲1) | Mature | 56 | active | 10d ago | 4.9y | 1 |
+| [aegisora-ai/aegisora](https://github.com/aegisora-ai/aegisora) | Runtime boundaries | TypeScript | MIT | 21 | Hot | 74 | very active | 0d ago | 4mo | 6 |
 
 ## Task rankings: which tool for which job
 
@@ -133,37 +133,37 @@ Ranked picks per task. Dataset metrics say who is *healthy*; the notes say why a
 
 _Agents that run intrusions. They are useful for testing your own systems, and they show you what to look for in your logs._
 
-- **[usestrix/strix](https://github.com/usestrix/strix)** · 78,944★ · Python · Hot  
+- **[usestrix/strix](https://github.com/usestrix/strix)** · 79,476★ · Python · Hot  
   Open-source AI pentester: agent teams probe a running app and prove each finding with a PoC. A detection target in ThreatDefence's rule set.  
   <sub>topics: agents, artificial-intelligence, cybersecurity, penetration-testing, ai-penetration-testing, ai-pentesting, ai-security, bug-bounty</sub>
-- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** · 52,642★ · TypeScript · Hot  
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** · 52,751★ · TypeScript · Hot  
   AI pentester for web apps and APIs: reads the source, then exploits the live app to confirm attack paths.  
   <sub>topics: penetration-testing, pentesting, security-audit, security-automation, security-tools, ai-penetration-testing, ai-security, cybersecurity</sub>
-- **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** · 37,113★ · Python · Declining  
+- **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** · 37,256★ · Python · Declining  
   817 offensive and defensive skills for agents mapped to ATT&CK, ATLAS and D3FEND — the kind of skill pack that turns a coding agent into an operator.  
   <sub>topics: ai-agents, claude-code, cybersecurity, incident-response, mitre-attack, penetration-testing, red-team, security</sub>
-- **[vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)** · 35,783★ · Go · Mature  
+- **[vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)** · 35,851★ · Go · Mature  
   Fully autonomous multi-agent pentest system in Go: planner, researcher and executor agents drive a Kali toolset inside Docker.  
   <sub>topics: ai-agents, ai-security-tool, autonomous-agents, golang, graphql, multi-agent-system, penetration-testing-tools, react</sub>
-- **[agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)** · 20,046★ · Python · Mature  
+- **[agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)** · 20,077★ · Python · Mature  
   General-purpose agent framework, not an attack tool by design — but it shows up in public reporting of agent-run intrusions, so detections cover it.  
   <sub>topics: agent, ai, assistant, autonomous, linux, zero</sub>
-- **[GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT)** · 16,758★ · Python · Mature  
+- **[GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT)** · 16,776★ · Python · Mature  
   The original LLM pentest assistant (USENIX Security '24), now an agentic framework.  
   <sub>topics: penetration-testing, python, large-language-models, llm</sub>
-- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · 14,196★ · Python · Declining  
+- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** · 14,253★ · Python · Declining  
   MCP server that hands 150+ offensive tools to any agent (Claude, GPT, Copilot); declining, but widely reported in real intrusions.  
   <sub>topics: 0x4m4, ai, ai-agents, ai-cybersecurity, ai-hacking, ai-penetration-testing, ai-security-tool, artificial-intelligence</sub>
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · 7,677★ · Python · Mature  
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · 8,350★ · Python · Mature  
   Autonomous hacking agent for red teams; one of the frameworks with its own detection folder and exposed-console tracking.  
   <sub>topics: agent, ai, cybersecurity, hacking, langchain, langgraph, llm, generative-ai</sub>
-- **[elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST)** · 7,193★ · TypeScript · Declining  
+- **[elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST)** · 7,218★ · TypeScript · Declining  
   Autonomous red-teaming meta-harness that drives several offensive agents at once; also tracked as an exposed console.  
   <sub>topics: agents, ai, multi-agent, offensive-security, redteam</sub>
-- **[samugit83/redamon](https://github.com/samugit83/redamon)** · 3,645★ · Python · Rising  
+- **[samugit83/redamon](https://github.com/samugit83/redamon)** · 3,657★ · Python · Rising  
   Self-hosted AI pentest framework that maps the attack surface into a graph, then attacks it autonomously.  
   <sub>topics: ai-pentesting, autonomous-agents, bug-bounty, kali-linux, llm-agents, mcp, penetration-testing-tools, agentic-ai</sub>
-- **[PentesterFlow/agent](https://github.com/PentesterFlow/agent)** · 1,476★ · TypeScript · Declining  
+- **[PentesterFlow/agent](https://github.com/PentesterFlow/agent)** · 1,475★ · TypeScript · Declining  
   Agentic offensive-security CLI in the terminal; declining, but its traffic is covered by the detection rules.  
   <sub>topics: ai, ai-agents, bugbounty, penetration-testing, security-audit, security-automation</sub>
 - **[martian56/redcell](https://github.com/martian56/redcell)** · 511★ · Python · Hot  
@@ -177,22 +177,22 @@ _Agents that run intrusions. They are useful for testing your own systems, and t
 
 _Rules, threat intel and audit trails, so you see an agent attack you, or catch your own agent doing something it wasn't asked to do._
 
-- **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** · 47,591★ · Python · Hot  
+- **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** · 47,543★ · Python · Hot  
   Independent auditing of AI agents: checks whether an agent did what it was asked to, run by a human or by the agent itself.  
   <sub>topics: ai, diagnostic-tool, agent-evaluation, ai-alignment, ai-evaluation, ai-governance, ai-safety, cli</sub>
-- **[qybaihe/bla](https://github.com/qybaihe/bla)** · 7,588★ · TypeScript · Hot  
+- **[qybaihe/bla](https://github.com/qybaihe/bla)** · 8,449★ · TypeScript · Hot  
   Blue-defence MCP server and CLI that hardens shipped code (JS/TS, Electron, WASM, Python, binaries) against LLM-driven reverse engineering.  
   <sub>topics: adversarial-ai, claude-code, cursor, electron-security, llm-security, mcp, mcp-server, obfuscation</sub>
 - **[splunk/attack_range](https://github.com/splunk/attack_range)** · 2,595★ · Python · Mature  
   Builds instrumented local or cloud labs, replays attacks and checks which detections fire — the place to test agent-attack rules.  
   <sub>topics: attack-range, attack-simulation, adversary, simulation, simulations, detection, lab</sub>
-- **[uber/ADR](https://github.com/uber/ADR)** · 2,160★ · Python · Hot  
+- **[uber/ADR](https://github.com/uber/ADR)** · 2,163★ · Python · Hot  
   Uber's agent detection and response: observability, security benchmarks and threat detection for enterprise agents.  
   <sub>topics: agent-security, ai-agents, ai-security, benchmark, llm-security, mcp, model-context-protocol, prompt-injection</sub>
-- **[ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)** · 1,262★ · Python · Hot  
+- **[ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)** · 1,414★ · Python · Hot  
   Detection rules, hunts and 1,800+ sourced indicators for ~65 agentic attack frameworks, in KQL, Sigma, Suricata, Zeek, YARA, STIX and WAF form.  
   <sub>topics: agentic-ai, ai-security, blue-team, defender-xdr, detection-engineering, ioc, kql, llm-security</sub>
-- **[mitre-atlas/atlas-data](https://github.com/mitre-atlas/atlas-data)** · 213★ · Python · Mature  
+- **[mitre-atlas/atlas-data](https://github.com/mitre-atlas/atlas-data)** · 214★ · Python · Mature  
   MITRE ATLAS tactics, techniques and case studies as data — the shared vocabulary for attacks on and by AI systems.  
   <sub>topics: mitre-atlas, ai-security, machine-learning, security, mitre-attack</sub>
 
@@ -200,25 +200,25 @@ _Rules, threat intel and audit trails, so you see an agent attack you, or catch 
 
 _Attack your own agent and model before someone else does._
 
-- **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** · 27,984★ · TypeScript · Classic  
+- **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** · 28,112★ · TypeScript · Classic  
   Red-team and eval agents, prompts and RAG in CI: prompt injection, data leaks, excessive agency, OWASP LLM Top 10 plugins.  
   <sub>topics: llm, prompt-engineering, prompts, llmops, prompt-testing, testing, rag, evaluation</sub>
-- **[NVIDIA/garak](https://github.com/NVIDIA/garak)** · 10,302★ · Python · Classic  
+- **[NVIDIA/garak](https://github.com/NVIDIA/garak)** · 10,343★ · Python · Classic  
   LLM vulnerability scanner with a broad probe library for jailbreaks, injection, leakage and toxic output.  
   <sub>topics: ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment</sub>
-- **[Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** · 7,870★ · Python · Hot  
+- **[Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)** · 7,901★ · Python · Hot  
   Full-stack AI red-teaming platform: agent scan, skill scan, MCP scan and AI infrastructure checks.  
   <sub>topics: agent, llm, scanner, security, vulnerability, agent-security, ai-red-teaming, ai-security</sub>
-- **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)** · 5,264★ · Python · Mature  
+- **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)** · 5,296★ · Python · Mature  
   Microsoft's red-teaming toolkit: automated multi-turn attack strategies with scoring.  
   <sub>topics: ai-red-team, generative-ai, red-team-tools, responsible-ai, ai-attacks, ai-evals, ai-evaluation, ai-evaluation-tools</sub>
-- **[meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)** · 4,504★ · Python · Mature  
+- **[meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)** · 4,507★ · Python · Mature  
   Meta's LLM security suite: CyberSecEval benchmarks, Prompt Guard and LlamaFirewall for agent guardrails.  
   <sub>topics: —</sub>
-- **[confident-ai/deepteam](https://github.com/confident-ai/deepteam)** · 3,133★ · Python · Hot  
+- **[confident-ai/deepteam](https://github.com/confident-ai/deepteam)** · 3,139★ · Python · Hot  
   Red-teams LLMs and agents against OWASP-style vulnerability classes, including agentic ones.  
   <sub>topics: llm-guardrails, llm-red-teaming, llm-safety, python, llm-seecurity</sub>
-- **[msoedov/agentic_security](https://github.com/msoedov/agentic_security)** · 2,064★ · Python · Mature  
+- **[msoedov/agentic_security](https://github.com/msoedov/agentic_security)** · 2,065★ · Python · Mature  
   Agentic LLM vulnerability scanner: multi-step jailbreaks, fuzzing and RL-driven attacks against an HTTP endpoint.  
   <sub>topics: llm-guardrails, llm-security, llm-jailbreaks, llm-scanner, llm-vulnerabilities, llm-fuzzer, llm-fuzzing, llm-fuzzer-aggregator</sub>
 
@@ -226,25 +226,25 @@ _Attack your own agent and model before someone else does._
 
 _Skills and MCP servers are code and instructions you install with your own permissions. Scan them first._
 
-- **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** · 28,703★ · Python · Hot  
+- **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** · 29,095★ · Python · Hot  
   Scans agent skills for malicious patterns and prompt-injection risk before install; runs fully local.  
   <sub>topics: agent-security, agent-skills, agentic-ai, ai-security, claude-code, mcp, prompt-injection, security-scanner</sub>
-- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** · 4,797★ · Python · Hot  
+- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** · 4,855★ · Python · Hot  
   Multi-tier quality gates for skills and plugins, with a security-scan tier.  
   <sub>topics: agentic-ai, evaluation, agent-evaluation, agent-security, skills, agent-skills, benchmark, claude-code</sub>
-- **[snyk/agent-scan](https://github.com/snyk/agent-scan)** · 3,308★ · Python · Hot  
+- **[snyk/agent-scan](https://github.com/snyk/agent-scan)** · 3,324★ · Python · Hot  
   Scanner for agents, MCP servers and skills (formerly mcp-scan): tool poisoning, toxic flows, rug pulls.  
   <sub>topics: agent, ai, mcp, modelcontextprotocol, security</sub>
-- **[cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)** · 2,798★ · Python · Hot  
+- **[cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)** · 2,808★ · Python · Hot  
   Static plus LLM-assisted scanner for agent skills.  
   <sub>topics: agent, agent-skills, security</sub>
-- **[affaan-m/agentshield](https://github.com/affaan-m/agentshield)** · 1,471★ · TypeScript · Rising  
+- **[affaan-m/agentshield](https://github.com/affaan-m/agentshield)** · 1,492★ · TypeScript · Rising  
   Scans agent configs, MCP servers and tool permissions; CLI, GitHub Action and plugin.  
   <sub>topics: ai-agent, anthropic, claude-code, hackathon, mcp, opus, security</sub>
 - **[splx-ai/agentic-radar](https://github.com/splx-ai/agentic-radar)** · 1,080★ · Python · Declining  
   Scans agentic workflows (LangGraph, CrewAI, n8n, OpenAI Agents) and maps their tools and vulnerabilities; declining.  
   <sub>topics: agentic-ai, agentic-framework, agentic-workflow, ai, ai-red-teaming, ai-security, cli, devsecops</sub>
-- **[erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)** · 991★ · Rust · Hot  
+- **[erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)** · 1,056★ · Rust · Hot  
   Security reviewer for code and AI agents: 110 rules, lockfiles and MCP server checks.  
   <sub>topics: ai-agents, claude-code, cli, codex, cursor, devsecops, mcp, osv</sub>
 - **[chainguard-dev/malcontent](https://github.com/chainguard-dev/malcontent)** · 694★ · Go · Mature  
@@ -255,22 +255,22 @@ _Skills and MCP servers are code and instructions you install with your own perm
 
 _Check each action as it happens: block, escalate or log it before it runs._
 
-- **[NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** · 7,632★ · Python · Classic  
+- **[NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** · 7,658★ · Python · Classic  
   Programmable input, output, dialogue and retrieval rails around an LLM app.  
   <sub>topics: agents, guardrails, python, safety, generative-ai, llms, nvidia, llm-safety</sub>
-- **[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)** · 6,649★ · Python · Hot  
+- **[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)** · 6,650★ · Python · Hot  
   Microsoft's agent governance: policy enforcement, zero-trust agent identity, execution sandboxing and reliability controls.  
   <sub>topics: agent-framework, ai-agents, ai-safety, compliance, governance, microsoft, owasp, policy-engine</sub>
-- **[IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge)** · 4,942★ · Python · Hot  
+- **[IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge)** · 4,962★ · Python · Hot  
   Gateway and registry in front of MCP, A2A and REST tools: one endpoint with central auth, guardrails and audit.  
   <sub>topics: agents, ai, api-gateway, asyncio, authentication-middleware, devops, docker, fastapi</sub>
-- **[sheeki03/tirith](https://github.com/sheeki03/tirith)** · 2,794★ · Rust · Rising  
+- **[sheeki03/tirith](https://github.com/sheeki03/tirith)** · 2,790★ · Rust · Rising  
   Terminal guard for humans and agents: homograph URLs, pipe-to-shell, ANSI injection.  
   <sub>topics: cli, devtools, homograph-attack, rust, security, shell, supply-chain-security, terminal</sub>
-- **[kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)** · 2,166★ · TypeScript · Hot  
+- **[kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)** · 2,193★ · TypeScript · Hot  
   Pre-execution guard that blocks destructive git and filesystem commands from coding agents.  
   <sub>topics: claude, claude-code, claude-code-plugin, security, codex, pi-extension, ai-agents, ai-safety</sub>
-- **[AGGIB/Stroq](https://github.com/AGGIB/Stroq)** · 259★ · TypeScript · Hot  
+- **[AGGIB/Stroq](https://github.com/AGGIB/Stroq)** · 261★ · TypeScript · Hot  
   Finds secrets already leaked into agent session logs, then guards the next session with local hooks.  
   <sub>topics: agent-security, ai-agents, ai-security, claude-code, coding-agents, developer-tools, firewall, hooks</sub>
 - **[gebruder/wirken](https://github.com/gebruder/wirken)** · 222★ · Rust · Rising  
@@ -284,22 +284,22 @@ _Check each action as it happens: block, escalate or log it before it runs._
 
 _Assume compromise and keep the blast radius small._
 
-- **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** · 23,143★ · TypeScript · Hot  
+- **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** · 23,161★ · TypeScript · Hot  
   Runs Hermes, Deep Agents and OpenClaw inside NVIDIA OpenShell with managed inference and policy.  
   <sub>topics: ai-agents, nvidia, openclaw, openshell, sandboxing, typescript, hermes, deep-agents</sub>
-- **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** · 18,139★ · Go · Hot  
+- **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** · 18,219★ · Go · Hot  
   Extensible sandbox runtime for AI agents.  
   <sub>topics: ai, ai-infra, kubernetes, sandbox, ai-agent, aaif</sub>
-- **[e2b-dev/E2B](https://github.com/e2b-dev/E2B)** · 15,150★ · Python · Classic  
+- **[e2b-dev/E2B](https://github.com/e2b-dev/E2B)** · 15,161★ · Python · Classic  
   The best-known open sandbox for agent code: Firecracker microVMs with SDKs; self-hostable.  
   <sub>topics: ai, gpt, openai, python, software, typescript, react, devtools</sub>
-- **[TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** · 13,546★ · Go · Hot  
+- **[TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** · 13,568★ · Go · Hot  
   Lightweight, concurrent sandboxes for agent code execution.  
   <sub>topics: agents, container, sandbox</sub>
-- **[perplexityai/SPACE](https://github.com/perplexityai/SPACE)** · 2,176★ · Rust · Hot  
+- **[perplexityai/SPACE](https://github.com/perplexityai/SPACE)** · 2,178★ · Rust · Hot  
   Perplexity's sandbox platform for agent and user code with pluggable runtimes.  
   <sub>topics: —</sub>
-- **[strands-agents/box](https://github.com/strands-agents/box)** · 725★ · Rust · Hot  
+- **[strands-agents/box](https://github.com/strands-agents/box)** · 734★ · Rust · Hot  
   Rust sandbox that restricts what an agent can execute, read, write and reach on the network.  
   <sub>topics: agentic-ai, agents, ai, ai-agents, ai-safety, containment, egress, harness</sub>
 - **[GreyhavenHQ/greywall](https://github.com/GreyhavenHQ/greywall)** · 320★ · Go · Declining  
@@ -308,51 +308,51 @@ _Assume compromise and keep the blast radius small._
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 49 tools span **17 of the graph's 49 communities**.
+**Community clustering.** These 49 tools span **17 of the graph's 45 communities**.
 
-- **Community 0** (10): `usestrix/strix`, `KeygraphHQ/shannon`, `samugit83/redamon`, `martian56/redcell`, `mukul975/Anthropic-Cybersecurity-Skills`, `ifixai-ai/iFixAi`, `promptfoo/promptfoo`, `AGGIB/Stroq`, `aegisora-ai/aegisora`, `gebruder/wirken`
-- **Community 8** (6): `agent0ai/agent-zero`, `elder-plinius/T3MP3ST`, `BitterSecurity/Decepticon`, `0x4m4/hexstrike-ai`, `snyk/agent-scan`, `opensandbox-group/OpenSandbox`
-- **Community 3** (6): `vxcontrol/pentagi`, `adithyan-ak/AgentHound`, `qybaihe/bla`, `chainguard-dev/malcontent`, `IBM/mcp-context-forge`, `GreyhavenHQ/greywall`
-- **Community 4** (4): `PentesterFlow/agent`, `strands-agents/box`, `perplexityai/SPACE`, `TencentCloud/CubeSandbox`
-- **Community 25** (4): `NVIDIA/garak`, `NVIDIA/SkillSpector`, `NVIDIA/SkillEvaluator`, `NVIDIA/NemoClaw`
-- **Community 2** (3): `confident-ai/deepteam`, `splx-ai/agentic-radar`, `sheeki03/tirith`
-- **Community 12** (2): `ThreatDefence/agentic-attack-detections`, `uber/ADR`
-- **Community 19** (2): `mitre-atlas/atlas-data`, `cisco-ai-defense/skill-scanner`
-- **Community 1** (2): `splunk/attack_range`, `e2b-dev/E2B`
-- **Community 7** (2): `microsoft/PyRIT`, `microsoft/agent-governance-toolkit`
-- **Community 5** (2): `msoedov/agentic_security`, `Tencent/AI-Infra-Guard`
+- **Community 13** (10): `usestrix/strix`, `KeygraphHQ/shannon`, `samugit83/redamon`, `martian56/redcell`, `mukul975/Anthropic-Cybersecurity-Skills`, `ifixai-ai/iFixAi`, `promptfoo/promptfoo`, `AGGIB/Stroq`, `aegisora-ai/aegisora`, `e2b-dev/E2B`
+- **Community 3** (6): `agent0ai/agent-zero`, `elder-plinius/T3MP3ST`, `BitterSecurity/Decepticon`, `0x4m4/hexstrike-ai`, `snyk/agent-scan`, `opensandbox-group/OpenSandbox`
+- **Community 2** (6): `splunk/attack_range`, `chainguard-dev/malcontent`, `erkamyaman/safe-anything`, `gebruder/wirken`, `strands-agents/box`, `perplexityai/SPACE`
+- **Community 15** (5): `NVIDIA/garak`, `msoedov/agentic_security`, `NVIDIA/SkillSpector`, `NVIDIA/SkillEvaluator`, `NVIDIA/NemoClaw`
+- **Community 10** (4): `vxcontrol/pentagi`, `adithyan-ak/AgentHound`, `qybaihe/bla`, `IBM/mcp-context-forge`
+- **Community 24** (2): `PentesterFlow/agent`, `TencentCloud/CubeSandbox`
+- **Community 9** (2): `ThreatDefence/agentic-attack-detections`, `uber/ADR`
+- **Community 6** (2): `mitre-atlas/atlas-data`, `cisco-ai-defense/skill-scanner`
+- **Community 16** (2): `microsoft/PyRIT`, `microsoft/agent-governance-toolkit`
+- **Community 4** (2): `affaan-m/agentshield`, `GreyhavenHQ/greywall`
+- **Community 8** (2): `splx-ai/agentic-radar`, `sheeki03/tirith`
 
-**Centrality (PageRank in the full 3,051-repo graph):**
+**Centrality (PageRank in the full 3,074-repo graph):**
 
-- `splx-ai/agentic-radar` — PageRank 0.0044
-- `e2b-dev/E2B` — PageRank 0.0039
-- `splunk/attack_range` — PageRank 0.0036
 - `martian56/redcell` — PageRank 0.0020
-- `adithyan-ak/AgentHound` — PageRank 0.0012
-- `microsoft/agent-governance-toolkit` — PageRank 0.0011
-- `strands-agents/box` — PageRank 0.0010
-- `kenryu42/cc-safety-net` — PageRank 0.0009
-- `AGGIB/Stroq` — PageRank 0.0009
+- `microsoft/agent-governance-toolkit` — PageRank 0.0010
+- `adithyan-ak/AgentHound` — PageRank 0.0009
+- `strands-agents/box` — PageRank 0.0009
+- `kenryu42/cc-safety-net` — PageRank 0.0008
 - `NVIDIA/SkillEvaluator` — PageRank 0.0008
+- `e2b-dev/E2B` — PageRank 0.0008
+- `sheeki03/tirith` — PageRank 0.0008
+- `splx-ai/agentic-radar` — PageRank 0.0008
+- `AGGIB/Stroq` — PageRank 0.0007
 
 **Direct links between tools in this report** (top similarity edges):
 
-- `NVIDIA/SkillEvaluator` ⇄ `NVIDIA/SkillSpector` (w=0.853) — topics: agentic-ai, agent-security, agent-skills, claude-code; authors: rng1995, chrisknvidia
-- `microsoft/agent-governance-toolkit` ⇄ `microsoft/PyRIT` (w=0.714) — topics: ai-safety, security; authors: dependabot[bot], ShivamSharma43
-- `NVIDIA/SkillEvaluator` ⇄ `NVIDIA/NemoClaw` (w=0.614) — topics: ai-agents; authors: deepujain
-- `NVIDIA/SkillSpector` ⇄ `NVIDIA/garak` (w=0.600) — authors: github-actions[bot]
-- `AGGIB/Stroq` ⇄ `uber/ADR` (w=0.557) — topics: agent-security, ai-agents, ai-security, claude-code; authors: dependabot[bot]
-- `qybaihe/bla` ⇄ `AGGIB/Stroq` (w=0.418) — topics: claude-code, cursor, llm-security, mcp; authors: dependabot[bot]
+- `NVIDIA/SkillEvaluator` ⇄ `NVIDIA/SkillSpector` (w=0.838) — topics: agentic-ai, agent-security, agent-skills, claude-code; authors: rng1995, chrisknvidia
+- `microsoft/agent-governance-toolkit` ⇄ `microsoft/PyRIT` (w=0.704) — topics: ai-safety, security; authors: dependabot[bot], ShivamSharma43
+- `NVIDIA/SkillSpector` ⇄ `NVIDIA/garak` (w=0.599) — authors: github-actions[bot]
+- `NVIDIA/SkillEvaluator` ⇄ `NVIDIA/NemoClaw` (w=0.596) — topics: ai-agents; authors: deepujain
+- `AGGIB/Stroq` ⇄ `uber/ADR` (w=0.565) — topics: agent-security, ai-agents, ai-security, claude-code; authors: dependabot[bot]
+- `adithyan-ak/AgentHound` ⇄ `qybaihe/bla` (w=0.500) — topics: ai-security, llm-security, mcp; authors: dependabot[bot]
 - `cisco-ai-defense/skill-scanner` ⇄ `snyk/agent-scan` (w=0.383) — topics: agent, security
-- `adithyan-ak/AgentHound` ⇄ `qybaihe/bla` (w=0.350) — topics: ai-security, llm-security, mcp; authors: dependabot[bot]
 - `KeygraphHQ/shannon` ⇄ `usestrix/strix` (w=0.333) — topics: penetration-testing, security-automation, ai-penetration-testing, ai-security
 - `AGGIB/Stroq` ⇄ `aegisora-ai/aegisora` (w=0.309) — topics: agent-security, ai-agents, ai-security, llm-security
-- `msoedov/agentic_security` ⇄ `Tencent/AI-Infra-Guard` (w=0.307) — topics: llm-security, llm-evaluation, agent-security; authors: goul4rt, tausif-ahmed-guardian, Johnbjoseph-cybersec
 - `martian56/redcell` ⇄ `samugit83/redamon` (w=0.300) — topics: autonomous-agents, cybersecurity, penetration-testing, red-team
 - `martian56/redcell` ⇄ `BitterSecurity/Decepticon` (w=0.281) — topics: cybersecurity, langgraph, llm, pentesting
 - `martian56/redcell` ⇄ `mukul975/Anthropic-Cybersecurity-Skills` (w=0.262) — topics: ai-agents, cybersecurity, llm, penetration-testing
 - `0x4m4/hexstrike-ai` ⇄ `BitterSecurity/Decepticon` (w=0.235) — topics: ai, ai-penetration-testing, generative-ai, llm
-- …and 21 more.
+- `msoedov/agentic_security` ⇄ `NVIDIA/garak` (w=0.232) — topics: llm-security, llm-evaluation; authors: fouadbehtaher
+- `uber/ADR` ⇄ `aegisora-ai/aegisora` (w=0.231) — topics: agent-security, ai-agents, ai-security, llm-security
+- …and 20 more.
 
 ## Maintenance & risk signal
 
@@ -360,59 +360,59 @@ Bus factor = commit concentration (1 = single-maintainer risk, 0 = no commits in
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| microsoft/PyRIT | 99 | Mature | very active | 8 | 18% | 26 |
+| microsoft/PyRIT | 99 | Mature | very active | 8 | 19% | 26 |
 | Tencent/AI-Infra-Guard | 99 | Hot | very active | 6 | 14% | 68 |
-| TencentCloud/CubeSandbox | 98 | Hot | very active | 6 | 20% | 61 |
+| TencentCloud/CubeSandbox | 98 | Hot | very active | 5 | 27% | 63 |
 | IBM/mcp-context-forge | 93 | Hot | very active | 4 | 16% | 32 |
-| erkamyaman/safe-anything | 91 | Hot | very active | 4 | 19% | 6 |
+| erkamyaman/safe-anything | 92 | Hot | very active | 4 | 19% | 6 |
 | strands-agents/box | 88 | Hot | very active | 4 | 19% | 12 |
-| NVIDIA/SkillEvaluator | 84 | Hot | very active | 2 | 41% | 18 |
-| chainguard-dev/malcontent | 84 | Mature | very active | 2 | 44% | 134 |
-| snyk/agent-scan | 83 | Hot | very active | 2 | 35% | 146 |
-| NVIDIA/garak | 82 | Classic | very active | 2 | 44% | 34 |
-| NVIDIA/SkillSpector | 82 | Hot | very active | 2 | 49% | 26 |
+| qybaihe/bla | 85 | Hot | very active | 2 | 43% | 59 |
+| promptfoo/promptfoo | 84 | Classic | very active | 2 | 44% | 435 |
+| snyk/agent-scan | 83 | Hot | very active | 2 | 41% | 146 |
+| NVIDIA/SkillEvaluator | 83 | Hot | very active | 2 | 36% | 18 |
+| chainguard-dev/malcontent | 83 | Mature | very active | 2 | 44% | 134 |
+| NVIDIA/SkillSpector | 82 | Hot | very active | 2 | 48% | 27 |
 | NVIDIA-NeMo/Guardrails | 81 | Classic | very active | 2 | 34% | 35 |
-| BitterSecurity/Decepticon | 80 | Mature | very active | 1 | 98% | 88 |
-| ifixai-ai/iFixAi | 80 | Hot | very active | 1 | 55% | 24 |
-| qybaihe/bla | 80 | Hot | very active | 1 | 58% | 58 |
-| cisco-ai-defense/skill-scanner | 80 | Hot | very active | 2 | 34% | 27 |
-| usestrix/strix | 79 | Hot | very active | 2 | 36% | 32 |
+| cisco-ai-defense/skill-scanner | 80 | Hot | very active | 2 | 32% | 27 |
+| usestrix/strix | 79 | Hot | very active | 2 | 37% | 32 |
 | agent0ai/agent-zero | 79 | Mature | very active | 1 | 95% | 78 |
+| BitterSecurity/Decepticon | 79 | Mature | very active | 1 | 98% | 88 |
 | samugit83/redamon | 79 | Rising | very active | 1 | 100% | 20 |
-| ThreatDefence/agentic-attack-detections | 79 | Hot | very active | 1 | 87% | 14 |
+| ifixai-ai/iFixAi | 79 | Hot | very active | 1 | 55% | 24 |
 | kenryu42/cc-safety-net | 79 | Hot | very active | 1 | 87% | 106 |
 | sheeki03/tirith | 79 | Rising | very active | 1 | 53% | 91 |
 | gebruder/wirken | 79 | Rising | very active | 1 | 100% | 89 |
 | microsoft/agent-governance-toolkit | 79 | Hot | very active | 1 | 88% | 19 |
 | e2b-dev/E2B | 79 | Classic | very active | 1 | 63% | 702 |
-| promptfoo/promptfoo | 78 | Classic | very active | 1 | 66% | 435 |
+| ThreatDefence/agentic-attack-detections | 78 | Hot | very active | 1 | 86% | 14 |
 | AGGIB/Stroq | 78 | Hot | very active | 1 | 57% | 40 |
-| opensandbox-group/OpenSandbox | 78 | Hot | very active | 1 | 61% | 191 |
+| opensandbox-group/OpenSandbox | 78 | Hot | very active | 1 | 61% | 193 |
+| NVIDIA/garak | 77 | Classic | very active | 1 | 51% | 35 |
 | martian56/redcell | 76 | Hot | very active | 1 | 93% | 46 |
-| KeygraphHQ/shannon | 74 | Hot | very active | 1 | 59% | 33 |
-| aegisora-ai/aegisora | 74 | Hot | very active | 1 | 89% | 12 |
+| KeygraphHQ/shannon | 74 | Hot | very active | 1 | 58% | 33 |
+| aegisora-ai/aegisora | 74 | Hot | very active | 1 | 76% | 12 |
 | vxcontrol/pentagi | 72 | Mature | very active | 1 | 75% | 10 |
-| NVIDIA/NemoClaw | 69 | Hot | very active | 2 | 46% | 0 |
-| msoedov/agentic_security | 65 | Mature | very active | 1 | 55% | 19 |
-| uber/ADR | 63 | Hot | very active | 1 | 56% | 1 |
-| affaan-m/agentshield | 62 | Rising | active | 1 | 79% | 6 |
-| perplexityai/SPACE | 60 | Hot | very active | 1 | 66% | 0 |
-| adithyan-ak/AgentHound | 58 | Rising | active | 1 | 79% | 3 |
+| NVIDIA/NemoClaw | 72 | Hot | very active | 2 | 44% | 1 |
+| msoedov/agentic_security | 66 | Mature | very active | 1 | 51% | 19 |
+| uber/ADR | 62 | Hot | very active | 1 | 57% | 1 |
+| affaan-m/agentshield | 61 | Rising | active | 1 | 79% | 6 |
+| perplexityai/SPACE | 60 | Hot | very active | 1 | 59% | 0 |
+| adithyan-ak/AgentHound | 57 | Rising | active | 1 | 73% | 3 |
 | mitre-atlas/atlas-data | 56 | Mature | active | 1 | 100% | 24 |
 | confident-ai/deepteam | 55 | Hot | very active | 1 | 54% | 3 |
 | splunk/attack_range | 53 | Mature | active | 1 | 57% | 12 |
 | meta-llama/PurpleLlama | 47 | Mature | active | 1 | 50% | 0 |
 | GreyhavenHQ/greywall | 47 | Declining | active | 0 | — | 22 |
 | PentesterFlow/agent | 43 | Declining | slowing | 0 | — | 21 |
-| splx-ai/agentic-radar | 43 | Declining | active | 1 | 50% | 24 |
-| elder-plinius/T3MP3ST | 41 | Declining | slowing | 1 | 100% | 1 |
+| splx-ai/agentic-radar | 42 | Declining | active | 1 | 50% | 24 |
+| elder-plinius/T3MP3ST | 34 | Declining | slowing | 0 | — | 1 |
 | mukul975/Anthropic-Cybersecurity-Skills | 33 | Declining | slowing | 0 | — | 4 |
-| GreyDGL/PentestGPT | 28 | Mature | slowing | 0 | — | 11 |
+| GreyDGL/PentestGPT | 27 | Mature | slowing | 0 | — | 11 |
 | 0x4m4/hexstrike-ai | 24 | Declining | slowing | 0 | — | 0 |
 
-Watch items (declining, abandoned or no push in 90+ days): `0x4m4/hexstrike-ai` (Declining, 4mo since push), `GreyDGL/PentestGPT` (Mature, 4mo since push), `GreyhavenHQ/greywall` (Declining, 1mo since push), `PentesterFlow/agent` (Declining, 3mo since push), `elder-plinius/T3MP3ST` (Declining, 2mo since push), `mukul975/Anthropic-Cybersecurity-Skills` (Declining, 3mo since push), `splx-ai/agentic-radar` (Declining, 23d since push). Prefer the maintained alternative in the same layer.
+Watch items (declining, abandoned or no push in 90+ days): `0x4m4/hexstrike-ai` (Declining, 4mo since push), `GreyDGL/PentestGPT` (Mature, 4mo since push), `GreyhavenHQ/greywall` (Declining, 1mo since push), `PentesterFlow/agent` (Declining, 3mo since push), `elder-plinius/T3MP3ST` (Declining, 3mo since push), `mukul975/Anthropic-Cybersecurity-Skills` (Declining, 3mo since push), `splx-ai/agentic-radar` (Declining, 24d since push). Prefer the maintained alternative in the same layer.
 
-**Single-maintainer risk:** 29 of 49 tools have a bus factor of 1, including young, fast-moving defensive projects such as `shannon`, `iFixAi`, `pentagi`, `promptfoo`, `agent-zero`. Pin versions and read the changes before you upgrade security tooling.
+**Single-maintainer risk:** 27 of 49 tools have a bus factor of 1, including young, fast-moving defensive projects such as `shannon`, `iFixAi`, `pentagi`, `agent-zero`, `OpenSandbox`. Pin versions and read the changes before you upgrade security tooling.
 
 ## Which one should you use?
 
@@ -423,15 +423,15 @@ Watch items (declining, abandoned or no push in 90+ days): `0x4m4/hexstrike-ai` 
 
 ## Adjacent (deliberately not listed)
 
-- **elder-plinius/CL4R1T4S** (53,935★) — leaked system prompts — material for understanding injection, not a tool
-- **asgeirtj/system_prompts_leaks** (74,044★) — the same idea, kept current — reference, not a defence
+- **elder-plinius/CL4R1T4S** (54,005★) — leaked system prompts — material for understanding injection, not a tool
+- **asgeirtj/system_prompts_leaks** (74,235★) — the same idea, kept current — reference, not a defence
 - **davidondrej/jailbreak-autoresearch** (545★) — automated jailbreak research; stale and not a defensive tool
-- **guardrails-ai/guardrails** (7,664★) — output validators — covered in *Security for Builders*
+- **guardrails-ai/guardrails** (7,675★) — output validators — covered in *Security for Builders*
 - **DataFog/datafog-python** (81★) — PII firewall for agents — covered in *Pseudonymizing & Anonymizing Data*
-- **OWASP/www-project-top-10-for-large-language-model-applications** (1,524★) — the OWASP LLM Top 10 — the risk taxonomy red-team tools test against; a reference, not a tool
+- **OWASP/www-project-top-10-for-large-language-model-applications** (1,525★) — the OWASP LLM Top 10 — the risk taxonomy red-team tools test against; a reference, not a tool
 - **LLMSecurity/awesome-agent-skills-security** (303★) — a curated list of skill-security attacks, defences and benchmarks — reading list
-- **morluto/rea** (488,495★) — reverse-engineering agent — offensive research tooling, not agent-threat specific
-- **bridge-mind/BridgeWard** (39★) — prompt-injection defence skill; no commits in 7 months
+- **morluto/rea** (492,276★) — reverse-engineering agent — offensive research tooling, not agent-threat specific
+- **bridge-mind/BridgeWard** (40★) — prompt-injection defence skill; no commits in 7 months
 - General security tooling for builders (SAST, secrets, cloud posture, access) — see *Security for Builders & Their AI Agents*; this guide is about threats specific to agents.
 
 ## Methodology & caveats
@@ -443,4 +443,4 @@ Watch items (declining, abandoned or no push in 90+ days): `0x4m4/hexstrike-ai` 
 - **Authorised use only**: offensive frameworks and red-teaming tools are for systems you own or are permitted to test.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Tools covered: 49 · Snapshot: 2026-12-06T19:52:21.170Z</sub>
+<sub>Tools covered: 49 · Snapshot: 2026-12-07T17:50:33.275Z</sub>

@@ -3,9 +3,9 @@
   "title": "Ship & Operate It Yourself \u2014 DevOps for Small Teams, Landscape & Task Rankings",
   "file": "ship-and-operate.md",
   "category": "Engineering",
-  "summary": "33 tools (1,229,094\u2605) for shipping and operating software as a small team \u2014 containers, Kubernetes & GitOps, CI/IaC, serving, observability, product analytics and AI for ops \u2014 ranked per task.",
+  "summary": "33 tools (1,230,366\u2605) for shipping and operating software as a small team \u2014 containers, Kubernetes & GitOps, CI/IaC, serving, observability, product analytics and AI for ops \u2014 ranked per task.",
   "tool_count": 33,
-  "total_stars": 1229094,
+  "total_stars": 1230366,
   "categories": {
     "Containers & local dev": 5,
     "Kubernetes & GitOps": 5,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "kubernetes/kubernetes",
-      "stars": 129196
+      "stars": 128970
     },
     {
       "name": "grafana/grafana",
-      "stars": 78457
+      "stars": 78517
     },
     {
       "name": "nektos/act",
-      "stars": 72873
+      "stars": 72897
     },
     {
       "name": "moby/moby",
-      "stars": 72345
+      "stars": 72364
     },
     {
       "name": "prometheus/prometheus",
-      "stars": 68182
+      "stars": 68274
     }
   ],
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-07T17:50:33.275Z",
+  "generated": "2026-12-07",
   "generator": "scripts/reports/ship_and_operate.py",
-  "created": "2026-12-05"
+  "created": "2026-12-07"
 }

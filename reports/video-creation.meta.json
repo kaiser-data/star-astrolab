@@ -3,13 +3,13 @@
   "title": "How the Best Videos Are Made \u2014 The Open Video-Creation Stack",
   "file": "video-creation.md",
   "category": "AI / Apps",
-  "summary": "48 open tools (1,783,414\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
-  "tool_count": 48,
-  "total_stars": 1783414,
+  "summary": "47 open tools (1,670,891\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
+  "tool_count": 47,
+  "total_stars": 1670891,
   "categories": {
     "Real footage": 4,
     "Generated b-roll": 9,
-    "Narration (TTS)": 11,
+    "Narration (TTS)": 10,
     "Music & sound": 3,
     "Listening & QA": 4,
     "Edit & render": 9,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "Genymobile/scrcpy",
-      "stars": 156493
+      "stars": 156799
     },
     {
       "name": "Comfy-Org/ComfyUI",
-      "stars": 149821
+      "stars": 150354
     },
     {
       "name": "harry0703/MoneyPrinterTurbo",
-      "stars": 147458
-    },
-    {
-      "name": "debpalash/VoiceStudio",
-      "stars": 122272
+      "stars": 148223
     },
     {
       "name": "microsoft/playwright",
-      "stars": 101707
+      "stars": 102014
+    },
+    {
+      "name": "OpenCut-app/OpenCut",
+      "stars": 100035
     }
   ],
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-07T17:50:33.275Z",
+  "generated": "2026-12-07",
   "generator": "scripts/reports/video_creation.py",
-  "created": "2026-11-18"
+  "created": "2026-12-07"
 }

@@ -3,9 +3,9 @@
   "title": "AI Agent Threats: Attackers, Targets & Defences \u2014 Landscape & Task Rankings",
   "file": "agent-threats.md",
   "category": "Agents",
-  "summary": "49 tools (540,709\u2605) for AI agent threats: agents as attackers (autonomous attack frameworks and how to detect them), agents as targets (red-teaming), and agents as insiders (skill/MCP supply chain, runtime gates, sandboxes) \u2014 ranked per task.",
+  "summary": "49 tools (544,363\u2605) for AI agent threats: agents as attackers (autonomous attack frameworks and how to detect them), agents as targets (red-teaming), and agents as insiders (skill/MCP supply chain, runtime gates, sandboxes) \u2014 ranked per task.",
   "tool_count": 49,
-  "total_stars": 540709,
+  "total_stars": 544363,
   "categories": {
     "Agentic attack frameworks": 13,
     "Detection, audit & threat intel": 6,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "usestrix/strix",
-      "stars": 78944
+      "stars": 79476
     },
     {
       "name": "KeygraphHQ/shannon",
-      "stars": 52642
+      "stars": 52751
     },
     {
       "name": "ifixai-ai/iFixAi",
-      "stars": 47591
+      "stars": 47543
     },
     {
       "name": "mukul975/Anthropic-Cybersecurity-Skills",
-      "stars": 37113
+      "stars": 37256
     },
     {
       "name": "vxcontrol/pentagi",
-      "stars": 35783
+      "stars": 35851
     }
   ],
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-07T17:50:33.275Z",
+  "generated": "2026-12-07",
   "generator": "scripts/reports/agent_threats.py",
-  "created": "2026-12-06"
+  "created": "2026-12-07"
 }

@@ -23,7 +23,7 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">img2threejs/img2threejs</text>
 <path d="M244,121 h48.7 q4,0 4,4 v10 q0,4 -4,4 h-48.7 z" class="bar"/>
 <text x="302.7" y="130.0" class="val" dominant-baseline="central">23,147</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">OrcaSlicer/OrcaSlicer</text>
-<path d="M244,148 h34.4 q4,0 4,4 v10 q0,4 -4,4 h-34.4 z" class="bar"/>
-<text x="288.4" y="157.0" class="val" dominant-baseline="central">16,877</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">wrong-nebula/sculta</text>
+<path d="M244,148 h40.3 q4,0 4,4 v10 q0,4 -4,4 h-40.3 z" class="bar"/>
+<text x="294.3" y="157.0" class="val" dominant-baseline="central">19,449</text>
 </svg>

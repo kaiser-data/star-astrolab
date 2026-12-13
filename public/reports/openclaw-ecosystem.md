@@ -261,6 +261,7 @@ Archived upstream, so they no longer appear in this report's tables — `sample.
 
 | Project | Category | Why it left | Metrics as of |
 |---|---|---|---|
+| [`RightNow-AI/openfang`](https://github.com/RightNow-AI/openfang) | Alternative agent / OS | Archived upstream, last push 2026-07-02; last in the dataset 2026-12-06 (18,305★). Open-source 'Agent Operating System' (Rust), MCP-native. | 2026-12-06 |
 | [`abhi1693/openclaw-mission-control`](https://github.com/abhi1693/openclaw-mission-control) | Desktop / orchestration | Archived upstream; last in the dataset 2026-07-27. Agent-orchestration dashboard for OpenClaw (assign tasks, coordinate agents). | 2026-07-27 |
 
 <sub>Projects covered: 28 · Snapshot: 2026-12-12T23:32:31.551Z</sub>

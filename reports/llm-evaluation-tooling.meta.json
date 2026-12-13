@@ -3,13 +3,13 @@
   "title": "LLM Evaluation Tooling \u2014 Landscape Report",
   "file": "llm-evaluation-tooling.md",
   "category": "AI / Evaluation",
-  "summary": "28 LLM evaluation tools (233,171\u2605): observability+eval platforms, eval frameworks, benchmarks/leaderboards, and safety/red-team \u2014 framed online vs. offline.",
-  "tool_count": 28,
-  "total_stars": 233171,
+  "summary": "29 LLM evaluation tools (235,755\u2605): observability+eval platforms, eval frameworks, benchmarks/leaderboards, and safety/red-team \u2014 framed online vs. offline.",
+  "tool_count": 29,
+  "total_stars": 235755,
   "categories": {
     "Observability + eval platform": 6,
     "Evaluation framework": 10,
-    "Benchmark / leaderboard": 8,
+    "Benchmark / leaderboard": 9,
     "Safety / red-team": 4
   },
   "top_tools": [

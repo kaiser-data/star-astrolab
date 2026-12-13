@@ -35,6 +35,11 @@ RETIRED = {
         "Archived upstream; last in the dataset 2026-07-27. Agent-orchestration dashboard for OpenClaw (assign tasks, coordinate agents).",
         "2026-07-27",
     ),
+    "RightNow-AI/openfang": (
+        "Alternative agent / OS",
+        "Archived upstream, last push 2026-07-02; last in the dataset 2026-12-06 (18,305★). Open-source 'Agent Operating System' (Rust), MCP-native.",
+        "2026-12-06",
+    ),
 }
 
 TAXONOMY = {
@@ -44,7 +49,6 @@ TAXONOMY = {
     # Alternative agents / forks / agent-OSes
     "zeroclaw-labs/zeroclaw": ("Alternative agent / OS", "Fast, small, fully-autonomous assistant infra (Rust); the healthiest alternative in your stars."),
     "nearai/ironclaw": ("Alternative agent / OS", "Agent-OS focused on privacy, security & extensibility (Rust/WASM, CodeAct)."),
-    "RightNow-AI/openfang": ("Alternative agent / OS", "Open-source 'Agent Operating System' (Rust), MCP-native."),
     "HKUDS/nanobot": ("Alternative agent / OS", "Lightweight open-source agent for tools, chats & workflows."),
     "NousResearch/hermes-agent": ("Alternative agent / OS", "'The agent that grows with you' — large, very active alternative."),
 

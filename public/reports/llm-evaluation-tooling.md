@@ -11,14 +11,14 @@
 
 ## Executive summary
 
-- **28 evaluation-focused tools** found in your stars (**233,171★** combined), spanning four categories:
+- **29 evaluation-focused tools** found in your stars (**235,755★** combined), spanning four categories:
   - **Observability + eval platform** (6): `langfuse`, `mlflow`, `opik`, `openllmetry`, `langwatch`, `opik-openclaw`
   - **Evaluation framework** (10): `promptfoo`, `deepeval`, `evals`, `phoenix`, `trulens`, `inspect_ai`, `openevals`, `agentevals`, `rhesis`, `evals`
-  - **Benchmark / leaderboard** (8): `lm-evaluation-harness`, `lighteval`, `guidellm`, `skill`, `LiveBench`, `evals`, `Open-Financial-LLMs-Leaderboard`, `RACE`
+  - **Benchmark / leaderboard** (9): `lm-evaluation-harness`, `lighteval`, `AssetOpsBench`, `guidellm`, `skill`, `LiveBench`, `evals`, `Open-Financial-LLMs-Leaderboard`, `RACE`
   - **Safety / red-team** (4): `garak`, `deepteam`, `uqlm`, `LettuceDetect`
 - The field splits cleanly into **online** evaluation (tracing/observability in production) and **offline** evaluation (datasets, metrics, benchmarks before ship). Platforms increasingly do both.
 - Evaluation method has converged on **LLM-as-a-judge** (deepeval, openevals) alongside classic reference metrics, plus a fast-growing **safety/red-team** wing (garak, deepteam) and **hallucination detection** (uqlm, LettuceDetect).
-- Python dominates (21/28); the lone TypeScript-first platform is Langfuse.
+- Python dominates (22/29); the lone TypeScript-first platform is Langfuse.
 
 ## Master comparison
 
@@ -41,6 +41,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Evaluation framework | Python | MIT | 3,517 (▲70) | Classic | 97 | very active | 0d ago | 3.1y | 33 |
 | [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Safety / red-team | Python | Apache-2.0 | 3,150 (▲11) | Hot | 56 | very active | 3d ago | 1.8y | 9 |
 | [huggingface/lighteval](https://github.com/huggingface/lighteval) | Benchmark / leaderboard | Python | MIT | 2,602 (▲4) | Mature | 50 | active | 25d ago | 2.9y | 6 |
+| [ibm-opensource/AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench) | Benchmark / leaderboard | Python | Apache-2.0 | 2,584 | Hot | 60 | very active | 0d ago | 1.6y | 6 |
 | [vllm-project/guidellm](https://github.com/vllm-project/guidellm) | Benchmark / leaderboard | Python | Apache-2.0 | 1,844 (▲11) | Mature | 88 | very active | 0d ago | 2.5y | 26 |
 | [pinchbench/skill](https://github.com/pinchbench/skill) | Benchmark / leaderboard | Python | MIT | 1,394 (▲5) | Declining | 40 | slowing | 5mo ago | 10mo | 0 |
 | [LiveBench/LiveBench](https://github.com/LiveBench/LiveBench) | Benchmark / leaderboard | Python | Apache-2.0 | 1,363 (▲2) | Mature | 59 | very active | 3d ago | 2.5y | 3 |
@@ -125,6 +126,9 @@ _Fixed task sets that rank models/agents. Watch for contamination (LiveBench is 
 - **[huggingface/lighteval](https://github.com/huggingface/lighteval)** · 2,602★ · Python · Mature  
   Hugging Face's lightweight, all-in-one eval suite for fast benchmark runs.  
   <sub>topics: evaluation, evaluation-framework, evaluation-metrics, huggingface</sub>
+- **[ibm-opensource/AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench)** · 2,584★ · Python · Hot  
+  IBM's Industry 4.0 benchmark for multi-agent asset-operations tasks — a domain benchmark with its own agent framework.  
+  <sub>topics: llm-agents, model-context-protocol, time-series-forecasting, condition-based-maintenance, hvac-maintenance, iot, predictive-maintenance, ai-for-physical-assets</sub>
 - **[vllm-project/guidellm](https://github.com/vllm-project/guidellm)** · 1,844★ · Python · Mature  
   Performance/inference benchmark: evaluate LLM *deployments* for real-world throughput/latency.  
   <sub>topics: —</sub>
@@ -172,10 +176,10 @@ _Adversarial testing, vulnerability scanning, and hallucination / uncertainty de
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 28 tools span **14 of the graph's 44 communities** — evaluation tooling co-locates with the broader LLM-app / agent-infra clusters rather than forming an isolated island.
+**Community clustering.** These 29 tools span **14 of the graph's 44 communities** — evaluation tooling co-locates with the broader LLM-app / agent-infra clusters rather than forming an isolated island.
 
 - **Community 18** (9): `langfuse/langfuse`, `mlflow/mlflow`, `comet-ml/opik`, `comet-ml/opik-openclaw`, `langwatch/langwatch`, `promptfoo/promptfoo`, `openai/evals`, `Arize-ai/phoenix`, `truera/trulens`
-- **Community 12** (3): `confident-ai/deepeval`, `confident-ai/deepteam`, `cvs-health/uqlm`
+- **Community 12** (4): `confident-ai/deepeval`, `ibm-opensource/AssetOpsBench`, `confident-ai/deepteam`, `cvs-health/uqlm`
 - **Community 3** (3): `LiveBench/LiveBench`, `pinchbench/skill`, `jszheng21/RACE`
 - **Community 30** (2): `langchain-ai/openevals`, `langchain-ai/agentevals`
 - **Community 17** (2): `vllm-project/guidellm`, `huggingface/lighteval`
@@ -234,6 +238,7 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 | supabase/evals | 71 | Hot | very active | 3 | 25% | 0 |
 | cvs-health/uqlm | 67 | Mature | active | 1 | 87% | 47 |
 | comet-ml/opik-openclaw | 64 | Rising | active | 1 | 60% | 26 |
+| ibm-opensource/AssetOpsBench | 60 | Hot | very active | 1 | 69% | 0 |
 | LiveBench/LiveBench | 59 | Mature | very active | 1 | 75% | 0 |
 | confident-ai/deepteam | 56 | Hot | very active | 1 | 53% | 3 |
 | huggingface/lighteval | 50 | Mature | active | 2 | 33% | 15 |
@@ -270,4 +275,4 @@ Several widely-used evaluation tools are **not** in this dataset — worth knowi
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity.
 
-<sub>Tools covered: 28 · Snapshot: 2026-12-12T23:32:31.551Z</sub>
+<sub>Tools covered: 29 · Snapshot: 2026-12-12T23:32:31.551Z</sub>

@@ -174,6 +174,5 @@ These claws are **not interchangeable** — they target different jobs. Use this
 - **Composite weights:** health 25%, adoption 25%, resilience 20%, maturity 15%, momentum 15%. Adoption & momentum are log-scaled; maturity = 60% release-cadence + 40% age (age capped at 730d). A staleness gate multiplies the score down (floor 0.6) beyond 60 days since last push. Freshness is deliberately *not* a weighted term (saturated; redundant with health).
 - **Why these weights:** this is an *adoption* decision, so battle-testing (adoption) and survivability (resilience, maturity) are weighted as heavily as raw health, and hype (momentum) is capped at 15% and log-scaled — a 2-month-old repo riding a star spike shouldn't outrank a seasoned, multi-maintainer project.
 - **Snapshot-bound.** Claws move weekly; momentum especially can flip fast. Re-run after a fresh `npm run refresh`.
-- **Not in dataset (skipped):** `RightNow-AI/openfang`.
 
 <sub>Claws ranked: 12 · Snapshot: 2026-12-12T23:32:31.551Z · regenerate via scripts/reports/which_claw.py</sub>

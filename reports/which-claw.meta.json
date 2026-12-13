@@ -5,7 +5,7 @@
   "category": "AI / Comparison",
   "summary": "Decision report ranking 12 standalone OpenClaw-family claws (incl. functional ones like Hermes) on a transparent composite (health, adoption, resilience, maturity, momentum). Winner: openclaw \u2014 robust across 6 weight profiles. Adds weight-sensitivity, Pareto-dominance & graph analysis, plus a per-claw 'where each shines' table.",
   "tool_count": 12,
-  "total_stars": 1140566,
+  "total_stars": 1143382,
   "categories": {
     "General assistant": 7,
     "Secure runtime": 3,
@@ -14,27 +14,27 @@
   "top_tools": [
     {
       "name": "openclaw/openclaw",
-      "stars": 395792
+      "stars": 396074
     },
     {
       "name": "zeroclaw-labs/zeroclaw",
-      "stars": 33705
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "stars": 268955
+      "stars": 33753
     },
     {
       "name": "ultraworkers/claw-code",
-      "stars": 194635
+      "stars": 194586
     },
     {
-      "name": "code-yeongyu/oh-my-openagent",
-      "stars": 71354
+      "name": "elizaOS/eliza",
+      "stars": 19981
+    },
+    {
+      "name": "NVIDIA/NemoClaw",
+      "stars": 23198
     }
   ],
-  "snapshot": "2026-12-07T17:50:33.275Z",
-  "generated": "2026-12-07",
+  "snapshot": "2026-12-12T23:32:31.551Z",
+  "generated": "2026-12-13",
   "generator": "scripts/reports/which_claw.py",
-  "created": "2026-12-07"
+  "created": "2026-06-03"
 }

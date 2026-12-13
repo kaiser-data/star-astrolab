@@ -3,75 +3,75 @@
   "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
   "file": "trending-now.md",
   "category": "AI / Trends",
-  "summary": "Measured star momentum across 34 data vintages: the 7-day movers, relative breakouts, sustained climbers, 29 new entrants, and what has gone flat.",
-  "tool_count": 96,
-  "total_stars": 8375589,
+  "summary": "Measured star momentum across 35 data vintages: the 7-day movers, relative breakouts, sustained climbers, 44 new entrants, and what has gone flat.",
+  "tool_count": 106,
+  "total_stars": 8238578,
   "categories": {
-    "Risers": 2171,
-    "Breakouts": 2016,
-    "New entrants": 29,
-    "Cooling": 147
+    "Risers": 2250,
+    "Breakouts": 2088,
+    "New entrants": 44,
+    "Cooling": 118
   },
   "top_tools": [
     {
       "name": "stablyai/orca",
-      "stars": 162769
-    },
-    {
-      "name": "morluto/rea",
-      "stars": 492276
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "stars": 136633
+      "stars": 177675
     },
     {
       "name": "Niko1221/Strata",
-      "stars": 55806
+      "stars": 61521
     },
     {
-      "name": "mattpocock/skills",
-      "stars": 341819
+      "name": "morluto/rea",
+      "stars": 497420
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "stars": 18362
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "stars": 139649
     }
   ],
   "chart_top_series": [
     {
       "name": "stablyai/orca",
-      "value": 15783
-    },
-    {
-      "name": "morluto/rea",
-      "value": 7807
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "value": 6671
+      "value": 23511
     },
     {
       "name": "Niko1221/Strata",
-      "value": 6373
+      "value": 11167
+    },
+    {
+      "name": "morluto/rea",
+      "value": 8925
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "value": 8711
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "value": 7494
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "value": 7343
     },
     {
       "name": "mattpocock/skills",
-      "value": 5599
+      "value": 7023
     },
     {
-      "name": "janestreet/agent_skills",
-      "value": 5056
-    },
-    {
-      "name": "Nutlope/hallmark",
-      "value": 4721
-    },
-    {
-      "name": "affaan-m/ECC",
-      "value": 4706
+      "name": "DietrichGebert/ponytail",
+      "value": 6249
     }
   ],
   "chart_top_title": "Biggest star gains (7d)",
   "chart_cat_title": "Repos by movement type",
-  "snapshot": "2026-12-07T17:50:33.275Z",
-  "generated": "2026-12-07",
+  "snapshot": "2026-12-12T23:32:31.551Z",
+  "generated": "2026-12-13",
   "generator": "scripts/reports/trending_now.py",
-  "created": "2026-12-07"
+  "created": "2026-08-08"
 }

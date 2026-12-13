@@ -11,19 +11,19 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 </style>
 <rect x="0.5" y="0.5" width="679" height="179" rx="8" class="srf"/>
 <text x="14" y="25" class="ttl">Top tools by stars</text>
-<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">mem0ai/mem0</text>
+<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">hindsightai/hindsight</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">70,171</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">hindsightai/hindsight</text>
-<path d="M244,67 h316.4 q4,0 4,4 v10 q0,4 -4,4 h-316.4 z" class="bar"/>
-<text x="570.4" y="76.0" class="val" dominant-baseline="central">65,348</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">71,991</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">mem0ai/mem0</text>
+<path d="M244,67 h332.4 q4,0 4,4 v10 q0,4 -4,4 h-332.4 z" class="bar"/>
+<text x="586.4" y="76.0" class="val" dominant-baseline="central">70,408</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">MemPalace/mempalace</text>
-<path d="M244,94 h294.4 q4,0 4,4 v10 q0,4 -4,4 h-294.4 z" class="bar"/>
-<text x="548.4" y="103.0" class="val" dominant-baseline="central">60,864</text>
+<path d="M244,94 h287.1 q4,0 4,4 v10 q0,4 -4,4 h-287.1 z" class="bar"/>
+<text x="541.1" y="103.0" class="val" dominant-baseline="central">60,924</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">milvus-io/milvus</text>
-<path d="M244,121 h225.6 q4,0 4,4 v10 q0,4 -4,4 h-225.6 z" class="bar"/>
-<text x="479.6" y="130.0" class="val" dominant-baseline="central">46,826</text>
+<path d="M244,121 h219.9 q4,0 4,4 v10 q0,4 -4,4 h-219.9 z" class="bar"/>
+<text x="473.9" y="130.0" class="val" dominant-baseline="central">46,856</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">HKUDS/LightRAG</text>
-<path d="M244,148 h197.3 q4,0 4,4 v10 q0,4 -4,4 h-197.3 z" class="bar"/>
-<text x="451.3" y="157.0" class="val" dominant-baseline="central">41,062</text>
+<path d="M244,148 h192.6 q4,0 4,4 v10 q0,4 -4,4 h-192.6 z" class="bar"/>
+<text x="446.6" y="157.0" class="val" dominant-baseline="central">41,139</text>
 </svg>

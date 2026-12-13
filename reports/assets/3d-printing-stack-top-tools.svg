@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">Comfy-Org/ComfyUI</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">150,354</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">151,059</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">ahujasid/mcp-for-blender</text>
-<path d="M244,67 h82.3 q4,0 4,4 v10 q0,4 -4,4 h-82.3 z" class="bar"/>
-<text x="336.3" y="76.0" class="val" dominant-baseline="central">37,732</text>
+<path d="M244,67 h83.9 q4,0 4,4 v10 q0,4 -4,4 h-83.9 z" class="bar"/>
+<text x="337.9" y="76.0" class="val" dominant-baseline="central">38,582</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">FreeCAD/FreeCAD</text>
-<path d="M244,94 h79.0 q4,0 4,4 v10 q0,4 -4,4 h-79.0 z" class="bar"/>
-<text x="333.0" y="103.0" class="val" dominant-baseline="central">36,270</text>
+<path d="M244,94 h79.1 q4,0 4,4 v10 q0,4 -4,4 h-79.1 z" class="bar"/>
+<text x="333.1" y="103.0" class="val" dominant-baseline="central">36,495</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">img2threejs/img2threejs</text>
-<path d="M244,121 h48.3 q4,0 4,4 v10 q0,4 -4,4 h-48.3 z" class="bar"/>
-<text x="302.3" y="130.0" class="val" dominant-baseline="central">22,853</text>
+<path d="M244,121 h48.7 q4,0 4,4 v10 q0,4 -4,4 h-48.7 z" class="bar"/>
+<text x="302.7" y="130.0" class="val" dominant-baseline="central">23,147</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">OrcaSlicer/OrcaSlicer</text>
 <path d="M244,148 h34.4 q4,0 4,4 v10 q0,4 -4,4 h-34.4 z" class="bar"/>
-<text x="288.4" y="157.0" class="val" dominant-baseline="central">16,803</text>
+<text x="288.4" y="157.0" class="val" dominant-baseline="central">16,877</text>
 </svg>

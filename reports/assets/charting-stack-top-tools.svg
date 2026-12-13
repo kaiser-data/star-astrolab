@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">excalidraw/excalidraw</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">137,049</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">137,323</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">d3/d3</text>
-<path d="M244,67 h282.4 q4,0 4,4 v10 q0,4 -4,4 h-282.4 z" class="bar"/>
-<text x="536.4" y="76.0" class="val" dominant-baseline="central">114,089</text>
+<path d="M244,67 h281.9 q4,0 4,4 v10 q0,4 -4,4 h-281.9 z" class="bar"/>
+<text x="535.9" y="76.0" class="val" dominant-baseline="central">114,123</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">grafana/grafana</text>
-<path d="M244,94 h193.1 q4,0 4,4 v10 q0,4 -4,4 h-193.1 z" class="bar"/>
-<text x="447.1" y="103.0" class="val" dominant-baseline="central">78,517</text>
+<path d="M244,94 h192.7 q4,0 4,4 v10 q0,4 -4,4 h-192.7 z" class="bar"/>
+<text x="446.7" y="103.0" class="val" dominant-baseline="central">78,512</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">apache/superset</text>
-<path d="M244,121 h186.3 q4,0 4,4 v10 q0,4 -4,4 h-186.3 z" class="bar"/>
-<text x="440.3" y="130.0" class="val" dominant-baseline="central">75,821</text>
+<path d="M244,121 h186.1 q4,0 4,4 v10 q0,4 -4,4 h-186.1 z" class="bar"/>
+<text x="440.1" y="130.0" class="val" dominant-baseline="central">75,906</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">apache/echarts</text>
-<path d="M244,148 h166.4 q4,0 4,4 v10 q0,4 -4,4 h-166.4 z" class="bar"/>
-<text x="420.4" y="157.0" class="val" dominant-baseline="central">67,894</text>
+<path d="M244,148 h166.2 q4,0 4,4 v10 q0,4 -4,4 h-166.2 z" class="bar"/>
+<text x="420.2" y="157.0" class="val" dominant-baseline="central">67,935</text>
 </svg>

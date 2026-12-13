@@ -1,0 +1,43 @@
+{
+  "slug": "ai-design-and-slides",
+  "title": "Your Agent Makes the Deck \u2014 AI for Slides, Documents & Design",
+  "file": "ai-design-and-slides.md",
+  "category": "AI / Apps",
+  "summary": "22 tools (704,169\u2605) that let agents make decks, documents, diagrams and designs \u2014 workspaces, taste inputs, slide generators, Office files, diagram skills and generative UI. Includes an article kit.",
+  "tool_count": 22,
+  "total_stars": 704169,
+  "categories": {
+    "Design-agent workspace": 4,
+    "Taste & design systems": 5,
+    "Slides & decks": 3,
+    "Office files for agents": 3,
+    "Diagrams & explainers": 5,
+    "Generative UI": 2
+  },
+  "top_tools": [
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "stars": 139649
+    },
+    {
+      "name": "nexu-io/open-design",
+      "stars": 112065
+    },
+    {
+      "name": "tt-a1i/archify",
+      "stars": 108765
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "stars": 81720
+    },
+    {
+      "name": "CopilotKit/CopilotKit",
+      "stars": 39257
+    }
+  ],
+  "snapshot": "2026-12-12T23:32:31.551Z",
+  "generated": "2026-12-13",
+  "generator": "scripts/reports/ai_design_and_slides.py",
+  "created": "2026-12-13"
+}

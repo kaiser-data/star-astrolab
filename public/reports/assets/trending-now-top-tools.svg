@@ -13,26 +13,26 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Biggest star gains (7d)</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">stablyai/orca</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">15,783</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">morluto/rea</text>
-<path d="M244,67 h166.2 q4,0 4,4 v10 q0,4 -4,4 h-166.2 z" class="bar"/>
-<text x="420.2" y="76.0" class="val" dominant-baseline="central">7,807</text>
-<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">VoltAgent/awesome-design-md</text>
-<path d="M244,94 h141.4 q4,0 4,4 v10 q0,4 -4,4 h-141.4 z" class="bar"/>
-<text x="395.4" y="103.0" class="val" dominant-baseline="central">6,671</text>
-<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">Niko1221/Strata</text>
-<path d="M244,121 h134.9 q4,0 4,4 v10 q0,4 -4,4 h-134.9 z" class="bar"/>
-<text x="388.9" y="130.0" class="val" dominant-baseline="central">6,373</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">mattpocock/skills</text>
-<path d="M244,148 h118.0 q4,0 4,4 v10 q0,4 -4,4 h-118.0 z" class="bar"/>
-<text x="372.0" y="157.0" class="val" dominant-baseline="central">5,599</text>
-<text x="236" y="184.0" class="lbl" text-anchor="end" dominant-baseline="central">janestreet/agent_skills</text>
-<path d="M244,175 h106.2 q4,0 4,4 v10 q0,4 -4,4 h-106.2 z" class="bar"/>
-<text x="360.2" y="184.0" class="val" dominant-baseline="central">5,056</text>
-<text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">Nutlope/hallmark</text>
-<path d="M244,202 h98.9 q4,0 4,4 v10 q0,4 -4,4 h-98.9 z" class="bar"/>
-<text x="352.9" y="211.0" class="val" dominant-baseline="central">4,721</text>
-<text x="236" y="238.0" class="lbl" text-anchor="end" dominant-baseline="central">affaan-m/ECC</text>
-<path d="M244,229 h98.6 q4,0 4,4 v10 q0,4 -4,4 h-98.6 z" class="bar"/>
-<text x="352.6" y="238.0" class="val" dominant-baseline="central">4,706</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">23,511</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">Niko1221/Strata</text>
+<path d="M244,67 h159.4 q4,0 4,4 v10 q0,4 -4,4 h-159.4 z" class="bar"/>
+<text x="413.4" y="76.0" class="val" dominant-baseline="central">11,167</text>
+<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">morluto/rea</text>
+<path d="M244,94 h126.6 q4,0 4,4 v10 q0,4 -4,4 h-126.6 z" class="bar"/>
+<text x="380.6" y="103.0" class="val" dominant-baseline="central">8,925</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">magnitudedev/magnitude</text>
+<path d="M244,121 h123.5 q4,0 4,4 v10 q0,4 -4,4 h-123.5 z" class="bar"/>
+<text x="377.5" y="130.0" class="val" dominant-baseline="central">8,711</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">VoltAgent/awesome-design-md</text>
+<path d="M244,148 h105.6 q4,0 4,4 v10 q0,4 -4,4 h-105.6 z" class="bar"/>
+<text x="359.6" y="157.0" class="val" dominant-baseline="central">7,494</text>
+<text x="236" y="184.0" class="lbl" text-anchor="end" dominant-baseline="central">hindsightai/hindsight</text>
+<path d="M244,175 h103.4 q4,0 4,4 v10 q0,4 -4,4 h-103.4 z" class="bar"/>
+<text x="357.4" y="184.0" class="val" dominant-baseline="central">7,343</text>
+<text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">mattpocock/skills</text>
+<path d="M244,202 h98.8 q4,0 4,4 v10 q0,4 -4,4 h-98.8 z" class="bar"/>
+<text x="352.8" y="211.0" class="val" dominant-baseline="central">7,023</text>
+<text x="236" y="238.0" class="lbl" text-anchor="end" dominant-baseline="central">DietrichGebert/ponytail</text>
+<path d="M244,229 h87.4 q4,0 4,4 v10 q0,4 -4,4 h-87.4 z" class="bar"/>
+<text x="341.4" y="238.0" class="val" dominant-baseline="central">6,249</text>
 </svg>

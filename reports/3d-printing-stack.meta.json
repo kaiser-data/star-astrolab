@@ -3,11 +3,11 @@
   "title": "LLM-Driven 3D Modelling for 3D Printing \u2014 Landscape Report",
   "file": "3d-printing-stack.md",
   "category": "Engineering",
-  "summary": "34 tools (398,953\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
-  "tool_count": 34,
-  "total_stars": 398953,
+  "summary": "33 tools (398,361\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
+  "tool_count": 33,
+  "total_stars": 398361,
   "categories": {
-    "Code-CAD authoring": 6,
+    "Code-CAD authoring": 5,
     "Parametric component library": 3,
     "Implicit / SDF modelling": 3,
     "Generative 3D (image\u2192mesh)": 6,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "Comfy-Org/ComfyUI",
-      "stars": 150354
+      "stars": 151059
     },
     {
       "name": "ahujasid/mcp-for-blender",
-      "stars": 37732
+      "stars": 38582
     },
     {
       "name": "FreeCAD/FreeCAD",
-      "stars": 36270
+      "stars": 36495
     },
     {
       "name": "img2threejs/img2threejs",
-      "stars": 22853
+      "stars": 23147
     },
     {
       "name": "OrcaSlicer/OrcaSlicer",
-      "stars": 16803
+      "stars": 16877
     }
   ],
-  "snapshot": "2026-12-07T17:50:33.275Z",
-  "generated": "2026-12-07",
+  "snapshot": "2026-12-12T23:32:31.551Z",
+  "generated": "2026-12-13",
   "generator": "scripts/reports/printing_stack.py",
-  "created": "2026-12-07"
+  "created": "2026-09-12"
 }

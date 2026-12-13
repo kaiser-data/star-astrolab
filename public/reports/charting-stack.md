@@ -1,8 +1,8 @@
 # Charting & Data-Visualization Tools — Advantages, Disadvantages & Use Cases
 
-> Derived from **kaiser-data**'s 3,074 starred repos (snapshot `2026-12-07T17:50:33.275Z`), cross-referenced with the repo-similarity graph (3,074 nodes / 10,306 edges, 45 communities). The advantages/disadvantages column is editorial judgement grounded in the dataset's own health metrics plus external comparisons — see Methodology.
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities). The advantages/disadvantages column is editorial judgement grounded in the dataset's own health metrics plus external comparisons — see Methodology.
 >
-> Generated 2026-12-07 by `scripts/reports/charting_stack.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/charting_stack.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/charting-stack-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- **61 charting and visualization tools** in your stars (**1,357,614★** combined), grouped into 10 layers:
+- **61 charting and visualization tools** in your stars (**1,358,745★** combined), grouped into 10 layers:
   - **Web charting library** (9): `echarts`, `Chart.js`, `plotly.js`, `apexcharts.js`, `frappe/charts`, `G2`, `highcharts`, `c3`, `observablehq/plot`
   - **React charting library** (4): `recharts`, `visx`, `nivo`, `tremor`
   - **Low-level / high-performance** (6): `d3`, `lightweight-charts`, `deck.gl`, `kepler.gl`, `perspective`, `uPlot`
@@ -58,90 +58,90 @@ The core of this report. Grouped by layer, sorted by stars within each layer.
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[apache/echarts](https://github.com/apache/echarts)** | 67,894 (▲30) | Enormous chart catalogue (incl. sankey, treemap, graph, geo); canvas renderer handles hundreds of thousands to millions of points; built-in dataZoom/toolbox/theming; strong i18n and accessibility work; Apache governance. | Large bundle (~1 MB full build) unless you hand-assemble tree-shaken imports; imperative `setOption` config object is verbose and weakly typed; docs and issues skew Chinese-first; React/Vue wrappers are third-party. | Dense enterprise dashboards and any chart type the small libraries don't have. |
-| **[chartjs/Chart.js](https://github.com/chartjs/Chart.js)** | 67,863 (▲5) | Trivial learning curve; small (~60 KB, ~14 KB tree-shaken for basic charts); huge plugin ecosystem; framework-agnostic with well-maintained React/Vue bindings; MIT. | Only ~8 core chart types; performance degrades noticeably past ~10k points; canvas output isn't selectable/exportable as vector; deep customisation means writing plugins. | Standard business charts (line/bar/pie/doughnut) at typical data volumes. |
-| **[plotly/plotly.js](https://github.com/plotly/plotly.js)** | 18,403 (▲5) | 40+ chart types including 3D, contour, and statistical plots; zoom/pan/hover/export toolbar out of the box; identical JSON figure spec across JS/Python/R. | Very heavy bundle (bundles D3 + gl-vis internally); the JSON figure format is verbose; styling fights you if you want a bespoke look; MIT core but commercial upsell around Dash. | Scientific and engineering charts, and anything already using Plotly in Python/R. |
-| **[apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js)** | 15,194 (▲4) | Attractive out-of-the-box styling and animations; good annotation and mixed-chart support; official React/Vue/Angular wrappers; MIT. | SVG rendering caps practical dataset size well below canvas libraries; less flexible than D3 for custom marks; some advanced features are documented only by example. | Product dashboards that must look good with little design work. |
-| **[frappe/charts](https://github.com/frappe/charts)** | 15,109 (▲2) | Tiny footprint and no dependencies; genuinely pleasant defaults; heatmap (GitHub-contribution style) built in; MIT. | Small chart catalogue; sparse maintenance; no serious large-dataset story; limited interactivity beyond tooltips. | Weight-sensitive pages and simple embedded charts. |
-| **[antvis/G2](https://github.com/antvis/G2)** | 12,684 (▲3) | Grammar-of-graphics composability without leaving JS; strong statistical transforms; part of the wider AntV suite (G6 graphs, L7 geo, S2 tables); good animation primitives. | Documentation and community are largely Chinese-language; API churned hard across v4→v5; smaller Western ecosystem means fewer StackOverflow answers. | Teams that want ggplot-style composition in a TypeScript frontend. |
-| **[highcharts/highcharts](https://github.com/highcharts/highcharts)** | 12,506 (▼1) | Best-in-class accessibility module (screen-reader sonification, keyboard nav); mature stock/maps/gantt packages; export server; enterprise support and long-term API stability. | **Not free for commercial use** — proprietary licence with per-developer pricing; large bundle; the licence alone disqualifies it for many OSS/SaaS teams. | Regulated or accessibility-mandated products with budget for a licence. |
-| **[c3js/c3](https://github.com/c3js/c3)** | 9,352 | Simple declarative config over real D3 output; stable, small, easy to theme with CSS; still receiving maintenance commits. | Effectively feature-frozen; built on D3 v5-era patterns; limited chart types; the problem it solved is now solved better by Observable Plot and ECharts. | Legacy codebases already on C3 — not a new-project choice. |
-| **[observablehq/plot](https://github.com/observablehq/plot)** | 5,452 (▲8) | Extremely terse for exploratory charts; sensible statistical defaults (bins, stacks, facets); built on and interoperable with D3; ISC licence. | Deliberately exploratory-first — less suited to pixel-exact product charts; interaction model is thinner than ECharts/Highcharts; smaller plugin ecosystem. | Fast exploratory charts in notebooks and internal tools. |
+| **[apache/echarts](https://github.com/apache/echarts)** | 67,935 (▲41) | Enormous chart catalogue (incl. sankey, treemap, graph, geo); canvas renderer handles hundreds of thousands to millions of points; built-in dataZoom/toolbox/theming; strong i18n and accessibility work; Apache governance. | Large bundle (~1 MB full build) unless you hand-assemble tree-shaken imports; imperative `setOption` config object is verbose and weakly typed; docs and issues skew Chinese-first; React/Vue wrappers are third-party. | Dense enterprise dashboards and any chart type the small libraries don't have. |
+| **[chartjs/Chart.js](https://github.com/chartjs/Chart.js)** | 67,869 (▲6) | Trivial learning curve; small (~60 KB, ~14 KB tree-shaken for basic charts); huge plugin ecosystem; framework-agnostic with well-maintained React/Vue bindings; MIT. | Only ~8 core chart types; performance degrades noticeably past ~10k points; canvas output isn't selectable/exportable as vector; deep customisation means writing plugins. | Standard business charts (line/bar/pie/doughnut) at typical data volumes. |
+| **[plotly/plotly.js](https://github.com/plotly/plotly.js)** | 18,408 (▲5) | 40+ chart types including 3D, contour, and statistical plots; zoom/pan/hover/export toolbar out of the box; identical JSON figure spec across JS/Python/R. | Very heavy bundle (bundles D3 + gl-vis internally); the JSON figure format is verbose; styling fights you if you want a bespoke look; MIT core but commercial upsell around Dash. | Scientific and engineering charts, and anything already using Plotly in Python/R. |
+| **[apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js)** | 15,200 (▲6) | Attractive out-of-the-box styling and animations; good annotation and mixed-chart support; official React/Vue/Angular wrappers; MIT. | SVG rendering caps practical dataset size well below canvas libraries; less flexible than D3 for custom marks; some advanced features are documented only by example. | Product dashboards that must look good with little design work. |
+| **[frappe/charts](https://github.com/frappe/charts)** | 15,115 (▲6) | Tiny footprint and no dependencies; genuinely pleasant defaults; heatmap (GitHub-contribution style) built in; MIT. | Small chart catalogue; sparse maintenance; no serious large-dataset story; limited interactivity beyond tooltips. | Weight-sensitive pages and simple embedded charts. |
+| **[antvis/G2](https://github.com/antvis/G2)** | 12,687 (▲3) | Grammar-of-graphics composability without leaving JS; strong statistical transforms; part of the wider AntV suite (G6 graphs, L7 geo, S2 tables); good animation primitives. | Documentation and community are largely Chinese-language; API churned hard across v4→v5; smaller Western ecosystem means fewer StackOverflow answers. | Teams that want ggplot-style composition in a TypeScript frontend. |
+| **[highcharts/highcharts](https://github.com/highcharts/highcharts)** | 12,506 | Best-in-class accessibility module (screen-reader sonification, keyboard nav); mature stock/maps/gantt packages; export server; enterprise support and long-term API stability. | **Not free for commercial use** — proprietary licence with per-developer pricing; large bundle; the licence alone disqualifies it for many OSS/SaaS teams. | Regulated or accessibility-mandated products with budget for a licence. |
+| **[c3js/c3](https://github.com/c3js/c3)** | 9,349 (▼3) | Simple declarative config over real D3 output; stable, small, easy to theme with CSS; still receiving maintenance commits. | Effectively feature-frozen; built on D3 v5-era patterns; limited chart types; the problem it solved is now solved better by Observable Plot and ECharts. | Legacy codebases already on C3 — not a new-project choice. |
+| **[observablehq/plot](https://github.com/observablehq/plot)** | 5,456 (▲4) | Extremely terse for exploratory charts; sensible statistical defaults (bins, stacks, facets); built on and interoperable with D3; ISC licence. | Deliberately exploratory-first — less suited to pixel-exact product charts; interaction model is thinner than ECharts/Highcharts; smaller plugin ecosystem. | Fast exploratory charts in notebooks and internal tools. |
 
 ### React charting library
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[recharts/recharts](https://github.com/recharts/recharts)** | 27,895 (▲14) | Idiomatic React composition (`<LineChart><XAxis/><Tooltip/>`); declarative and easy to reason about; responsive container built in; MIT; the most-recommended React default. | SVG-only — struggles well before 10k points; animation and layout bugs surface in complex compositions; customisation beyond the component props gets awkward fast. | The default choice for typical React dashboards with modest data volumes. |
-| **[airbnb/visx](https://github.com/airbnb/visx)** | 21,133 (▲4) | You own the DOM and the design entirely; tree-shakes to only what you import; no chart abstraction to fight; excellent for design-system-native charts. | Not a chart library — you assemble axes, scales, and tooltips yourself; substantially more code per chart; steeper ramp; you inherit D3's mental model anyway. | Bespoke, design-system-consistent charts in React where control beats speed. |
-| **[plouc/nivo](https://github.com/plouc/nivo)** | 14,149 (▲4) | Beautiful defaults and a superb interactive docs/playground; canvas variants for larger datasets; SSR support; motion via react-spring. | Heavy dependency footprint; each chart family has its own prop vocabulary to learn; theming is powerful but verbose; bundle size adds up quickly. | Design-led React dashboards where visual polish matters more than bundle size. |
-| **[tremorlabs/tremor](https://github.com/tremorlabs/tremor)** | 3,775 (▲16) | Fastest path to a competent-looking dashboard; Tailwind-native; components are copied into your repo so you can edit them; KPI/stat tiles included, not just charts. | Requires Tailwind; inherits every Recharts performance limit; shifted to a copy-paste model which complicates upgrades; opinionated visual style is hard to fully escape. | Tailwind/Next.js dashboards that need to look finished this week. |
+| **[recharts/recharts](https://github.com/recharts/recharts)** | 27,916 (▲21) | Idiomatic React composition (`<LineChart><XAxis/><Tooltip/>`); declarative and easy to reason about; responsive container built in; MIT; the most-recommended React default. | SVG-only — struggles well before 10k points; animation and layout bugs surface in complex compositions; customisation beyond the component props gets awkward fast. | The default choice for typical React dashboards with modest data volumes. |
+| **[airbnb/visx](https://github.com/airbnb/visx)** | 21,143 (▲10) | You own the DOM and the design entirely; tree-shakes to only what you import; no chart abstraction to fight; excellent for design-system-native charts. | Not a chart library — you assemble axes, scales, and tooltips yourself; substantially more code per chart; steeper ramp; you inherit D3's mental model anyway. | Bespoke, design-system-consistent charts in React where control beats speed. |
+| **[plouc/nivo](https://github.com/plouc/nivo)** | 14,147 (▼2) | Beautiful defaults and a superb interactive docs/playground; canvas variants for larger datasets; SSR support; motion via react-spring. | Heavy dependency footprint; each chart family has its own prop vocabulary to learn; theming is powerful but verbose; bundle size adds up quickly. | Design-led React dashboards where visual polish matters more than bundle size. |
+| **[tremorlabs/tremor](https://github.com/tremorlabs/tremor)** | 3,782 (▲7) | Fastest path to a competent-looking dashboard; Tailwind-native; components are copied into your repo so you can edit them; KPI/stat tiles included, not just charts. | Requires Tailwind; inherits every Recharts performance limit; shifted to a copy-paste model which complicates upgrades; opinionated visual style is hard to fully escape. | Tailwind/Next.js dashboards that need to look finished this week. |
 
 ### Low-level / high-performance
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[d3/d3](https://github.com/d3/d3)** | 114,089 (▲15) | Total expressive freedom; the scales/shape/geo/force modules are the reference implementations; modular (import only `d3-scale` if that's all you need); unmatched learning material. | Very steep learning curve; you write and maintain everything including axes, legends, and accessibility; direct DOM manipulation clashes with React's model; slow to ship simple charts. | Custom, one-of-a-kind visualizations — and as a dependency of everything else. |
-| **[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts)** | 18,158 (▲72) | Purpose-built for financial series: candlestick/OHLC, real-time streaming updates, professional pan/zoom feel; tiny; Apache-2.0. | Financial charts only — no general chart types; indicator library is not included (that's the paid Charting Library); attribution notice required. | Trading, crypto, and any price/time chart that must feel native. |
-| **[visgl/deck.gl](https://github.com/visgl/deck.gl)** | 14,872 (▲12) | GPU rendering of millions of points/arcs/hexbins; composable layer model; integrates with MapLibre/Mapbox/Google Maps; battle-tested at Uber scale. | GPU-only mental model with real memory/driver pitfalls; heavy bundle; overkill for anything under ~100k features; documentation assumes graphics familiarity. | Large-scale geospatial visualization and GPU-accelerated point clouds. |
-| **[keplergl/kepler.gl](https://github.com/keplergl/kepler.gl)** | 12,133 (▲9) | No-code map analysis for large datasets; layer/filter/time-playback UI included; embeddable as a React component; exports configs as JSON. | Opinionated app, not a library — customisation means forking behaviour; Redux-coupled embedding is awkward; maintenance has slowed since the Uber era. | Ad-hoc geospatial exploration without building a mapping app. |
-| **[perspective-dev/perspective](https://github.com/perspective-dev/perspective)** | 12,056 (▲52) | Handles millions of rows client-side via WASM + Apache Arrow; pivots, filters, and charts over streaming updates; works in the browser, Jupyter, and as a server. | Heavy, unusual architecture (WASM binary + web components); steep conceptual ramp; overkill for static datasets; smaller community than mainstream charting. | Real-time, million-row analytical grids that must stay interactive in the browser. |
-| **[leeoniya/uPlot](https://github.com/leeoniya/uPlot)** | 10,703 (▲8) | Renders hundreds of thousands of points in milliseconds; ~50 KB with zero dependencies; memory-frugal; the benchmark other libraries are measured against. | Deliberately narrow — time-series shapes only, no pie/treemap/geo; terse, low-level API; minimal built-in interactivity; you build the polish yourself. | Dense time-series panels and anything where render latency is the requirement. |
+| **[d3/d3](https://github.com/d3/d3)** | 114,123 (▲34) | Total expressive freedom; the scales/shape/geo/force modules are the reference implementations; modular (import only `d3-scale` if that's all you need); unmatched learning material. | Very steep learning curve; you write and maintain everything including axes, legends, and accessibility; direct DOM manipulation clashes with React's model; slow to ship simple charts. | Custom, one-of-a-kind visualizations — and as a dependency of everything else. |
+| **[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts)** | 18,275 (▲117) | Purpose-built for financial series: candlestick/OHLC, real-time streaming updates, professional pan/zoom feel; tiny; Apache-2.0. | Financial charts only — no general chart types; indicator library is not included (that's the paid Charting Library); attribution notice required. | Trading, crypto, and any price/time chart that must feel native. |
+| **[visgl/deck.gl](https://github.com/visgl/deck.gl)** | 14,886 (▲14) | GPU rendering of millions of points/arcs/hexbins; composable layer model; integrates with MapLibre/Mapbox/Google Maps; battle-tested at Uber scale. | GPU-only mental model with real memory/driver pitfalls; heavy bundle; overkill for anything under ~100k features; documentation assumes graphics familiarity. | Large-scale geospatial visualization and GPU-accelerated point clouds. |
+| **[keplergl/kepler.gl](https://github.com/keplergl/kepler.gl)** | 12,142 (▲9) | No-code map analysis for large datasets; layer/filter/time-playback UI included; embeddable as a React component; exports configs as JSON. | Opinionated app, not a library — customisation means forking behaviour; Redux-coupled embedding is awkward; maintenance has slowed since the Uber era. | Ad-hoc geospatial exploration without building a mapping app. |
+| **[perspective-dev/perspective](https://github.com/perspective-dev/perspective)** | 12,079 (▲23) | Handles millions of rows client-side via WASM + Apache Arrow; pivots, filters, and charts over streaming updates; works in the browser, Jupyter, and as a server. | Heavy, unusual architecture (WASM binary + web components); steep conceptual ramp; overkill for static datasets; smaller community than mainstream charting. | Real-time, million-row analytical grids that must stay interactive in the browser. |
+| **[leeoniya/uPlot](https://github.com/leeoniya/uPlot)** | 10,717 (▲14) | Renders hundreds of thousands of points in milliseconds; ~50 KB with zero dependencies; memory-frugal; the benchmark other libraries are measured against. | Deliberately narrow — time-series shapes only, no pie/treemap/geo; terse, low-level API; minimal built-in interactivity; you build the polish yourself. | Dense time-series panels and anything where render latency is the requirement. |
 
 ### Grammar of graphics
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[vega/vega](https://github.com/vega/vega)** | 12,065 (▲4) | Far more expressive than Vega-Lite (custom interaction, layouts, transforms) while staying declarative; renders to canvas or SVG; strong academic pedigree (UW IDL). | Verbose specs that get unwieldy fast; steeper than both Vega-Lite and most imperative libraries; debugging a large spec is genuinely painful. | Custom interactive graphics that must still be declarative and serializable. |
-| **[vega/altair](https://github.com/vega/altair)** | 10,524 (▼1) | Very concise, highly readable chart code; interactive selections and linked brushing come free; native pandas/Polars support; output is a portable Vega-Lite spec. | Historically awkward with large data (data is embedded in the spec unless you use `vegafusion`/URLs); customisation ceiling is Vega-Lite's; static export needs extra deps. | Exploratory statistical charts in notebooks, especially with linked interaction. |
-| **[vega/vega-lite](https://github.com/vega/vega-lite)** | 5,575 (▲2) | Charts are portable JSON, which makes them diffable, generatable, and **the most LLM-friendly chart format**; sensible defaults infer scales and legends; excellent faceting/layering; BSD-3. | Escaping the grammar for a bespoke design means dropping to Vega or another library; rendering performance is modest; error messages on malformed specs are cryptic. | Spec-driven charts, embedded analytics, and charts generated by agents or LLMs. |
+| **[vega/vega](https://github.com/vega/vega)** | 12,072 (▲7) | Far more expressive than Vega-Lite (custom interaction, layouts, transforms) while staying declarative; renders to canvas or SVG; strong academic pedigree (UW IDL). | Verbose specs that get unwieldy fast; steeper than both Vega-Lite and most imperative libraries; debugging a large spec is genuinely painful. | Custom interactive graphics that must still be declarative and serializable. |
+| **[vega/altair](https://github.com/vega/altair)** | 10,534 (▲10) | Very concise, highly readable chart code; interactive selections and linked brushing come free; native pandas/Polars support; output is a portable Vega-Lite spec. | Historically awkward with large data (data is embedded in the spec unless you use `vegafusion`/URLs); customisation ceiling is Vega-Lite's; static export needs extra deps. | Exploratory statistical charts in notebooks, especially with linked interaction. |
+| **[vega/vega-lite](https://github.com/vega/vega-lite)** | 5,582 (▲7) | Charts are portable JSON, which makes them diffable, generatable, and **the most LLM-friendly chart format**; sensible defaults infer scales and legends; excellent faceting/layering; BSD-3. | Escaping the grammar for a bespoke design means dropping to Vega or another library; rendering performance is modest; error messages on malformed specs are cryptic. | Spec-driven charts, embedded analytics, and charts generated by agents or LLMs. |
 | **[has2k1/plotnine](https://github.com/has2k1/plotnine)** | 4,787 | If you know ggplot2, you already know it; excellent faceting and statistical layers; publication-grade static output via matplotlib; consistent, principled API. | Static only — no interactivity; matplotlib backend means matplotlib's speed and styling constraints; smaller ecosystem than matplotlib/seaborn; slower on large frames. | Publication figures for anyone coming from R/ggplot2. |
-| **[JetBrains/lets-plot](https://github.com/JetBrains/lets-plot)** | 1,779 (▲1) | Same grammar from Python and Kotlin/JVM; genuinely good geospatial support; renders in Jupyter, Datalore, and Kotlin notebooks; actively developed by a funded team. | Much smaller community than ggplot2/matplotlib; Kotlin-first documentation in places; fewer third-party extensions; another rendering stack to learn. | JVM/Kotlin data teams, and Python users who want ggplot without the R baggage. |
+| **[JetBrains/lets-plot](https://github.com/JetBrains/lets-plot)** | 1,779 | Same grammar from Python and Kotlin/JVM; genuinely good geospatial support; renders in Jupyter, Datalore, and Kotlin notebooks; actively developed by a funded team. | Much smaller community than ggplot2/matplotlib; Kotlin-first documentation in places; fewer third-party extensions; another rendering stack to learn. | JVM/Kotlin data teams, and Python users who want ggplot without the R baggage. |
 
 ### Python plotting
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[matplotlib/matplotlib](https://github.com/matplotlib/matplotlib)** | 23,624 (▲24) | Can draw literally anything; the publication standard for scientific figures; vector output (PDF/SVG/EPS); enormous documentation and 20 years of StackOverflow answers; PSF-style licence. | Two competing APIs (pyplot state machine vs. object-oriented) confuse newcomers; verbose for anything non-trivial; dated defaults; no real interactivity; slow on large datasets. | Publication figures and any plot that must be exactly right. |
-| **[bokeh/bokeh](https://github.com/bokeh/bokeh)** | 20,498 | Python callbacks can run server-side (no JS required) via `bokeh serve`; strong streaming and large-data story (with Datashader); composable widgets; BSD-3. | Heavier concepts than Plotly for simple charts; the server model adds deployment burden; smaller community and slower momentum than Plotly/Altair. | Streaming/live Python dashboards that need server-side callbacks. |
-| **[plotly/plotly.py](https://github.com/plotly/plotly.py)** | 18,969 (▲5) | Interactivity (hover/zoom/select) for free in notebooks and web; Plotly Express is genuinely concise; 3D and statistical chart types; the same figure object powers Dash. | Large output payloads bloat notebooks and slow rendering; styling defaults are hard to override cleanly; the free/enterprise boundary around Dash causes confusion. | Interactive exploration in notebooks, and any chart destined for a Dash app. |
-| **[Kanaries/pygwalker](https://github.com/Kanaries/pygwalker)** | 16,012 (▼1) | `pyg.walk(df)` and you have pivot + chart exploration; no chart code at all; works in Jupyter/Streamlit/Colab; exports the resulting spec. | Exploration tool, not a production chart library; struggles on very large frames without a compute backend; the free tier nudges toward the commercial Kanaries cloud. | Fast visual EDA on a DataFrame before writing any chart code. |
-| **[holoviz/panel](https://github.com/holoviz/panel)** | 5,839 (▼1) | Backend-agnostic: embeds matplotlib, Plotly, Bokeh, Altair, Vega, and DataFrames alike; works inside notebooks *and* as a served app; mature templating. | Large API surface with several overlapping ways to do things; documentation sprawl; smaller community than Streamlit; more concepts before the first app runs. | Python dashboards that must mix plotting libraries rather than commit to one. |
-| **[man-group/dtale](https://github.com/man-group/dtale)** | 5,273 (▲7) | Deep pandas-specific tooling (correlations, missing-value analysis, code export); shows the pandas code for each operation; runs from notebook, CLI, or Flask. | Purely an inspection/EDA tool; heavy Flask app for what is often a quick look; not embeddable as a component; pandas-centric. | Interrogating an unfamiliar DataFrame in depth. |
-| **[posit-dev/great-tables](https://github.com/posit-dev/great-tables)** | 2,931 (▲1) | Turns DataFrames into genuinely presentable tables (spanners, footnotes, formatting, nanoplots); the missing piece in most reporting stacks; Posit maintenance. | Display only — not interactive, not sortable, not a data grid; young API; another dependency for something teams often hand-roll. | Report and dashboard tables that need to look designed rather than dumped. |
-| **[holoviz/holoviews](https://github.com/holoviz/holoviews)** | 2,921 (▲1) | Extremely concise for exploratory work; backend-agnostic (same code → Bokeh or matplotlib); composes plots with `+` and `*`; pairs with Datashader for billion-point rendering. | Heavy abstraction — debugging means understanding the backend anyway; sparse error messages; steep conceptual learning curve; small community. | Iterative exploratory analysis where you re-plot constantly. |
-| **[reflex-dev/xy](https://github.com/reflex-dev/xy)** | 1,922 (▲2) | Very fast rendering; clean modern API; first-class inside Reflex apps; hot development pace with a funded team behind it. | Young and small — API stability, chart coverage, and ecosystem are all unproven; documentation is thin; effectively single-vendor. | Reflex apps, and experiments where speed matters more than maturity. |
+| **[matplotlib/matplotlib](https://github.com/matplotlib/matplotlib)** | 23,564 (▼60) | Can draw literally anything; the publication standard for scientific figures; vector output (PDF/SVG/EPS); enormous documentation and 20 years of StackOverflow answers; PSF-style licence. | Two competing APIs (pyplot state machine vs. object-oriented) confuse newcomers; verbose for anything non-trivial; dated defaults; no real interactivity; slow on large datasets. | Publication figures and any plot that must be exactly right. |
+| **[bokeh/bokeh](https://github.com/bokeh/bokeh)** | 20,510 (▲12) | Python callbacks can run server-side (no JS required) via `bokeh serve`; strong streaming and large-data story (with Datashader); composable widgets; BSD-3. | Heavier concepts than Plotly for simple charts; the server model adds deployment burden; smaller community and slower momentum than Plotly/Altair. | Streaming/live Python dashboards that need server-side callbacks. |
+| **[plotly/plotly.py](https://github.com/plotly/plotly.py)** | 18,983 (▲14) | Interactivity (hover/zoom/select) for free in notebooks and web; Plotly Express is genuinely concise; 3D and statistical chart types; the same figure object powers Dash. | Large output payloads bloat notebooks and slow rendering; styling defaults are hard to override cleanly; the free/enterprise boundary around Dash causes confusion. | Interactive exploration in notebooks, and any chart destined for a Dash app. |
+| **[Kanaries/pygwalker](https://github.com/Kanaries/pygwalker)** | 16,014 (▲2) | `pyg.walk(df)` and you have pivot + chart exploration; no chart code at all; works in Jupyter/Streamlit/Colab; exports the resulting spec. | Exploration tool, not a production chart library; struggles on very large frames without a compute backend; the free tier nudges toward the commercial Kanaries cloud. | Fast visual EDA on a DataFrame before writing any chart code. |
+| **[holoviz/panel](https://github.com/holoviz/panel)** | 5,842 (▲3) | Backend-agnostic: embeds matplotlib, Plotly, Bokeh, Altair, Vega, and DataFrames alike; works inside notebooks *and* as a served app; mature templating. | Large API surface with several overlapping ways to do things; documentation sprawl; smaller community than Streamlit; more concepts before the first app runs. | Python dashboards that must mix plotting libraries rather than commit to one. |
+| **[man-group/dtale](https://github.com/man-group/dtale)** | 5,274 (▲1) | Deep pandas-specific tooling (correlations, missing-value analysis, code export); shows the pandas code for each operation; runs from notebook, CLI, or Flask. | Purely an inspection/EDA tool; heavy Flask app for what is often a quick look; not embeddable as a component; pandas-centric. | Interrogating an unfamiliar DataFrame in depth. |
+| **[posit-dev/great-tables](https://github.com/posit-dev/great-tables)** | 2,935 (▲4) | Turns DataFrames into genuinely presentable tables (spanners, footnotes, formatting, nanoplots); the missing piece in most reporting stacks; Posit maintenance. | Display only — not interactive, not sortable, not a data grid; young API; another dependency for something teams often hand-roll. | Report and dashboard tables that need to look designed rather than dumped. |
+| **[holoviz/holoviews](https://github.com/holoviz/holoviews)** | 2,921 | Extremely concise for exploratory work; backend-agnostic (same code → Bokeh or matplotlib); composes plots with `+` and `*`; pairs with Datashader for billion-point rendering. | Heavy abstraction — debugging means understanding the backend anyway; sparse error messages; steep conceptual learning curve; small community. | Iterative exploratory analysis where you re-plot constantly. |
+| **[reflex-dev/xy](https://github.com/reflex-dev/xy)** | 1,923 (▲1) | Very fast rendering; clean modern API; first-class inside Reflex apps; hot development pace with a funded team behind it. | Young and small — API stability, chart coverage, and ecosystem are all unproven; documentation is thin; effectively single-vendor. | Reflex apps, and experiments where speed matters more than maturity. |
 
 ### BI & dashboard platform
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[grafana/grafana](https://github.com/grafana/grafana)** | 78,517 (▲60) | Best-in-class time-series dashboards and alerting; plugs into anything (Prometheus, Loki, SQL, Elasticsearch, cloud); huge dashboard library; excellent health/activity metrics in this dataset (see comparison table). | Awkward for non-time-series BI (joins, drill-downs, pivots); dashboard JSON is painful to review in git without a codegen layer; AGPL core with enterprise features gated; query-language burden shifts to the data source. | Infrastructure, metrics, and any alert-driven operational dashboard. |
-| **[apache/superset](https://github.com/apache/superset)** | 75,821 (▲34) | Rich visualization catalogue; genuine multi-tenant BI (roles, row-level security, caching); warehouse-scale via SQLAlchemy; Apache-2.0 with no feature gating. | Heavy to deploy and operate (Celery, Redis, metadata DB); upgrades are notoriously involved; the semantic layer is weaker than commercial BI; steeper for business users. | Technical data teams that want warehouse-scale, self-hosted BI. |
-| **[metabase/metabase](https://github.com/metabase/metabase)** | 50,825 (▲41) | Fastest setup of any BI platform here; the notebook/question builder genuinely works for business users; good embedding story; sane defaults. | Visualization catalogue is comparatively basic; complex analytical modelling hits a ceiling quickly; the useful embedding/SSO features sit behind the commercial edition (AGPL core). | Self-service BI where adoption by non-technical users is the deciding factor. |
-| **[ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)** | 41,372 (▲23) | Builds full CRUD internal tools, not just read-only dashboards; 50+ connectors; self-hostable; very healthy maintenance signal. | A low-code app builder first and a charting tool second — visualization options are basic; vendor lock-in to its app model; complex logic in a visual builder ages badly. | Internal tools that need charts *and* write actions in one place. |
-| **[getredash/redash](https://github.com/getredash/redash)** | 28,915 (▼2) | Extremely simple model (query → visualization → dashboard); 50+ data sources; low operational weight; good for SQL-fluent teams. | Development has been slow since the Databricks acquisition; visualization options are thin; no semantic layer or modelling; effectively in maintenance mode. | SQL-fluent teams that want dashboards without a BI platform. |
-| **[openobserve/openobserve](https://github.com/openobserve/openobserve)** | 23,319 (▲41) | Claims order-of-magnitude storage savings vs. Elasticsearch; single binary, trivial to run; logs + metrics + traces + dashboards in one product; very healthy activity in this dataset. | Much younger and smaller ecosystem than Grafana/Kibana; fewer integrations and community dashboards; open-core with features reserved for the enterprise tier. | Small teams that want an all-in-one observability stack without Elastic's bill. |
-| **[elastic/kibana](https://github.com/elastic/kibana)** | 21,411 (▲3) | Unmatched for log/search exploration (Discover, Lens, ES\|QL); tight security/APM/observability integration; mature alerting and ML jobs. | Only really useful with Elasticsearch behind it; heavy resource footprint; the SSPL/Elastic licence change still rules it out for some; the UI sprawls across many overlapping apps. | Log-centric troubleshooting in an Elastic-based stack. |
-| **[Canner/WrenAI](https://github.com/Canner/WrenAI)** | 18,492 (▲20) | Semantic/context layer keeps LLM-generated SQL grounded and governed; answers arrive as charts, not just tables; MCP-friendly for agent workflows; very active. | Accuracy still depends on modelling discipline — a bad semantic layer produces confidently wrong charts; requires an LLM provider (cost + data-egress questions); young category. | Letting non-analysts (or agents) ask questions of a governed warehouse. |
-| **[evidence-dev/evidence](https://github.com/evidence-dev/evidence)** | 7,176 (▲10) | Dashboards live in version control and review like code; markdown+SQL is fast to author; static output deploys anywhere; excellent for reproducible reporting. | No point-and-click authoring — non-technical users can't self-serve; static build model doesn't fit ad-hoc exploration; smaller component library than mature BI tools. | Engineering-led reporting where dashboards should be reviewed like code. |
-| **[rilldata/rill](https://github.com/rilldata/rill)** | 3,023 (▲2) | Genuinely fast exploratory slicing (embedded DuckDB); dashboards-as-YAML; local-first development loop; deliberately designed to be driven by agents as well as humans. | Young project with a narrower feature set than Superset/Metabase; opinionated metrics-layer model; open-source core alongside a commercial cloud. | Fast metric exploration for teams comfortable defining dashboards in code. |
+| **[grafana/grafana](https://github.com/grafana/grafana)** | 78,512 (▼5) | Best-in-class time-series dashboards and alerting; plugs into anything (Prometheus, Loki, SQL, Elasticsearch, cloud); huge dashboard library; excellent health/activity metrics in this dataset (see comparison table). | Awkward for non-time-series BI (joins, drill-downs, pivots); dashboard JSON is painful to review in git without a codegen layer; AGPL core with enterprise features gated; query-language burden shifts to the data source. | Infrastructure, metrics, and any alert-driven operational dashboard. |
+| **[apache/superset](https://github.com/apache/superset)** | 75,906 (▲85) | Rich visualization catalogue; genuine multi-tenant BI (roles, row-level security, caching); warehouse-scale via SQLAlchemy; Apache-2.0 with no feature gating. | Heavy to deploy and operate (Celery, Redis, metadata DB); upgrades are notoriously involved; the semantic layer is weaker than commercial BI; steeper for business users. | Technical data teams that want warehouse-scale, self-hosted BI. |
+| **[metabase/metabase](https://github.com/metabase/metabase)** | 50,904 (▲79) | Fastest setup of any BI platform here; the notebook/question builder genuinely works for business users; good embedding story; sane defaults. | Visualization catalogue is comparatively basic; complex analytical modelling hits a ceiling quickly; the useful embedding/SSO features sit behind the commercial edition (AGPL core). | Self-service BI where adoption by non-technical users is the deciding factor. |
+| **[ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)** | 41,384 (▲12) | Builds full CRUD internal tools, not just read-only dashboards; 50+ connectors; self-hostable; very healthy maintenance signal. | A low-code app builder first and a charting tool second — visualization options are basic; vendor lock-in to its app model; complex logic in a visual builder ages badly. | Internal tools that need charts *and* write actions in one place. |
+| **[getredash/redash](https://github.com/getredash/redash)** | 28,923 (▲8) | Extremely simple model (query → visualization → dashboard); 50+ data sources; low operational weight; good for SQL-fluent teams. | Development has been slow since the Databricks acquisition; visualization options are thin; no semantic layer or modelling; effectively in maintenance mode. | SQL-fluent teams that want dashboards without a BI platform. |
+| **[openobserve/openobserve](https://github.com/openobserve/openobserve)** | 23,401 (▲82) | Claims order-of-magnitude storage savings vs. Elasticsearch; single binary, trivial to run; logs + metrics + traces + dashboards in one product; very healthy activity in this dataset. | Much younger and smaller ecosystem than Grafana/Kibana; fewer integrations and community dashboards; open-core with features reserved for the enterprise tier. | Small teams that want an all-in-one observability stack without Elastic's bill. |
+| **[elastic/kibana](https://github.com/elastic/kibana)** | 21,422 (▲11) | Unmatched for log/search exploration (Discover, Lens, ES\|QL); tight security/APM/observability integration; mature alerting and ML jobs. | Only really useful with Elasticsearch behind it; heavy resource footprint; the SSPL/Elastic licence change still rules it out for some; the UI sprawls across many overlapping apps. | Log-centric troubleshooting in an Elastic-based stack. |
+| **[Canner/WrenAI](https://github.com/Canner/WrenAI)** | 18,533 (▲41) | Semantic/context layer keeps LLM-generated SQL grounded and governed; answers arrive as charts, not just tables; MCP-friendly for agent workflows; very active. | Accuracy still depends on modelling discipline — a bad semantic layer produces confidently wrong charts; requires an LLM provider (cost + data-egress questions); young category. | Letting non-analysts (or agents) ask questions of a governed warehouse. |
+| **[evidence-dev/evidence](https://github.com/evidence-dev/evidence)** | 7,188 (▲12) | Dashboards live in version control and review like code; markdown+SQL is fast to author; static output deploys anywhere; excellent for reproducible reporting. | No point-and-click authoring — non-technical users can't self-serve; static build model doesn't fit ad-hoc exploration; smaller component library than mature BI tools. | Engineering-led reporting where dashboards should be reviewed like code. |
+| **[rilldata/rill](https://github.com/rilldata/rill)** | 3,028 (▲5) | Genuinely fast exploratory slicing (embedded DuckDB); dashboards-as-YAML; local-first development loop; deliberately designed to be driven by agents as well as humans. | Young project with a narrower feature set than Superset/Metabase; opinionated metrics-layer model; open-source core alongside a commercial cloud. | Fast metric exploration for teams comfortable defining dashboards in code. |
 
 ### Data-app framework
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[streamlit/streamlit](https://github.com/streamlit/streamlit)** | 46,673 (▲51) | Lowest possible friction (a script becomes an app); enormous component ecosystem; free Community Cloud hosting; renders matplotlib/Plotly/Altair/Vega directly. | The rerun-on-every-interaction model becomes a correctness and performance problem as apps grow; state management is bolted on; limited layout control; not built for high traffic or multi-user production. | Internal prototypes and demos that will stay simple. |
-| **[gradio-app/gradio](https://github.com/gradio-app/gradio)** | 44,257 (▲17) | Purpose-built for model demos (image/audio/chat components are excellent); instant public share links; deep Hugging Face Spaces integration; auto-generated REST API. | Charting is an afterthought compared to Streamlit; not designed for traffic or complex multi-page apps; layout control is limited; app structure gets messy past a few screens. | ML model demos, chat UIs, and Hugging Face Spaces. |
-| **[reflex-dev/reflex](https://github.com/reflex-dev/reflex)** | 29,085 (▲20) | Real web-app architecture (components, routing, state) without writing JS; compiles to React/Next.js so the output is a normal SPA; excellent health/activity in this dataset. | Much larger conceptual surface than Streamlit; the Python→React compilation leaks when you need custom JS; younger ecosystem; debugging spans two runtimes. | Python teams shipping a real web app, not a script with widgets. |
-| **[plotly/dash](https://github.com/plotly/dash)** | 24,526 (▲8) | Explicit callback graph scales to genuinely complex apps; runs on Flask so it deploys like any WSGI app; the most 'production' of the Python options; mature enterprise story. | Far more boilerplate than Streamlit; callback chains get hard to reason about; tied to Plotly for charting; the good enterprise features (auth, scaling) are commercial. | Production Python dashboards that outgrew Streamlit. |
-| **[Avaiga/taipy](https://github.com/Avaiga/taipy)** | 19,461 (▼4) | Per-user state isolation and an async backend (unlike Streamlit's rerun model); built-in scenario/pipeline management for what-if analysis; designed for business-facing apps. | More code and more concepts than Streamlit for a simple app; smaller community and component ecosystem; the orchestration half is wasted if you only want a dashboard. | Business-facing Python apps with scenario/what-if workflows. |
+| **[streamlit/streamlit](https://github.com/streamlit/streamlit)** | 46,742 (▲69) | Lowest possible friction (a script becomes an app); enormous component ecosystem; free Community Cloud hosting; renders matplotlib/Plotly/Altair/Vega directly. | The rerun-on-every-interaction model becomes a correctness and performance problem as apps grow; state management is bolted on; limited layout control; not built for high traffic or multi-user production. | Internal prototypes and demos that will stay simple. |
+| **[gradio-app/gradio](https://github.com/gradio-app/gradio)** | 44,292 (▲35) | Purpose-built for model demos (image/audio/chat components are excellent); instant public share links; deep Hugging Face Spaces integration; auto-generated REST API. | Charting is an afterthought compared to Streamlit; not designed for traffic or complex multi-page apps; layout control is limited; app structure gets messy past a few screens. | ML model demos, chat UIs, and Hugging Face Spaces. |
+| **[reflex-dev/reflex](https://github.com/reflex-dev/reflex)** | 29,091 (▲6) | Real web-app architecture (components, routing, state) without writing JS; compiles to React/Next.js so the output is a normal SPA; excellent health/activity in this dataset. | Much larger conceptual surface than Streamlit; the Python→React compilation leaks when you need custom JS; younger ecosystem; debugging spans two runtimes. | Python teams shipping a real web app, not a script with widgets. |
+| **[plotly/dash](https://github.com/plotly/dash)** | 24,535 (▲9) | Explicit callback graph scales to genuinely complex apps; runs on Flask so it deploys like any WSGI app; the most 'production' of the Python options; mature enterprise story. | Far more boilerplate than Streamlit; callback chains get hard to reason about; tied to Plotly for charting; the good enterprise features (auth, scaling) are commercial. | Production Python dashboards that outgrew Streamlit. |
+| **[Avaiga/taipy](https://github.com/Avaiga/taipy)** | 19,458 (▼3) | Per-user state isolation and an async backend (unlike Streamlit's rerun model); built-in scenario/pipeline management for what-if analysis; designed for business-facing apps. | More code and more concepts than Streamlit for a simple app; smaller community and component ecosystem; the orchestration half is wasted if you only want a dashboard. | Business-facing Python apps with scenario/what-if workflows. |
 
 ### Dashboards as code
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[weaveworks/grafanalib](https://github.com/weaveworks/grafanalib)** | 1,979 | Pythonic dashboard construction with reusable functions; large body of existing examples; simple to integrate into Python CI. | **Declining in this dataset** — Weaveworks shut down and maintenance has stalled; lags current Grafana panel schemas; superseded by grafana-foundation-sdk. | Legacy Python dashboard pipelines — migrate new work to the Foundation SDK. |
+| **[weaveworks/grafanalib](https://github.com/weaveworks/grafanalib)** | 1,978 (▼1) | Pythonic dashboard construction with reusable functions; large body of existing examples; simple to integrate into Python CI. | **Declining in this dataset** — Weaveworks shut down and maintenance has stalled; lags current Grafana panel schemas; superseded by grafana-foundation-sdk. | Legacy Python dashboard pipelines — migrate new work to the Foundation SDK. |
 | **[K-Phoen/grabana](https://github.com/K-Phoen/grabana)** | 726 | Pleasant Go builder API and a YAML DSL; good fit for Go-based platform tooling; supports alerts as code. | **Reads as abandoned in this snapshot** (no pushes in well over a year); trails current Grafana schema; the official Go Foundation SDK now covers the same ground. | Existing Go dashboard pipelines only — not a new-project choice. |
 | **[grafana/grafana-foundation-sdk](https://github.com/grafana/grafana-foundation-sdk)** | 274 | First-party and versioned against Grafana schemas; strong typing catches invalid dashboards at compile time; multi-language; actively maintained. | Still maturing, with API churn between Grafana versions; more verbose than writing JSON for simple dashboards; you must track schema versions. | Teams standardising Grafana dashboards as reviewed, typed code. |
 | **[deliveryhero/grafyaml](https://github.com/deliveryhero/grafyaml)** | 43 | YAML is far more reviewable than Grafana's dashboard JSON; minimal tooling; easy to slot into existing CI; still maintained. | Thin abstraction — you still need to know the underlying JSON model; small community; no type checking; limited to what the YAML mapping exposes. | Small teams wanting reviewable dashboards without adopting an SDK. |
@@ -150,19 +150,19 @@ The core of this report. Grouped by layer, sorted by stars within each layer.
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** | 137,049 (▲188) | Effortless, genuinely fast sketching; hand-drawn style reads as 'draft' which encourages iteration; local-first with an open file format; embeddable library; huge adoption. | Not a data-charting tool — no data binding whatsoever; the sketch aesthetic is wrong for formal documentation; collaboration/storage features push toward Excalidraw+. | Architecture sketches, whiteboarding, and diagrams-in-docs. |
-| **[jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)** | 64,318 (▲49) | Exhaustive shape libraries (AWS/Azure/GCP/UML/BPMN/network); fully offline and local-file based; no account required; stable and battle-tested. | Dated Electron UI; XML file format is unpleasant to diff; no data binding — diagrams are drawn, not generated from data; manual layout work. | Formal architecture, network, and process diagrams that must follow a notation. |
-| **[lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid)** | 11,297 (▼2) | Text-defined diagrams mean git-diffable, LLM-generatable output; substantially better looking than stock Mermaid; drops into docs pipelines. | Bound to Mermaid's syntax and layout engine (auto-layout is often mediocre); **declining maintenance signal** in this snapshot; presentation layer only. | Diagrams in docs and READMEs that should look designed. |
-| **[hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid)** | 655 (▲2) | Gives agents a real diagramming capability over MCP; text-in/diagram-out fits LLMs perfectly; trivial to wire into Claude Code or any MCP client. | Inherits every Mermaid limitation (layout quality, chart-type range); thin wrapper with **declining maintenance**; single-maintainer risk. | Letting an agent produce diagrams inside a conversation or doc pipeline. |
+| **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** | 137,323 (▲274) | Effortless, genuinely fast sketching; hand-drawn style reads as 'draft' which encourages iteration; local-first with an open file format; embeddable library; huge adoption. | Not a data-charting tool — no data binding whatsoever; the sketch aesthetic is wrong for formal documentation; collaboration/storage features push toward Excalidraw+. | Architecture sketches, whiteboarding, and diagrams-in-docs. |
+| **[jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)** | 64,400 (▲82) | Exhaustive shape libraries (AWS/Azure/GCP/UML/BPMN/network); fully offline and local-file based; no account required; stable and battle-tested. | Dated Electron UI; XML file format is unpleasant to diff; no data binding — diagrams are drawn, not generated from data; manual layout work. | Formal architecture, network, and process diagrams that must follow a notation. |
+| **[lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid)** | 11,304 (▲7) | Text-defined diagrams mean git-diffable, LLM-generatable output; substantially better looking than stock Mermaid; drops into docs pipelines. | Bound to Mermaid's syntax and layout engine (auto-layout is often mediocre); **declining maintenance signal** in this snapshot; presentation layer only. | Diagrams in docs and READMEs that should look designed. |
+| **[hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid)** | 656 (▲1) | Gives agents a real diagramming capability over MCP; text-in/diagram-out fits LLMs perfectly; trivial to wire into Claude Code or any MCP client. | Inherits every Mermaid limitation (layout quality, chart-type range); thin wrapper with **declining maintenance**; single-maintainer risk. | Letting an agent produce diagrams inside a conversation or doc pipeline. |
 
 ### Native / systems charting
 
 | Tool | ★ | ✅ Advantages | ⚠️ Disadvantages | 🎯 Best for |
 |---|---|---|---|---|
-| **[ScottPlot/ScottPlot](https://github.com/ScottPlot/ScottPlot)** | 6,817 | By far the strongest .NET plotting option; renders millions of points interactively; supports every major .NET UI framework; MIT; excellent docs and cookbook. | .NET-only; desktop-oriented (no first-class web story); smaller community than the web libraries; single primary maintainer. | Desktop .NET applications that need real interactive plots. |
-| **[alandefreitas/matplotplusplus](https://github.com/alandefreitas/matplotplusplus)** | 4,952 (▲3) | Familiar matplotlib-like API from C++; wide chart coverage for a C++ library; multiple backends and export formats; header-friendly CMake integration. | Depends on gnuplot for rendering in the common setup; heavy build; **low health / slow maintenance** in this snapshot; small community. | C++ scientific and simulation code that must plot without leaving the process. |
-| **[AAChartModel/AAChartKit](https://github.com/AAChartModel/AAChartKit)** | 4,766 (▼1) | Highcharts' chart quality inside a native app; declarative, chainable API; broad chart coverage; long-lived project. | **Wraps Highcharts — inherits its commercial licence for commercial apps**; web-view rendering costs memory and startup time; slowing maintenance; Swift Charts now covers many cases natively. | Apple-platform apps needing chart types Swift Charts doesn't cover — check the licence first. |
-| **[gonum/plot](https://github.com/gonum/plot)** | 2,972 (▼1) | Idiomatic Go with no CGo or browser needed; vector output (SVG/PDF/EPS); integrates with the Gonum numeric libraries; BSD-3. | Static images only, no interactivity; limited chart types and styling; **low health and slow maintenance** in this snapshot; API is spartan. | Server-side chart image generation from Go without a JS runtime. |
+| **[ScottPlot/ScottPlot](https://github.com/ScottPlot/ScottPlot)** | 6,823 (▲6) | By far the strongest .NET plotting option; renders millions of points interactively; supports every major .NET UI framework; MIT; excellent docs and cookbook. | .NET-only; desktop-oriented (no first-class web story); smaller community than the web libraries; single primary maintainer. | Desktop .NET applications that need real interactive plots. |
+| **[alandefreitas/matplotplusplus](https://github.com/alandefreitas/matplotplusplus)** | 4,951 (▼1) | Familiar matplotlib-like API from C++; wide chart coverage for a C++ library; multiple backends and export formats; header-friendly CMake integration. | Depends on gnuplot for rendering in the common setup; heavy build; **low health / slow maintenance** in this snapshot; small community. | C++ scientific and simulation code that must plot without leaving the process. |
+| **[AAChartModel/AAChartKit](https://github.com/AAChartModel/AAChartKit)** | 4,767 (▲1) | Highcharts' chart quality inside a native app; declarative, chainable API; broad chart coverage; long-lived project. | **Wraps Highcharts — inherits its commercial licence for commercial apps**; web-view rendering costs memory and startup time; slowing maintenance; Swift Charts now covers many cases natively. | Apple-platform apps needing chart types Swift Charts doesn't cover — check the licence first. |
+| **[gonum/plot](https://github.com/gonum/plot)** | 2,972 | Idiomatic Go with no CGo or browser needed; vector output (SVG/PDF/EPS); integrates with the Gonum numeric libraries; BSD-3. | Static images only, no interactivity; limited chart types and styling; **low health and slow maintenance** in this snapshot; API is spartan. | Server-side chart image generation from Go without a JS runtime. |
 | **[core-plot/core-plot](https://github.com/core-plot/core-plot)** | 2,754 | Genuinely native rendering (no JS bridge); fine-grained drawing control; BSD licence; long track record. | Dated API from the pre-Swift era; slow maintenance; steep learning curve; largely superseded by Apple's Swift Charts for new work. | Legacy Apple codebases already using it. |
 
 ## Use-case rankings — which tool for which job
@@ -202,67 +202,67 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Diagrams & AI charts | TypeScript | MIT | 137,049 (▲188) | Classic | 61 | very active | 0d ago | 6.9y | 15 |
-| [d3/d3](https://github.com/d3/d3) | Low-level / high-performance | Shell | ISC | 114,089 (▲15) | Mature | 53 | active | 14d ago | 16.2y | 3 |
-| [grafana/grafana](https://github.com/grafana/grafana) | BI & dashboard platform | Go | AGPL-3.0 | 78,517 (▲60) | Classic | 99 | very active | 0d ago | 13.0y | 47 |
-| [apache/superset](https://github.com/apache/superset) | BI & dashboard platform | Python | Apache-2.0 | 75,821 (▲34) | Classic | 100 | very active | 0d ago | 11.4y | 46 |
-| [apache/echarts](https://github.com/apache/echarts) | Web charting library | TypeScript | Apache-2.0 | 67,894 (▲30) | Classic | 70 | very active | 2d ago | 13.7y | 13 |
-| [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | Web charting library | JavaScript | MIT | 67,863 (▲5) | Classic | 72 | very active | 1d ago | 13.7y | 23 |
-| [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | Diagrams & AI charts | JavaScript | GPL-3.0 | 64,318 (▲49) | Classic | 77 | very active | 4d ago | 9.5y | 5 |
-| [metabase/metabase](https://github.com/metabase/metabase) | BI & dashboard platform | Clojure | NOASSERTION | 50,825 (▲41) | Classic | 94 | very active | 0d ago | 11.9y | 29 |
-| [streamlit/streamlit](https://github.com/streamlit/streamlit) | Data-app framework | Python | Apache-2.0 | 46,673 (▲51) | Classic | 78 | very active | 0d ago | 7.3y | 8 |
-| [gradio-app/gradio](https://github.com/gradio-app/gradio) | Data-app framework | Python | Apache-2.0 | 44,257 (▲17) | Classic | 89 | very active | 0d ago | 8.0y | 11 |
-| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | BI & dashboard platform | HTML | AGPL-3.0 | 41,372 (▲23) | Classic | 89 | very active | 0d ago | 5.7y | 17 |
-| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | Data-app framework | Python | Apache-2.0 | 29,085 (▲20) | Classic | 89 | very active | 0d ago | 4.1y | 23 |
-| [getredash/redash](https://github.com/getredash/redash) | BI & dashboard platform | TypeScript | BSD-2-Clause | 28,915 (▼2) | Classic | 63 | very active | 2d ago | 13.1y | 14 |
-| [recharts/recharts](https://github.com/recharts/recharts) | React charting library | TypeScript | MIT | 27,895 (▲14) | Classic | 89 | very active | 0d ago | 11.3y | 26 |
-| [plotly/dash](https://github.com/plotly/dash) | Data-app framework | Python | MIT | 24,526 (▲8) | Classic | 78 | very active | 0d ago | 11.7y | 7 |
-| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | Python plotting | Python | — | 23,624 (▲24) | Classic | 96 | very active | 2d ago | 15.8y | 25 |
-| [openobserve/openobserve](https://github.com/openobserve/openobserve) | BI & dashboard platform | TypeScript | AGPL-3.0 | 23,319 (▲41) | Classic | 100 | very active | 0d ago | 3.8y | 23 |
-| [elastic/kibana](https://github.com/elastic/kibana) | BI & dashboard platform | TypeScript | NOASSERTION | 21,411 (▲3) | Classic | 99 | very active | 0d ago | 13.9y | 66 |
-| [airbnb/visx](https://github.com/airbnb/visx) | React charting library | TypeScript | MIT | 21,133 (▲4) | Mature | 27 | slowing | 5mo ago | 9.7y | 0 |
-| [bokeh/bokeh](https://github.com/bokeh/bokeh) | Python plotting | TypeScript | BSD-3-Clause | 20,498 | Classic | 69 | very active | 0d ago | 14.7y | 25 |
-| [Avaiga/taipy](https://github.com/Avaiga/taipy) | Data-app framework | Python | Apache-2.0 | 19,461 (▼4) | Mature | 43 | slowing | 4mo ago | 4.8y | 0 |
-| [plotly/plotly.py](https://github.com/plotly/plotly.py) | Python plotting | Python | MIT | 18,969 (▲5) | Classic | 78 | very active | 5d ago | 13.1y | 9 |
-| [Canner/WrenAI](https://github.com/Canner/WrenAI) | BI & dashboard platform | Python | NOASSERTION | 18,492 (▲20) | Mature | 86 | very active | 1d ago | 2.7y | 25 |
-| [plotly/plotly.js](https://github.com/plotly/plotly.js) | Web charting library | JavaScript | MIT | 18,403 (▲5) | Classic | 78 | very active | 1d ago | 11.1y | 7 |
-| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | Low-level / high-performance | TypeScript | Apache-2.0 | 18,158 (▲72) | Classic | 76 | very active | 0d ago | 7.5y | 7 |
-| [Kanaries/pygwalker](https://github.com/Kanaries/pygwalker) | Python plotting | Python | Apache-2.0 | 16,012 (▼1) | Classic | 54 | active | 0d ago | 3.8y | 2 |
-| [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) | Web charting library | JavaScript | NOASSERTION | 15,194 (▲4) | Classic | 79 | very active | 1d ago | 8.4y | 9 |
-| [frappe/charts](https://github.com/frappe/charts) | Web charting library | JavaScript | MIT | 15,109 (▲2) | Classic | 76 | very active | 14d ago | 9.1y | 2 |
-| [visgl/deck.gl](https://github.com/visgl/deck.gl) | Low-level / high-performance | TypeScript | MIT | 14,872 (▲12) | Classic | 84 | very active | 0d ago | 11.0y | 6 |
-| [plouc/nivo](https://github.com/plouc/nivo) | React charting library | TypeScript | MIT | 14,149 (▲4) | Mature | 28 | slowing | 4mo ago | 10.7y | 0 |
-| [antvis/G2](https://github.com/antvis/G2) | Web charting library | TypeScript | MIT | 12,684 (▲3) | Classic | 69 | very active | 1d ago | 10.5y | 10 |
-| [highcharts/highcharts](https://github.com/highcharts/highcharts) | Web charting library | TypeScript | NOASSERTION | 12,506 (▼1) | Classic | 70 | very active | 0d ago | 16.5y | 12 |
-| [keplergl/kepler.gl](https://github.com/keplergl/kepler.gl) | Low-level / high-performance | TypeScript | MIT | 12,133 (▲9) | Classic | 79 | very active | 1d ago | 8.8y | 3 |
-| [vega/vega](https://github.com/vega/vega) | Grammar of graphics | JavaScript | BSD-3-Clause | 12,065 (▲4) | Classic | 75 | very active | 0d ago | 13.8y | 13 |
-| [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | Low-level / high-performance | Rust | Apache-2.0 | 12,056 (▲52) | Classic | 80 | very active | 0d ago | 9.1y | 2 |
-| [lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid) | Diagrams & AI charts | TypeScript | MIT | 11,297 (▼2) | Declining | 27 | stale | 7mo ago | 10mo | 0 |
-| [leeoniya/uPlot](https://github.com/leeoniya/uPlot) | Low-level / high-performance | JavaScript | MIT | 10,703 (▲8) | Mature | 64 | very active | 0d ago | 7.2y | 1 |
-| [vega/altair](https://github.com/vega/altair) | Grammar of graphics | Python | BSD-3-Clause | 10,524 (▼1) | Classic | 77 | very active | 0d ago | 11.2y | 19 |
-| [c3js/c3](https://github.com/c3js/c3) | Web charting library | JavaScript | MIT | 9,352 | Mature | 47 | active | 2d ago | 13.4y | 1 |
-| [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | BI & dashboard platform | TypeScript | MIT | 7,176 (▲10) | Classic | 80 | very active | 0d ago | 5.5y | 5 |
-| [ScottPlot/ScottPlot](https://github.com/ScottPlot/ScottPlot) | Native / systems charting | C# | MIT | 6,817 | Mature | 34 | slowing | 3mo ago | 8.9y | 0 |
-| [holoviz/panel](https://github.com/holoviz/panel) | Python plotting | Python | BSD-3-Clause | 5,839 (▼1) | Classic | 78 | very active | 0d ago | 8.3y | 11 |
-| [vega/vega-lite](https://github.com/vega/vega-lite) | Grammar of graphics | TypeScript | BSD-3-Clause | 5,575 (▲2) | Classic | 66 | very active | 6d ago | 12.1y | 6 |
-| [observablehq/plot](https://github.com/observablehq/plot) | Web charting library | HTML | ISC | 5,452 (▲8) | Classic | 55 | active | 2d ago | 6.1y | 5 |
-| [man-group/dtale](https://github.com/man-group/dtale) | Python plotting | TypeScript | LGPL-2.1 | 5,273 (▲7) | Mature | 34 | slowing | 4mo ago | 7.4y | 0 |
-| [alandefreitas/matplotplusplus](https://github.com/alandefreitas/matplotplusplus) | Native / systems charting | C++ | MIT | 4,952 (▲3) | Declining | 14 | stale | 8mo ago | 6.3y | 0 |
-| [has2k1/plotnine](https://github.com/has2k1/plotnine) | Grammar of graphics | Python | MIT | 4,787 | Classic | 74 | active | 1mo ago | 9.6y | 9 |
-| [AAChartModel/AAChartKit](https://github.com/AAChartModel/AAChartKit) | Native / systems charting | Objective-C | MIT | 4,766 (▼1) | Mature | 45 | active | 1mo ago | 9.7y | 2 |
-| [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | React charting library | TypeScript | Apache-2.0 | 3,775 (▲16) | Abandoned | 7 | stale | 1.2y ago | 2.7y | 0 |
-| [rilldata/rill](https://github.com/rilldata/rill) | BI & dashboard platform | TypeScript | Apache-2.0 | 3,023 (▲2) | Classic | 79 | very active | 0d ago | 5.0y | 8 |
-| [gonum/plot](https://github.com/gonum/plot) | Native / systems charting | Go | BSD-3-Clause | 2,972 (▼1) | Declining | 19 | stale | 7mo ago | 13.4y | 0 |
-| [posit-dev/great-tables](https://github.com/posit-dev/great-tables) | Python plotting | Python | MIT | 2,931 (▲1) | Classic | 78 | very active | 1d ago | 4.6y | 2 |
-| [holoviz/holoviews](https://github.com/holoviz/holoviews) | Python plotting | Python | BSD-3-Clause | 2,921 (▲1) | Classic | 65 | very active | 1d ago | 12.6y | 8 |
-| [core-plot/core-plot](https://github.com/core-plot/core-plot) | Native / systems charting | Objective-C | BSD-3-Clause | 2,754 | Declining | 21 | stale | 7mo ago | 13.0y | 0 |
-| [weaveworks/grafanalib](https://github.com/weaveworks/grafanalib) | Dashboards as code | Python | Apache-2.0 | 1,979 | Declining | 7 | stale | 12mo ago | 10.0y | 0 |
-| [reflex-dev/xy](https://github.com/reflex-dev/xy) | Python plotting | Python | Apache-2.0 | 1,922 (▲2) | Hot | 79 | very active | 0d ago | 5mo | 13 |
-| [JetBrains/lets-plot](https://github.com/JetBrains/lets-plot) | Grammar of graphics | Kotlin | MIT | 1,779 (▲1) | Mature | 40 | slowing | 5mo ago | 7.7y | 0 |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Diagrams & AI charts | TypeScript | MIT | 137,323 (▲274) | Classic | 62 | very active | 0d ago | 7.0y | 12 |
+| [d3/d3](https://github.com/d3/d3) | Low-level / high-performance | Shell | ISC | 114,123 (▲34) | Mature | 55 | active | 0d ago | 16.2y | 4 |
+| [grafana/grafana](https://github.com/grafana/grafana) | BI & dashboard platform | Go | AGPL-3.0 | 78,512 (▼5) | Classic | 99 | very active | 0d ago | 13.0y | 45 |
+| [apache/superset](https://github.com/apache/superset) | BI & dashboard platform | Python | Apache-2.0 | 75,906 (▲85) | Classic | 100 | very active | 0d ago | 11.4y | 37 |
+| [apache/echarts](https://github.com/apache/echarts) | Web charting library | TypeScript | Apache-2.0 | 67,935 (▲41) | Classic | 70 | very active | 3d ago | 13.7y | 14 |
+| [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | Web charting library | JavaScript | MIT | 67,869 (▲6) | Classic | 72 | very active | 1d ago | 13.7y | 23 |
+| [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | Diagrams & AI charts | JavaScript | GPL-3.0 | 64,400 (▲82) | Classic | 77 | very active | 10d ago | 9.6y | 5 |
+| [metabase/metabase](https://github.com/metabase/metabase) | BI & dashboard platform | Clojure | NOASSERTION | 50,904 (▲79) | Classic | 89 | very active | 0d ago | 11.9y | 24 |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | Data-app framework | Python | Apache-2.0 | 46,742 (▲69) | Classic | 78 | very active | 1d ago | 7.3y | 7 |
+| [gradio-app/gradio](https://github.com/gradio-app/gradio) | Data-app framework | Python | Apache-2.0 | 44,292 (▲35) | Classic | 88 | very active | 1d ago | 8.0y | 11 |
+| [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | BI & dashboard platform | HTML | AGPL-3.0 | 41,384 (▲12) | Classic | 84 | very active | 1d ago | 5.7y | 18 |
+| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | Data-app framework | Python | Apache-2.0 | 29,091 (▲6) | Classic | 84 | very active | 0d ago | 4.1y | 23 |
+| [getredash/redash](https://github.com/getredash/redash) | BI & dashboard platform | TypeScript | BSD-2-Clause | 28,923 (▲8) | Classic | 63 | very active | 7d ago | 13.1y | 14 |
+| [recharts/recharts](https://github.com/recharts/recharts) | React charting library | TypeScript | MIT | 27,916 (▲21) | Classic | 84 | very active | 0d ago | 11.4y | 23 |
+| [plotly/dash](https://github.com/plotly/dash) | Data-app framework | Python | MIT | 24,535 (▲9) | Classic | 78 | very active | 1d ago | 11.7y | 7 |
+| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | Python plotting | Python | — | 23,564 (▼60) | Classic | 96 | very active | 1d ago | 15.8y | 29 |
+| [openobserve/openobserve](https://github.com/openobserve/openobserve) | BI & dashboard platform | TypeScript | AGPL-3.0 | 23,401 (▲82) | Classic | 95 | very active | 0d ago | 3.9y | 23 |
+| [elastic/kibana](https://github.com/elastic/kibana) | BI & dashboard platform | TypeScript | NOASSERTION | 21,422 (▲11) | Classic | 99 | very active | 0d ago | 13.9y | 62 |
+| [airbnb/visx](https://github.com/airbnb/visx) | React charting library | TypeScript | MIT | 21,143 (▲10) | Mature | 26 | slowing | 5mo ago | 9.8y | 0 |
+| [bokeh/bokeh](https://github.com/bokeh/bokeh) | Python plotting | TypeScript | BSD-3-Clause | 20,510 (▲12) | Classic | 69 | very active | 0d ago | 14.7y | 31 |
+| [Avaiga/taipy](https://github.com/Avaiga/taipy) | Data-app framework | Python | Apache-2.0 | 19,458 (▼3) | Mature | 43 | slowing | 4mo ago | 4.8y | 0 |
+| [plotly/plotly.py](https://github.com/plotly/plotly.py) | Python plotting | Python | MIT | 18,983 (▲14) | Classic | 78 | very active | 1d ago | 13.1y | 9 |
+| [Canner/WrenAI](https://github.com/Canner/WrenAI) | BI & dashboard platform | Python | NOASSERTION | 18,533 (▲41) | Mature | 86 | very active | 2d ago | 2.8y | 28 |
+| [plotly/plotly.js](https://github.com/plotly/plotly.js) | Web charting library | JavaScript | MIT | 18,408 (▲5) | Classic | 78 | very active | 0d ago | 11.1y | 5 |
+| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | Low-level / high-performance | TypeScript | Apache-2.0 | 18,275 (▲117) | Classic | 78 | very active | 2d ago | 7.6y | 7 |
+| [Kanaries/pygwalker](https://github.com/Kanaries/pygwalker) | Python plotting | Python | Apache-2.0 | 16,014 (▲2) | Classic | 54 | active | 4d ago | 3.8y | 2 |
+| [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) | Web charting library | JavaScript | NOASSERTION | 15,200 (▲6) | Classic | 79 | very active | 0d ago | 8.4y | 11 |
+| [frappe/charts](https://github.com/frappe/charts) | Web charting library | JavaScript | MIT | 15,115 (▲6) | Classic | 75 | very active | 20d ago | 9.1y | 2 |
+| [visgl/deck.gl](https://github.com/visgl/deck.gl) | Low-level / high-performance | TypeScript | MIT | 14,886 (▲14) | Classic | 84 | very active | 0d ago | 11.0y | 14 |
+| [plouc/nivo](https://github.com/plouc/nivo) | React charting library | TypeScript | MIT | 14,147 (▼2) | Mature | 28 | slowing | 4mo ago | 10.7y | 0 |
+| [antvis/G2](https://github.com/antvis/G2) | Web charting library | TypeScript | MIT | 12,687 (▲3) | Classic | 66 | very active | 7d ago | 10.6y | 10 |
+| [highcharts/highcharts](https://github.com/highcharts/highcharts) | Web charting library | TypeScript | NOASSERTION | 12,506 | Classic | 75 | very active | 0d ago | 16.5y | 13 |
+| [keplergl/kepler.gl](https://github.com/keplergl/kepler.gl) | Low-level / high-performance | TypeScript | MIT | 12,142 (▲9) | Classic | 79 | very active | 0d ago | 8.8y | 3 |
+| [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | Low-level / high-performance | Rust | Apache-2.0 | 12,079 (▲23) | Classic | 80 | very active | 0d ago | 9.1y | 2 |
+| [vega/vega](https://github.com/vega/vega) | Grammar of graphics | JavaScript | BSD-3-Clause | 12,072 (▲7) | Classic | 83 | very active | 0d ago | 13.9y | 21 |
+| [lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid) | Diagrams & AI charts | TypeScript | MIT | 11,304 (▲7) | Declining | 26 | stale | 7mo ago | 10mo | 0 |
+| [leeoniya/uPlot](https://github.com/leeoniya/uPlot) | Low-level / high-performance | JavaScript | MIT | 10,717 (▲14) | Mature | 64 | very active | 1d ago | 7.2y | 1 |
+| [vega/altair](https://github.com/vega/altair) | Grammar of graphics | Python | BSD-3-Clause | 10,534 (▲10) | Classic | 86 | very active | 2d ago | 11.2y | 23 |
+| [c3js/c3](https://github.com/c3js/c3) | Web charting library | JavaScript | MIT | 9,349 (▼3) | Mature | 46 | active | 7d ago | 13.4y | 1 |
+| [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | BI & dashboard platform | TypeScript | MIT | 7,188 (▲12) | Classic | 80 | very active | 0d ago | 5.6y | 5 |
+| [ScottPlot/ScottPlot](https://github.com/ScottPlot/ScottPlot) | Native / systems charting | C# | MIT | 6,823 (▲6) | Mature | 33 | slowing | 3mo ago | 8.9y | 0 |
+| [holoviz/panel](https://github.com/holoviz/panel) | Python plotting | Python | BSD-3-Clause | 5,842 (▲3) | Classic | 78 | very active | 0d ago | 8.3y | 18 |
+| [vega/vega-lite](https://github.com/vega/vega-lite) | Grammar of graphics | TypeScript | BSD-3-Clause | 5,582 (▲7) | Classic | 66 | very active | 2d ago | 12.1y | 7 |
+| [observablehq/plot](https://github.com/observablehq/plot) | Web charting library | HTML | ISC | 5,456 (▲4) | Classic | 56 | active | 0d ago | 6.1y | 5 |
+| [man-group/dtale](https://github.com/man-group/dtale) | Python plotting | TypeScript | LGPL-2.1 | 5,274 (▲1) | Mature | 53 | active | 1d ago | 7.4y | 2 |
+| [alandefreitas/matplotplusplus](https://github.com/alandefreitas/matplotplusplus) | Native / systems charting | C++ | MIT | 4,951 (▼1) | Declining | 14 | stale | 8mo ago | 6.3y | 0 |
+| [has2k1/plotnine](https://github.com/has2k1/plotnine) | Grammar of graphics | Python | MIT | 4,787 | Classic | 73 | active | 1mo ago | 9.6y | 9 |
+| [AAChartModel/AAChartKit](https://github.com/AAChartModel/AAChartKit) | Native / systems charting | Objective-C | MIT | 4,767 (▲1) | Mature | 44 | active | 1mo ago | 9.7y | 2 |
+| [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | React charting library | TypeScript | Apache-2.0 | 3,782 (▲7) | Abandoned | 7 | stale | 1.2y ago | 2.7y | 0 |
+| [rilldata/rill](https://github.com/rilldata/rill) | BI & dashboard platform | Go | Apache-2.0 | 3,028 (▲5) | Classic | 79 | very active | 0d ago | 5.0y | 8 |
+| [gonum/plot](https://github.com/gonum/plot) | Native / systems charting | Go | BSD-3-Clause | 2,972 | Declining | 18 | stale | 7mo ago | 13.4y | 0 |
+| [posit-dev/great-tables](https://github.com/posit-dev/great-tables) | Python plotting | Python | MIT | 2,935 (▲4) | Classic | 79 | very active | 0d ago | 4.6y | 3 |
+| [holoviz/holoviews](https://github.com/holoviz/holoviews) | Python plotting | Python | BSD-3-Clause | 2,921 | Classic | 65 | very active | 0d ago | 12.6y | 8 |
+| [core-plot/core-plot](https://github.com/core-plot/core-plot) | Native / systems charting | Objective-C | BSD-3-Clause | 2,754 | Declining | 20 | stale | 7mo ago | 13.0y | 0 |
+| [weaveworks/grafanalib](https://github.com/weaveworks/grafanalib) | Dashboards as code | Python | Apache-2.0 | 1,978 (▼1) | Abandoned | 7 | stale | 1.0y ago | 10.0y | 0 |
+| [reflex-dev/xy](https://github.com/reflex-dev/xy) | Python plotting | Python | Apache-2.0 | 1,923 (▲1) | Hot | 79 | very active | 2d ago | 5mo | 13 |
+| [JetBrains/lets-plot](https://github.com/JetBrains/lets-plot) | Grammar of graphics | Kotlin | MIT | 1,779 | Mature | 40 | slowing | 5mo ago | 7.7y | 0 |
 | [K-Phoen/grabana](https://github.com/K-Phoen/grabana) | Dashboards as code | Go | MIT | 726 | Abandoned | 6 | stale | 1.6y ago | 6.9y | 0 |
-| [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) | Diagrams & AI charts | TypeScript | MIT | 655 (▲2) | Declining | 21 | stale | 6mo ago | 1.6y | 0 |
-| [grafana/grafana-foundation-sdk](https://github.com/grafana/grafana-foundation-sdk) | Dashboards as code | PHP | Apache-2.0 | 274 | Classic | 59 | very active | 0d ago | 3.0y | 3 |
-| [deliveryhero/grafyaml](https://github.com/deliveryhero/grafyaml) | Dashboards as code | Python | Apache-2.0 | 43 | Mature | 42 | slowing | 2mo ago | 6.3y | 2 |
+| [hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid) | Diagrams & AI charts | TypeScript | MIT | 656 (▲1) | Declining | 21 | stale | 7mo ago | 1.6y | 0 |
+| [grafana/grafana-foundation-sdk](https://github.com/grafana/grafana-foundation-sdk) | Dashboards as code | PHP | Apache-2.0 | 274 | Classic | 57 | very active | 1d ago | 3.0y | 3 |
+| [deliveryhero/grafyaml](https://github.com/deliveryhero/grafyaml) | Dashboards as code | Python | Apache-2.0 | 43 | Mature | 41 | slowing | 2mo ago | 6.4y | 2 |
 
 ## By layer
 
@@ -270,31 +270,31 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 _General-purpose JS/TS chart engines. The choice here is mostly bundle size vs. chart-type breadth vs. how many points you need to draw._
 
-- **[apache/echarts](https://github.com/apache/echarts)** · 67,894★ · TypeScript · Classic  
+- **[apache/echarts](https://github.com/apache/echarts)** · 67,935★ · TypeScript · Classic  
   Apache's batteries-included canvas/SVG charting engine — the widest chart-type catalogue in open source, with a mature big-data rendering path.  
   <sub>topics: echarts, data-visualization, charts, charting-library, visualization, apache, data-viz, canvas</sub>
-- **[chartjs/Chart.js](https://github.com/chartjs/Chart.js)** · 67,863★ · JavaScript · Classic  
+- **[chartjs/Chart.js](https://github.com/chartjs/Chart.js)** · 67,869★ · JavaScript · Classic  
   The default 'just draw me a bar chart' library — canvas-based, tiny API surface, everywhere in tutorials and CMS plugins.  
   <sub>topics: javascript, chart, html5, canvas, graph, html5-charts</sub>
-- **[plotly/plotly.js](https://github.com/plotly/plotly.js)** · 18,403★ · JavaScript · Classic  
+- **[plotly/plotly.js](https://github.com/plotly/plotly.js)** · 18,408★ · JavaScript · Classic  
   The JS engine underneath Plotly's Python/R/Julia libraries and Dash — scientific chart types plus an interaction toolbar you get for free.  
   <sub>topics: data-visualization, d3, webgl, plotly, charting-library, charts, visualization, plotly-dash</sub>
-- **[apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js)** · 15,194★ · JavaScript · Classic  
+- **[apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js)** · 15,200★ · JavaScript · Classic  
   SVG charting with polished defaults — the pragmatic middle ground between Chart.js's simplicity and ECharts's breadth.  
   <sub>topics: charts, graphs, javascript, svg, data-visualization, visualization, interactive</sub>
-- **[frappe/charts](https://github.com/frappe/charts)** · 15,109★ · JavaScript · Classic  
+- **[frappe/charts](https://github.com/frappe/charts)** · 15,115★ · JavaScript · Classic  
   Zero-dependency SVG charts, ~14 KB gzipped — the minimalist option, extracted from the Frappe/ERPNext stack.  
   <sub>topics: chart, javascript, svg, svg-chart, graph, zero-dependency, hacktoberfest</sub>
-- **[antvis/G2](https://github.com/antvis/G2)** · 12,684★ · TypeScript · Classic  
+- **[antvis/G2](https://github.com/antvis/G2)** · 12,687★ · TypeScript · Classic  
   AntV's 'concise and progressive visualization grammar' — a grammar-of-graphics layer that compiles to canvas/SVG, from Ant Group's data-viz team.  
   <sub>topics: visualization, grammar, graphics, canvas, svg, interaction, animation, webgl</sub>
 - **[highcharts/highcharts](https://github.com/highcharts/highcharts)** · 12,506★ · TypeScript · Classic  
   The long-running commercial charting suite — extremely complete, with accessibility and export modules that most open-source libraries lack.  
   <sub>topics: —</sub>
-- **[c3js/c3](https://github.com/c3js/c3)** · 9,352★ · JavaScript · Mature  
+- **[c3js/c3](https://github.com/c3js/c3)** · 9,349★ · JavaScript · Mature  
   A D3-based reusable chart wrapper — the 2015-era way to get D3 output without writing D3.  
   <sub>topics: chart, d3, graphics, data-visualization, svg, graph, interactive-visualizations</sub>
-- **[observablehq/plot](https://github.com/observablehq/plot)** · 5,452★ · HTML · Classic  
+- **[observablehq/plot](https://github.com/observablehq/plot)** · 5,456★ · HTML · Classic  
   Observable's concise layered grammar of graphics for JavaScript — from the authors of D3, as the answer to 'D3 is too low-level for a scatterplot'.  
   <sub>topics: visualization, data-visualization, charts, d3, svg</sub>
 
@@ -302,16 +302,16 @@ _General-purpose JS/TS chart engines. The choice here is mostly bundle size vs. 
 
 _Charts as React components. Convenience scales inversely with control — and all of them inherit SVG's data-volume ceiling unless noted._
 
-- **[recharts/recharts](https://github.com/recharts/recharts)** · 27,895★ · TypeScript · Classic  
+- **[recharts/recharts](https://github.com/recharts/recharts)** · 27,916★ · TypeScript · Classic  
   Charts as React components, composed from D3 primitives — the default answer to 'chart library for React'.  
   <sub>topics: react, charting-library, recharts, d3, chart, components, javascript, ui</sub>
-- **[airbnb/visx](https://github.com/airbnb/visx)** · 21,133★ · TypeScript · Mature  
+- **[airbnb/visx](https://github.com/airbnb/visx)** · 21,143★ · TypeScript · Mature  
   Airbnb's *unopinionated* collection of low-level visualization primitives — D3 maths with React rendering, not a chart library.  
   <sub>topics: vx, react, d3, visualization, chart, svg, data-visualization, visx</sub>
-- **[plouc/nivo](https://github.com/plouc/nivo)** · 14,149★ · TypeScript · Mature  
+- **[plouc/nivo](https://github.com/plouc/nivo)** · 14,147★ · TypeScript · Mature  
   A rich, opinionated set of dataviz React components on top of D3 — with SVG, canvas, and server-side rendering variants of most charts.  
   <sub>topics: dataviz, react, d3js, isomorphic, svg, charts, components, canvas</sub>
-- **[tremorlabs/tremor](https://github.com/tremorlabs/tremor)** · 3,775★ · TypeScript · Abandoned  
+- **[tremorlabs/tremor](https://github.com/tremorlabs/tremor)** · 3,782★ · TypeScript · Abandoned  
   Copy-paste React + Tailwind dashboard components (KPI cards, bars, area charts) built on Recharts — a dashboard UI kit rather than a charting engine.  
   <sub>topics: components, dashboard, radix-ui, react, tailwindcss, typescript, ui</sub>
 
@@ -319,22 +319,22 @@ _Charts as React components. Convenience scales inversely with control — and a
 
 _Toolkits and renderers rather than chart libraries: maximum control (D3, visx) or maximum throughput (uPlot, Perspective, deck.gl)._
 
-- **[d3/d3](https://github.com/d3/d3)** · 114,089★ · Shell · Mature  
+- **[d3/d3](https://github.com/d3/d3)** · 114,123★ · Shell · Mature  
   Not a chart library — the data-binding, scales, shapes, and layout toolkit that most other libraries are built on.  
   <sub>topics: visualization, data-visualization, charts, svg, chart, d3</sub>
-- **[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts)** · 18,158★ · TypeScript · Classic  
+- **[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts)** · 18,275★ · TypeScript · Classic  
   TradingView's ~45 KB financial charting engine — candlesticks, volume, and crosshairs with trading-desk-grade interaction.  
   <sub>topics: financial-charting-library, charting-library, html5-charts, canvas, typescript, charting, charts, finance</sub>
-- **[visgl/deck.gl](https://github.com/visgl/deck.gl)** · 14,872★ · TypeScript · Classic  
+- **[visgl/deck.gl](https://github.com/visgl/deck.gl)** · 14,886★ · TypeScript · Classic  
   Uber/vis.gl's WebGL2 layer framework for very large geospatial and scientific datasets.  
   <sub>topics: webgl, data-visualization, javascript, visualization, python, geospatial-analysis, maps</sub>
-- **[keplergl/kepler.gl](https://github.com/keplergl/kepler.gl)** · 12,133★ · TypeScript · Classic  
+- **[keplergl/kepler.gl](https://github.com/keplergl/kepler.gl)** · 12,142★ · TypeScript · Classic  
   A ready-made geospatial analysis application built on deck.gl — drag a CSV in and explore it on a map.  
   <sub>topics: data-visualization, geospatial, visualization, mapbox, kepler</sub>
-- **[perspective-dev/perspective](https://github.com/perspective-dev/perspective)** · 12,056★ · Rust · Classic  
+- **[perspective-dev/perspective](https://github.com/perspective-dev/perspective)** · 12,079★ · Rust · Classic  
   A C++/WASM streaming analytics engine with a chart+pivot UI — originally built at J.P. Morgan for real-time trading data.  
   <sub>topics: webassembly, data-visualization, real-time, analytics, javascript, python, bi, jupyter</sub>
-- **[leeoniya/uPlot](https://github.com/leeoniya/uPlot)** · 10,703★ · JavaScript · Mature  
+- **[leeoniya/uPlot](https://github.com/leeoniya/uPlot)** · 10,717★ · JavaScript · Mature  
   A ~50 KB canvas chart for time series, lines, areas, OHLC, and bars — built around one constraint: render fast.  
   <sub>topics: time-series, ohlc, line-chart, performance, lightweight, plotting, graphs, charts</sub>
 
@@ -342,13 +342,13 @@ _Toolkits and renderers rather than chart libraries: maximum control (D3, visx) 
 
 _Describe the chart declaratively and let the library draw it. The most portable, diffable, and LLM-generatable way to specify a chart._
 
-- **[vega/vega](https://github.com/vega/vega)** · 12,065★ · JavaScript · Classic  
+- **[vega/vega](https://github.com/vega/vega)** · 12,072★ · JavaScript · Classic  
   The full visualization grammar Vega-Lite compiles down to — a declarative runtime with signals, event streams, and custom transforms.  
   <sub>topics: visualization-grammar, visualization, canvas, svg, vega, d3</sub>
-- **[vega/altair](https://github.com/vega/altair)** · 10,524★ · Python · Classic  
+- **[vega/altair](https://github.com/vega/altair)** · 10,534★ · Python · Classic  
   The Python API over Vega-Lite — statistical charts as method chains on a DataFrame.  
   <sub>topics: —</sub>
-- **[vega/vega-lite](https://github.com/vega/vega-lite)** · 5,575★ · TypeScript · Classic  
+- **[vega/vega-lite](https://github.com/vega/vega-lite)** · 5,582★ · TypeScript · Classic  
   A concise JSON grammar for interactive graphics — describe the chart, not the drawing code. The pragmatic layer over Vega.  
   <sub>topics: visual-analysis, visualization-grammar, visualization, vega, charts, declarative-language, vega-lite, plot</sub>
 - **[has2k1/plotnine](https://github.com/has2k1/plotnine)** · 4,787★ · Python · Classic  
@@ -362,31 +362,31 @@ _Describe the chart declaratively and let the library draw it. The most portable
 
 _The notebook and scientific-computing side: static publication figures, interactive exploration, and zero-code DataFrame inspection._
 
-- **[matplotlib/matplotlib](https://github.com/matplotlib/matplotlib)** · 23,624★ · Python · Classic  
+- **[matplotlib/matplotlib](https://github.com/matplotlib/matplotlib)** · 23,564★ · Python · Classic  
   The foundation of Python plotting — every other Python viz library either builds on it or defines itself against it.  
   <sub>topics: matplotlib, data-visualization, data-science, python, qt, wx, gtk, plotting</sub>
-- **[bokeh/bokeh](https://github.com/bokeh/bokeh)** · 20,498★ · TypeScript · Classic  
+- **[bokeh/bokeh](https://github.com/bokeh/bokeh)** · 20,510★ · TypeScript · Classic  
   Interactive browser visualization from Python with a real server component for streaming and Python-side callbacks.  
   <sub>topics: bokeh, python, interactive-plots, javascript, visualization, plotting, plots, data-visualisation</sub>
-- **[plotly/plotly.py](https://github.com/plotly/plotly.py)** · 18,969★ · Python · Classic  
+- **[plotly/plotly.py](https://github.com/plotly/plotly.py)** · 18,983★ · Python · Classic  
   Interactive charts from Python, rendering through plotly.js — Plotly Express makes most charts one line.  
   <sub>topics: python, d3, plotly, plotlyjs, webgl, dashboard, visualization, graph-library</sub>
-- **[Kanaries/pygwalker](https://github.com/Kanaries/pygwalker)** · 16,012★ · Python · Classic  
+- **[Kanaries/pygwalker](https://github.com/Kanaries/pygwalker)** · 16,014★ · Python · Classic  
   Turns a DataFrame into a drag-and-drop Tableau-style exploration UI with one line in a notebook.  
   <sub>topics: data-analysis, pandas, tableau, tableau-alternative, visualization, data-exploration, dataframe, matplotlib</sub>
-- **[holoviz/panel](https://github.com/holoviz/panel)** · 5,839★ · Python · Classic  
+- **[holoviz/panel](https://github.com/holoviz/panel)** · 5,842★ · Python · Classic  
   HoloViz's app/dashboard framework — the layout and widget layer that turns any Python plot into an app.  
   <sub>topics: holoviz, panel, dashboards, control-panels, gui, dataapp, dataviz, bokeh</sub>
-- **[man-group/dtale](https://github.com/man-group/dtale)** · 5,273★ · TypeScript · Mature  
+- **[man-group/dtale](https://github.com/man-group/dtale)** · 5,274★ · TypeScript · Mature  
   Man Group's DataFrame inspector — a full web UI for filtering, describing, and charting pandas objects.  
   <sub>topics: python27, python3, react, flask, pandas, ipython, jupyter-notebook, react-virtualized</sub>
-- **[posit-dev/great-tables](https://github.com/posit-dev/great-tables)** · 2,931★ · Python · Classic  
+- **[posit-dev/great-tables](https://github.com/posit-dev/great-tables)** · 2,935★ · Python · Classic  
   Not charts — *tables*. Posit's library for publication-quality display tables in Python (the gt package's Python sibling).  
-  <sub>topics: easy-to-use, formatting-data, pandas-dataframe, polars-dataframe, python, styling, summary-tables, tables</sub>
+  <sub>topics: python, tables, data-science, data-visualization, dataframe, docx, excel, html-table</sub>
 - **[holoviz/holoviews](https://github.com/holoviz/holoviews)** · 2,921★ · Python · Classic  
   Declare *what* the data means and let it render itself — an annotation layer over Bokeh, matplotlib, and Plotly.  
   <sub>topics: holoviz, holoviews, plotting</sub>
-- **[reflex-dev/xy](https://github.com/reflex-dev/xy)** · 1,922★ · Python · Hot  
+- **[reflex-dev/xy](https://github.com/reflex-dev/xy)** · 1,923★ · Python · Hot  
   Reflex's fast, customizable Python charting library — a young, actively developed entrant aimed at Reflex apps and beyond.  
   <sub>topics: charts, data-analysis, data-science, data-visualization, graphs, python</sub>
 
@@ -394,34 +394,34 @@ _The notebook and scientific-computing side: static publication figures, interac
 
 _Products you deploy and operate, not dependencies you import. Differ by audience (business vs. technical) and by data shape (metrics vs. warehouse vs. logs)._
 
-- **[grafana/grafana](https://github.com/grafana/grafana)** · 78,517★ · Go · Classic  
+- **[grafana/grafana](https://github.com/grafana/grafana)** · 78,512★ · Go · Classic  
   The observability dashboard standard — time-series panels over ~200 data sources, with alerting as a first-class citizen.  
   <sub>topics: grafana, monitoring, analytics, metrics, influxdb, prometheus, elasticsearch, alerting</sub>
-- **[apache/superset](https://github.com/apache/superset)** · 75,821★ · Python · Classic  
+- **[apache/superset](https://github.com/apache/superset)** · 75,906★ · Python · Classic  
   Apache's SQL-first BI platform — 40+ visualization types, a semantic layer, and a proper SQL Lab for technical analysts.  
   <sub>topics: superset, apache, apache-superset, data-visualization, data-viz, analytics, business-intelligence, data-science</sub>
-- **[metabase/metabase](https://github.com/metabase/metabase)** · 50,825★ · Clojure · Classic  
+- **[metabase/metabase](https://github.com/metabase/metabase)** · 50,904★ · Clojure · Classic  
   The friendliest open-source BI tool — a question builder that non-SQL users actually use.  
   <sub>topics: analytics, businessintelligence, dashboard, reporting, slack, clojure, database, metabase</sub>
-- **[ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)** · 41,372★ · HTML · Classic  
+- **[ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)** · 41,384★ · HTML · Classic  
   A low-code internal-tool builder — drag-and-drop apps with charts, tables, and forms wired to databases and APIs.  
   <sub>topics: javascript, internal-tools, self-hosted, reactjs, no-code, typescript, low-code, low-code-framework</sub>
-- **[getredash/redash](https://github.com/getredash/redash)** · 28,915★ · TypeScript · Classic  
+- **[getredash/redash](https://github.com/getredash/redash)** · 28,923★ · TypeScript · Classic  
   Query-first BI: write SQL, save it, chart it, dashboard it — the simplest mental model of the BI tools here.  
   <sub>topics: redash, python, visualization, analytics, bi, redshift, bigquery, athena</sub>
-- **[openobserve/openobserve](https://github.com/openobserve/openobserve)** · 23,319★ · TypeScript · Classic  
+- **[openobserve/openobserve](https://github.com/openobserve/openobserve)** · 23,401★ · TypeScript · Classic  
   A Rust-based observability platform (logs, metrics, traces, RUM) that positions itself as a lighter, cheaper Elastic/Grafana-stack replacement.  
   <sub>topics: logs, metrics, traces, analytics, elasticsearch, jaeger, log-analytics, log-management</sub>
-- **[elastic/kibana](https://github.com/elastic/kibana)** · 21,411★ · TypeScript · Classic  
+- **[elastic/kibana](https://github.com/elastic/kibana)** · 21,422★ · TypeScript · Classic  
   Elastic's window into Elasticsearch — log exploration, search analytics, and dashboards over the Elastic stack.  
   <sub>topics: kibana, elasticsearch, visualizations, metrics, observability, dashboards, hacktoberfest</sub>
-- **[Canner/WrenAI](https://github.com/Canner/WrenAI)** · 18,492★ · Python · Mature  
+- **[Canner/WrenAI](https://github.com/Canner/WrenAI)** · 18,533★ · Python · Mature  
   Generative BI — a governed text-to-SQL layer that turns natural-language questions into queries and charts for humans and agents.  
   <sub>topics: bigquery, duckdb, llm, postgresql, rag, text-to-sql, sql, text2sql</sub>
-- **[evidence-dev/evidence](https://github.com/evidence-dev/evidence)** · 7,176★ · TypeScript · Classic  
+- **[evidence-dev/evidence](https://github.com/evidence-dev/evidence)** · 7,188★ · TypeScript · Classic  
   BI as code — write SQL and markdown, get a static interactive data site. Git is the source of truth, not a dashboard editor.  
   <sub>topics: analytics, sql, business-intelligence, data-visualization, dbt, duckdb, tailwindcss, self-hosted</sub>
-- **[rilldata/rill](https://github.com/rilldata/rill)** · 3,023★ · TypeScript · Classic  
+- **[rilldata/rill](https://github.com/rilldata/rill)** · 3,028★ · Go · Classic  
   A DuckDB-backed BI tool built for speed — dashboards defined as code, with sub-second exploration and an explicit agent/LLM story.  
   <sub>topics: duckdb, sveltekit, dataviz, csv, parquet, parquet-tools, golang, s3</sub>
 
@@ -429,19 +429,19 @@ _Products you deploy and operate, not dependencies you import. Differ by audienc
 
 _Turn Python into a UI. The axis that matters is how far each one scales past a prototype._
 
-- **[streamlit/streamlit](https://github.com/streamlit/streamlit)** · 46,673★ · Python · Classic  
+- **[streamlit/streamlit](https://github.com/streamlit/streamlit)** · 46,742★ · Python · Classic  
   The default way to turn a Python script into a shareable data app — rerun-the-script execution model, widgets, and charts in a few lines.  
   <sub>topics: python, machine-learning, data-science, data-visualization, streamlit, data-analysis, developer-tools, agents</sub>
-- **[gradio-app/gradio](https://github.com/gradio-app/gradio)** · 44,257★ · Python · Classic  
+- **[gradio-app/gradio](https://github.com/gradio-app/gradio)** · 44,292★ · Python · Classic  
   Hugging Face's framework for ML model demos — inputs, outputs, and a shareable link in under ten lines.  
   <sub>topics: machine-learning, models, ui, ui-components, interface, python, data-science, data-visualization</sub>
-- **[reflex-dev/reflex](https://github.com/reflex-dev/reflex)** · 29,085★ · Python · Classic  
+- **[reflex-dev/reflex](https://github.com/reflex-dev/reflex)** · 29,091★ · Python · Classic  
   Pure-Python web apps that compile to a React frontend — full-stack, with routing, auth, and state in Python.  
   <sub>topics: python, framework, open-source, gui, dashboard, fullstack, webapp, data-analysis</sub>
-- **[plotly/dash](https://github.com/plotly/dash)** · 24,526★ · Python · Classic  
+- **[plotly/dash](https://github.com/plotly/dash)** · 24,535★ · Python · Classic  
   The production-oriented Python dashboard framework — explicit reactive callbacks, Flask underneath, Plotly figures on top.  
   <sub>topics: dash, plotly, data-visualization, data-science, gui-framework, flask, react, python</sub>
-- **[Avaiga/taipy](https://github.com/Avaiga/taipy)** · 19,461★ · Python · Mature  
+- **[Avaiga/taipy](https://github.com/Avaiga/taipy)** · 19,458★ · Python · Mature  
   A Python framework with two halves: a GUI layer and a genuine scenario/pipeline orchestration engine for data and what-if workflows.  
   <sub>topics: automation, data-engineering, data-ops, data-visualization, datascience, developer-tools, mlops, orchestration</sub>
 
@@ -449,7 +449,7 @@ _Turn Python into a UI. The axis that matters is how far each one scales past a 
 
 _Generate Grafana dashboards from typed code or YAML so they can be reviewed and versioned. Consolidating fast around Grafana's first-party SDK._
 
-- **[weaveworks/grafanalib](https://github.com/weaveworks/grafanalib)** · 1,979★ · Python · Declining  
+- **[weaveworks/grafanalib](https://github.com/weaveworks/grafanalib)** · 1,978★ · Python · Abandoned  
   The original Python library for generating Grafana dashboards — historically the standard before Grafana shipped its own SDK.  
   <sub>topics: grafana, monitoring, edsl, dashboards</sub>
 - **[K-Phoen/grabana](https://github.com/K-Phoen/grabana)** · 726★ · Go · Abandoned  
@@ -466,16 +466,16 @@ _Generate Grafana dashboards from typed code or YAML so they can be reviewed and
 
 _Drawn diagrams rather than data-bound charts — plus the text-defined formats that agents can generate._
 
-- **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** · 137,049★ · TypeScript · Classic  
+- **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** · 137,323★ · TypeScript · Classic  
   A virtual whiteboard with a hand-drawn aesthetic — the default tool for sketching architecture and flow diagrams.  
   <sub>topics: productivity, collaboration, diagrams, drawing, whiteboard, canvas, hacktoberfest</sub>
-- **[jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)** · 64,318★ · JavaScript · Classic  
+- **[jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)** · 64,400★ · JavaScript · Classic  
   The offline Electron build of draw.io — the most complete free diagramming application, with the shape libraries enterprises actually need.  
   <sub>topics: javascript-applications, electron-app, graphics, diagram-editor</sub>
-- **[lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid)** · 11,297★ · TypeScript · Declining  
+- **[lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid)** · 11,304★ · TypeScript · Declining  
   A polished renderer for Mermaid diagrams — Mermaid's text-to-diagram syntax with far better typography and theming.  
   <sub>topics: —</sub>
-- **[hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid)** · 655★ · TypeScript · Declining  
+- **[hustcc/mcp-mermaid](https://github.com/hustcc/mcp-mermaid)** · 656★ · TypeScript · Declining  
   An MCP server that lets an AI agent generate Mermaid diagrams and charts on demand — charting as an agent tool.  
   <sub>topics: mcp, mcp-server, mermaid, mermaidjs</sub>
 
@@ -483,13 +483,13 @@ _Drawn diagrams rather than data-bound charts — plus the text-defined formats 
 
 _Plotting inside desktop and systems applications, where a browser runtime isn't available or isn't wanted._
 
-- **[ScottPlot/ScottPlot](https://github.com/ScottPlot/ScottPlot)** · 6,817★ · C# · Mature  
+- **[ScottPlot/ScottPlot](https://github.com/ScottPlot/ScottPlot)** · 6,823★ · C# · Mature  
   Interactive plotting for .NET — WinForms, WPF, Avalonia, and console, with a genuinely simple API.  
   <sub>topics: plot, plotting, visualization, data-visualization, charts, chart, charting, graphics</sub>
-- **[alandefreitas/matplotplusplus](https://github.com/alandefreitas/matplotplusplus)** · 4,952★ · C++ · Declining  
+- **[alandefreitas/matplotplusplus](https://github.com/alandefreitas/matplotplusplus)** · 4,951★ · C++ · Declining  
   Matplot++ — a C++17 graphics library with a matplotlib-shaped API for scientific plotting.  
   <sub>topics: plot-categories, data-visualization, contour-plots, polar-plots, matplot, data-analysis, charts, charting-library</sub>
-- **[AAChartModel/AAChartKit](https://github.com/AAChartModel/AAChartKit)** · 4,766★ · Objective-C · Mature  
+- **[AAChartModel/AAChartKit](https://github.com/AAChartModel/AAChartKit)** · 4,767★ · Objective-C · Mature  
   Declarative charts for iOS/iPadOS/macOS — an Objective-C/Swift wrapper around Highcharts rendered in a web view.  
   <sub>topics: chart, column-chart, line-charts, pie-chart, bubble-chart, area-chart, radar-chart, polar-chart</sub>
 - **[gonum/plot](https://github.com/gonum/plot)** · 2,972★ · Go · Declining  
@@ -511,49 +511,52 @@ The practical rule: **decide the data volume before the library.** Retrofitting 
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 61 tools span **17 of the graph's 45 communities** — a wide spread, because charting cuts across the frontend, Python-data, and observability clusters rather than forming one of its own.
+**Community clustering.** These 61 tools span **19 of the graph's 44 communities** — a wide spread, because charting cuts across the frontend, Python-data, and observability clusters rather than forming one of its own.
 
-- **Community 31** (20): `apache/echarts`, `plotly/plotly.js`, `apexcharts/apexcharts.js`, `observablehq/plot`, `plouc/nivo`, `airbnb/visx`, `d3/d3`, `leeoniya/uPlot`, `tradingview/lightweight-charts`, `plotly/plotly.py`, `man-group/dtale`, `grafana/grafana`, `apache/superset`, `metabase/metabase`, `elastic/kibana`, `openobserve/openobserve`, `rilldata/rill`, `plotly/dash`, `grafana/grafana-foundation-sdk`, `ScottPlot/ScottPlot`
-- **Community 10** (11): `chartjs/Chart.js`, `antvis/G2`, `c3js/c3`, `frappe/charts`, `visgl/deck.gl`, `keplergl/kepler.gl`, `vega/vega-lite`, `vega/vega`, `vega/altair`, `bokeh/bokeh`, `posit-dev/great-tables`
-- **Community 13** (9): `JetBrains/lets-plot`, `matplotlib/matplotlib`, `reflex-dev/xy`, `getredash/redash`, `Canner/WrenAI`, `streamlit/streamlit`, `reflex-dev/reflex`, `deliveryhero/grafyaml`, `alandefreitas/matplotplusplus`
-- **Community 11** (3): `perspective-dev/perspective`, `evidence-dev/evidence`, `excalidraw/excalidraw`
-- **Community 9** (2): `recharts/recharts`, `tremorlabs/tremor`
-- **Community 5** (2): `has2k1/plotnine`, `core-plot/core-plot`
-- **Community 6** (2): `holoviz/holoviews`, `holoviz/panel`
-- **Community 8** (2): `ToolJet/ToolJet`, `Avaiga/taipy`
-- **Community 7** (2): `weaveworks/grafanalib`, `K-Phoen/grabana`
+- **Community 12** (22): `chartjs/Chart.js`, `plotly/plotly.js`, `apexcharts/apexcharts.js`, `antvis/G2`, `c3js/c3`, `frappe/charts`, `observablehq/plot`, `airbnb/visx`, `d3/d3`, `leeoniya/uPlot`, `visgl/deck.gl`, `keplergl/kepler.gl`, `vega/vega-lite`, `vega/vega`, `vega/altair`, `plotly/plotly.py`, `bokeh/bokeh`, `man-group/dtale`, `rilldata/rill`, `plotly/dash`, `ScottPlot/ScottPlot`, `gonum/plot`
+- **Community 4** (8): `matplotlib/matplotlib`, `reflex-dev/xy`, `getredash/redash`, `Canner/WrenAI`, `streamlit/streamlit`, `reflex-dev/reflex`, `deliveryhero/grafyaml`, `alandefreitas/matplotplusplus`
+- **Community 1** (3): `apache/echarts`, `apache/superset`, `core-plot/core-plot`
+- **Community 11** (3): `recharts/recharts`, `plouc/nivo`, `tremorlabs/tremor`
+- **Community 33** (3): `grafana/grafana`, `metabase/metabase`, `grafana/grafana-foundation-sdk`
+- **Community 9** (3): `weaveworks/grafanalib`, `K-Phoen/grabana`, `AAChartModel/AAChartKit`
+- **Community 2** (2): `tradingview/lightweight-charts`, `lukilabs/beautiful-mermaid`
+- **Community 23** (2): `perspective-dev/perspective`, `evidence-dev/evidence`
+- **Community 10** (2): `holoviz/holoviews`, `holoviz/panel`
+- **Community 16** (2): `posit-dev/great-tables`, `gradio-app/gradio`
+- **Community 18** (2): `elastic/kibana`, `openobserve/openobserve`
+- **Community 19** (2): `ToolJet/ToolJet`, `Avaiga/taipy`
 
-**Centrality (PageRank in the full 3,074-repo graph)** — most 'hub-like' visualization tools in your ecosystem:
+**Centrality (PageRank in the full 3,113-repo graph)** — most 'hub-like' visualization tools in your ecosystem:
 
-- `c3js/c3` — PageRank 0.0045
+- `c3js/c3` — PageRank 0.0059
 - `apache/echarts` — PageRank 0.0007
-- `AAChartModel/AAChartKit` — PageRank 0.0006
+- `apexcharts/apexcharts.js` — PageRank 0.0006
 - `reflex-dev/xy` — PageRank 0.0006
-- `apache/superset` — PageRank 0.0006
-- `vega/vega` — PageRank 0.0005
-- `d3/d3` — PageRank 0.0005
-- `observablehq/plot` — PageRank 0.0005
-- `recharts/recharts` — PageRank 0.0005
+- `AAChartModel/AAChartKit` — PageRank 0.0006
 - `plotly/dash` — PageRank 0.0005
+- `vega/vega` — PageRank 0.0005
+- `keplergl/kepler.gl` — PageRank 0.0005
+- `observablehq/plot` — PageRank 0.0005
+- `streamlit/streamlit` — PageRank 0.0005
 
 **Direct links between charting tools** (top similarity edges where both endpoints are in this report):
 
-- `reflex-dev/xy` ⇄ `reflex-dev/reflex` (w=1.180) — topics: data-analysis, data-science, data-visualization, python; authors: FarhanAliRaza, carlosabadia, github-actions[bot]
-- `plotly/plotly.py` ⇄ `plotly/plotly.js` (w=1.139) — topics: d3, plotly, webgl, visualization; authors: KoolADE85, camdecoster
-- `observablehq/plot` ⇄ `d3/d3` (w=1.119) — topics: visualization, data-visualization, charts, d3; authors: mbostock
-- `vega/vega-lite` ⇄ `vega/vega` (w=1.008) — topics: visualization-grammar, visualization, vega; authors: dependabot[bot], domoritz
-- `holoviz/panel` ⇄ `holoviz/holoviews` (w=0.794) — topics: holoviz, holoviews; authors: hoxbro
+- `observablehq/plot` ⇄ `d3/d3` (w=1.405) — topics: visualization, data-visualization, charts, d3; authors: mbostock, Fil
+- `plotly/plotly.py` ⇄ `plotly/plotly.js` (w=1.398) — topics: d3, plotly, webgl, visualization; authors: KoolADE85, camdecoster, dependabot[bot]
+- `reflex-dev/xy` ⇄ `reflex-dev/reflex` (w=1.108) — topics: data-analysis, data-science, data-visualization, python; authors: FarhanAliRaza, github-actions[bot], masenf
+- `vega/vega-lite` ⇄ `vega/vega` (w=1.013) — topics: visualization-grammar, visualization, vega; authors: dependabot[bot], domoritz, hydrosquall
+- `plotly/dash` ⇄ `plotly/plotly.js` (w=0.807) — topics: plotly, data-visualization, plotly-dash; authors: dependabot[bot]
 - `plotly/dash` ⇄ `plotly/plotly.py` (w=0.787) — topics: plotly, python, plotly-dash; authors: dependabot[bot]
+- `holoviz/panel` ⇄ `holoviz/holoviews` (w=0.763) — topics: holoviz, holoviews; authors: hoxbro
 - `keplergl/kepler.gl` ⇄ `c3js/c3` (w=0.758) — topics: data-visualization; authors: dependabot[bot]
-- `apache/superset` ⇄ `apache/echarts` (w=0.695) — topics: apache, data-visualization, data-viz; authors: dependabot[bot], SEPURI-SAI-KRISHNA
-- `vega/altair` ⇄ `vega/vega-lite` (w=0.674) — authors: dependabot[bot], joelostblom
-- `grafana/grafana-foundation-sdk` ⇄ `grafana/grafana` (w=0.646) — topics: grafana, metrics; authors: renovate-sh-app[bot]
-- `vega/altair` ⇄ `vega/vega` (w=0.633) — authors: dependabot[bot], farisbasha
-- `plotly/dash` ⇄ `plotly/plotly.js` (w=0.625) — topics: plotly, data-visualization, plotly-dash
+- `apache/superset` ⇄ `apache/echarts` (w=0.665) — topics: apache, data-visualization, data-viz; authors: dependabot[bot]
+- `grafana/grafana-foundation-sdk` ⇄ `grafana/grafana` (w=0.648) — topics: grafana, metrics; authors: renovate-sh-app[bot]
+- `vega/altair` ⇄ `vega/vega-lite` (w=0.643) — authors: dependabot[bot], joelostblom
+- `vega/altair` ⇄ `vega/vega` (w=0.595) — authors: dependabot[bot], farisbasha
+- `plotly/plotly.js` ⇄ `c3js/c3` (w=0.593) — topics: data-visualization, d3; authors: dependabot[bot]
 - `airbnb/visx` ⇄ `d3/d3` (w=0.556) — topics: d3, visualization, chart, svg
-- `reflex-dev/xy` ⇄ `streamlit/streamlit` (w=0.527) — topics: data-analysis, data-science, data-visualization, python; authors: dependabot[bot], github-actions[bot]
-- `keplergl/kepler.gl` ⇄ `visgl/deck.gl` (w=0.500) — topics: data-visualization, visualization; authors: dependabot[bot]
-- …and 79 more.
+- `reflex-dev/xy` ⇄ `streamlit/streamlit` (w=0.539) — topics: data-analysis, data-science, data-visualization, python; authors: dependabot[bot], github-actions[bot]
+- …and 80 more.
 
 ## Maintenance & risk signal
 
@@ -561,66 +564,66 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| apache/superset | 100 | Classic | very active | 9 | 10% | 273 |
-| openobserve/openobserve | 100 | Classic | very active | 5 | 19% | 238 |
-| grafana/grafana | 99 | Classic | very active | 8 | 8% | 671 |
-| elastic/kibana | 99 | Classic | very active | 17 | 10% | 279 |
-| matplotlib/matplotlib | 96 | Classic | very active | 5 | 15% | 103 |
-| metabase/metabase | 94 | Classic | very active | 4 | 22% | 867 |
-| recharts/recharts | 89 | Classic | very active | 3 | 30% | 107 |
-| ToolJet/ToolJet | 89 | Classic | very active | 3 | 36% | 690 |
-| gradio-app/gradio | 89 | Classic | very active | 3 | 25% | 5268 |
-| reflex-dev/reflex | 89 | Classic | very active | 3 | 27% | 486 |
-| Canner/WrenAI | 86 | Mature | very active | 3 | 27% | 225 |
-| visgl/deck.gl | 84 | Classic | very active | 2 | 41% | 319 |
+| apache/superset | 100 | Classic | very active | 5 | 17% | 274 |
+| grafana/grafana | 99 | Classic | very active | 10 | 12% | 677 |
+| elastic/kibana | 99 | Classic | very active | 13 | 18% | 279 |
+| matplotlib/matplotlib | 96 | Classic | very active | 5 | 18% | 103 |
+| openobserve/openobserve | 95 | Classic | very active | 4 | 15% | 239 |
+| metabase/metabase | 89 | Classic | very active | 3 | 23% | 870 |
+| gradio-app/gradio | 88 | Classic | very active | 3 | 25% | 5268 |
+| vega/altair | 86 | Classic | very active | 4 | 20% | 38 |
+| Canner/WrenAI | 86 | Mature | very active | 3 | 29% | 226 |
+| recharts/recharts | 84 | Classic | very active | 2 | 44% | 107 |
+| visgl/deck.gl | 84 | Classic | very active | 2 | 37% | 320 |
+| ToolJet/ToolJet | 84 | Classic | very active | 2 | 31% | 695 |
+| reflex-dev/reflex | 84 | Classic | very active | 2 | 30% | 518 |
+| vega/vega | 83 | Classic | very active | 3 | 26% | 156 |
 | perspective-dev/perspective | 80 | Classic | very active | 1 | 99% | 79 |
-| evidence-dev/evidence | 80 | Classic | very active | 1 | 63% | 949 |
-| apexcharts/apexcharts.js | 79 | Classic | very active | 1 | 63% | 185 |
-| keplergl/kepler.gl | 79 | Classic | very active | 1 | 83% | 86 |
-| reflex-dev/xy | 79 | Hot | very active | 3 | 21% | 18 |
-| rilldata/rill | 79 | Classic | very active | 1 | 72% | 347 |
-| plotly/plotly.js | 78 | Classic | very active | 1 | 69% | 284 |
+| evidence-dev/evidence | 80 | Classic | very active | 1 | 65% | 949 |
+| apexcharts/apexcharts.js | 79 | Classic | very active | 1 | 64% | 186 |
+| keplergl/kepler.gl | 79 | Classic | very active | 1 | 94% | 87 |
+| reflex-dev/xy | 79 | Hot | very active | 3 | 22% | 20 |
+| posit-dev/great-tables | 79 | Classic | very active | 1 | 94% | 40 |
+| rilldata/rill | 79 | Classic | very active | 1 | 59% | 353 |
+| plotly/plotly.js | 78 | Classic | very active | 1 | 89% | 284 |
+| tradingview/lightweight-charts | 78 | Classic | very active | 1 | 60% | 52 |
 | plotly/plotly.py | 78 | Classic | very active | 1 | 52% | 111 |
-| holoviz/panel | 78 | Classic | very active | 1 | 81% | 110 |
-| posit-dev/great-tables | 78 | Classic | very active | 1 | 96% | 39 |
-| streamlit/streamlit | 78 | Classic | very active | 1 | 52% | 133 |
+| holoviz/panel | 78 | Classic | very active | 1 | 71% | 110 |
+| streamlit/streamlit | 78 | Classic | very active | 1 | 54% | 133 |
 | plotly/dash | 78 | Classic | very active | 1 | 79% | 115 |
-| vega/altair | 77 | Classic | very active | 2 | 25% | 38 |
 | jgraph/drawio-desktop | 77 | Classic | very active | 1 | 75% | 202 |
-| frappe/charts | 76 | Classic | very active | 1 | 99% | 24 |
-| tradingview/lightweight-charts | 76 | Classic | very active | 1 | 63% | 51 |
-| vega/vega | 75 | Classic | very active | 2 | 36% | 154 |
-| has2k1/plotnine | 74 | Classic | active | 1 | 81% | 41 |
+| highcharts/highcharts | 75 | Classic | very active | 3 | 24% | 0 |
+| frappe/charts | 75 | Classic | very active | 1 | 99% | 24 |
+| has2k1/plotnine | 73 | Classic | active | 1 | 80% | 41 |
 | chartjs/Chart.js | 72 | Classic | very active | 1 | 77% | 121 |
-| apache/echarts | 70 | Classic | very active | 2 | 39% | 125 |
-| highcharts/highcharts | 70 | Classic | very active | 2 | 44% | 0 |
-| antvis/G2 | 69 | Classic | very active | 2 | 38% | 156 |
-| bokeh/bokeh | 69 | Classic | very active | 2 | 36% | 0 |
-| vega/vega-lite | 66 | Classic | very active | 2 | 44% | 215 |
-| holoviz/holoviews | 65 | Classic | very active | 1 | 58% | 90 |
+| apache/echarts | 70 | Classic | very active | 2 | 40% | 125 |
+| bokeh/bokeh | 69 | Classic | very active | 2 | 34% | 0 |
+| antvis/G2 | 66 | Classic | very active | 2 | 38% | 156 |
+| vega/vega-lite | 66 | Classic | very active | 2 | 41% | 215 |
+| holoviz/holoviews | 65 | Classic | very active | 1 | 55% | 90 |
 | leeoniya/uPlot | 64 | Mature | very active | 1 | 100% | 63 |
 | getredash/redash | 63 | Classic | very active | 1 | 71% | 102 |
-| excalidraw/excalidraw | 61 | Classic | very active | 1 | 77% | 15 |
-| grafana/grafana-foundation-sdk | 59 | Classic | very active | 1 | 78% | 0 |
-| observablehq/plot | 55 | Classic | active | 1 | 64% | 41 |
+| excalidraw/excalidraw | 62 | Classic | very active | 1 | 79% | 15 |
+| grafana/grafana-foundation-sdk | 57 | Classic | very active | 1 | 83% | 0 |
+| observablehq/plot | 56 | Classic | active | 1 | 60% | 41 |
+| d3/d3 | 55 | Mature | active | 1 | 50% | 196 |
 | Kanaries/pygwalker | 54 | Classic | active | 1 | 80% | 67 |
-| d3/d3 | 53 | Mature | active | 1 | 60% | 196 |
-| c3js/c3 | 47 | Mature | active | 1 | 100% | 94 |
-| AAChartModel/AAChartKit | 45 | Mature | active | 1 | 50% | 18 |
+| man-group/dtale | 53 | Mature | active | 1 | 67% | 183 |
+| c3js/c3 | 46 | Mature | active | 1 | 100% | 94 |
+| AAChartModel/AAChartKit | 44 | Mature | active | 1 | 50% | 18 |
 | Avaiga/taipy | 43 | Mature | slowing | 0 | 0% | 127 |
-| deliveryhero/grafyaml | 42 | Mature | slowing | 1 | 50% | 8 |
+| deliveryhero/grafyaml | 41 | Mature | slowing | 1 | 50% | 8 |
 | JetBrains/lets-plot | 40 | Mature | slowing | 0 | 0% | 109 |
-| man-group/dtale | 34 | Mature | slowing | 0 | 0% | 183 |
-| ScottPlot/ScottPlot | 34 | Mature | slowing | 0 | 0% | 179 |
+| ScottPlot/ScottPlot | 33 | Mature | slowing | 0 | 0% | 179 |
 | plouc/nivo | 28 | Mature | slowing | 0 | 0% | 65 |
-| airbnb/visx | 27 | Mature | slowing | 0 | 0% | 107 |
-| lukilabs/beautiful-mermaid | 27 | Declining | stale | 0 | 0% | 6 |
+| airbnb/visx | 26 | Mature | slowing | 0 | 0% | 107 |
+| lukilabs/beautiful-mermaid | 26 | Declining | stale | 0 | 0% | 6 |
 | hustcc/mcp-mermaid | 21 | Declining | stale | 0 | 0% | 6 |
-| core-plot/core-plot | 21 | Declining | stale | 0 | 0% | 19 |
-| gonum/plot | 19 | Declining | stale | 0 | 0% | 8 |
+| core-plot/core-plot | 20 | Declining | stale | 0 | 0% | 19 |
+| gonum/plot | 18 | Declining | stale | 0 | 0% | 8 |
 | alandefreitas/matplotplusplus | 14 | Declining | stale | 0 | 0% | 6 |
 | tremorlabs/tremor | 7 | Abandoned | stale | 0 | 0% | 0 |
-| weaveworks/grafanalib | 7 | Declining | stale | 0 | 0% | 16 |
+| weaveworks/grafanalib | 7 | Abandoned | stale | 0 | 0% | 16 |
 | K-Phoen/grabana | 6 | Abandoned | stale | 0 | 0% | 105 |
 
 Watch items: `grafanalib` is **declining** (Weaveworks is gone) and `grabana` reads as **abandoned** — migrate Grafana codegen to `grafana-foundation-sdk`. `c3` is effectively feature-frozen; `Observable Plot` or `ECharts` covers new work. `core-plot`, `gonum/plot`, and `matplotplusplus` all show low health and slow maintenance — pin or vendor them. `beautiful-mermaid` and `mcp-mermaid` are declining single-maintainer projects; the underlying Mermaid syntax is the durable part, not these wrappers. `redash` is effectively in maintenance mode post-acquisition.
@@ -637,23 +640,23 @@ The one dimension that silently disqualifies an otherwise-correct choice:
 
 ## Adjacent (deliberately not listed as charting tools)
 
-- **prometheus/prometheus** (68,274★) — a time-series *database* and the data source behind most Grafana panels — storage, not charting
-- **plausible/analytics** (30,045★) — a fixed-purpose web-analytics product; its dashboard isn't reusable for your own data
-- **bluewave-labs/Checkmate** (11,160★) — uptime/infrastructure monitoring with built-in status charts — a monitoring product, not a charting tool
-- **voxel51/fiftyone** (11,378★) — visualizes *datasets and model predictions* for computer vision — a data-curation app, not a chart library
-- **jessevig/bertviz** (8,227★) — visualizes transformer attention specifically — a model-interpretability tool
-- **OpenSpace/OpenSpace** (1,328★) — astrovisualization of space data — scientific rendering, not general charting
-- **originalankur/maptoposter** (14,371★) — turns city maps into poster art — cartographic design, not data visualization
-- **unhappychoice/gitlogue** (5,302★) — animated replay of git history in the terminal — a novelty visualizer
-- **patoles/agent-flow** (1,838★) — real-time visualization of agent orchestration — see the *Agent orchestration* report
-- **vivekchand/clawmetry** (441★) — agent-runtime observability dashboards — routed to the agent reports
-- **williamngan/pts** (5,378★) — creative-coding and generative visuals rather than charts; reads as abandoned in this snapshot
-- **GraphiteEditor/Graphite** (28,160★) — a 2D vector graphics editor — design tooling, not data charting
+- **prometheus/prometheus** (68,413★) — a time-series *database* and the data source behind most Grafana panels — storage, not charting
+- **plausible/analytics** (30,087★) — a fixed-purpose web-analytics product; its dashboard isn't reusable for your own data
+- **bluewave-labs/Checkmate** (11,172★) — uptime/infrastructure monitoring with built-in status charts — a monitoring product, not a charting tool
+- **voxel51/fiftyone** (11,388★) — visualizes *datasets and model predictions* for computer vision — a data-curation app, not a chart library
+- **jessevig/bertviz** (8,232★) — visualizes transformer attention specifically — a model-interpretability tool
+- **OpenSpace/OpenSpace** (1,335★) — astrovisualization of space data — scientific rendering, not general charting
+- **originalankur/maptoposter** (14,383★) — turns city maps into poster art — cartographic design, not data visualization
+- **unhappychoice/gitlogue** (5,304★) — animated replay of git history in the terminal — a novelty visualizer
+- **patoles/agent-flow** (1,845★) — real-time visualization of agent orchestration — see the *Agent orchestration* report
+- **vivekchand/clawmetry** (443★) — agent-runtime observability dashboards — routed to the agent reports
+- **williamngan/pts** (5,379★) — creative-coding and generative visuals rather than charts; reads as abandoned in this snapshot
+- **GraphiteEditor/Graphite** (28,215★) — a 2D vector graphics editor — design tooling, not data charting
 - **mosra/magnum** (5,239★) — C++ graphics middleware used *for* visualization, but a rendering engine at heart
 - **deliveryhero/helm-charts** (567★) — name collision — Kubernetes Helm charts, nothing to do with data charts
-- **ultraworkers/hermes-agent-helm-chart** (153★) — same collision: a Helm chart, not a data chart
-- **jakevdp/PythonDataScienceHandbook** (50,557★) — a book (notebooks) that teaches matplotlib — learning material, not a tool
-- **GeostatsGuy/DataScienceInteractivePython** (2,587★) — teaching notebooks with interactive dashboards — course material
+- **ultraworkers/hermes-agent-helm-chart** (151★) — same collision: a Helm chart, not a data chart
+- **jakevdp/PythonDataScienceHandbook** (50,581★) — a book (notebooks) that teaches matplotlib — learning material, not a tool
+- **GeostatsGuy/DataScienceInteractivePython** (2,586★) — teaching notebooks with interactive dashboards — course material
 
 ## Build something with this stack
 
@@ -672,4 +675,4 @@ Ready-to-paste build prompts generated from this report's stack — the tools ab
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 - Re-run after a fresh `classified.json` to refresh stars/activity; the editorial columns are frozen text and need manual review when major versions land.
 
-<sub>Tools covered: 61 · Snapshot: 2026-12-07T17:50:33.275Z</sub>
+<sub>Tools covered: 61 · Snapshot: 2026-12-12T23:32:31.551Z</sub>

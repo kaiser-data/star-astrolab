@@ -46,7 +46,6 @@ CANDIDATES = {
     "nanocoai/nanoclaw":        {"kind": "secure",  "named": True,  "note": "containerized, chat-connector secure alt (TS)"},
     "NVIDIA/NemoClaw":          {"kind": "secure",  "named": True,  "note": "runs in NVIDIA OpenShell, managed inference"},
     "nearai/ironclaw":          {"kind": "secure",  "named": True,  "note": "privacy/security agent-OS, WASM/CodeAct (Rust)"},
-    "RightNow-AI/openfang":     {"kind": "general", "named": True,  "note": "MCP-native open 'Agent OS' (Rust)"},
     "nullclaw/nullclaw":        {"kind": "general", "named": True,  "note": "minimal claw written in Zig"},
     # --- functional claws (same role, not claw-named) ---
     "NousResearch/hermes-agent": {"kind": "general", "named": False, "note": "'the agent that grows with you' — Python, NousResearch"},
@@ -91,9 +90,6 @@ SHINES = {
     "NVIDIA/NemoClaw": {
         "shines": "**Enterprise GPU / managed inference** — run OpenClaw *or* Hermes more securely inside NVIDIA OpenShell.",
         "skip": "you're not on NVIDIA infra or want a simple self-host."},
-    "RightNow-AI/openfang": {
-        "shines": "**MCP-native Agent-OS** — pick it if Model Context Protocol tooling is your backbone (Rust).",
-        "skip": "its maintenance signals (see the watch-outs below) concern you, or you want TS."},
     "nanocoai/nanoclaw": {
         "shines": "**Containerized assistant with chat connectors** — WhatsApp/Telegram/Slack/Discord/Gmail, memory + scheduled jobs, on Anthropic's Agents SDK, sandboxed for safety.",
         "skip": "you want top health or the full OpenClaw ecosystem."},
@@ -446,7 +442,6 @@ if pareto_dominated:
         "nearai/ironclaw": "WASM-sandboxed execution of untrusted code",
         "NVIDIA/NemoClaw": "managed inference on NVIDIA infra",
         "nanocoai/nanoclaw": "containerised chat-app connectors",
-        "RightNow-AI/openfang": "an MCP-native Rust agent-OS",
         "nullclaw/nullclaw": "the absolute smallest (Zig) footprint",
         "ultraworkers/claw-code": "bleeding-edge Rust coding (experimental)",
         "elizaOS/eliza": "autonomous social/web3 swarm bots",

@@ -41,10 +41,6 @@ CLAWS = {
         "why": "Not crypto-native itself, but **MCP-native + on-chain-settled ecosystem**: wire in a "
                "blockscout MCP for reads, and `ClawRouter` already does USDC payments on Base & Solana "
                "(x402). The pragmatic DeFi *analysis* hub, and it's TypeScript."},
-    "RightNow-AI/openfang": {
-        "fit": "Medium", "crypto_native": False, "mcp": True, "onchain_pay": False,
-        "why": "**MCP-native Agent-OS** (Rust) — a clean backbone for plugging chain-data MCP servers, "
-               "if you don't need crypto-specific plugins out of the box."},
     "nearai/ironclaw": {
         "fit": "Medium", "crypto_native": False, "mcp": True, "onchain_pay": False,
         "why": "Privacy/security agent-OS with **WASM-sandboxed CodeAct** — valuable when the agent "

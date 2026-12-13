@@ -42,7 +42,7 @@ TAXONOMY = {
     # --- Code-CAD authoring: the model writes code, the code makes geometry
     "openscad/openscad": (C_CAD, "CSG solid modeller scripted in its own language. The largest CAD corpus any LLM has trained on — generated code compiles more often than for any other target here."),
     "CadQuery/cadquery": (C_CAD, "Python on the OpenCascade B-rep kernel; fluent API, real fillets/chamfers, STEP export. Larger ecosystem than build123d."),
-    "gumyr/build123d": (C_CAD, "The cleaner successor API to CadQuery — same OCCT kernel, builder + algebra modes, far more Pythonic to generate."),
+    "build123d/build123d": (C_CAD, "The cleaner successor API to CadQuery — same OCCT kernel, builder + algebra modes, far more Pythonic to generate."),
     "KittyCAD/modeling-app": (C_CAD, "Zoo Design Studio: the KCL language, a native text-to-CAD ML API and the Zookeeper conversational agent on a purpose-built B-rep engine."),
     "BOMWiki/partmode": (C_CAD, "Local-first parametric CAD running in the browser on OpenCascade — a good human review surface for agent-authored geometry."),
     "FreeCAD/FreeCAD": (C_CAD, "The full open-source parametric modeller on OCCT. Its Python console and macro API make it scriptable by an agent, and its GUI is the place a human checks the result."),
@@ -87,7 +87,7 @@ TAXONOMY = {
     "meshy-dev/meshy-3d-agent": (C_AGT, "Agent skills for a hosted 3D-generation platform; a reference pattern for wiring generation into a tool loop."),
 
     # ===== Rising stars starred 2026-12-04 =====
-    "wrong-nebula/forma": (C_AGT, "1.2 MB pure-Rust rewrite of headless Blender for agents: B-rep modelling engine, CLI and MCP server, exports 3MF/glTF — no Blender install needed."),
+    "wrong-nebula/sculta": (C_AGT, "Pure-Rust headless 3D modelling engine for agents (formerly forma): watertight mesh kernel with CLI, WASM and MCP server, exports STEP, 3MF, STL and GLB — no Blender install needed."),
     "EL4CTEO/blender-skills": (C_AGT, "Blender 5.3 workflows (modelling, UVs, PBR, baking, rigging) packaged as Agent Skills for Claude Code, Codex and others — teaches the agent to drive bpy well."),
 }
 
@@ -153,7 +153,7 @@ PIPELINE = [
 TASK_RANKINGS = [
     ("Functional part that must fit real hardware",
      [("openscad/openscad", "+ BOSL2; highest compile-success rate"),
-      ("gumyr/build123d", "when you need true fillets and STEP out"),
+      ("build123d/build123d", "when you need true fillets and STEP out"),
       ("CadQuery/cadquery", "larger ecosystem, more training data")],
      "Text2CAD-Bench (arXiv 2605.18430) found models degrade sharply on raw command sequences versus a Python CAD API; CadQuery-family scripts are the stronger LLM target."),
     ("Sculptural piece that must still print",
@@ -181,7 +181,7 @@ TASK_RANKINGS = [
 SELECTION = [
     ("The highest chance that generated code just compiles", "`openscad/openscad` + `BelfrySCAD/BOSL2`",
      "Biggest training corpus of any CAD target, and BOSL2 supplies the primitives the model would otherwise derive wrong."),
-    ("Parts with real fillets that export to STEP", "`gumyr/build123d`",
+    ("Parts with real fillets that export to STEP", "`build123d/build123d`",
      "OCCT B-rep kernel with the most generation-friendly Python API here."),
     ("Organic shapes without a repair stage", "`fogleman/sdf`",
      "Signed distance functions mesh to watertight geometry by construction."),

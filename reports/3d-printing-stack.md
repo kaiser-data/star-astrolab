@@ -11,14 +11,14 @@
 
 ## Executive summary
 
-- **33 tools** (398,361★ combined) covering the full path from a prompt to g-code, grouped by the stage of the pipeline they own:
-  - **Code-CAD authoring** (5): `FreeCAD`, `openscad`, `cadquery`, `modeling-app`, `partmode`
+- **35 tools** (421,898★ combined) covering the full path from a prompt to g-code, grouped by the stage of the pipeline they own:
+  - **Code-CAD authoring** (6): `FreeCAD`, `openscad`, `cadquery`, `build123d`, `modeling-app`, `partmode`
   - **Parametric component library** (3): `BOSL2`, `NopSCADlib`, `cq_warehouse`
   - **Implicit / SDF modelling** (3): `warp`, `sdf`, `libfive`
   - **Generative 3D (image→mesh)** (6): `ComfyUI`, `img2threejs`, `Hunyuan3D-2`, `TRELLIS.2`, `InstantMesh`, `Pixal3D`
   - **Mesh validation & repair** (7): `Open3D`, `instant-meshes`, `meshlab`, `trimesh`, `manifold`, `PyMeshLab`, `pymeshfix`
   - **Print prep & slicing** (4): `OrcaSlicer`, `PrusaSlicer`, `CuraEngine`, `lib3mf`
-  - **Agent bridge / viewer** (5): `mcp-for-blender`, `blender-skills`, `f3d`, `freecad-mcp`, `meshy-3d-agent`
+  - **Agent bridge / viewer** (6): `mcp-for-blender`, `sculta`, `blender-skills`, `f3d`, `freecad-mcp`, `meshy-3d-agent`
 - **The principle the stack rests on:** chat models are unreliable at emitting mesh geometry and reliable at emitting *code that generates* geometry. Nothing here asks a model for an STL. It writes a script, the script runs, the result is rendered, asserted on, and sliced.
 - **Output quality is set by loop tightness, not model choice.** The two stages people skip — rendering the model back to an image the LLM can judge, and asserting on the mesh before slicing — are the two that separate printable output from plausible-looking failures.
 - **Looking good and printing are different problems.** The generative tools solve the first and actively work against the second: their meshes are routinely non-manifold, self-intersecting and baseless. The implicit/SDF route sidesteps the whole class of defect by making geometry watertight by construction.
@@ -48,6 +48,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Agent bridge / viewer | Python | GPL-3.0 | 38,582 (▲850) | Hot | 62 | very active | 5d ago | 1.8y | 20 |
 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Code-CAD authoring | C++ | LGPL-2.1 | 36,495 (▲225) | Classic | 97 | very active | 0d ago | 14.3y | 29 |
 | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Generative 3D (image→mesh) | Python | Apache-2.0 | 23,147 (▲294) | Rising | 68 | very active | 3d ago | 5mo | 2 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Agent bridge / viewer | Rust | GPL-3.0 | 19,449 (▲7,032) | Hot | 73 | very active | 0d ago | 10d | 4 |
 | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | Print prep & slicing | C++ | AGPL-3.0 | 16,877 (▲74) | Classic | 99 | very active | 0d ago | 4.4y | 37 |
 | [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Generative 3D (image→mesh) | Python | NOASSERTION | 15,782 (▲86) | Abandoned | 3 | stale | 1.1y ago | 1.9y | 0 |
 | [isl-org/Open3D](https://github.com/isl-org/Open3D) | Mesh validation & repair | C++ | NOASSERTION | 14,320 (▲19) | Mature | 48 | active | 0d ago | 10.0y | 1 |
@@ -61,6 +62,7 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Agent bridge / viewer | Python | MIT | 5,781 (▲629) | Hot | 72 | very active | 1d ago | 1mo | 7 |
 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | Agent bridge / viewer | C++ | BSD-3-Clause | 5,183 (▲16) | Classic | 83 | very active | 1d ago | 6.8y | 20 |
 | [TencentARC/InstantMesh](https://github.com/TencentARC/InstantMesh) | Generative 3D (image→mesh) | Python | Apache-2.0 | 4,643 (▲4) | Abandoned | 4 | stale | 1.9y ago | 2.7y | 0 |
+| [build123d/build123d](https://github.com/build123d/build123d) | Code-CAD authoring | Python | Apache-2.0 | 4,088 | Classic | 73 | very active | 0d ago | 4.4y | 11 |
 | [mikedh/trimesh](https://github.com/mikedh/trimesh) | Mesh validation & repair | Python | MIT | 3,758 (▲10) | Classic | 78 | very active | 0d ago | 13.4y | 22 |
 | [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | Agent bridge / viewer | Python | MIT | 3,711 (▲77) | Classic | 60 | very active | 13d ago | 3.1y | 13 |
 | [TencentARC/Pixal3D](https://github.com/TencentARC/Pixal3D) | Generative 3D (image→mesh) | Python | MIT | 2,782 (▲49) | Declining | 24 | slowing | 3mo ago | 7mo | 0 |
@@ -105,6 +107,9 @@ _LLMs are unreliable at emitting vertices and good at emitting code. These are t
 - **[CadQuery/cadquery](https://github.com/CadQuery/cadquery)** · 6,281★ · Python · Classic  
   Python on the OpenCascade B-rep kernel; fluent API, real fillets/chamfers, STEP export. Larger ecosystem than build123d.  
   <sub>topics: python, parametric, cad, 3d, modeling, brep, opencascade, occt</sub>
+- **[build123d/build123d](https://github.com/build123d/build123d)** · 4,088★ · Python · Classic  
+  The cleaner successor API to CadQuery — same OCCT kernel, builder + algebra modes, far more Pythonic to generate.  
+  <sub>topics: 3d, brep, cad, cadquery, opencascade, python, 3d-models, 3d-printing</sub>
 - **[KittyCAD/modeling-app](https://github.com/KittyCAD/modeling-app)** · 1,376★ · TypeScript · Classic  
   Zoo Design Studio: the KCL language, a native text-to-CAD ML API and the Zookeeper conversational agent on a purpose-built B-rep engine.  
   <sub>topics: electron, playwright, react, tailwind, vitest, wasm</sub>
@@ -213,6 +218,9 @@ _The wiring. Bridges hand an agent a real modelling application; the viewer clos
 - **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** · 38,582★ · Python · Hot  
   Puts Blender under direct agent control — print-toolbox checks, booleans, displacement, decimation.  
   <sub>topics: 3d-modeling, ai, blender, blender-addon, claude, generative-ai, llm, mcp</sub>
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · 19,449★ · Rust · Hot  
+  Pure-Rust headless 3D modelling engine for agents (formerly forma): watertight mesh kernel with CLI, WASM and MCP server, exports STEP, 3MF, STL and GLB — no Blender install needed.  
+  <sub>topics: 3d, 3mf, ai-agents, cad, gltf, mcp, rust, step</sub>
 - **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** · 5,781★ · Python · Hot  
   Blender 5.3 workflows (modelling, UVs, PBR, baking, rigging) packaged as Agent Skills for Claude Code, Codex and others — teaches the agent to drive bpy well.  
   <sub>topics: 3d, agent-skills, ai-agents, blender, blender-python, bpy, claude-code, claude-skills</sub>
@@ -264,9 +272,9 @@ No repair layer, because the class of defect cannot occur. The trade is that for
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 33 tools span **15 of the graph's 44 communities**.
+**Community clustering.** These 35 tools span **16 of the graph's 44 communities**.
 
-- **Community 6** (14): `openscad/openscad`, `CadQuery/cadquery`, `BOMWiki/partmode`, `FreeCAD/FreeCAD`, `nophead/NopSCADlib`, `fogleman/sdf`, `Tencent-Hunyuan/Hunyuan3D-2`, `cnr-isti-vclab/meshlab`, `cnr-isti-vclab/PyMeshLab`, `isl-org/Open3D`, `OrcaSlicer/OrcaSlicer`, `3MFConsortium/lib3mf`, `f3d-app/f3d`, `meshy-dev/meshy-3d-agent`
+- **Community 6** (15): `openscad/openscad`, `CadQuery/cadquery`, `build123d/build123d`, `BOMWiki/partmode`, `FreeCAD/FreeCAD`, `nophead/NopSCADlib`, `fogleman/sdf`, `Tencent-Hunyuan/Hunyuan3D-2`, `cnr-isti-vclab/meshlab`, `cnr-isti-vclab/PyMeshLab`, `isl-org/Open3D`, `OrcaSlicer/OrcaSlicer`, `3MFConsortium/lib3mf`, `f3d-app/f3d`, `meshy-dev/meshy-3d-agent`
 - **Community 19** (2): `BelfrySCAD/BOSL2`, `Ultimaker/CuraEngine`
 - **Community 18** (2): `libfive/libfive`, `ahujasid/mcp-for-blender`
 - **Community 23** (2): `TencentARC/Pixal3D`, `TencentARC/InstantMesh`
@@ -282,28 +290,28 @@ No repair layer, because the class of defect cannot occur. The trade is that for
 - `fogleman/sdf` — PageRank 0.0004
 - `microsoft/TRELLIS.2` — PageRank 0.0004
 - `neka-nat/freecad-mcp` — PageRank 0.0004
+- `build123d/build123d` — PageRank 0.0003
 - `TencentARC/Pixal3D` — PageRank 0.0003
 - `TencentARC/InstantMesh` — PageRank 0.0003
-- `openscad/openscad` — PageRank 0.0003
 
 **Direct links** (similarity edges where both endpoints are in this report):
 
+- `CadQuery/cadquery` ⇄ `build123d/build123d` (w=0.550) — topics: python, cad, 3d, brep; authors: aevumworks
 - `cnr-isti-vclab/PyMeshLab` ⇄ `cnr-isti-vclab/meshlab` (w=0.550)
 - `TencentARC/InstantMesh` ⇄ `TencentARC/Pixal3D` (w=0.550)
+- `fogleman/sdf` ⇄ `build123d/build123d` (w=0.383) — topics: python, 3d, 3d-printing, 3d-models
 - `pyvista/pymeshfix` ⇄ `cnr-isti-vclab/meshlab` (w=0.383) — topics: mesh-processing, mesh, 3d-reconstruction, 3d
 - `FreeCAD/FreeCAD` ⇄ `openscad/openscad` (w=0.331) — topics: cad, 3d, 3d-printing, linux; authors: dependabot[bot]
 - `fogleman/sdf` ⇄ `mikedh/trimesh` (w=0.272) — topics: python, mesh
 - `fogleman/sdf` ⇄ `cnr-isti-vclab/meshlab` (w=0.267) — topics: mesh, 3d, 3d-printing, 3d-models
 - `nophead/NopSCADlib` ⇄ `BelfrySCAD/BOSL2` (w=0.250) — topics: openscad
 - `FreeCAD/FreeCAD` ⇄ `pyvista/pymeshfix` (w=0.241) — topics: 3d; authors: dependabot[bot], pre-commit-ci[bot]
+- `gumyr/cq_warehouse` ⇄ `build123d/build123d` (w=0.217) — authors: gumyr
+- `EL4CTEO/blender-skills` ⇄ `build123d/build123d` (w=0.206) — topics: 3d; authors: 1915rising
 - `pyvista/pymeshfix` ⇄ `f3d-app/f3d` (w=0.191) — topics: 3d; authors: dependabot[bot]
 - `CadQuery/cadquery` ⇄ `BOMWiki/partmode` (w=0.185) — topics: parametric, cad, 3d, brep
 - `Tencent-Hunyuan/Hunyuan3D-2` ⇄ `meshy-dev/meshy-3d-agent` (w=0.176) — topics: 3d-generation, image-to-3d, text-to-3d
-- `openscad/openscad` ⇄ `cnr-isti-vclab/meshlab` (w=0.175) — topics: 3d-models, 3d-printing, 3d
-- `Tencent-Hunyuan/Hunyuan3D-2` ⇄ `img2threejs/img2threejs` (w=0.161) — topics: 3d, image-to-3d
-- `nophead/NopSCADlib` ⇄ `OrcaSlicer/OrcaSlicer` (w=0.143) — topics: 3d-printing
-- `nophead/NopSCADlib` ⇄ `openscad/openscad` (w=0.133) — topics: openscad, 3d-printing
-- …and 4 more.
+- …and 9 more.
 
 ## Maintenance & risk signal
 
@@ -336,6 +344,8 @@ Bus factor = commit concentration (1 = single-maintainer risk).
 | BelfrySCAD/BOSL2 | 79 | Classic | very active | 1 | 74% | 32 |
 | mikedh/trimesh | 78 | Classic | very active | 1 | 68% | 500 |
 | NVIDIA/warp | 77 | Classic | very active | 1 | 58% | 58 |
+| build123d/build123d | 73 | Classic | very active | 1 | 82% | 17 |
+| wrong-nebula/sculta | 73 | Hot | very active | 1 | 93% | 6 |
 | EL4CTEO/blender-skills | 72 | Hot | very active | 1 | 83% | 13 |
 | meshy-dev/meshy-3d-agent | 70 | Hot | very active | 1 | 50% | 16 |
 | img2threejs/img2threejs | 68 | Rising | very active | 1 | 84% | 8 |
@@ -365,7 +375,7 @@ Bus factor = commit concentration (1 = single-maintainer risk).
 | If you want… | Start with | Why |
 |---|---|---|
 | The highest chance that generated code just compiles | `openscad/openscad` + `BelfrySCAD/BOSL2` | Biggest training corpus of any CAD target, and BOSL2 supplies the primitives the model would otherwise derive wrong. |
-| Parts with real fillets that export to STEP | `gumyr/build123d` | OCCT B-rep kernel with the most generation-friendly Python API here. |
+| Parts with real fillets that export to STEP | `build123d/build123d` | OCCT B-rep kernel with the most generation-friendly Python API here. |
 | Organic shapes without a repair stage | `fogleman/sdf` | Signed distance functions mesh to watertight geometry by construction. |
 | Maximum visual impact from a reference image | `microsoft/TRELLIS.2` | Strongest open-weight image-to-3D quality — budget for retopology and repair after it. |
 | A single assertion to gate every model | `mikedh/trimesh` | is_watertight plus volume and bounds is 90% of the value for three lines of code. |
@@ -416,4 +426,4 @@ Ready-to-paste build prompts generated from this report's stack — the tools ab
 - **Printing figures** are conventional starting points for FDM at 0.4 mm, not measurements from your printer. Calibrate with test coupons before trusting a tolerance.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and lag GitHub's current state. In this set especially, low health frequently means *finished* — see above.
 
-<sub>Tools covered: 33 · Snapshot: 2026-12-12T23:32:31.551Z</sub>
+<sub>Tools covered: 35 · Snapshot: 2026-12-12T23:32:31.551Z</sub>

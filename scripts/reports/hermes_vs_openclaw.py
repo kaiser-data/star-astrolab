@@ -40,7 +40,6 @@ FIELD = [
     "nanocoai/nanoclaw",
     "nearai/ironclaw",
     "HKUDS/nanobot",
-    "RightNow-AI/openfang",
 ]
 
 # ---- Load --------------------------------------------------------------------
@@ -235,7 +234,6 @@ note = {
     "nanocoai/nanoclaw": "containerized secure OpenClaw alt",
     "nearai/ironclaw": "privacy/security Agent-OS (Rust)",
     "HKUDS/nanobot": "lightweight agent",
-    "RightNow-AI/openfang": "open Agent-OS (Rust)",
 }
 field_present = [n for n in FIELD if n in by_name]
 for n in sorted(field_present, key=lambda x: -by_name[x]["stars"]):

@@ -1,8 +1,8 @@
 # Decision Classifiers & Guard Models — Landscape Report
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/decision_classifiers.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/decision_classifiers.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/decision-classifiers-top-tools.svg)
 
@@ -43,35 +43,35 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [BoundaryML/baml](https://github.com/BoundaryML/baml) | LLM as classifier | Rust | Apache-2.0 | 9,670 (▲54) | Classic | 82 | very active | 0d ago | 3.2y | 11 |
-| [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | Guard model / guardrails | Python | Apache-2.0 | 7,683 (▲19) | Mature | 54 | active | 4d ago | 3.9y | 0 |
-| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Guard model / guardrails | Python | NOASSERTION | 7,679 (▲47) | Classic | 81 | very active | 0d ago | 3.7y | 14 |
-| [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) | Open decision model | Python | Apache-2.0 | 7,154 (▲12) | Hot | 78 | very active | 1d ago | 2mo | 6 |
-| [katanemo/plano](https://github.com/katanemo/plano) | Decision router | Rust | Apache-2.0 | 7,148 (▲16) | Mature | 67 | active | 11d ago | 2.4y | 5 |
-| [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) | Decision router | Go | Apache-2.0 | 6,696 (▲77) | Hot | 79 | very active | 0d ago | 1.3y | 35 |
+| [BoundaryML/baml](https://github.com/BoundaryML/baml) | LLM as classifier | Rust | Apache-2.0 | 9,670 (▲20) | Classic | 82 | very active | 0d ago | 3.2y | 11 |
+| [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | Guard model / guardrails | Python | Apache-2.0 | 7,683 (▲8) | Mature | 54 | active | 4d ago | 3.9y | 0 |
+| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Guard model / guardrails | Python | NOASSERTION | 7,679 (▲21) | Classic | 81 | very active | 0d ago | 3.7y | 14 |
+| [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) | Open decision model | Python | Apache-2.0 | 7,154 (▲8) | Hot | 78 | very active | 1d ago | 2mo | 6 |
+| [katanemo/plano](https://github.com/katanemo/plano) | Decision router | Rust | Apache-2.0 | 7,148 (▲10) | Mature | 67 | active | 11d ago | 2.4y | 5 |
+| [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) | Decision router | Go | Apache-2.0 | 6,696 (▲42) | Hot | 79 | very active | 0d ago | 1.3y | 35 |
 | [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | Decision router | TypeScript | MIT | 6,674 (▼3) | Hot | 80 | very active | 0d ago | 10mo | 6 |
-| [urchade/GLiNER](https://github.com/urchade/GLiNER) | Zero-shot encoder | Python | Apache-2.0 | 4,362 (▲33) | Classic | 67 | very active | 0d ago | 3.1y | 8 |
-| [aurelio-labs/semantic-router](https://github.com/aurelio-labs/semantic-router) | Decision router | Python | MIT | 4,076 (▲15) | Classic | 77 | very active | 5d ago | 3.1y | 13 |
-| [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | Typed decision API | TypeScript | MIT | 3,367 (▲79) | Hot | 74 | very active | 1mo ago | 2mo | 10 |
-| [huggingface/setfit](https://github.com/huggingface/setfit) | Few-shot classifier | Jupyter Notebook | Apache-2.0 | 2,880 (▲5) | Mature | 45 | active | 25d ago | 4.5y | 3 |
-| [fastino-ai/GLiNER2](https://github.com/fastino-ai/GLiNER2) | Zero-shot encoder | Python | Apache-2.0 | 2,531 (▲13) | Hot | 80 | very active | 2d ago | 1.4y | 14 |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Deterministic policy | TypeScript | MIT | 2,227 (▲61) | Hot | 80 | very active | 0d ago | 11mo | 3 |
+| [urchade/GLiNER](https://github.com/urchade/GLiNER) | Zero-shot encoder | Python | Apache-2.0 | 4,362 (▲17) | Classic | 67 | very active | 0d ago | 3.1y | 8 |
+| [aurelio-labs/semantic-router](https://github.com/aurelio-labs/semantic-router) | Decision router | Python | MIT | 4,076 (▲8) | Classic | 77 | very active | 5d ago | 3.1y | 13 |
+| [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | Typed decision API | TypeScript | MIT | 3,367 (▲68) | Hot | 74 | very active | 1mo ago | 2mo | 10 |
+| [huggingface/setfit](https://github.com/huggingface/setfit) | Few-shot classifier | Jupyter Notebook | Apache-2.0 | 2,880 (▲4) | Mature | 45 | active | 25d ago | 4.5y | 3 |
+| [fastino-ai/GLiNER2](https://github.com/fastino-ai/GLiNER2) | Zero-shot encoder | Python | Apache-2.0 | 2,531 (▲10) | Hot | 80 | very active | 2d ago | 1.4y | 14 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Deterministic policy | TypeScript | MIT | 2,227 (▲34) | Hot | 80 | very active | 0d ago | 11mo | 3 |
 | [pemistahl/lingua-py](https://github.com/pemistahl/lingua-py) | Few-shot classifier | Python | Apache-2.0 | 1,826 (▲2) | Mature | 27 | slowing | 4mo ago | 5.4y | 0 |
-| [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE) | Calibration / uncertainty | Jupyter Notebook | BSD-3-Clause | 1,719 (▲5) | Classic | 72 | very active | 3d ago | 5.7y | 12 |
-| [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | Open decision model | Rust | Apache-2.0 | 1,521 (▲22) | Hot | 78 | very active | 7d ago | 2mo | 6 |
+| [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE) | Calibration / uncertainty | Jupyter Notebook | BSD-3-Clause | 1,719 (▲2) | Classic | 72 | very active | 3d ago | 5.7y | 12 |
+| [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | Open decision model | Rust | Apache-2.0 | 1,521 (▲15) | Hot | 78 | very active | 7d ago | 2mo | 6 |
 | [explosion/spacy-llm](https://github.com/explosion/spacy-llm) | LLM as classifier | Python | MIT | 1,399 (▼1) | Mature | 45 | active | 1mo ago | 3.7y | 1 |
-| [strands-labs/strands-decider](https://github.com/strands-labs/strands-decider) | Open decision model | Python | Apache-2.0 | 1,365 (▲33) | Hot | 69 | very active | 1d ago | 2mo | 16 |
-| [realZachi/pg-jev](https://github.com/realZachi/pg-jev) | Typed decision API | Shell | NOASSERTION | 1,338 (▲14) | Rising | 44 | slowing | 2mo ago | 2mo | 2 |
-| [cvs-health/uqlm](https://github.com/cvs-health/uqlm) | Calibration / uncertainty | Python | Apache-2.0 | 1,216 (▲1) | Mature | 67 | active | 1mo ago | 1.7y | 3 |
+| [strands-labs/strands-decider](https://github.com/strands-labs/strands-decider) | Open decision model | Python | Apache-2.0 | 1,365 (▲19) | Hot | 69 | very active | 1d ago | 2mo | 16 |
+| [realZachi/pg-jev](https://github.com/realZachi/pg-jev) | Typed decision API | Shell | NOASSERTION | 1,338 (▲8) | Rising | 44 | slowing | 2mo ago | 2mo | 2 |
+| [cvs-health/uqlm](https://github.com/cvs-health/uqlm) | Calibration / uncertainty | Python | Apache-2.0 | 1,216 | Mature | 67 | active | 1mo ago | 1.7y | 3 |
 | [davidfowl/tally](https://github.com/davidfowl/tally) | LLM as classifier | Python | MIT | 1,174 (▲2) | Declining | 35 | stale | 6mo ago | 11mo | 0 |
-| [AnotiaWang/awesome-decision-models](https://github.com/AnotiaWang/awesome-decision-models) | Open decision model | Python | CC0-1.0 | 778 (▲15) | Hot | 83 | very active | 2d ago | 2mo | 70 |
+| [AnotiaWang/awesome-decision-models](https://github.com/AnotiaWang/awesome-decision-models) | Open decision model | Python | CC0-1.0 | 778 (▲12) | Hot | 83 | very active | 2d ago | 2mo | 70 |
 | [AbdelStark/awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev) | Typed decision API | HTML | MIT | 624 (▲2) | Hot | 61 | active | 1mo ago | 2mo | 34 |
-| [cobanov/awesome-jev](https://github.com/cobanov/awesome-jev) | Typed decision API | — | CC0-1.0 | 603 (▲2) | Hot | 83 | very active | 29d ago | 2mo | 53 |
-| [Knowledgator/GLiClass](https://github.com/Knowledgator/GLiClass) | Zero-shot encoder | Python | Apache-2.0 | 599 (▲5) | Mature | 56 | very active | 1d ago | 2.5y | 3 |
+| [cobanov/awesome-jev](https://github.com/cobanov/awesome-jev) | Typed decision API | — | CC0-1.0 | 603 (▲1) | Hot | 83 | very active | 29d ago | 2mo | 53 |
+| [Knowledgator/GLiClass](https://github.com/Knowledgator/GLiClass) | Zero-shot encoder | Python | Apache-2.0 | 599 (▲4) | Mature | 56 | very active | 1d ago | 2.5y | 3 |
 | [ibm-granite/granite-guardian](https://github.com/ibm-granite/granite-guardian) | Guard model / guardrails | Jupyter Notebook | Apache-2.0 | 193 | Mature | 39 | active | 1mo ago | 2.2y | 3 |
 | [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) | Decision router | Python | MIT | 120 | Hot | 73 | very active | 4d ago | 2mo | 3 |
-| [fastino-ai/GLiGuard](https://github.com/fastino-ai/GLiGuard) | Guard model / guardrails | — | Apache-2.0 | 68 (▼1) | Declining | 12 | stale | 7mo ago | 7mo | 0 |
-| [FrancoisChastel/jev-code](https://github.com/FrancoisChastel/jev-code) | Typed decision API | TypeScript | MIT | 63 | Rising | 76 | very active | 0d ago | 2mo | 2 |
+| [fastino-ai/GLiGuard](https://github.com/fastino-ai/GLiGuard) | Guard model / guardrails | — | Apache-2.0 | 68 | Declining | 12 | stale | 7mo ago | 7mo | 0 |
+| [FrancoisChastel/jev-code](https://github.com/FrancoisChastel/jev-code) | Typed decision API | TypeScript | MIT | 63 (▲1) | Rising | 76 | very active | 0d ago | 2mo | 2 |
 | [PsiACE/dohnuts](https://github.com/PsiACE/dohnuts) | Open decision model | Python | Apache-2.0 | 39 | Mature | 41 | slowing | 2mo ago | 2mo | 1 |
 | [Kevthetech143/super-jev](https://github.com/Kevthetech143/super-jev) | Typed decision API | Python | MIT | 14 | Hot | 74 | very active | 9d ago | 2mo | 3 |
 | [DreamBlooms/dohnuts.cpp](https://github.com/DreamBlooms/dohnuts.cpp) | Open decision model | C++ | Apache-2.0 | 12 | Hot | 55 | very active | 2d ago | 2mo | 3 |
@@ -247,15 +247,16 @@ Jev's advantage is volume × closed labels × a tunable threshold, with humans o
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 32 tools span **16 of the graph's 47 communities** — decision tooling is scattered across the agent, gateway and NLP neighbourhoods rather than forming its own cluster.
+**Community clustering.** These 32 tools span **14 of the graph's 44 communities** — decision tooling is scattered across the agent, gateway and NLP neighbourhoods rather than forming its own cluster.
 
-- **Community 10** (5): `FrancoisChastel/jev-code`, `Kevthetech143/super-jev`, `BlockRunAI/ClawRouter`, `angel291592/Intent-Router`, `cvs-health/uqlm`
-- **Community 40** (4): `PsiACE/dohnuts`, `DreamBlooms/dohnuts.cpp`, `mizorewww/laya-mlx`, `ollaya-dev/ollaya`
-- **Community 14** (4): `pemistahl/lingua-py`, `aurelio-labs/semantic-router`, `scikit-learn-contrib/MAPIE`, `explosion/spacy-llm`
-- **Community 24** (3): `realZachi/pg-jev`, `Knowledgator/GLiClass`, `urchade/GLiNER`
-- **Community 17** (3): `AbdelStark/awesome-typesafe-jev`, `cobanov/awesome-jev`, `AnotiaWang/awesome-decision-models`
-- **Community 7** (2): `fastino-ai/GLiNER2`, `fastino-ai/GLiGuard`
-- **Community 6** (2): `guardrails-ai/guardrails`, `BoundaryML/baml`
+- **Community 12** (5): `FrancoisChastel/jev-code`, `Kevthetech143/super-jev`, `BlockRunAI/ClawRouter`, `angel291592/Intent-Router`, `cvs-health/uqlm`
+- **Community 7** (4): `PsiACE/dohnuts`, `DreamBlooms/dohnuts.cpp`, `mizorewww/laya-mlx`, `ollaya-dev/ollaya`
+- **Community 16** (4): `pemistahl/lingua-py`, `aurelio-labs/semantic-router`, `scikit-learn-contrib/MAPIE`, `explosion/spacy-llm`
+- **Community 9** (3): `realZachi/pg-jev`, `Knowledgator/GLiClass`, `urchade/GLiNER`
+- **Community 19** (3): `AbdelStark/awesome-typesafe-jev`, `cobanov/awesome-jev`, `AnotiaWang/awesome-decision-models`
+- **Community 18** (3): `guardrails-ai/guardrails`, `katanemo/plano`, `BoundaryML/baml`
+- **Community 6** (2): `fastino-ai/GLiNER2`, `fastino-ai/GLiGuard`
+- **Community 17** (2): `huggingface/setfit`, `vllm-project/semantic-router`
 
 **Centrality (PageRank in the full 3,113-repo graph):**
 

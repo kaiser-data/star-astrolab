@@ -1,8 +1,8 @@
 # Knowledge Graphs & Ontologies for AI — Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/knowledge_graphs.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/knowledge_graphs.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/knowledge-graphs-top-tools.svg)
 
@@ -41,45 +41,45 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Code knowledge graph | Python | Apache-2.0 | 160,265 (▲3,570) | Hot | 91 | very active | 1d ago | 8mo | 21 |
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code knowledge graph | TypeScript | MIT | 96,277 (▲945) | Hot | 78 | very active | 1d ago | 9mo | 15 |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | Code knowledge graph | TypeScript | MIT | 80,117 (▲615) | Rising | 78 | very active | 0d ago | 10mo | 1 |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Code knowledge graph | C | MIT | 49,952 (▲387) | Hot | 76 | very active | 0d ago | 9mo | 10 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | GraphRAG & document-to-graph | Python | MIT | 41,139 (▲121) | Mature | 79 | very active | 0d ago | 2.2y | 8 |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | GraphRAG & document-to-graph | Python | MIT | 37,019 (▲203) | Mature | 68 | active | 1d ago | 2.7y | 5 |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | Graph memory for agents | Python | Apache-2.0 | 33,974 (▲145) | Classic | 84 | very active | 0d ago | 3.3y | 8 |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | Graph memory for agents | Python | Apache-2.0 | 33,508 (▲220) | Mature | 81 | very active | 1d ago | 2.3y | 12 |
-| [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) | Graph database | Rust | NOASSERTION | 33,421 (▲23) | Classic | 88 | very active | 7d ago | 5.0y | 11 |
-| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | Code knowledge graph | Python | MIT | 33,145 (▲110) | Rising | 77 | very active | 26d ago | 9mo | 1 |
-| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Ontology & semantic layer | Python | Apache-2.0 | 20,002 (▲956) | Hot | 67 | very active | 2d ago | 7mo | 19 |
-| [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog & lineage | Java | Apache-2.0 | 16,025 (▲72) | Classic | 100 | very active | 0d ago | 5.4y | 28 |
-| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Ontology & semantic layer | Python | MIT | 15,030 (▲81) | Hot | 99 | very active | 2d ago | 1.5y | 37 |
-| [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | Code knowledge graph | TypeScript | MIT | 11,778 (▲180) | Hot | 69 | very active | 1d ago | 5mo | 35 |
-| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | Graph database | Rust | NOASSERTION | 10,590 (▲11) | Classic | 77 | very active | 0d ago | 3.4y | 5 |
-| [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | Graph database | Rust | Apache-2.0 | 6,368 (▲24) | Mature | 80 | very active | 1d ago | 2.1y | 5 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Code knowledge graph | Python | Apache-2.0 | 160,265 (▲2,166) | Hot | 91 | very active | 1d ago | 8mo | 21 |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Code knowledge graph | TypeScript | MIT | 96,277 (▲502) | Hot | 78 | very active | 1d ago | 9mo | 15 |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | Code knowledge graph | TypeScript | MIT | 80,117 (▲376) | Rising | 78 | very active | 0d ago | 10mo | 1 |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Code knowledge graph | C | MIT | 49,952 (▲201) | Hot | 76 | very active | 0d ago | 9mo | 10 |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | GraphRAG & document-to-graph | Python | MIT | 41,139 (▲77) | Mature | 79 | very active | 0d ago | 2.2y | 8 |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | GraphRAG & document-to-graph | Python | MIT | 37,019 (▲70) | Mature | 68 | active | 1d ago | 2.7y | 5 |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | Graph memory for agents | Python | Apache-2.0 | 33,974 (▲93) | Classic | 84 | very active | 0d ago | 3.3y | 8 |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | Graph memory for agents | Python | Apache-2.0 | 33,508 (▲136) | Mature | 81 | very active | 1d ago | 2.3y | 12 |
+| [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) | Graph database | Rust | NOASSERTION | 33,421 (▲12) | Classic | 88 | very active | 7d ago | 5.0y | 11 |
+| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | Code knowledge graph | Python | MIT | 33,145 (▲74) | Rising | 77 | very active | 26d ago | 9mo | 1 |
+| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Ontology & semantic layer | Python | Apache-2.0 | 20,002 (▲445) | Hot | 67 | very active | 2d ago | 7mo | 19 |
+| [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog & lineage | Java | Apache-2.0 | 16,025 (▲52) | Classic | 100 | very active | 0d ago | 5.4y | 28 |
+| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Ontology & semantic layer | Python | MIT | 15,030 (▲55) | Hot | 99 | very active | 2d ago | 1.5y | 37 |
+| [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | Code knowledge graph | TypeScript | MIT | 11,778 (▲101) | Hot | 69 | very active | 1d ago | 5mo | 35 |
+| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | Graph database | Rust | NOASSERTION | 10,590 (▲7) | Classic | 77 | very active | 0d ago | 3.4y | 5 |
+| [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | Graph database | Rust | Apache-2.0 | 6,368 (▲22) | Mature | 80 | very active | 1d ago | 2.1y | 5 |
 | [potpie-ai/potpie](https://github.com/potpie-ai/potpie) | Code knowledge graph | Python | Apache-2.0 | 5,814 (▲3) | Mature | 73 | very active | 0d ago | 2.3y | 10 |
-| [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag) | Code knowledge graph | Python | MIT | 5,478 (▲13) | Mature | 78 | very active | 0d ago | 1.5y | 2 |
-| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Ontology & semantic layer | Python | Apache-2.0 | 3,541 (▲51) | Mature | 66 | very active | 0d ago | 2.4y | 16 |
-| [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | Ontology & semantic layer | Rust | MIT | 3,235 (▲44) | Hot | 79 | very active | 1d ago | 9mo | 6 |
-| [microsoft/Ontology-Playground](https://github.com/microsoft/Ontology-Playground) | Ontology & semantic layer | TypeScript | MIT | 3,169 (▲37) | Hot | 64 | very active | 2d ago | 9mo | 6 |
-| [zzet/gortex](https://github.com/zzet/gortex) | Code knowledge graph | Go | Apache-2.0 | 2,921 (▲137) | Hot | 77 | very active | 0d ago | 8mo | 11 |
-| [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) | Ontology & semantic layer | Go | Apache-2.0 | 2,535 (▲191) | Rising | 61 | very active | 0d ago | 2mo | 1 |
+| [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag) | Code knowledge graph | Python | MIT | 5,478 (▲7) | Mature | 78 | very active | 0d ago | 1.5y | 2 |
+| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Ontology & semantic layer | Python | Apache-2.0 | 3,541 (▲25) | Mature | 66 | very active | 0d ago | 2.4y | 16 |
+| [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | Ontology & semantic layer | Rust | MIT | 3,235 (▲39) | Hot | 79 | very active | 1d ago | 9mo | 6 |
+| [microsoft/Ontology-Playground](https://github.com/microsoft/Ontology-Playground) | Ontology & semantic layer | TypeScript | MIT | 3,169 (▲18) | Hot | 64 | very active | 2d ago | 9mo | 6 |
+| [zzet/gortex](https://github.com/zzet/gortex) | Code knowledge graph | Go | Apache-2.0 | 2,921 (▲63) | Hot | 77 | very active | 0d ago | 8mo | 11 |
+| [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) | Ontology & semantic layer | Go | Apache-2.0 | 2,535 (▲179) | Rising | 61 | very active | 0d ago | 2mo | 1 |
 | [apache/atlas](https://github.com/apache/atlas) | Data catalog & lineage | Java | Apache-2.0 | 2,166 | Classic | 67 | very active | 4d ago | 9.4y | 13 |
-| [oxigraph/oxigraph](https://github.com/oxigraph/oxigraph) | Graph database | Rust | Apache-2.0 | 2,102 (▲21) | Classic | 75 | very active | 0d ago | 8.6y | 15 |
-| [iwe-org/iwe](https://github.com/iwe-org/iwe) | Graph memory for agents | Rust | Apache-2.0 | 1,881 (▲21) | Mature | 77 | very active | 5d ago | 2.2y | 1 |
-| [aws/context-ontology-accelerator](https://github.com/aws/context-ontology-accelerator) | Ontology & semantic layer | Python | Apache-2.0 | 1,475 (▲40) | Rising | 66 | active | 0d ago | 4mo | 2 |
+| [oxigraph/oxigraph](https://github.com/oxigraph/oxigraph) | Graph database | Rust | Apache-2.0 | 2,102 (▲13) | Classic | 75 | very active | 0d ago | 8.6y | 15 |
+| [iwe-org/iwe](https://github.com/iwe-org/iwe) | Graph memory for agents | Rust | Apache-2.0 | 1,881 (▲13) | Mature | 77 | very active | 5d ago | 2.2y | 1 |
+| [aws/context-ontology-accelerator](https://github.com/aws/context-ontology-accelerator) | Ontology & semantic layer | Python | Apache-2.0 | 1,475 (▲30) | Rising | 66 | active | 0d ago | 4mo | 2 |
 | [Evokoa/pgGraph](https://github.com/Evokoa/pgGraph) | Graph database | Rust | NOASSERTION | 1,097 (▲4) | Rising | 55 | slowing | 2mo ago | 7mo | 1 |
-| [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) | GraphRAG & document-to-graph | Python | Apache-2.0 | 1,047 (▲4) | Mature | 75 | very active | 2d ago | 2.9y | 8 |
-| [docling-project/docling-graph](https://github.com/docling-project/docling-graph) | GraphRAG & document-to-graph | Python | MIT | 1,014 (▲10) | Hot | 71 | very active | 10d ago | 1.1y | 4 |
-| [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Graph memory for agents | JavaScript | MIT | 887 (▲2) | Declining | 33 | stale | 6mo ago | 2.0y | 0 |
-| [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) | Code knowledge graph | Rust | Apache-2.0 | 654 (▲13) | Hot | 78 | very active | 1d ago | 1mo | 3 |
-| [databrickslabs/ontobricks](https://github.com/databrickslabs/ontobricks) | Ontology & semantic layer | Python | NOASSERTION | 645 (▲31) | Hot | 77 | very active | 0d ago | 8mo | 6 |
-| [FalkorDB/Auryn](https://github.com/FalkorDB/Auryn) | Code knowledge graph | Python | MIT | 475 (▲26) | Mature | 79 | very active | 1d ago | 2.9y | 11 |
-| [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph) | Graph memory for agents | Python | Apache-2.0 | 358 (▲68) | Hot | 80 | very active | 0d ago | 1mo | 3 |
+| [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) | GraphRAG & document-to-graph | Python | Apache-2.0 | 1,047 (▲3) | Mature | 75 | very active | 2d ago | 2.9y | 8 |
+| [docling-project/docling-graph](https://github.com/docling-project/docling-graph) | GraphRAG & document-to-graph | Python | MIT | 1,014 (▲6) | Hot | 71 | very active | 10d ago | 1.1y | 4 |
+| [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Graph memory for agents | JavaScript | MIT | 887 (▲1) | Declining | 33 | stale | 6mo ago | 2.0y | 0 |
+| [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) | Code knowledge graph | Rust | Apache-2.0 | 654 (▲9) | Hot | 78 | very active | 1d ago | 1mo | 3 |
+| [databrickslabs/ontobricks](https://github.com/databrickslabs/ontobricks) | Ontology & semantic layer | Python | NOASSERTION | 645 (▲12) | Hot | 77 | very active | 0d ago | 8mo | 6 |
+| [FalkorDB/Auryn](https://github.com/FalkorDB/Auryn) | Code knowledge graph | Python | MIT | 475 (▲14) | Mature | 79 | very active | 1d ago | 2.9y | 11 |
+| [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph) | Graph memory for agents | Python | Apache-2.0 | 358 (▲20) | Hot | 80 | very active | 0d ago | 1mo | 3 |
 | [neo4j/mcp](https://github.com/neo4j/mcp) | Graph database | Go | NOASSERTION | 310 | Hot | 84 | very active | 1d ago | 1.3y | 8 |
-| [ThHanke/ontosphere](https://github.com/ThHanke/ontosphere) | Ontology & semantic layer | TypeScript | NOASSERTION | 281 (▲4) | Hot | 78 | very active | 19d ago | 1.3y | 3 |
-| [growgraph/ontocast](https://github.com/growgraph/ontocast) | GraphRAG & document-to-graph | Python | Apache-2.0 | 275 (▲7) | Mature | 67 | active | 19d ago | 1.7y | 1 |
-| [ralforion/orionbelt-ontology-builder](https://github.com/ralforion/orionbelt-ontology-builder) | Ontology & semantic layer | Python | NOASSERTION | 232 (▲3) | Mature | 79 | very active | 3d ago | 1.0y | 2 |
+| [ThHanke/ontosphere](https://github.com/ThHanke/ontosphere) | Ontology & semantic layer | TypeScript | NOASSERTION | 281 (▲1) | Hot | 78 | very active | 19d ago | 1.3y | 3 |
+| [growgraph/ontocast](https://github.com/growgraph/ontocast) | GraphRAG & document-to-graph | Python | Apache-2.0 | 275 (▲2) | Mature | 67 | active | 19d ago | 1.7y | 1 |
+| [ralforion/orionbelt-ontology-builder](https://github.com/ralforion/orionbelt-ontology-builder) | Ontology & semantic layer | Python | NOASSERTION | 232 (▲1) | Mature | 79 | very active | 3d ago | 1.0y | 2 |
 
 ## Task rankings: which tool for which job
 
@@ -259,15 +259,16 @@ _Metadata, lineage and business glossaries for data platforms — useful context
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 39 tools span **16 of the graph's 47 communities**.
+**Community clustering.** These 39 tools span **15 of the graph's 44 communities**.
 
-- **Community 10** (9): `FalkorDB/Auryn`, `FalkorDB/GraphRAG-SDK`, `HelixDB/helix-foundry`, `databrickslabs/ontobricks`, `ralforion/orionbelt-ontology-builder`, `surrealdb/surrealdb`, `FalkorDB/FalkorDB`, `HelixDB/helix-db`, `oxigraph/oxigraph`
-- **Community 21** (8): `Graphify-Labs/graphify`, `DeusData/codebase-memory-mcp`, `tirth8205/code-review-graph`, `trailhq/Trail-Code`, `zzet/gortex`, `Graphicle-AI/graphicle`, `iwe-org/iwe`, `fabio-rovai/open-ontologies`
-- **Community 9** (5): `growgraph/ontocast`, `hydra-db/selfgraph`, `semantica-agi/semantica`, `trustgraph-ai/trustgraph`, `ThHanke/ontosphere`
-- **Community 1** (2): `Egonex-AI/Understand-Anything`, `colbymchenry/codegraph`
-- **Community 14** (2): `potpie-ai/potpie`, `getzep/graphiti`
-- **Community 2** (2): `microsoft/graphrag`, `microsoft/Ontology-Playground`
-- **Community 13** (2): `shaneholloman/mcp-knowledge-graph`, `open-metadata/OpenMetadata`
+- **Community 12** (9): `FalkorDB/Auryn`, `FalkorDB/GraphRAG-SDK`, `HelixDB/helix-foundry`, `databrickslabs/ontobricks`, `ralforion/orionbelt-ontology-builder`, `surrealdb/surrealdb`, `FalkorDB/FalkorDB`, `HelixDB/helix-db`, `oxigraph/oxigraph`
+- **Community 24** (8): `Graphify-Labs/graphify`, `DeusData/codebase-memory-mcp`, `tirth8205/code-review-graph`, `trailhq/Trail-Code`, `zzet/gortex`, `Graphicle-AI/graphicle`, `iwe-org/iwe`, `fabio-rovai/open-ontologies`
+- **Community 32** (5): `growgraph/ontocast`, `hydra-db/selfgraph`, `semantica-agi/semantica`, `trustgraph-ai/trustgraph`, `ThHanke/ontosphere`
+- **Community 1** (2): `Egonex-AI/Understand-Anything`, `apache/atlas`
+- **Community 2** (2): `colbymchenry/codegraph`, `topoteretes/cognee`
+- **Community 16** (2): `potpie-ai/potpie`, `getzep/graphiti`
+- **Community 3** (2): `microsoft/graphrag`, `microsoft/Ontology-Playground`
+- **Community 15** (2): `shaneholloman/mcp-knowledge-graph`, `open-metadata/OpenMetadata`
 
 **Centrality (PageRank in the full 3,113-repo graph):**
 

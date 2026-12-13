@@ -1,8 +1,8 @@
 # Agent Memory & Conversational Knowledge Graphs
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities). The primitive-coverage matrix is additionally backed by documentation and source-code evidence gathered 2026-08-12 — see Methodology.
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities). The primitive-coverage matrix is additionally backed by documentation and source-code evidence gathered 2026-08-12 — see Methodology.
 >
-> Generated 2026-12-12 by `scripts/reports/agent_memory.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/agent_memory.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/agent-memory-top-tools.svg)
 
@@ -45,42 +45,42 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Vector-first memory | Python | MIT | 71,991 (▲7,343) | Hot | 79 | very active | 0d ago | 1.1y | 4 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Vector-first memory | Python | Apache-2.0 | 70,408 (▲393) | Classic | 88 | very active | 1d ago | 3.5y | 25 |
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Vector-first memory | Python | MIT | 60,924 (▲116) | Hot | 82 | very active | 2d ago | 8mo | 28 |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | Vector & graph stores | Go | Apache-2.0 | 46,856 (▲53) | Classic | 99 | very active | 0d ago | 7.2y | 35 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Extraction & ontology | Python | MIT | 41,139 (▲121) | Mature | 79 | very active | 0d ago | 2.2y | 8 |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Extraction & ontology | Python | MIT | 37,019 (▲203) | Mature | 68 | active | 1d ago | 2.7y | 5 |
-| [qdrant/qdrant](https://github.com/qdrant/qdrant) | Vector & graph stores | Rust | Apache-2.0 | 36,012 (▲135) | Classic | 88 | very active | 0d ago | 6.5y | 19 |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | Graph-native memory | Python | Apache-2.0 | 33,974 (▲145) | Classic | 84 | very active | 0d ago | 3.3y | 8 |
-| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | Chat & workspace connectors | Python | NOASSERTION | 33,768 (▲121) | Classic | 84 | very active | 0d ago | 3.6y | 12 |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | Graph-native memory | Python | Apache-2.0 | 33,508 (▲220) | Mature | 81 | very active | 1d ago | 2.3y | 12 |
-| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Meeting & transcript capture | Rust | MIT | 33,459 (▲200) | Hot | 68 | very active | 5d ago | 2.0y | 5 |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Vector-first memory | TypeScript | NOASSERTION | 31,472 (▲141) | Hot | 91 | very active | 0d ago | 8mo | 34 |
-| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Chat & workspace connectors | TypeScript | MIT | 31,267 (▲57) | Hot | 77 | very active | 1d ago | 10mo | 13 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Memory evaluation | TypeScript | MIT | 28,298 (▲314) | Classic | 79 | very active | 0d ago | 3.6y | 31 |
-| [letta-ai/letta](https://github.com/letta-ai/letta) | Vector-first memory | — | Apache-2.0 | 25,727 (▲88) | Mature | 58 | active | 1mo ago | 3.2y | 2 |
-| [pgvector/pgvector](https://github.com/pgvector/pgvector) | Vector & graph stores | C | NOASSERTION | 24,014 (▲93) | Classic | 65 | very active | 1d ago | 5.6y | 2 |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | Memory evaluation | Java | Apache-2.0 | 23,608 (▲40) | Classic | 99 | very active | 0d ago | 3.6y | 25 |
-| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Meeting & transcript capture | Rust | NOASSERTION | 22,754 (▲104) | Mature | 80 | very active | 1d ago | 2.5y | 4 |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | Chat & workspace connectors | TypeScript | MIT | 19,981 (▲29) | Mature | 90 | very active | 0d ago | 2.4y | 10 |
-| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | Vector-first memory | Python | NOASSERTION | 18,493 (▲549) | Declining | 53 | slowing | 2mo ago | 1.4y | 1 |
-| [memvid/memvid](https://github.com/memvid/memvid) | Vector-first memory | Rust | Apache-2.0 | 17,461 (▲11) | Declining | 41 | slowing | 5mo ago | 1.5y | 0 |
-| [weaviate/weaviate](https://github.com/weaviate/weaviate) | Vector & graph stores | Go | NOASSERTION | 16,994 (▲12) | Classic | 83 | very active | 1d ago | 10.7y | 6 |
-| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Graph-native memory | Python | MIT | 15,030 (▲81) | Hot | 99 | very active | 2d ago | 1.5y | 37 |
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Vector & graph stores | Rust | Apache-2.0 | 12,077 (▲39) | Classic | 87 | very active | 0d ago | 3.8y | 25 |
-| [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) | Extraction & ontology | Rust | Apache-2.0 | 12,039 (▲49) | Hot | 83 | very active | 1d ago | 1.8y | 15 |
-| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | Vector & graph stores | Rust | NOASSERTION | 10,590 (▲11) | Classic | 77 | very active | 0d ago | 3.4y | 5 |
-| [plastic-labs/honcho](https://github.com/plastic-labs/honcho) | Vector-first memory | Python | AGPL-3.0 | 8,473 (▲86) | Classic | 87 | very active | 1d ago | 3.3y | 8 |
-| [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | Vector & graph stores | Rust | Apache-2.0 | 6,368 (▲24) | Mature | 80 | very active | 1d ago | 2.1y | 5 |
-| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Graph-native memory | Python | Apache-2.0 | 3,541 (▲51) | Mature | 66 | very active | 0d ago | 2.4y | 16 |
-| [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | Extraction & ontology | Rust | MIT | 3,235 (▲44) | Hot | 79 | very active | 1d ago | 9mo | 6 |
-| [MemMachine/MemMachine](https://github.com/MemMachine/MemMachine) | Graph-native memory | Python | Apache-2.0 | 3,103 (▲4) | Hot | 73 | very active | 1d ago | 1.3y | 13 |
-| [Vexa-ai/vexa](https://github.com/Vexa-ai/vexa) | Meeting & transcript capture | Python | Apache-2.0 | 3,079 (▲31) | Mature | 64 | active | 0d ago | 1.8y | 1 |
-| [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | Vector-first memory | Python | MIT | 3,045 (▲54) | Hot | 80 | very active | 2d ago | 10mo | 25 |
-| [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) | Extraction & ontology | Python | Apache-2.0 | 1,047 (▲4) | Mature | 75 | very active | 2d ago | 2.9y | 8 |
-| [cyrusagents/cyrus](https://github.com/cyrusagents/cyrus) | Chat & workspace connectors | TypeScript | Apache-2.0 | 934 (▲10) | Hot | 72 | very active | 0d ago | 1.6y | 10 |
-| [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Graph-native memory | JavaScript | MIT | 887 (▲2) | Declining | 33 | stale | 6mo ago | 2.0y | 0 |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Vector-first memory | Python | MIT | 71,991 (▲6,643) | Hot | 79 | very active | 0d ago | 1.1y | 4 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Vector-first memory | Python | Apache-2.0 | 70,408 (▲237) | Classic | 88 | very active | 1d ago | 3.5y | 25 |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Vector-first memory | Python | MIT | 60,924 (▲60) | Hot | 82 | very active | 2d ago | 8mo | 28 |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | Vector & graph stores | Go | Apache-2.0 | 46,856 (▲30) | Classic | 99 | very active | 0d ago | 7.2y | 35 |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Extraction & ontology | Python | MIT | 41,139 (▲77) | Mature | 79 | very active | 0d ago | 2.2y | 8 |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | Extraction & ontology | Python | MIT | 37,019 (▲70) | Mature | 68 | active | 1d ago | 2.7y | 5 |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | Vector & graph stores | Rust | Apache-2.0 | 36,012 (▲96) | Classic | 88 | very active | 0d ago | 6.5y | 19 |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | Graph-native memory | Python | Apache-2.0 | 33,974 (▲93) | Classic | 84 | very active | 0d ago | 3.3y | 8 |
+| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | Chat & workspace connectors | Python | NOASSERTION | 33,768 (▲61) | Classic | 84 | very active | 0d ago | 3.6y | 12 |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | Graph-native memory | Python | Apache-2.0 | 33,508 (▲136) | Mature | 81 | very active | 1d ago | 2.3y | 12 |
+| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Meeting & transcript capture | Rust | MIT | 33,459 (▲125) | Hot | 68 | very active | 5d ago | 2.0y | 5 |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Vector-first memory | TypeScript | NOASSERTION | 31,472 (▲83) | Hot | 91 | very active | 0d ago | 8mo | 34 |
+| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Chat & workspace connectors | TypeScript | MIT | 31,267 (▲39) | Hot | 77 | very active | 1d ago | 10mo | 13 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Memory evaluation | TypeScript | MIT | 28,298 (▲186) | Classic | 79 | very active | 0d ago | 3.6y | 31 |
+| [letta-ai/letta](https://github.com/letta-ai/letta) | Vector-first memory | — | Apache-2.0 | 25,727 (▲51) | Mature | 58 | active | 1mo ago | 3.2y | 2 |
+| [pgvector/pgvector](https://github.com/pgvector/pgvector) | Vector & graph stores | C | NOASSERTION | 24,014 (▲60) | Classic | 65 | very active | 1d ago | 5.6y | 2 |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | Memory evaluation | Java | Apache-2.0 | 23,608 (▲29) | Classic | 99 | very active | 0d ago | 3.6y | 25 |
+| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Meeting & transcript capture | Rust | NOASSERTION | 22,754 (▲56) | Mature | 80 | very active | 1d ago | 2.5y | 4 |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | Chat & workspace connectors | TypeScript | MIT | 19,981 (▲23) | Mature | 90 | very active | 0d ago | 2.4y | 10 |
+| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | Vector-first memory | Python | NOASSERTION | 18,493 (▲288) | Declining | 53 | slowing | 2mo ago | 1.4y | 1 |
+| [memvid/memvid](https://github.com/memvid/memvid) | Vector-first memory | Rust | Apache-2.0 | 17,461 (▲3) | Declining | 41 | slowing | 5mo ago | 1.5y | 0 |
+| [weaviate/weaviate](https://github.com/weaviate/weaviate) | Vector & graph stores | Go | NOASSERTION | 16,994 (▲8) | Classic | 83 | very active | 1d ago | 10.7y | 6 |
+| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Graph-native memory | Python | MIT | 15,030 (▲55) | Hot | 99 | very active | 2d ago | 1.5y | 37 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | Vector & graph stores | Rust | Apache-2.0 | 12,077 (▲26) | Classic | 87 | very active | 0d ago | 3.8y | 25 |
+| [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) | Extraction & ontology | Rust | Apache-2.0 | 12,039 (▲29) | Hot | 83 | very active | 1d ago | 1.8y | 15 |
+| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | Vector & graph stores | Rust | NOASSERTION | 10,590 (▲7) | Classic | 77 | very active | 0d ago | 3.4y | 5 |
+| [plastic-labs/honcho](https://github.com/plastic-labs/honcho) | Vector-first memory | Python | AGPL-3.0 | 8,473 (▲57) | Classic | 87 | very active | 1d ago | 3.3y | 8 |
+| [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | Vector & graph stores | Rust | Apache-2.0 | 6,368 (▲22) | Mature | 80 | very active | 1d ago | 2.1y | 5 |
+| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Graph-native memory | Python | Apache-2.0 | 3,541 (▲25) | Mature | 66 | very active | 0d ago | 2.4y | 16 |
+| [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | Extraction & ontology | Rust | MIT | 3,235 (▲39) | Hot | 79 | very active | 1d ago | 9mo | 6 |
+| [MemMachine/MemMachine](https://github.com/MemMachine/MemMachine) | Graph-native memory | Python | Apache-2.0 | 3,103 (▲2) | Hot | 73 | very active | 1d ago | 1.3y | 13 |
+| [Vexa-ai/vexa](https://github.com/Vexa-ai/vexa) | Meeting & transcript capture | Python | Apache-2.0 | 3,079 (▲20) | Mature | 64 | active | 0d ago | 1.8y | 1 |
+| [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | Vector-first memory | Python | MIT | 3,045 (▲31) | Hot | 80 | very active | 2d ago | 10mo | 25 |
+| [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) | Extraction & ontology | Python | Apache-2.0 | 1,047 (▲3) | Mature | 75 | very active | 2d ago | 2.9y | 8 |
+| [cyrusagents/cyrus](https://github.com/cyrusagents/cyrus) | Chat & workspace connectors | TypeScript | Apache-2.0 | 934 (▲5) | Hot | 72 | very active | 0d ago | 1.6y | 10 |
+| [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Graph-native memory | JavaScript | MIT | 887 (▲1) | Declining | 33 | stale | 6mo ago | 2.0y | 0 |
 | [HKUDS/MGP](https://github.com/HKUDS/MGP) | Graph-native memory | Python | MIT | 66 (▲1) | Declining | 20 | slowing | 4mo ago | 8mo | 0 |
 
 ## Primitive coverage matrix
@@ -344,16 +344,15 @@ _Thin, and general-purpose rather than memory-specific. The category's weakest l
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 37 tools span **15 of the graph's 47 communities** — a wide spread for one report, which is itself the finding: 'agent memory' is not one community in your stars, it is a theme cutting across several.
+**Community clustering.** These 37 tools span **15 of the graph's 44 communities** — a wide spread for one report, which is itself the finding: 'agent memory' is not one community in your stars, it is a theme cutting across several.
 
-- **Community 21** (8): `memvid/memvid`, `qdrant/qdrant`, `milvus-io/milvus`, `weaviate/weaviate`, `pgvector/pgvector`, `lancedb/lancedb`, `fabio-rovai/open-ontologies`, `Vexa-ai/vexa`
-- **Community 6** (5): `MemMachine/MemMachine`, `mem0ai/mem0`, `MemoriLabs/Memori`, `zilliztech/memsearch`, `cyrusagents/cyrus`
-- **Community 16** (4): `MemPalace/mempalace`, `letta-ai/letta`, `hindsightai/hindsight`, `TencentCloud/TencentDB-Agent-Memory`
-- **Community 0** (3): `topoteretes/cognee`, `promptfoo/promptfoo`, `comet-ml/opik`
-- **Community 9** (3): `trustgraph-ai/trustgraph`, `semantica-agi/semantica`, `cocoindex-io/cocoindex`
-- **Community 10** (3): `FalkorDB/FalkorDB`, `HelixDB/helix-db`, `FalkorDB/GraphRAG-SDK`
-- **Community 20** (2): `HKUDS/MGP`, `HKUDS/LightRAG`
-- **Community 7** (2): `nanocoai/nanoclaw`, `screenpipe/screenpipe`
+- **Community 24** (8): `memvid/memvid`, `qdrant/qdrant`, `milvus-io/milvus`, `weaviate/weaviate`, `pgvector/pgvector`, `lancedb/lancedb`, `fabio-rovai/open-ontologies`, `Vexa-ai/vexa`
+- **Community 2** (6): `topoteretes/cognee`, `MemMachine/MemMachine`, `mem0ai/mem0`, `MemoriLabs/Memori`, `zilliztech/memsearch`, `cyrusagents/cyrus`
+- **Community 18** (5): `MemPalace/mempalace`, `letta-ai/letta`, `TencentCloud/TencentDB-Agent-Memory`, `promptfoo/promptfoo`, `comet-ml/opik`
+- **Community 32** (3): `trustgraph-ai/trustgraph`, `semantica-agi/semantica`, `cocoindex-io/cocoindex`
+- **Community 12** (3): `FalkorDB/FalkorDB`, `HelixDB/helix-db`, `FalkorDB/GraphRAG-SDK`
+- **Community 23** (2): `HKUDS/MGP`, `HKUDS/LightRAG`
+- **Community 9** (2): `nanocoai/nanoclaw`, `screenpipe/screenpipe`
 
 **Centrality (PageRank in the full 3,113-repo graph)** — the most hub-like memory tools in your ecosystem:
 

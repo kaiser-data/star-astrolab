@@ -1,8 +1,8 @@
 # Learning AI Engineering — Courses, From-Scratch Repos & Learning Paths
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/learning_ai_engineering.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/learning_ai_engineering.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/learning-ai-engineering-top-tools.svg)
 
@@ -40,41 +40,41 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Repo | Stage | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Building with LLMs | Jupyter Notebook | MIT | 125,280 (▲485) | Classic | 65 | very active | 1d ago | 3.5y | 3 |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | How LLMs work, from scratch | Jupyter Notebook | NOASSERTION | 109,897 (▲385) | Classic | 64 | very active | 2d ago | 3.4y | 14 |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ML & deep-learning foundations | Jupyter Notebook | MIT | 92,760 (▲146) | Classic | 65 | very active | 0d ago | 5.8y | 10 |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | Agents | Python | NOASSERTION | 89,812 (▲1,081) | Hot | 66 | very active | 6d ago | 1.3y | 23 |
-| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | How LLMs work, from scratch | — | Apache-2.0 | 85,677 (▲223) | Declining | 7 | stale | 10mo ago | 3.5y | 0 |
-| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Building with LLMs | Python | MIT | 83,101 (▲1,580) | Hot | 84 | very active | 0d ago | 8mo | 8 |
-| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Agents | Jupyter Notebook | MIT | 82,993 (▲1,305) | Mature | 65 | very active | 1d ago | 2.0y | 5 |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Agents | Python | MIT | 81,611 (▲323) | Mature | 71 | active | 27d ago | 1.5y | 18 |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Building with LLMs | MDX | MIT | 80,725 (▲178) | Declining | 10 | stale | 9mo ago | 4.0y | 0 |
-| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | Building with LLMs | Jupyter Notebook | MIT | 77,819 (▲189) | Classic | 72 | very active | 1d ago | 4.8y | 20 |
-| [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | ML & deep-learning foundations | Jupyter Notebook | MIT | 71,760 (▲217) | Classic | 63 | very active | 0d ago | 5.8y | 10 |
-| [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | ML & deep-learning foundations | Python | MIT | 67,854 (▲34) | Mature | 45 | active | 1mo ago | 6.3y | 2 |
-| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | How LLMs work, from scratch | Python | MIT | 65,540 (▲216) | Abandoned | 3 | stale | 1.1y ago | 4.0y | 0 |
-| [karpathy/nanochat](https://github.com/karpathy/nanochat) | How LLMs work, from scratch | Python | MIT | 61,283 (▲208) | Declining | 30 | slowing | 3mo ago | 1.2y | 0 |
-| [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) | ML & deep-learning foundations | Jupyter Notebook | MIT | 50,581 (▲30) | Abandoned | 4 | stale | 2.5y ago | 10.3y | 0 |
-| [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Production, MLOps & systems | Jupyter Notebook | MIT | 50,416 (▲77) | Declining | 16 | stale | 9mo ago | 8.1y | 0 |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Working with coding agents | Python | MIT | 47,998 (▲191) | Hot | 72 | very active | 0d ago | 1.1y | 9 |
-| [DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) | Production, MLOps & systems | Jupyter Notebook | — | 47,404 (▲176) | Classic | 58 | very active | 1d ago | 5.1y | 3 |
-| [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | Building with LLMs | Jupyter Notebook | MIT | 42,373 (▲78) | Mature | 45 | active | 1mo ago | 2.1y | 3 |
-| [huggingface/agents-course](https://github.com/huggingface/agents-course) | Agents | MDX | Apache-2.0 | 36,336 (▲462) | Mature | 45 | active | 12d ago | 1.9y | 4 |
-| [karpathy/llm.c](https://github.com/karpathy/llm.c) | How LLMs work, from scratch | Cuda | MIT | 31,692 (▲82) | Abandoned | 4 | stale | 1.5y ago | 2.7y | 0 |
-| [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | Building with LLMs | Jupyter Notebook | NOASSERTION | 30,728 (▲77) | Mature | 56 | active | 1mo ago | 2.4y | 1 |
-| [HandsOnLLM/Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) | How LLMs work, from scratch | Jupyter Notebook | Apache-2.0 | 30,654 (▲93) | Declining | 17 | stale | 7mo ago | 2.5y | 0 |
-| [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | Production, MLOps & systems | Python | NOASSERTION | 30,457 (▲71) | Classic | 80 | very active | 0d ago | 3.3y | 3 |
-| [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | ML & deep-learning foundations | Jupyter Notebook | MIT | 26,379 (▲217) | Abandoned | 3 | stale | 2.3y ago | 4.3y | 0 |
-| [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | Agents | Jupyter Notebook | NOASSERTION | 25,262 (▲61) | Mature | 54 | very active | 19d ago | 2.3y | 1 |
-| [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | Production, MLOps & systems | Jupyter Notebook | NOASSERTION | 22,067 (▲83) | Mature | 56 | very active | 27d ago | 1.5y | 1 |
-| [karpathy/micrograd](https://github.com/karpathy/micrograd) | ML & deep-learning foundations | Jupyter Notebook | MIT | 19,358 (▲108) | Mature | 22 | slowing | 4mo ago | 6.7y | 0 |
-| [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | Production, MLOps & systems | Jupyter Notebook | — | 15,651 (▲22) | Mature | 54 | active | 3d ago | 5.1y | 1 |
-| [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) | How LLMs work, from scratch | Python | MIT | 13,425 (▲47) | Mature | 63 | very active | 27d ago | 1.9y | 2 |
-| [karpathy/minbpe](https://github.com/karpathy/minbpe) | How LLMs work, from scratch | Python | MIT | 11,131 (▲24) | Abandoned | 3 | stale | 2.4y ago | 2.8y | 0 |
-| [DataTalksClub/llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) | Building with LLMs | Jupyter Notebook | — | 7,885 (▲62) | Mature | 53 | very active | 2d ago | 2.7y | 2 |
-| [karpathy/build-nanogpt](https://github.com/karpathy/build-nanogpt) | How LLMs work, from scratch | Python | — | 5,687 (▲16) | Abandoned | 3 | stale | 2.3y ago | 2.5y | 0 |
-| [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) | Agents | Jupyter Notebook | MIT | 4,791 (▲10) | Hot | 60 | very active | 27d ago | 1.2y | 4 |
-| [zebbern/claude-code-guide](https://github.com/zebbern/claude-code-guide) | Working with coding agents | Python | MIT | 4,743 (▲9) | Mature | 56 | very active | 1d ago | 1.5y | 2 |
+| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Building with LLMs | Jupyter Notebook | MIT | 125,280 (▲257) | Classic | 65 | very active | 1d ago | 3.5y | 3 |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | How LLMs work, from scratch | Jupyter Notebook | NOASSERTION | 109,897 (▲221) | Classic | 64 | very active | 2d ago | 3.4y | 14 |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ML & deep-learning foundations | Jupyter Notebook | MIT | 92,760 (▲98) | Classic | 65 | very active | 0d ago | 5.8y | 10 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | Agents | Python | NOASSERTION | 89,812 (▲625) | Hot | 66 | very active | 6d ago | 1.3y | 23 |
+| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | How LLMs work, from scratch | — | Apache-2.0 | 85,677 (▲95) | Declining | 7 | stale | 10mo ago | 3.5y | 0 |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Building with LLMs | Python | MIT | 83,101 (▲1,075) | Hot | 84 | very active | 0d ago | 8mo | 8 |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Agents | Jupyter Notebook | MIT | 82,993 (▲639) | Mature | 65 | very active | 1d ago | 2.0y | 5 |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Agents | Python | MIT | 81,611 (▲210) | Mature | 71 | active | 27d ago | 1.5y | 18 |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Building with LLMs | MDX | MIT | 80,725 (▲97) | Declining | 10 | stale | 9mo ago | 4.0y | 0 |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | Building with LLMs | Jupyter Notebook | MIT | 77,819 (▲105) | Classic | 72 | very active | 1d ago | 4.8y | 20 |
+| [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | ML & deep-learning foundations | Jupyter Notebook | MIT | 71,760 (▲113) | Classic | 63 | very active | 0d ago | 5.8y | 10 |
+| [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | ML & deep-learning foundations | Python | MIT | 67,854 (▲15) | Mature | 45 | active | 1mo ago | 6.3y | 2 |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | How LLMs work, from scratch | Python | MIT | 65,540 (▲122) | Abandoned | 3 | stale | 1.1y ago | 4.0y | 0 |
+| [karpathy/nanochat](https://github.com/karpathy/nanochat) | How LLMs work, from scratch | Python | MIT | 61,283 (▲118) | Declining | 30 | slowing | 3mo ago | 1.2y | 0 |
+| [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) | ML & deep-learning foundations | Jupyter Notebook | MIT | 50,581 (▲24) | Abandoned | 4 | stale | 2.5y ago | 10.3y | 0 |
+| [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Production, MLOps & systems | Jupyter Notebook | MIT | 50,416 (▲46) | Declining | 16 | stale | 9mo ago | 8.1y | 0 |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | Working with coding agents | Python | MIT | 47,998 (▲84) | Hot | 72 | very active | 0d ago | 1.1y | 9 |
+| [DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) | Production, MLOps & systems | Jupyter Notebook | — | 47,404 (▲78) | Classic | 58 | very active | 1d ago | 5.1y | 3 |
+| [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | Building with LLMs | Jupyter Notebook | MIT | 42,373 (▲57) | Mature | 45 | active | 1mo ago | 2.1y | 3 |
+| [huggingface/agents-course](https://github.com/huggingface/agents-course) | Agents | MDX | Apache-2.0 | 36,336 (▲309) | Mature | 45 | active | 12d ago | 1.9y | 4 |
+| [karpathy/llm.c](https://github.com/karpathy/llm.c) | How LLMs work, from scratch | Cuda | MIT | 31,692 (▲54) | Abandoned | 4 | stale | 1.5y ago | 2.7y | 0 |
+| [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | Building with LLMs | Jupyter Notebook | NOASSERTION | 30,728 (▲50) | Mature | 56 | active | 1mo ago | 2.4y | 1 |
+| [HandsOnLLM/Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) | How LLMs work, from scratch | Jupyter Notebook | Apache-2.0 | 30,654 (▲50) | Declining | 17 | stale | 7mo ago | 2.5y | 0 |
+| [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | Production, MLOps & systems | Python | NOASSERTION | 30,457 (▲45) | Classic | 80 | very active | 0d ago | 3.3y | 3 |
+| [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | ML & deep-learning foundations | Jupyter Notebook | MIT | 26,379 (▲157) | Abandoned | 3 | stale | 2.3y ago | 4.3y | 0 |
+| [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | Agents | Jupyter Notebook | NOASSERTION | 25,262 (▲30) | Mature | 54 | very active | 19d ago | 2.3y | 1 |
+| [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | Production, MLOps & systems | Jupyter Notebook | NOASSERTION | 22,067 (▲68) | Mature | 56 | very active | 27d ago | 1.5y | 1 |
+| [karpathy/micrograd](https://github.com/karpathy/micrograd) | ML & deep-learning foundations | Jupyter Notebook | MIT | 19,358 (▲60) | Mature | 22 | slowing | 4mo ago | 6.7y | 0 |
+| [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | Production, MLOps & systems | Jupyter Notebook | — | 15,651 (▲11) | Mature | 54 | active | 3d ago | 5.1y | 1 |
+| [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) | How LLMs work, from scratch | Python | MIT | 13,425 (▲30) | Mature | 63 | very active | 27d ago | 1.9y | 2 |
+| [karpathy/minbpe](https://github.com/karpathy/minbpe) | How LLMs work, from scratch | Python | MIT | 11,131 (▲17) | Abandoned | 3 | stale | 2.4y ago | 2.8y | 0 |
+| [DataTalksClub/llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) | Building with LLMs | Jupyter Notebook | — | 7,885 (▲34) | Mature | 53 | very active | 2d ago | 2.7y | 2 |
+| [karpathy/build-nanogpt](https://github.com/karpathy/build-nanogpt) | How LLMs work, from scratch | Python | — | 5,687 (▲13) | Abandoned | 3 | stale | 2.3y ago | 2.5y | 0 |
+| [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) | Agents | Jupyter Notebook | MIT | 4,791 (▲6) | Hot | 60 | very active | 27d ago | 1.2y | 4 |
+| [zebbern/claude-code-guide](https://github.com/zebbern/claude-code-guide) | Working with coding agents | Python | MIT | 4,743 (▲5) | Mature | 56 | very active | 1d ago | 1.5y | 2 |
 
 ## Learning paths: where to start for which goal
 
@@ -250,13 +250,14 @@ Four small repos by Andrej Karpathy take you from one derivative to a model you 
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 35 repos span **11 of the graph's 47 communities**.
+**Community clustering.** These 35 repos span **13 of the graph's 44 communities**.
 
-- **Community 6** (8): `FareedKhan-dev/train-llm-from-scratch`, `mlabonne/llm-course`, `HandsOnLLM/Hands-On-Large-Language-Models`, `dair-ai/Prompt-Engineering-Guide`, `datawhalechina/hello-agents`, `FareedKhan-dev/all-agentic-architectures`, `shareAI-lab/learn-claude-code`, `luongnv89/claude-howto`
-- **Community 46** (7): `karpathy/micrograd`, `karpathy/nn-zero-to-hero`, `karpathy/build-nanogpt`, `karpathy/nanoGPT`, `karpathy/minbpe`, `karpathy/llm.c`, `karpathy/nanochat`
-- **Community 14** (7): `labmlai/annotated_deep_learning_paper_implementations`, `rasbt/LLMs-from-scratch`, `patchy631/ai-engineering-hub`, `DataTalksClub/llm-zoomcamp`, `GokuMohandas/Made-With-ML`, `DataTalksClub/mlops-zoomcamp`, `DataTalksClub/data-engineering-zoomcamp`
-- **Community 2** (4): `microsoft/AI-For-Beginners`, `microsoft/ML-For-Beginners`, `microsoft/generative-ai-for-beginners`, `microsoft/ai-agents-for-beginners`
-- **Community 21** (3): `NirDiamant/RAG_Techniques`, `NirDiamant/GenAI_Agents`, `NirDiamant/agents-towards-production`
+- **Community 43** (7): `karpathy/micrograd`, `karpathy/nn-zero-to-hero`, `karpathy/build-nanogpt`, `karpathy/nanoGPT`, `karpathy/minbpe`, `karpathy/llm.c`, `karpathy/nanochat`
+- **Community 16** (7): `labmlai/annotated_deep_learning_paper_implementations`, `rasbt/LLMs-from-scratch`, `patchy631/ai-engineering-hub`, `DataTalksClub/llm-zoomcamp`, `GokuMohandas/Made-With-ML`, `DataTalksClub/mlops-zoomcamp`, `DataTalksClub/data-engineering-zoomcamp`
+- **Community 3** (4): `microsoft/AI-For-Beginners`, `microsoft/ML-For-Beginners`, `microsoft/generative-ai-for-beginners`, `microsoft/ai-agents-for-beginners`
+- **Community 7** (4): `FareedKhan-dev/train-llm-from-scratch`, `mlabonne/llm-course`, `HandsOnLLM/Hands-On-Large-Language-Models`, `FareedKhan-dev/all-agentic-architectures`
+- **Community 24** (3): `NirDiamant/RAG_Techniques`, `NirDiamant/GenAI_Agents`, `NirDiamant/agents-towards-production`
+- **Community 8** (3): `datawhalechina/hello-agents`, `shareAI-lab/learn-claude-code`, `luongnv89/claude-howto`
 
 **Centrality (PageRank in the full 3,113-repo graph):**
 

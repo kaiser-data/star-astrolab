@@ -1,8 +1,8 @@
 # Trending Now — What's Actually Moving in Your Stars
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/trending_now.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/trending_now.py` (regenerate any time — no API cost).
 
 ![Biggest star gains (7d)](assets/trending-now-top-tools.svg)
 
@@ -13,10 +13,10 @@
 
 - **This is the only report here that measures *change* rather than describing a landscape.** Every other report curates a taxonomy and renders it against the current vintage; this one diffs archived snapshots to show what actually moved.
 - **Window**: `2026-12-05` → `2026-12-12` (**7 days**), covering the **3,006 repos** present in both snapshots. Long-run comparisons use `2026-06-11` → `2026-12-12` (**184 days**).
-  - The immediately preceding snapshot (`2026-12-06`) is only 6 days before this one — too short to separate signal from noise — so the baseline was widened to the newest snapshot at least 7 days back.
+  - The immediately preceding snapshot (`2026-12-07`) is only 5 days before this one — too short to separate signal from noise — so the baseline was widened to the newest snapshot at least 7 days back.
 - **2,250 repos gained stars** in the recent window, adding **474,464★** between them.
-- **71 repos are new to the dataset** since the last refresh (`2026-12-06`) — newly starred, so they have no baseline to diff and are listed separately.
-- **9 repos left the dataset** since `2026-12-06` (archived, renamed or unstarred) — see *Cooling off*.
+- **44 repos are new to the dataset** since the last refresh (`2026-12-07`) — newly starred, so they have no baseline to diff and are listed separately.
+- **5 repos left the dataset** since `2026-12-07` (archived, renamed or unstarred) — see *Cooling off*.
 - **Measured, not estimated.** `classified.json` carries a `momentum` field, but it is a lifetime-stars/day proxy (its own source comment calls it "a serviceable proxy"). Everything below is observed snapshot-to-snapshot movement over a known number of days.
 
 ## How to read this
@@ -269,28 +269,25 @@ _If an agent writes the code, the leverage moves upstream to the spec and the de
 - **[nexu-io/open-design](https://github.com/nexu-io/open-design)** · 112,065★ · +1,182★ in 7d  
   The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
-## New entrants — newly starred since the last refresh (`2026-12-06`)
+## New entrants — newly starred since the last refresh (`2026-12-07`)
 
 These joined the dataset during this window, so they have no baseline to diff. They are what *you* just found interesting, which is its own kind of trend signal.
 
 | Repo | Stars | Lang | Lifecycle | What it is |
 |---|---|---|---|---|
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 199,218 | Go | Classic | A curated list of awesome Go frameworks, libraries and software |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 126,453 | Python | Hot | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, … |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 98,106 | TypeScript | Hot | The best way to control Claude Code, Codex and more from any computer or phone |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,790 | Kotlin | Classic | The Kotlin Programming Language. |
 | [meta/astryx](https://github.com/meta/astryx) | 36,081 | TypeScript | Hot | An open source design system that's fully customizable and agent ready |
 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 35,752 | C# | Hot | Free, open-source file converter. Convert 300+ formats offline by drag & drop — imag… |
 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | 31,565 | TypeScript | Mature | Composio powers 1000+ toolkits, tool search, context management, authentication, and… |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 19,449 | Rust | Hot | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to h… |
 | [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | 19,022 | TypeScript | Hot | Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemin… |
 | [libracoder/kiri](https://github.com/libracoder/kiri) | 17,602 | Rust | Hot | Small, fast containers on macOS, Windows and Linux, plus free public links to share … |
 | [nightly-labs/openbot](https://github.com/nightly-labs/openbot) | 16,506 | TypeScript | Hot | A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and … |
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 14,614 | TypeScript | Hot | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML edit… |
-| [retejs/rete](https://github.com/retejs/rete) | 12,337 | TypeScript | Mature | JavaScript framework for visual programming |
 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 10,923 | Python | Hot | The bitter lesson, applied to agent harnesses: preset workflows help weaker models b… |
 | [flowsint/flowsint](https://github.com/flowsint/flowsint) | 10,343 | TypeScript | Hot | A modern platform for visual, flexible, and extensible graph-based investigations. F… |
 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10,163 | Python | Hot | Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod alm… |
-| [chenyme/grok2api](https://github.com/chenyme/grok2api) | 7,931 | Go | Hot | Multi-account API gateway for Grok Build, Grok Web, and Grok Console |
 | [n8n-io/nod](https://github.com/n8n-io/nod) | 7,469 | TypeScript | Hot | Open source personal agent with its own computer. It chases invoices, preps your cal… |
 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 6,423 | C++ | Hot | Local inference engine optimized for NVIDIA Blackwell |
 | [dograh-hq/dograh](https://github.com/dograh-hq/dograh) | 6,396 | Python | Hot | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, … |
@@ -298,24 +295,27 @@ These joined the dataset during this window, so they have no baseline to diff. T
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 5,471 | Python | Hot | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and del… |
 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | 4,840 | TypeScript | Rising | Isometric line figures that answer the pointer. For React and for anything with a DO… |
 | [build123d/build123d](https://github.com/build123d/build123d) | 4,088 | Python | Classic | A python CAD programming library |
-| [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3,932 | Rust | Hot | A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents… |
 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 3,708 | JavaScript | Hot | Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and… |
 | [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) | 3,686 | Rust | Hot | Semantic version control => entity-level diffs, blame, and impact analysis on top of… |
-| [nanocurrency/nano-node](https://github.com/nanocurrency/nano-node) | 3,529 | C++ | Mature | Nano is digital currency. Its ticker is: XNO and its currency symbol is: Ӿ |
-| [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) | 3,204 | Rust | Rising | winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in … |
-| [joye61/pic-smaller](https://github.com/joye61/pic-smaller) | 2,906 | TypeScript | Mature | Pic Smaller – Compress JPEG, PNG, WEBP, AVIF, SVG and GIF images intelligently |
-| [amap-cvlab/ABot-World](https://github.com/amap-cvlab/ABot-World) | 2,666 | Python | Rising | Reliable Physical Intelligence via Scaling |
-| [fastapi-practices/fastapi-best-architecture](https://github.com/fastapi-practices/fastapi-best-architecture) | 2,638 | Python | Classic | Enterprise-level backend architecture solution with fastapi、sqlalchemy,、celery、pydan… |
 | [ibm-opensource/AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench) | 2,584 | Python | Hot | AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orches… |
 | [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2,319 | HTML | Rising | Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with… |
-| [laravel/go](https://github.com/laravel/go) | 2,114 | TypeScript | Hot | Laravel Go is a full-stack web framework for ambitious applications. |
 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | 2,043 | Rust | Rising | Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a s… |
-| [DEEIX-AI/DEEIX-Chat](https://github.com/DEEIX-AI/DEEIX-Chat) | 1,659 | Go | Hot | An enterprise AI workspace for model routing, multimodal chat, files, tools, billing… |
 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | 1,437 | — | Rising | AI assistant and MCP bridge for Blender: chat with a local or cloud model that build… |
 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 1,370 | Rust | Hot | Blender MCP, in Rust. 20x faster tool calls. |
 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 1,214 | Python | Rising | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than t… |
 | [lasgroup/SDPO](https://github.com/lasgroup/SDPO) | 1,168 | Python | Declining | Reinforcement Learning via Self-Distillation (SDPO) |
-| _…and 31 more_ | | | | |
+| [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents) | 1,087 | — | Rising | Curated list of LLM-driven trading agents, MCP servers, and agent skills for market … |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 1,057 | Rust | Hot | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into… |
+| [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | 1,053 | — | Declining | Open Factory Spec is an open, declarative specification for building software factor… |
+| [fluree/db](https://github.com/fluree/db) | 569 | Rust | Classic | Fluree database library |
+| [JetBrains/youtrackdb](https://github.com/JetBrains/youtrackdb) | 445 | Java | Mature | YouTrackDB is a general-use object-oriented graph database with storage format nativ… |
+| [xemantic/claudine](https://github.com/xemantic/claudine) | 181 | Kotlin | Mature | The older sister of Claude Code - useful for learning harness engineering |
+| [chainguard-forks/ingress-nginx](https://github.com/chainguard-forks/ingress-nginx) | 146 | Go | Hot | Ingress NGINX Controller for Kubernetes |
+| [tracebit-com/awesome-deception](https://github.com/tracebit-com/awesome-deception) | 135 | — | Rising | An awesome collection of articles, papers, conferences, guides, and tools relating t… |
+| [chainguard-forks/minio](https://github.com/chainguard-forks/minio) | 32 | Go | Rising | MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPL… |
+| [xemantic/golem-xiv](https://github.com/xemantic/golem-xiv) | 26 | Kotlin | Declining | Autonomous metacognitive AI system with semantic memory and self-directed research |
+| [SalesforceAIResearch/CaOPD](https://github.com/SalesforceAIResearch/CaOPD) | 19 | Python | Declining | CaOPD: Calibration-Aware On-Policy Distillation |
+| _…and 4 more_ | | | | |
 
 ## Cooling off
 
@@ -339,21 +339,20 @@ Deceleration, not decline. These averaged ≥1★/day across the 184-day long wi
 | [Memento-Teams/Memento](https://github.com/Memento-Teams/Memento) | 1.4 | -0.1 | **-10%** of prior pace | 1.2y ago | Abandoned |
 | [visenger/awesome-mlops](https://github.com/visenger/awesome-mlops) | 2.0 | -0.1 | **-7%** of prior pace | 2.1y ago | Abandoned |
 
-**Left the dataset since `2026-12-06`** (9: archived upstream, renamed or unstarred): `IBM/AssetOpsBench`, `NVIDIA/NeMo-Agent-Toolkit`, `RightNow-AI/openfang`, `RightNow-AI/picolm`, `RightNow-AI/qwen3.5-triton`, `aws-samples/aws-machine-learning-university-accelerated-nlp`, `gumyr/build123d`, `reconurge/flowsint`, `wrong-nebula/forma`
+**Left the dataset since `2026-12-07`** (5: archived upstream, renamed or unstarred): `IBM/AssetOpsBench`, `NVIDIA/NeMo-Agent-Toolkit`, `aws-samples/aws-machine-learning-university-accelerated-nlp`, `gumyr/build123d`, `reconurge/flowsint`
 
 ## Graph analysis — where the movement clusters
 
-**Community clustering.** The top 40 risers span **18 of the graph's 47 communities** — the more concentrated they are, the more this looks like one trend rather than broad drift.
+**Community clustering.** The top 40 risers span **19 of the graph's 44 communities** — the more concentrated they are, the more this looks like one trend rather than broad drift.
 
-- **Community 1** (7): `nextlevelbuilder/ui-ux-pro-max-skill`, `debpalash/VoiceStudio`, `heygen-com/hyperframes`, `lemomo-ai/lemo-opuscar`, `tashfeenahmed/freellmapi`, `NousResearch/hermes-agent`, `amosblomqvist/learnharness`
-- **Community 3** (6): `stablyai/orca`, `DietrichGebert/ponytail`, `affaan-m/ECC`, `tt-a1i/archify`, `cathrynlavery/diagram-design`, `JuneYaooo/rea-video`
-- **Community 17** (4): `magnitudedev/magnitude`, `mattpocock/skills`, `pbakaus/impeccable`, `mksglu/context-mode`
+- **Community 4** (10): `stablyai/orca`, `DietrichGebert/ponytail`, `affaan-m/ECC`, `tt-a1i/archify`, `debpalash/VoiceStudio`, `heygen-com/hyperframes`, `lemomo-ai/lemo-opuscar`, `cathrynlavery/diagram-design`, `amosblomqvist/learnharness`, `JuneYaooo/rea-video`
+- **Community 19** (4): `magnitudedev/magnitude`, `mattpocock/skills`, `pbakaus/impeccable`, `mksglu/context-mode`
 - **Community 0** (3): `morluto/rea`, `andrewyng/openworker`, `erkamyaman/rust-anything`
-- **Community 7** (3): `sindresorhus/awesome`, `Leonxlnx/taste-skill`, `awesome-selfhosted/awesome-selfhosted`
-- **Community 14** (2): `Niko1221/Strata`, `Nutlope/hallmark`
-- **Community 16** (2): `hindsightai/hindsight`, `Infisical/infisical`
-- **Community 21** (2): `Graphify-Labs/graphify`, `xerj-org/xerj`
-- **Community 13** (2): `janestreet/agent_skills`, `ChromeDevTools/chrome-devtools-mcp`
+- **Community 2** (3): `nextlevelbuilder/ui-ux-pro-max-skill`, `tashfeenahmed/freellmapi`, `NousResearch/hermes-agent`
+- **Community 9** (3): `sindresorhus/awesome`, `Leonxlnx/taste-skill`, `awesome-selfhosted/awesome-selfhosted`
+- **Community 16** (2): `Niko1221/Strata`, `Nutlope/hallmark`
+- **Community 24** (2): `Graphify-Labs/graphify`, `xerj-org/xerj`
+- **Community 15** (2): `janestreet/agent_skills`, `ChromeDevTools/chrome-devtools-mcp`
 
 **Direct links between risers** (similarity edges where both endpoints are climbing) — co-movement suggests a shared driver:
 
@@ -379,7 +378,7 @@ Deceleration, not decline. These averaged ≥1★/day across the 184-day long wi
 ## Methodology & caveats
 
 - **Source**: `data/snapshots/*.json` diffed against `data/classified.json` + `public/data/graph.json`. No external calls; fully reproducible.
-- **Snapshots available**: 2026-06-11, 2026-07-13, 2026-07-19, 2026-07-20, 2026-07-27, 2026-08-07, 2026-08-11, 2026-08-28, 2026-08-29, 2026-08-31, 2026-09-06, 2026-09-07, 2026-09-12, 2026-09-14, 2026-09-21, 2026-09-25, 2026-09-28, 2026-09-29, 2026-10-05, 2026-10-10, 2026-10-11, 2026-10-19, 2026-10-24, 2026-10-26, 2026-11-01, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-22, 2026-11-23, 2026-11-30, 2026-12-05, 2026-12-06, 2026-12-12 (34 vintages). `build_index.py` archives one per refresh, keyed by the dataset's `generatedAt` date.
+- **Snapshots available**: 2026-06-11, 2026-07-13, 2026-07-19, 2026-07-20, 2026-07-27, 2026-08-07, 2026-08-11, 2026-08-28, 2026-08-29, 2026-08-31, 2026-09-06, 2026-09-07, 2026-09-12, 2026-09-14, 2026-09-21, 2026-09-25, 2026-09-28, 2026-09-29, 2026-10-05, 2026-10-10, 2026-10-11, 2026-10-19, 2026-10-24, 2026-10-26, 2026-11-01, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-22, 2026-11-23, 2026-11-30, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-12 (35 vintages). `build_index.py` archives one per refresh, keyed by the dataset's `generatedAt` date.
 - **Windows are uneven.** Snapshots are taken when the data is refreshed, not on a fixed cadence — consecutive vintages here range from 1 day to several weeks apart. The recent window therefore does not always use the immediately preceding snapshot: it uses the newest one at least 7 days back, because a 1-day window amplifies noise far more than it reveals movement. Per-day normalization keeps the boards comparable across refreshes either way.
 - **Star counts are a popularity signal, not a quality one.** A launch post, a conference talk, or a newsletter mention moves stars without anything changing in the code.
 - **Only repos present in both snapshots are diffed.** Newly starred repos appear under *New entrants* with no growth figure; unstarred repos silently drop out.

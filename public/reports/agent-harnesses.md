@@ -1,8 +1,8 @@
 # Agent Harnesses — Six Approaches to Running Autonomous Agents
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/agent_harnesses.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/agent_harnesses.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/agent-harnesses-top-tools.svg)
 
@@ -38,48 +38,48 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Approach | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | Meta-harness over coding agents | Shell | MIT | 336,862 (▲4,622) | Mature | 65 | active | 1d ago | 1.2y | 2 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Meta-harness over coding agents | JavaScript | MIT | 321,820 (▲5,901) | Hot | 79 | very active | 3d ago | 10mo | 5 |
-| [github/spec-kit](https://github.com/github/spec-kit) | Determinism & spec-driven | Python | MIT | 155,340 (▲1,654) | Hot | 89 | very active | 1d ago | 1.3y | 40 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | Harness-as-SDK | TypeScript | MIT | 126,905 (▲1,430) | Hot | 80 | very active | 0d ago | 1.3y | 4 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Autonomous long-horizon | Python | MIT | 86,396 (▲291) | Hot | 89 | very active | 0d ago | 1.6y | 55 |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Meta-harness over coding agents | TypeScript | MIT | 84,181 (▲1,352) | Hot | 79 | very active | 0d ago | 1.5y | 12 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Determinism & spec-driven | TypeScript | MIT | 76,966 (▲609) | Hot | 83 | very active | 0d ago | 1.4y | 10 |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Meta-harness over coding agents | TypeScript | NOASSERTION | 71,499 (▲186) | Mature | 77 | very active | 0d ago | 1.0y | 2 |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | Fleet / parallel orchestration | Go | NOASSERTION | 60,247 (▲1,231) | Hot | 82 | very active | 0d ago | 11mo | 21 |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | Harness-as-SDK | Rust | GPL-3.0 | 43,147 (▲131) | Hot | 79 | very active | 0d ago | 9mo | 5 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Meta-harness over coding agents | TypeScript | MIT | 41,337 (▲149) | Hot | 85 | very active | 0d ago | 11mo | 10 |
-| [trycua/cua](https://github.com/trycua/cua) | Sandbox substrate | Rust | MIT | 35,566 (▲1,545) | Hot | 76 | very active | 0d ago | 1.9y | 8 |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | Harness-as-SDK | Python | MIT | 31,969 (▲189) | Hot | 89 | very active | 0d ago | 1.4y | 12 |
-| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | Fleet / parallel orchestration | Rust | Apache-2.0 | 28,984 (▲78) | Hot | 70 | very active | 8d ago | 1.5y | 7 |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Determinism & spec-driven | Shell | MIT | 28,533 (▲181) | Hot | 79 | very active | 1d ago | 11mo | 13 |
-| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | Determinism & spec-driven | TypeScript | MIT | 25,981 (▲140) | Declining | 24 | slowing | 3mo ago | 1.3y | 0 |
-| [coleam00/Archon](https://github.com/coleam00/Archon) | Meta-harness over coding agents | TypeScript | MIT | 24,105 (▲41) | Hot | 79 | very active | 1d ago | 1.8y | 3 |
-| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Sandbox substrate | Rust | Apache-2.0 | 23,198 (▲55) | Hot | 82 | very active | 0d ago | 9mo | 17 |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Harness-as-SDK | Rust | MIT | 22,535 (▲252) | Rising | 76 | very active | 0d ago | 11mo | 2 |
-| [ai-openshell/openshell](https://github.com/ai-openshell/openshell) | Sandbox substrate | Rust | Apache-2.0 | 22,425 (▲232) | Hot | 92 | very active | 1d ago | 9mo | 29 |
-| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | Autonomous long-horizon | Python | NOASSERTION | 20,106 (▲60) | Mature | 80 | very active | 0d ago | 2.5y | 4 |
-| [gastownhall/gastown](https://github.com/gastownhall/gastown) | Fleet / parallel orchestration | Go | MIT | 19,085 (▲97) | Rising | 63 | active | 29d ago | 12mo | 1 |
-| [emcie-co/parlant](https://github.com/emcie-co/parlant) | Harness-as-SDK | Python | Apache-2.0 | 18,412 (▲47) | Mature | 78 | very active | 18d ago | 2.8y | 3 |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandbox substrate | Go | Apache-2.0 | 18,392 (▲253) | Hot | 78 | very active | 0d ago | 12mo | 20 |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | Fleet / parallel orchestration | TypeScript | Apache-2.0 | 15,794 (▲365) | Hot | 82 | very active | 0d ago | 10mo | 16 |
-| [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) | Fleet / parallel orchestration | TypeScript | AGPL-3.0 | 14,629 (▲2) | Declining | 40 | stale | 6mo ago | 1.0y | 0 |
-| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | Determinism & spec-driven | TypeScript | MIT | 11,912 (▲41) | Hot | 68 | very active | 1d ago | 6mo | 5 |
-| [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) | Meta-harness over coding agents | JavaScript | MIT | 10,575 (▲164) | Hot | 75 | very active | 0d ago | 6mo | 3 |
-| [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | Harness-as-SDK | TypeScript | Apache-2.0 | 9,466 (▲80) | Hot | 97 | very active | 1d ago | 1.6y | 50 |
-| [automazeio/ccpm](https://github.com/automazeio/ccpm) | Fleet / parallel orchestration | Shell | MIT | 8,494 (▲14) | Mature | 47 | active | 1mo ago | 1.3y | 1 |
-| [vercel/eve](https://github.com/vercel/eve) | Harness-as-SDK | TypeScript | Apache-2.0 | 6,258 (▲56) | Hot | 83 | very active | 0d ago | 6mo | 11 |
-| [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm) | Sandbox substrate | Rust | Apache-2.0 | 6,092 (▲197) | Rising | 79 | very active | 2d ago | 7mo | 2 |
-| [dagger/container-use](https://github.com/dagger/container-use) | Fleet / parallel orchestration | Go | Apache-2.0 | 4,116 (▲4) | Declining | 44 | active | 5d ago | 1.6y | 1 |
-| [hexo-ai/sia](https://github.com/hexo-ai/sia) | Autonomous long-horizon | Python | MIT | 2,181 (▲3) | Declining | 24 | slowing | 3mo ago | 8mo | 0 |
-| [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | Sandbox substrate | Go | Apache-2.0 | 1,940 (▲36) | Classic | 88 | very active | 3d ago | 3.3y | 20 |
-| [stakpak/agent](https://github.com/stakpak/agent) | Autonomous long-horizon | Rust | Apache-2.0 | 1,914 (▲14) | Mature | 37 | slowing | 5mo ago | 2.0y | 0 |
+| [obra/superpowers](https://github.com/obra/superpowers) | Meta-harness over coding agents | Shell | MIT | 336,862 (▲2,531) | Mature | 65 | active | 1d ago | 1.2y | 2 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Meta-harness over coding agents | JavaScript | MIT | 321,820 (▲3,646) | Hot | 79 | very active | 3d ago | 10mo | 5 |
+| [github/spec-kit](https://github.com/github/spec-kit) | Determinism & spec-driven | Python | MIT | 155,340 (▲1,014) | Hot | 89 | very active | 1d ago | 1.3y | 40 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | Harness-as-SDK | TypeScript | MIT | 126,905 (▲841) | Hot | 80 | very active | 0d ago | 1.3y | 4 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Autonomous long-horizon | Python | MIT | 86,396 (▲170) | Hot | 89 | very active | 0d ago | 1.6y | 55 |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Meta-harness over coding agents | TypeScript | MIT | 84,181 (▲1,102) | Hot | 79 | very active | 0d ago | 1.5y | 12 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | Determinism & spec-driven | TypeScript | MIT | 76,966 (▲355) | Hot | 83 | very active | 0d ago | 1.4y | 10 |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Meta-harness over coding agents | TypeScript | NOASSERTION | 71,499 (▲145) | Mature | 77 | very active | 0d ago | 1.0y | 2 |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | Fleet / parallel orchestration | Go | NOASSERTION | 60,247 (▲816) | Hot | 82 | very active | 0d ago | 11mo | 21 |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | Harness-as-SDK | Rust | GPL-3.0 | 43,147 (▲83) | Hot | 79 | very active | 0d ago | 9mo | 5 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Meta-harness over coding agents | TypeScript | MIT | 41,337 (▲93) | Hot | 85 | very active | 0d ago | 11mo | 10 |
+| [trycua/cua](https://github.com/trycua/cua) | Sandbox substrate | Rust | MIT | 35,566 (▲682) | Hot | 76 | very active | 0d ago | 1.9y | 8 |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | Harness-as-SDK | Python | MIT | 31,969 (▲120) | Hot | 89 | very active | 0d ago | 1.4y | 12 |
+| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | Fleet / parallel orchestration | Rust | Apache-2.0 | 28,984 (▲51) | Hot | 70 | very active | 8d ago | 1.5y | 7 |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Determinism & spec-driven | Shell | MIT | 28,533 (▲112) | Hot | 79 | very active | 1d ago | 11mo | 13 |
+| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | Determinism & spec-driven | TypeScript | MIT | 25,981 (▲85) | Declining | 24 | slowing | 3mo ago | 1.3y | 0 |
+| [coleam00/Archon](https://github.com/coleam00/Archon) | Meta-harness over coding agents | TypeScript | MIT | 24,105 (▲25) | Hot | 79 | very active | 1d ago | 1.8y | 3 |
+| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Sandbox substrate | Rust | Apache-2.0 | 23,198 (▲37) | Hot | 82 | very active | 0d ago | 9mo | 17 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Harness-as-SDK | Rust | MIT | 22,535 (▲160) | Rising | 76 | very active | 0d ago | 11mo | 2 |
+| [ai-openshell/openshell](https://github.com/ai-openshell/openshell) | Sandbox substrate | Rust | Apache-2.0 | 22,425 (▲120) | Hot | 92 | very active | 1d ago | 9mo | 29 |
+| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | Autonomous long-horizon | Python | NOASSERTION | 20,106 (▲29) | Mature | 80 | very active | 0d ago | 2.5y | 4 |
+| [gastownhall/gastown](https://github.com/gastownhall/gastown) | Fleet / parallel orchestration | Go | MIT | 19,085 (▲64) | Rising | 63 | active | 29d ago | 12mo | 1 |
+| [emcie-co/parlant](https://github.com/emcie-co/parlant) | Harness-as-SDK | Python | Apache-2.0 | 18,412 (▲31) | Mature | 78 | very active | 18d ago | 2.8y | 3 |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandbox substrate | Go | Apache-2.0 | 18,392 (▲173) | Hot | 78 | very active | 0d ago | 12mo | 20 |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | Fleet / parallel orchestration | TypeScript | Apache-2.0 | 15,794 (▲242) | Hot | 82 | very active | 0d ago | 10mo | 16 |
+| [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) | Fleet / parallel orchestration | TypeScript | AGPL-3.0 | 14,629 | Declining | 40 | stale | 6mo ago | 1.0y | 0 |
+| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | Determinism & spec-driven | TypeScript | MIT | 11,912 (▲25) | Hot | 68 | very active | 1d ago | 6mo | 5 |
+| [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) | Meta-harness over coding agents | JavaScript | MIT | 10,575 (▲90) | Hot | 75 | very active | 0d ago | 6mo | 3 |
+| [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | Harness-as-SDK | TypeScript | Apache-2.0 | 9,466 (▲49) | Hot | 97 | very active | 1d ago | 1.6y | 50 |
+| [automazeio/ccpm](https://github.com/automazeio/ccpm) | Fleet / parallel orchestration | Shell | MIT | 8,494 (▲4) | Mature | 47 | active | 1mo ago | 1.3y | 1 |
+| [vercel/eve](https://github.com/vercel/eve) | Harness-as-SDK | TypeScript | Apache-2.0 | 6,258 (▲34) | Hot | 83 | very active | 0d ago | 6mo | 11 |
+| [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm) | Sandbox substrate | Rust | Apache-2.0 | 6,092 (▼3) | Rising | 79 | very active | 2d ago | 7mo | 2 |
+| [dagger/container-use](https://github.com/dagger/container-use) | Fleet / parallel orchestration | Go | Apache-2.0 | 4,116 (▲1) | Declining | 44 | active | 5d ago | 1.6y | 1 |
+| [hexo-ai/sia](https://github.com/hexo-ai/sia) | Autonomous long-horizon | Python | MIT | 2,181 (▼1) | Declining | 24 | slowing | 3mo ago | 8mo | 0 |
+| [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | Sandbox substrate | Go | Apache-2.0 | 1,940 (▲27) | Classic | 88 | very active | 3d ago | 3.3y | 20 |
+| [stakpak/agent](https://github.com/stakpak/agent) | Autonomous long-horizon | Rust | Apache-2.0 | 1,914 (▲15) | Mature | 37 | slowing | 5mo ago | 2.0y | 0 |
 | [SAIL-Research-Lab/cheetahclaws](https://github.com/SAIL-Research-Lab/cheetahclaws) | Harness-as-SDK | Python | Apache-2.0 | 803 (▲1) | Hot | 72 | very active | 9d ago | 8mo | 7 |
-| [truffle-ai/dexto](https://github.com/truffle-ai/dexto) | Harness-as-SDK | TypeScript | NOASSERTION | 662 (▼1) | Hot | 78 | very active | 2d ago | 1.7y | 4 |
-| [yologdev/yoagent](https://github.com/yologdev/yoagent) | Harness-as-SDK | Rust | MIT | 385 (▲3) | Hot | 79 | very active | 7d ago | 10mo | 3 |
+| [truffle-ai/dexto](https://github.com/truffle-ai/dexto) | Harness-as-SDK | TypeScript | NOASSERTION | 662 | Hot | 78 | very active | 2d ago | 1.7y | 4 |
+| [yologdev/yoagent](https://github.com/yologdev/yoagent) | Harness-as-SDK | Rust | MIT | 385 (▲1) | Hot | 79 | very active | 7d ago | 10mo | 3 |
 | [aniketkarne/ClaudeNightsWatch](https://github.com/aniketkarne/ClaudeNightsWatch) | Autonomous long-horizon | Shell | MIT | 372 (▲1) | Declining | 40 | active | 1mo ago | 1.4y | 1 |
-| [strands-agents/shell](https://github.com/strands-agents/shell) | Sandbox substrate | Rust | Apache-2.0 | 319 (▲4) | Hot | 80 | very active | 0d ago | 9mo | 15 |
-| [tinyhumansai/tinyagents](https://github.com/tinyhumansai/tinyagents) | Harness-as-SDK | Rust | GPL-3.0 | 141 (▲2) | Hot | 85 | very active | 0d ago | 5mo | 4 |
+| [strands-agents/shell](https://github.com/strands-agents/shell) | Sandbox substrate | Rust | Apache-2.0 | 319 (▲2) | Hot | 80 | very active | 0d ago | 9mo | 15 |
+| [tinyhumansai/tinyagents](https://github.com/tinyhumansai/tinyagents) | Harness-as-SDK | Rust | GPL-3.0 | 141 (▲1) | Hot | 85 | very active | 0d ago | 5mo | 4 |
 
 ## By approach
 
@@ -241,16 +241,15 @@ _Maximum autonomy: agents that run for hours or days, planning and re-planning, 
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 42 tools span **19 of the graph's 47 communities**.
+**Community clustering.** These 42 tools span **19 of the graph's 44 communities**.
 
-- **Community 3** (10): `tinyhumansai/openhuman`, `tinyhumansai/tinyagents`, `affaan-m/ECC`, `Yeachan-Heo/oh-my-claudecode`, `automazeio/ccpm`, `OrchestratorInc/agent-orchestrator`, `github/spec-kit`, `OthmanAdi/planning-with-files`, `cobusgreyling/loop-engineering`, `e2b-dev/runtime`
-- **Community 1** (6): `earendil-works/pi`, `ruvnet/ruflo`, `coleam00/Archon`, `HarnessMD/munder-difflin`, `AndyMik90/Aperant`, `agentsmd/agents.md`
-- **Community 16** (4): `strands-agents/harness-sdk`, `SAIL-Research-Lab/cheetahclaws`, `BloopAI/vibe-kanban`, `strands-agents/shell`
-- **Community 6** (3): `langchain-ai/deepagents`, `emcie-co/parlant`, `code-yeongyu/oh-my-openagent`
-- **Community 8** (2): `vercel/eve`, `obra/superpowers`
-- **Community 17** (2): `1jehuang/jcode`, `yologdev/yoagent`
+- **Community 4** (11): `tinyhumansai/openhuman`, `tinyhumansai/tinyagents`, `affaan-m/ECC`, `Yeachan-Heo/oh-my-claudecode`, `HarnessMD/munder-difflin`, `automazeio/ccpm`, `OrchestratorInc/agent-orchestrator`, `github/spec-kit`, `OthmanAdi/planning-with-files`, `cobusgreyling/loop-engineering`, `e2b-dev/runtime`
+- **Community 2** (7): `earendil-works/pi`, `truffle-ai/dexto`, `code-yeongyu/oh-my-openagent`, `ruvnet/ruflo`, `coleam00/Archon`, `AndyMik90/Aperant`, `agentsmd/agents.md`
+- **Community 8** (4): `strands-agents/harness-sdk`, `SAIL-Research-Lab/cheetahclaws`, `strands-agents/shell`, `bytedance/deer-flow`
+- **Community 10** (2): `vercel/eve`, `obra/superpowers`
+- **Community 19** (2): `1jehuang/jcode`, `yologdev/yoagent`
+- **Community 18** (2): `BloopAI/vibe-kanban`, `agent0ai/agent-zero`
 - **Community 31** (2): `trycua/cua`, `stakpak/agent`
-- **Community 22** (2): `opensandbox-group/OpenSandbox`, `agent0ai/agent-zero`
 
 **Centrality (PageRank in the full 3,113-repo graph)** — most 'hub-like' harnesses in your ecosystem:
 

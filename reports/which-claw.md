@@ -2,7 +2,7 @@
 
 > Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph.
 >
-> Generated 2026-12-12 by `scripts/reports/which_claw.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/which_claw.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/which-claw-top-tools.svg)
 
@@ -31,18 +31,18 @@ Composite = 25% health + 25% adoption + 20% resilience + 15% maturity + 15% mome
 
 | # | Claw | Type | Score | ★ Stars | Health | Momentum (★/30d) | Last push | Bus factor | Lang |
 |---|---|---|---|---|---|---|---|---|---|
-| 🥇 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | General assistant | **0.954** | 396,074 (▲451) | 94 | 65,831 | 0d ago | 4 | TypeScript |
-| 🥈 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | General assistant | **0.795** | 33,753 (▲79) | 88 | 8,366 | 0d ago | 3 | Rust |
-| 🥉 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | Coding agent | **0.773** | 194,586 (▼82) | 85 | 56,873 | 0d ago | 2 | Rust |
-| 4 | [elizaOS/eliza](https://github.com/elizaOS/eliza) † | General assistant | **0.769** | 19,981 (▲29) | 90 | 1,183 | 0d ago | 3 | TypeScript |
-| 5 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Secure runtime | **0.751** | 23,198 (▲55) | 82 | 6,390 | 0d ago | 4 | Rust |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) † | General assistant | **0.727** | 271,110 (▲3,028) | 75 | 34,019 | 0d ago | 1 | Python |
-| 7 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) † | Coding agent | **0.707** | 71,499 (▲186) | 77 | 12,158 | 0d ago | 1 | TypeScript |
-| 8 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) † | General assistant | **0.659** | 50,723 (▲190) | 79 | 12,089 | 0d ago | 1 | Python |
-| 9 | [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Secure runtime | **0.636** | 31,267 (▲57) | 77 | 7,437 | 1d ago | 1 | TypeScript |
+| 🥇 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | General assistant | **0.954** | 396,074 (▲282) | 94 | 65,831 | 0d ago | 4 | TypeScript |
+| 🥈 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | General assistant | **0.795** | 33,753 (▲48) | 88 | 8,366 | 0d ago | 3 | Rust |
+| 🥉 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | Coding agent | **0.773** | 194,586 (▼49) | 85 | 56,873 | 0d ago | 2 | Rust |
+| 4 | [elizaOS/eliza](https://github.com/elizaOS/eliza) † | General assistant | **0.769** | 19,981 (▲23) | 90 | 1,183 | 0d ago | 3 | TypeScript |
+| 5 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Secure runtime | **0.751** | 23,198 (▲37) | 82 | 6,390 | 0d ago | 4 | Rust |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) † | General assistant | **0.727** | 271,110 (▲2,155) | 75 | 34,019 | 0d ago | 1 | Python |
+| 7 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) † | Coding agent | **0.707** | 71,499 (▲145) | 77 | 12,158 | 0d ago | 1 | TypeScript |
+| 8 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) † | General assistant | **0.659** | 50,723 (▲109) | 79 | 12,089 | 0d ago | 1 | Python |
+| 9 | [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Secure runtime | **0.636** | 31,267 (▲39) | 77 | 7,437 | 1d ago | 1 | TypeScript |
 | 10 | [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw) | General assistant | **0.546** | 8,257 (▲9) | 67 | 828 | 2mo ago | 1 | Zig |
-| 11 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | General assistant | **0.515** | 30,213 (▲29) | 53 | 4,656 | 16d ago | 0 | Go |
-| 12 | [nearai/ironclaw](https://github.com/nearai/ironclaw) | Secure runtime | **0.482** | 12,721 (▲1) | 47 | 1,220 | 1mo ago | 0 | Rust |
+| 11 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | General assistant | **0.515** | 30,213 (▲19) | 53 | 4,656 | 16d ago | 0 | Go |
+| 12 | [nearai/ironclaw](https://github.com/nearai/ironclaw) | Secure runtime | **0.482** | 12,721 (▼1) | 47 | 1,220 | 1mo ago | 0 | Rust |
 
 **Where's Hermes?** [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent) lands **#6** (composite 0.727) — the **strongest functional claw** and it trails OpenClaw (#1). Health 75, bus factor 1 (vs OpenClaw's 4), 271,110★, very active.
 It sits just behind [`NVIDIA/NemoClaw`](https://github.com/NVIDIA/NemoClaw), which edges it on health (82 vs 75) and resilience (bus 4 vs 1). 
@@ -114,7 +114,7 @@ Ignoring fit and weights entirely: a claw is **dominated** if another claw match
 
 ### Graph signal: centrality, clustering & the *real* network effect
 
-In the repo-similarity graph (3,113 nodes / 10,448 edges), the claws **don't form one cluster** — they scatter across **11 of 47 communities**. There is no single 'claw' neighbourhood; these are genuinely different projects that happen to share a role.
+In the repo-similarity graph (3,113 nodes / 10,448 edges), the claws **don't form one cluster** — they scatter across **10 of 44 communities**. There is no single 'claw' neighbourhood; these are genuinely different projects that happen to share a role.
 
 - **Centrality (PageRank).** Most hub-like claws: `hermes-agent` (0.0010), `NemoClaw` (0.0005), `nullclaw` (0.0005). Note PageRank tracks *similarity* connectivity, not quality — a claw is central when many neighbours resemble it.
 - **Closest claw pair:** `nullclaw` ⇄ `openclaw` (w=0.38) — near-substitutes. The `zeroclaw` ⇄ `openclaw` edge confirms they compete for the same slot.

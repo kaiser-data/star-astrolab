@@ -1,8 +1,8 @@
 # Local vs High-Infra AI Stack — A Deployment-Tier Comparison
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/local_vs_infra_stack.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/local_vs_infra_stack.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/local-vs-infra-stack-top-tools.svg)
 
@@ -44,18 +44,18 @@ _Where the model actually executes. This is the layer where the local/high-infra
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [ollama/ollama](https://github.com/ollama/ollama) | 🟢 Local | 189,992 (▲853) | Go | Classic | The zero-config local default — `ollama run`, model registry, OpenAI-compatible API. Laptop-to-server, but single-node. |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🟢 Local | 138,985 (▲1,820) | C++ | Classic | The CPU/edge engine under everything — GGUF quantization, runs on a Raspberry Pi to a Mac; the embeddable substrate. |
-| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 🟢 Local | 77,325 (▼6) | C++ | Abandoned | Desktop-first local LLM app + bindings; privacy-focused, runs on plain CPUs. |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 🟢 Local | 50,835 (▲156) | Go | Classic | Self-hosted, OpenAI-drop-in engine for LLM/TTS/STT/image on commodity hardware — the all-in-one local server. |
-| [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | 🟢 Local | 26,869 (▲97) | C++ | Classic | One file = one runnable model. Maximum portability for shipping a local model with no install. |
-| [withcatai/node-llama-cpp](https://github.com/withcatai/node-llama-cpp) | 🟢 Local | 2,213 (▲1) | TypeScript | Classic | llama.cpp bindings for Node.js — run GGUF models in-process with JSON-schema-constrained output; the JS-native local path. |
-| [StayLameBro/backburner](https://github.com/StayLameBro/backburner) | 🟢 Local | 1,219 (▲6) | Python | Hot | Pairs an iPhone with a Mac over USB-C to run a 27B model with faster prefill and more context — a novel local-only scaling trick. |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | 🟡 Both | 169,760 (▲171) | Python | Classic | The model-definition library every runtime builds on; runs a notebook locally or a training cluster — the common denominator. |
-| [exo-explore/exo](https://github.com/exo-explore/exo) | 🟡 Both | 48,789 (▲103) | Python | Mature | Stitches a *cluster out of your local devices* (phones, Macs, PCs) to run big models — distributed but home-grown. |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🔴 Infra | 98,739 (▲599) | Python | Classic | The production serving standard — PagedAttention, continuous batching, tensor/pipeline parallelism for high QPS on GPU fleets. |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 🔴 Infra | 39,754 (▲392) | Python | Mature | High-throughput serving with RadixAttention prefix caching — excels at structured/agentic workloads at scale. |
-| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 🔴 Infra | 8,176 (▲10) | Python | Classic | Toolkit for compressing + serving LLMs at scale (TurboMind engine); quantization-aware high-throughput inference. |
+| [ollama/ollama](https://github.com/ollama/ollama) | 🟢 Local | 189,992 (▲508) | Go | Classic | The zero-config local default — `ollama run`, model registry, OpenAI-compatible API. Laptop-to-server, but single-node. |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🟢 Local | 138,985 (▲951) | C++ | Classic | The CPU/edge engine under everything — GGUF quantization, runs on a Raspberry Pi to a Mac; the embeddable substrate. |
+| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 🟢 Local | 77,325 (▼3) | C++ | Abandoned | Desktop-first local LLM app + bindings; privacy-focused, runs on plain CPUs. |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 🟢 Local | 50,835 (▲98) | Go | Classic | Self-hosted, OpenAI-drop-in engine for LLM/TTS/STT/image on commodity hardware — the all-in-one local server. |
+| [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | 🟢 Local | 26,869 (▲66) | C++ | Classic | One file = one runnable model. Maximum portability for shipping a local model with no install. |
+| [withcatai/node-llama-cpp](https://github.com/withcatai/node-llama-cpp) | 🟢 Local | 2,213 | TypeScript | Classic | llama.cpp bindings for Node.js — run GGUF models in-process with JSON-schema-constrained output; the JS-native local path. |
+| [StayLameBro/backburner](https://github.com/StayLameBro/backburner) | 🟢 Local | 1,219 (▲2) | Python | Hot | Pairs an iPhone with a Mac over USB-C to run a 27B model with faster prefill and more context — a novel local-only scaling trick. |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | 🟡 Both | 169,760 (▲62) | Python | Classic | The model-definition library every runtime builds on; runs a notebook locally or a training cluster — the common denominator. |
+| [exo-explore/exo](https://github.com/exo-explore/exo) | 🟡 Both | 48,789 (▲70) | Python | Mature | Stitches a *cluster out of your local devices* (phones, Macs, PCs) to run big models — distributed but home-grown. |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🔴 Infra | 98,739 (▲342) | Python | Classic | The production serving standard — PagedAttention, continuous batching, tensor/pipeline parallelism for high QPS on GPU fleets. |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 🔴 Infra | 39,754 (▲235) | Python | Mature | High-throughput serving with RadixAttention prefix caching — excels at structured/agentic workloads at scale. |
+| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 🔴 Infra | 8,176 (▲7) | Python | Classic | Toolkit for compressing + serving LLMs at scale (TurboMind engine); quantization-aware high-throughput inference. |
 
 ### Scaling / serving infra
 
@@ -63,8 +63,8 @@ _How you get a runtime onto many machines, cheaply. Only relevant once you outgr
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [skypilot-org/skypilot](https://github.com/skypilot-org/skypilot) | 🔴 Infra | 10,965 (▲41) | Python | Classic | Run/serve LLMs across any cloud or k8s with cost-aware scheduling & spot recovery — the multi-cloud orchestration layer. |
-| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 🔴 Infra | 4,022 (▲15) | Python | Mature | Quantize/sparsify models (GPTQ/AWQ/SmoothQuant) so they serve cheaper on vLLM — the cost-optimization step. |
+| [skypilot-org/skypilot](https://github.com/skypilot-org/skypilot) | 🔴 Infra | 10,965 (▲27) | Python | Classic | Run/serve LLMs across any cloud or k8s with cost-aware scheduling & spot recovery — the multi-cloud orchestration layer. |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 🔴 Infra | 4,022 (▲11) | Python | Mature | Quantize/sparsify models (GPTQ/AWQ/SmoothQuant) so they serve cheaper on vLLM — the cost-optimization step. |
 
 ### Model gateway & UI
 
@@ -72,11 +72,11 @@ _What sits in front of the model(s) — a chat UI for one user, or a proxy that 
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 🟢 Local | 160,916 (▲664) | Svelte | Classic | The self-hosted ChatGPT-style UI for local models (pairs with Ollama) — RAG, users, tools, fully offline. |
-| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 🟢 Local | 69,152 (▲259) | JavaScript | Classic | All-in-one desktop/self-host app: chat + RAG + agents over local or API models. |
-| [janhq/jan](https://github.com/janhq/jan) | 🟢 Local | 46,629 (▲250) | Rust | Classic | Open-source desktop ChatGPT alternative that runs models 100% on your machine. |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 🟡 Both | 65,005 (▲567) | Python | Classic | One OpenAI-compatible API over 100+ providers + a self-hostable proxy with keys/budgets/routing — local or enterprise gateway. |
-| [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | 🟡 Both | 13,509 (▲29) | TypeScript | Mature | Fast AI gateway with routing, fallbacks, caching, and guardrails — drop in front of any tier. |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 🟢 Local | 160,916 (▲454) | Svelte | Classic | The self-hosted ChatGPT-style UI for local models (pairs with Ollama) — RAG, users, tools, fully offline. |
+| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 🟢 Local | 69,152 (▲169) | JavaScript | Classic | All-in-one desktop/self-host app: chat + RAG + agents over local or API models. |
+| [janhq/jan](https://github.com/janhq/jan) | 🟢 Local | 46,629 (▲126) | Rust | Classic | Open-source desktop ChatGPT alternative that runs models 100% on your machine. |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 🟡 Both | 65,005 (▲331) | Python | Classic | One OpenAI-compatible API over 100+ providers + a self-hostable proxy with keys/budgets/routing — local or enterprise gateway. |
+| [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | 🟡 Both | 13,509 (▲21) | TypeScript | Mature | Fast AI gateway with routing, fallbacks, caching, and guardrails — drop in front of any tier. |
 
 ### Vector store
 
@@ -84,16 +84,16 @@ _Where embeddings live for RAG. Many of these span tiers — start embedded, clu
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | 🟢 Local | 42,106 (▲80) | C++ | Classic | The in-process ANN library — no server, embed it in your app; the index inside many of the DBs below. |
+| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | 🟢 Local | 42,106 (▲45) | C++ | Classic | The in-process ANN library — no server, embed it in your app; the index inside many of the DBs below. |
 | [alibaba/zvec](https://github.com/alibaba/zvec) | 🟢 Local | 16,342 (▲20) | C++ | Hot | Lightweight, lightning-fast in-process vector database for embedded use. |
-| [neuml/txtai](https://github.com/neuml/txtai) | 🟢 Local | 13,842 (▲73) | Python | Classic | All-in-one embeddings DB + RAG + workflows in one local package. |
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) | 🟢 Local | 12,077 (▲39) | Rust | Classic | Embedded, serverless vector DB (Lance columnar format) — zero-ops local RAG that still handles large on-disk sets. |
-| [redis/redis](https://github.com/redis/redis) | 🟡 Both | 77,935 (▼5) | C | Classic | The in-memory store you already run, now with vector search — local cache to HA cluster. |
-| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 🟡 Both | 36,012 (▲135) | Rust | Classic | Rust vector DB — single-binary local, but clusters with sharding/replication for billions of vectors. |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 🟡 Both | 29,868 (▲37) | Rust | Classic | AI-native store that runs embedded for prototyping and client/server for production — the easy on-ramp. |
-| [pgvector/pgvector](https://github.com/pgvector/pgvector) | 🟡 Both | 24,014 (▲93) | C | Classic | Vector search inside the Postgres you already run — scales from a laptop to a managed cluster with no new infra. |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 🔴 Infra | 46,856 (▲53) | Go | Classic | The billion-scale, distributed OSS vector DB — heavy ops footprint, built for datacenter scale. |
-| [weaviate/weaviate](https://github.com/weaviate/weaviate) | 🔴 Infra | 16,994 (▲12) | Go | Classic | Cloud-native vector DB with hybrid search & modules — designed for clustered, multi-tenant deployments. |
+| [neuml/txtai](https://github.com/neuml/txtai) | 🟢 Local | 13,842 (▲37) | Python | Classic | All-in-one embeddings DB + RAG + workflows in one local package. |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | 🟢 Local | 12,077 (▲26) | Rust | Classic | Embedded, serverless vector DB (Lance columnar format) — zero-ops local RAG that still handles large on-disk sets. |
+| [redis/redis](https://github.com/redis/redis) | 🟡 Both | 77,935 (▼91) | C | Classic | The in-memory store you already run, now with vector search — local cache to HA cluster. |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 🟡 Both | 36,012 (▲96) | Rust | Classic | Rust vector DB — single-binary local, but clusters with sharding/replication for billions of vectors. |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 🟡 Both | 29,868 (▲26) | Rust | Classic | AI-native store that runs embedded for prototyping and client/server for production — the easy on-ramp. |
+| [pgvector/pgvector](https://github.com/pgvector/pgvector) | 🟡 Both | 24,014 (▲60) | C | Classic | Vector search inside the Postgres you already run — scales from a laptop to a managed cluster with no new infra. |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 🔴 Infra | 46,856 (▲30) | Go | Classic | The billion-scale, distributed OSS vector DB — heavy ops footprint, built for datacenter scale. |
+| [weaviate/weaviate](https://github.com/weaviate/weaviate) | 🔴 Infra | 16,994 (▲8) | Go | Classic | Cloud-native vector DB with hybrid search & modules — designed for clustered, multi-tenant deployments. |
 
 ### Fine-tuning
 
@@ -101,9 +101,9 @@ _Adapting a model. LoRA on one GPU vs. multi-node full fine-tunes._
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 🟢 Local | 83,653 (▲2,752) | Python | Classic | 2× faster, lower-VRAM fine-tuning — train a LoRA on a single consumer GPU (even Colab). |
-| [huggingface/peft](https://github.com/huggingface/peft) | 🟡 Both | 22,008 (▲62) | Python | Classic | Parameter-efficient fine-tuning (LoRA/QLoRA/adapters) — one consumer GPU or a multi-node run. |
-| [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | 🔴 Infra | 12,791 (▲24) | Python | Classic | Config-driven fine-tuning that scales to multi-GPU/multi-node (DeepSpeed/FSDP) — the cluster-grade trainer. |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 🟢 Local | 83,653 (▲1,644) | Python | Classic | 2× faster, lower-VRAM fine-tuning — train a LoRA on a single consumer GPU (even Colab). |
+| [huggingface/peft](https://github.com/huggingface/peft) | 🟡 Both | 22,008 (▲52) | Python | Classic | Parameter-efficient fine-tuning (LoRA/QLoRA/adapters) — one consumer GPU or a multi-node run. |
+| [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | 🔴 Infra | 12,791 (▲12) | Python | Classic | Config-driven fine-tuning that scales to multi-GPU/multi-node (DeepSpeed/FSDP) — the cluster-grade trainer. |
 
 ### Agent framework
 
@@ -111,10 +111,10 @@ _The orchestration logic — deliberately tier-agnostic; it targets whatever end
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 🟡 Both | 61,790 (▲307) | Python | Classic | Role-based multi-agent framework — runs against any model backend, local or hosted. |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 🟡 Both | 53,243 (▲115) | Python | Classic | Data/agent framework — point it at a local Ollama or a cloud endpoint; tier-agnostic. |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 🟡 Both | 46,236 (▲450) | Python | Classic | Graph/stateful agent runtime — the orchestration logic is independent of where the model runs. |
-| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 🟡 Both | 21,669 (▲124) | Python | Mature | Type-safe agent framework; model-agnostic, so the same code targets either tier. |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 🟡 Both | 61,790 (▲179) | Python | Classic | Role-based multi-agent framework — runs against any model backend, local or hosted. |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 🟡 Both | 53,243 (▲64) | Python | Classic | Data/agent framework — point it at a local Ollama or a cloud endpoint; tier-agnostic. |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 🟡 Both | 46,236 (▲280) | Python | Classic | Graph/stateful agent runtime — the orchestration logic is independent of where the model runs. |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 🟡 Both | 21,669 (▲89) | Python | Mature | Type-safe agent framework; model-agnostic, so the same code targets either tier. |
 
 ### Observability & eval
 
@@ -122,9 +122,9 @@ _Tracing, metrics, and evals. Most self-host locally and also offer managed clou
 
 | Tool | Tier | ★ Stars | Lang | Lifecycle | What it's for |
 |---|---|---|---|---|---|
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 🟢 Local | 28,298 (▲314) | TypeScript | Classic | CLI-first prompt/model eval that runs entirely on your machine in CI — no backend needed. |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 🟡 Both | 38,526 (▲341) | TypeScript | Classic | Self-hostable LLM tracing/eval/metrics — runs in Docker locally or as managed cloud. |
-| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 Both | 12,635 (▲100) | Python | Classic | Open-source LLM observability you can run locally; OTel-native tracing + evals. |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 🟢 Local | 28,298 (▲186) | TypeScript | Classic | CLI-first prompt/model eval that runs entirely on your machine in CI — no backend needed. |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 🟡 Both | 38,526 (▲205) | TypeScript | Classic | Self-hostable LLM tracing/eval/metrics — runs in Docker locally or as managed cloud. |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 Both | 12,635 (▲61) | Python | Classic | Open-source LLM observability you can run locally; OTel-native tracing + evals. |
 
 ## Which tier should you use?
 
@@ -145,58 +145,55 @@ Sorted by tier then stars. `Health`/`Lifecycle` are the dataset's computed metri
 
 | Tool | Layer | Tier | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [ollama](https://github.com/ollama/ollama) | Inference runtime | Local | Go | MIT | 189,992 (▲853) | Classic | 88 | very active | 0d ago | 17 |
-| [open-webui](https://github.com/open-webui/open-webui) | Model gateway & UI | Local | Svelte | NOASSERTION | 160,916 (▲664) | Classic | 85 | very active | 0d ago | 4 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Inference runtime | Local | C++ | MIT | 138,985 (▲1,820) | Classic | 99 | very active | 0d ago | 63 |
-| [unsloth](https://github.com/unslothai/unsloth) | Fine-tuning | Local | Python | Apache-2.0 | 83,653 (▲2,752) | Classic | 79 | very active | 0d ago | 3 |
-| [gpt4all](https://github.com/nomic-ai/gpt4all) | Inference runtime | Local | C++ | MIT | 77,325 (▼6) | Abandoned | 7 | stale | 1.5y ago | 0 |
-| [anything-llm](https://github.com/Mintplex-Labs/anything-llm) | Model gateway & UI | Local | JavaScript | MIT | 69,152 (▲259) | Classic | 89 | very active | 1d ago | 23 |
-| [LocalAI](https://github.com/mudler/LocalAI) | Inference runtime | Local | Go | MIT | 50,835 (▲156) | Classic | 79 | very active | 0d ago | 4 |
-| [jan](https://github.com/janhq/jan) | Model gateway & UI | Local | Rust | NOASSERTION | 46,629 (▲250) | Classic | 77 | very active | 20d ago | 5 |
-| [faiss](https://github.com/facebookresearch/faiss) | Vector store | Local | C++ | MIT | 42,106 (▲80) | Classic | 99 | very active | 0d ago | 45 |
-| [promptfoo](https://github.com/promptfoo/promptfoo) | Observability & eval | Local | TypeScript | MIT | 28,298 (▲314) | Classic | 79 | very active | 0d ago | 31 |
-| [llamafile](https://github.com/mozilla-ai/llamafile) | Inference runtime | Local | C++ | NOASSERTION | 26,869 (▲97) | Classic | 69 | very active | 2d ago | 5 |
+| [ollama](https://github.com/ollama/ollama) | Inference runtime | Local | Go | MIT | 189,992 (▲508) | Classic | 88 | very active | 0d ago | 17 |
+| [open-webui](https://github.com/open-webui/open-webui) | Model gateway & UI | Local | Svelte | NOASSERTION | 160,916 (▲454) | Classic | 85 | very active | 0d ago | 4 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Inference runtime | Local | C++ | MIT | 138,985 (▲951) | Classic | 99 | very active | 0d ago | 63 |
+| [unsloth](https://github.com/unslothai/unsloth) | Fine-tuning | Local | Python | Apache-2.0 | 83,653 (▲1,644) | Classic | 79 | very active | 0d ago | 3 |
+| [gpt4all](https://github.com/nomic-ai/gpt4all) | Inference runtime | Local | C++ | MIT | 77,325 (▼3) | Abandoned | 7 | stale | 1.5y ago | 0 |
+| [anything-llm](https://github.com/Mintplex-Labs/anything-llm) | Model gateway & UI | Local | JavaScript | MIT | 69,152 (▲169) | Classic | 89 | very active | 1d ago | 23 |
+| [LocalAI](https://github.com/mudler/LocalAI) | Inference runtime | Local | Go | MIT | 50,835 (▲98) | Classic | 79 | very active | 0d ago | 4 |
+| [jan](https://github.com/janhq/jan) | Model gateway & UI | Local | Rust | NOASSERTION | 46,629 (▲126) | Classic | 77 | very active | 20d ago | 5 |
+| [faiss](https://github.com/facebookresearch/faiss) | Vector store | Local | C++ | MIT | 42,106 (▲45) | Classic | 99 | very active | 0d ago | 45 |
+| [promptfoo](https://github.com/promptfoo/promptfoo) | Observability & eval | Local | TypeScript | MIT | 28,298 (▲186) | Classic | 79 | very active | 0d ago | 31 |
+| [llamafile](https://github.com/mozilla-ai/llamafile) | Inference runtime | Local | C++ | NOASSERTION | 26,869 (▲66) | Classic | 69 | very active | 2d ago | 5 |
 | [zvec](https://github.com/alibaba/zvec) | Vector store | Local | C++ | Apache-2.0 | 16,342 (▲20) | Hot | 87 | very active | 0d ago | 16 |
-| [txtai](https://github.com/neuml/txtai) | Vector store | Local | Python | Apache-2.0 | 13,842 (▲73) | Classic | 100 | very active | 0d ago | 43 |
-| [lancedb](https://github.com/lancedb/lancedb) | Vector store | Local | Rust | Apache-2.0 | 12,077 (▲39) | Classic | 87 | very active | 0d ago | 25 |
-| [node-llama-cpp](https://github.com/withcatai/node-llama-cpp) | Inference runtime | Local | TypeScript | MIT | 2,213 (▲1) | Classic | 68 | very active | 17d ago | 7 |
-| [backburner](https://github.com/StayLameBro/backburner) | Inference runtime | Local | Python | MIT | 1,219 (▲6) | Hot | 61 | active | 1mo ago | 5 |
-| [transformers](https://github.com/huggingface/transformers) | Inference runtime | Both | Python | Apache-2.0 | 169,760 (▲171) | Classic | 100 | very active | 0d ago | 50 |
-| [redis](https://github.com/redis/redis) | Vector store | Both | C | NOASSERTION | 77,935 (▼5) | Classic | 97 | very active | 1d ago | 38 |
-| [litellm](https://github.com/BerriAI/litellm) | Model gateway & UI | Both | Python | NOASSERTION | 65,005 (▲567) | Classic | 94 | very active | 0d ago | 15 |
-| [crewAI](https://github.com/crewAIInc/crewAI) | Agent framework | Both | Python | MIT | 61,790 (▲307) | Classic | 84 | very active | 1d ago | 27 |
-| [llama_index](https://github.com/run-llama/llama_index) | Agent framework | Both | Python | MIT | 53,243 (▲115) | Classic | 83 | very active | 0d ago | 26 |
-| [exo](https://github.com/exo-explore/exo) | Inference runtime | Both | Python | Apache-2.0 | 48,789 (▲103) | Mature | 75 | active | 1mo ago | 1 |
-| [langgraph](https://github.com/langchain-ai/langgraph) | Agent framework | Both | Python | MIT | 46,236 (▲450) | Classic | 83 | very active | 1d ago | 15 |
-| [langfuse](https://github.com/langfuse/langfuse) | Observability & eval | Both | TypeScript | NOASSERTION | 38,526 (▲341) | Classic | 99 | very active | 0d ago | 20 |
-| [qdrant](https://github.com/qdrant/qdrant) | Vector store | Both | Rust | Apache-2.0 | 36,012 (▲135) | Classic | 88 | very active | 0d ago | 19 |
-| [chroma](https://github.com/chroma-core/chroma) | Vector store | Both | Rust | Apache-2.0 | 29,868 (▲37) | Classic | 78 | very active | 1d ago | 6 |
-| [pgvector](https://github.com/pgvector/pgvector) | Vector store | Both | C | NOASSERTION | 24,014 (▲93) | Classic | 65 | very active | 1d ago | 2 |
-| [peft](https://github.com/huggingface/peft) | Fine-tuning | Both | Python | Apache-2.0 | 22,008 (▲62) | Classic | 99 | very active | 1d ago | 51 |
-| [pydantic-ai](https://github.com/pydantic/pydantic-ai) | Agent framework | Both | Python | MIT | 21,669 (▲124) | Mature | 77 | very active | 0d ago | 6 |
-| [gateway](https://github.com/Portkey-AI/gateway) | Model gateway & UI | Both | TypeScript | MIT | 13,509 (▲29) | Mature | 42 | active | 23d ago | 0 |
-| [phoenix](https://github.com/Arize-ai/phoenix) | Observability & eval | Both | Python | NOASSERTION | 12,635 (▲100) | Classic | 83 | very active | 0d ago | 24 |
-| [vllm](https://github.com/vllm-project/vllm) | Inference runtime | Infra | Python | Apache-2.0 | 98,739 (▲599) | Classic | 98 | very active | 0d ago | 75 |
-| [milvus](https://github.com/milvus-io/milvus) | Vector store | Infra | Go | Apache-2.0 | 46,856 (▲53) | Classic | 99 | very active | 0d ago | 35 |
-| [sglang](https://github.com/sgl-project/sglang) | Inference runtime | Infra | Python | Apache-2.0 | 39,754 (▲392) | Mature | 99 | very active | 0d ago | 56 |
-| [weaviate](https://github.com/weaviate/weaviate) | Vector store | Infra | Go | NOASSERTION | 16,994 (▲12) | Classic | 83 | very active | 1d ago | 6 |
-| [axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Fine-tuning | Infra | Python | Apache-2.0 | 12,791 (▲24) | Classic | 79 | very active | 1d ago | 9 |
-| [skypilot](https://github.com/skypilot-org/skypilot) | Scaling / serving infra | Infra | Python | Apache-2.0 | 10,965 (▲41) | Classic | 89 | very active | 1d ago | 20 |
-| [lmdeploy](https://github.com/InternLM/lmdeploy) | Inference runtime | Infra | Python | Apache-2.0 | 8,176 (▲10) | Classic | 87 | very active | 2d ago | 17 |
-| [llm-compressor](https://github.com/vllm-project/llm-compressor) | Scaling / serving infra | Infra | Python | Apache-2.0 | 4,022 (▲15) | Mature | 89 | very active | 0d ago | 31 |
+| [txtai](https://github.com/neuml/txtai) | Vector store | Local | Python | Apache-2.0 | 13,842 (▲37) | Classic | 100 | very active | 0d ago | 43 |
+| [lancedb](https://github.com/lancedb/lancedb) | Vector store | Local | Rust | Apache-2.0 | 12,077 (▲26) | Classic | 87 | very active | 0d ago | 25 |
+| [node-llama-cpp](https://github.com/withcatai/node-llama-cpp) | Inference runtime | Local | TypeScript | MIT | 2,213 | Classic | 68 | very active | 17d ago | 7 |
+| [backburner](https://github.com/StayLameBro/backburner) | Inference runtime | Local | Python | MIT | 1,219 (▲2) | Hot | 61 | active | 1mo ago | 5 |
+| [transformers](https://github.com/huggingface/transformers) | Inference runtime | Both | Python | Apache-2.0 | 169,760 (▲62) | Classic | 100 | very active | 0d ago | 50 |
+| [redis](https://github.com/redis/redis) | Vector store | Both | C | NOASSERTION | 77,935 (▼91) | Classic | 97 | very active | 1d ago | 38 |
+| [litellm](https://github.com/BerriAI/litellm) | Model gateway & UI | Both | Python | NOASSERTION | 65,005 (▲331) | Classic | 94 | very active | 0d ago | 15 |
+| [crewAI](https://github.com/crewAIInc/crewAI) | Agent framework | Both | Python | MIT | 61,790 (▲179) | Classic | 84 | very active | 1d ago | 27 |
+| [llama_index](https://github.com/run-llama/llama_index) | Agent framework | Both | Python | MIT | 53,243 (▲64) | Classic | 83 | very active | 0d ago | 26 |
+| [exo](https://github.com/exo-explore/exo) | Inference runtime | Both | Python | Apache-2.0 | 48,789 (▲70) | Mature | 75 | active | 1mo ago | 1 |
+| [langgraph](https://github.com/langchain-ai/langgraph) | Agent framework | Both | Python | MIT | 46,236 (▲280) | Classic | 83 | very active | 1d ago | 15 |
+| [langfuse](https://github.com/langfuse/langfuse) | Observability & eval | Both | TypeScript | NOASSERTION | 38,526 (▲205) | Classic | 99 | very active | 0d ago | 20 |
+| [qdrant](https://github.com/qdrant/qdrant) | Vector store | Both | Rust | Apache-2.0 | 36,012 (▲96) | Classic | 88 | very active | 0d ago | 19 |
+| [chroma](https://github.com/chroma-core/chroma) | Vector store | Both | Rust | Apache-2.0 | 29,868 (▲26) | Classic | 78 | very active | 1d ago | 6 |
+| [pgvector](https://github.com/pgvector/pgvector) | Vector store | Both | C | NOASSERTION | 24,014 (▲60) | Classic | 65 | very active | 1d ago | 2 |
+| [peft](https://github.com/huggingface/peft) | Fine-tuning | Both | Python | Apache-2.0 | 22,008 (▲52) | Classic | 99 | very active | 1d ago | 51 |
+| [pydantic-ai](https://github.com/pydantic/pydantic-ai) | Agent framework | Both | Python | MIT | 21,669 (▲89) | Mature | 77 | very active | 0d ago | 6 |
+| [gateway](https://github.com/Portkey-AI/gateway) | Model gateway & UI | Both | TypeScript | MIT | 13,509 (▲21) | Mature | 42 | active | 23d ago | 0 |
+| [phoenix](https://github.com/Arize-ai/phoenix) | Observability & eval | Both | Python | NOASSERTION | 12,635 (▲61) | Classic | 83 | very active | 0d ago | 24 |
+| [vllm](https://github.com/vllm-project/vllm) | Inference runtime | Infra | Python | Apache-2.0 | 98,739 (▲342) | Classic | 98 | very active | 0d ago | 75 |
+| [milvus](https://github.com/milvus-io/milvus) | Vector store | Infra | Go | Apache-2.0 | 46,856 (▲30) | Classic | 99 | very active | 0d ago | 35 |
+| [sglang](https://github.com/sgl-project/sglang) | Inference runtime | Infra | Python | Apache-2.0 | 39,754 (▲235) | Mature | 99 | very active | 0d ago | 56 |
+| [weaviate](https://github.com/weaviate/weaviate) | Vector store | Infra | Go | NOASSERTION | 16,994 (▲8) | Classic | 83 | very active | 1d ago | 6 |
+| [axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Fine-tuning | Infra | Python | Apache-2.0 | 12,791 (▲12) | Classic | 79 | very active | 1d ago | 9 |
+| [skypilot](https://github.com/skypilot-org/skypilot) | Scaling / serving infra | Infra | Python | Apache-2.0 | 10,965 (▲27) | Classic | 89 | very active | 1d ago | 20 |
+| [lmdeploy](https://github.com/InternLM/lmdeploy) | Inference runtime | Infra | Python | Apache-2.0 | 8,176 (▲7) | Classic | 87 | very active | 2d ago | 17 |
+| [llm-compressor](https://github.com/vllm-project/llm-compressor) | Scaling / serving infra | Infra | Python | Apache-2.0 | 4,022 (▲11) | Mature | 89 | very active | 0d ago | 31 |
 
 ## Graph analysis — how the stack hangs together
 
-**Community clustering.** These 39 tools span **14 of the graph's 47 communities** — the stack cuts across the inference, RAG/vector, and agent neighborhoods rather than forming one cluster.
+**Community clustering.** These 39 tools span **15 of the graph's 44 communities** — the stack cuts across the inference, RAG/vector, and agent neighborhoods rather than forming one cluster.
 
-- **Community 21** (8): `Mintplex-Labs/anything-llm`, `lancedb/lancedb`, `pgvector/pgvector`, `alibaba/zvec`, `neuml/txtai`, `qdrant/qdrant`, `weaviate/weaviate`, `milvus-io/milvus`
-- **Community 0** (6): `mozilla-ai/llamafile`, `BerriAI/litellm`, `Portkey-AI/gateway`, `langfuse/langfuse`, `Arize-ai/phoenix`, `promptfoo/promptfoo`
-- **Community 6** (5): `nomic-ai/gpt4all`, `withcatai/node-llama-cpp`, `InternLM/lmdeploy`, `redis/redis`, `langchain-ai/langgraph`
-- **Community 15** (4): `ollama/ollama`, `huggingface/transformers`, `unslothai/unsloth`, `huggingface/peft`
-- **Community 37** (3): `vllm-project/vllm`, `sgl-project/sglang`, `vllm-project/llm-compressor`
-- **Community 16** (3): `chroma-core/chroma`, `run-llama/llama_index`, `crewAIInc/crewAI`
-- **Community 14** (2): `ggml-org/llama.cpp`, `facebookresearch/faiss`
-- **Community 5** (2): `StayLameBro/backburner`, `open-webui/open-webui`
+- **Community 18** (10): `mozilla-ai/llamafile`, `nomic-ai/gpt4all`, `BerriAI/litellm`, `Portkey-AI/gateway`, `chroma-core/chroma`, `redis/redis`, `crewAIInc/crewAI`, `langfuse/langfuse`, `Arize-ai/phoenix`, `promptfoo/promptfoo`
+- **Community 24** (8): `Mintplex-Labs/anything-llm`, `lancedb/lancedb`, `pgvector/pgvector`, `alibaba/zvec`, `neuml/txtai`, `qdrant/qdrant`, `weaviate/weaviate`, `milvus-io/milvus`
+- **Community 17** (7): `ollama/ollama`, `vllm-project/vllm`, `sgl-project/sglang`, `huggingface/transformers`, `vllm-project/llm-compressor`, `unslothai/unsloth`, `huggingface/peft`
+- **Community 16** (2): `ggml-org/llama.cpp`, `facebookresearch/faiss`
+- **Community 6** (2): `StayLameBro/backburner`, `open-webui/open-webui`
 
 **Centrality (PageRank in the full 3,113-repo graph)** — the 'hub' tools your other stars cluster around:
 

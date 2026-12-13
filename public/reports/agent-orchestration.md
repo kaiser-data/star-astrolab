@@ -1,8 +1,8 @@
 # AI Agent Orchestration — Landscape Report
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/agent_orchestration.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/agent_orchestration.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/agent-orchestration-top-tools.svg)
 
@@ -45,99 +45,99 @@
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,633 (▲66) | Python | 13 | stale | Declining | 0 |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,790 (▲307) | Python | 84 | very active | Classic | 2 |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,236 (▲450) | Python | 83 | very active | Classic | 2 |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,477 (▲98) | Python | 82 | very active | Classic | 2 |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,500 (▲141) | Python | 78 | very active | Classic | 1 |
-| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | 37,488 (▲359) | Python | 97 | very active | Mature | 9 |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,969 (▲189) | Python | 89 | very active | Hot | 3 |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,171 (▲123) | Python | 80 | very active | Hot | 1 |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 30,794 (▲138) | Python | 75 | very active | Mature | 4 |
-| [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | 30,164 (▲164) | TypeScript | 94 | very active | Mature | 4 |
-| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 28,875 (▲42) | C# | 100 | very active | Classic | 11 |
-| [google/adk-python](https://github.com/google/adk-python) | 22,630 (▲86) | Python | 99 | very active | Hot | 5 |
-| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21,669 (▲124) | Python | 77 | very active | Mature | 1 |
-| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,111 (▲24) | Python | 66 | active | Classic | 1 |
-| [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) | 11,134 (▲85) | TypeScript | 78 | active | Mature | 3 |
-| [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | 9,466 (▲80) | TypeScript | 97 | very active | Hot | 7 |
-| [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | 8,782 (▲79) | Python | 80 | very active | Hot | 2 |
-| [kyegomez/swarms](https://github.com/kyegomez/swarms) | 7,443 (▲25) | Python | 68 | very active | Classic | 2 |
+| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,633 (▲52) | Python | 13 | stale | Declining | 0 |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,790 (▲179) | Python | 84 | very active | Classic | 2 |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,236 (▲280) | Python | 83 | very active | Classic | 2 |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,477 (▲57) | Python | 82 | very active | Classic | 2 |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,500 (▲84) | Python | 78 | very active | Classic | 1 |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | 37,488 (▲205) | Python | 97 | very active | Mature | 9 |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,969 (▲120) | Python | 89 | very active | Hot | 3 |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,171 (▲93) | Python | 80 | very active | Hot | 1 |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 30,794 (▲85) | Python | 75 | very active | Mature | 4 |
+| [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | 30,164 (▲102) | TypeScript | 94 | very active | Mature | 4 |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 28,875 (▲25) | C# | 100 | very active | Classic | 11 |
+| [google/adk-python](https://github.com/google/adk-python) | 22,630 (▲44) | Python | 99 | very active | Hot | 5 |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21,669 (▲89) | Python | 77 | very active | Mature | 1 |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,111 (▲19) | Python | 66 | active | Classic | 1 |
+| [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) | 11,134 (▲53) | TypeScript | 78 | active | Mature | 3 |
+| [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | 9,466 (▲49) | TypeScript | 97 | very active | Hot | 7 |
+| [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | 8,782 (▲42) | Python | 80 | very active | Hot | 2 |
+| [kyegomez/swarms](https://github.com/kyegomez/swarms) | 7,443 (▲17) | Python | 68 | very active | Classic | 2 |
 | [i-am-bee/beeai-framework](https://github.com/i-am-bee/beeai-framework) | 3,464 (▲3) | Python | 90 | very active | Mature | 3 |
-| [liquidos-ai/AutoAgents](https://github.com/liquidos-ai/AutoAgents) | 809 (▲6) | Rust | 70 | active | Mature | 2 |
-| [microsoft/agent-framework-go](https://github.com/microsoft/agent-framework-go) | 721 (▲3) | Go | 84 | very active | Hot | 2 |
+| [liquidos-ai/AutoAgents](https://github.com/liquidos-ai/AutoAgents) | 809 (▲3) | Rust | 70 | active | Mature | 2 |
+| [microsoft/agent-framework-go](https://github.com/microsoft/agent-framework-go) | 721 (▲2) | Go | 84 | very active | Hot | 2 |
 
 ### Visual / low-code platforms
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,961 (▲842) | TypeScript | 100 | very active | Classic | 7 |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,921 (▲541) | Python | 85 | very active | Classic | 2 |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,245 (▲157) | Python | 84 | very active | Classic | 2 |
-| [simstudioai/sim](https://github.com/simstudioai/sim) | 30,313 (▲59) | TypeScript | 77 | very active | Hot | 1 |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,961 (▲560) | TypeScript | 100 | very active | Classic | 7 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,921 (▲343) | Python | 85 | very active | Classic | 2 |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,245 (▲102) | Python | 84 | very active | Classic | 2 |
+| [simstudioai/sim](https://github.com/simstudioai/sim) | 30,313 (▲40) | TypeScript | 77 | very active | Hot | 1 |
 
 ### Coding-agent orchestration
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 177,675 (▲23,511) | TypeScript | 86 | very active | Hot | 3 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,396 (▲291) | Python | 89 | very active | Hot | 11 |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84,181 (▲1,352) | TypeScript | 79 | very active | Hot | 1 |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,499 (▲186) | TypeScript | 77 | very active | Mature | 1 |
-| [wshobson/agents](https://github.com/wshobson/agents) | 43,515 (▲320) | Python | 68 | very active | Hot | 2 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,337 (▲149) | TypeScript | 85 | very active | Hot | 2 |
-| [gastownhall/beads](https://github.com/gastownhall/beads) | 29,606 (▲245) | Go | 76 | very active | Hot | 1 |
-| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,163 (▲83) | Swift | 75 | very active | Hot | 1 |
-| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 28,984 (▲78) | Rust | 70 | very active | Hot | 1 |
-| [openai/symphony](https://github.com/openai/symphony) | 28,397 (▲112) | Elixir | 43 | slowing | Declining | 1 |
-| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27,924 (▲958) | TypeScript | 78 | very active | Hot | 1 |
-| [gastownhall/gastown](https://github.com/gastownhall/gastown) | 19,085 (▲97) | Go | 63 | active | Rising | 1 |
-| [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17,387 (▲265) | TypeScript | 77 | very active | Hot | 1 |
-| [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 16,004 (▲39) | TypeScript | 78 | very active | Hot | 1 |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,794 (▲365) | TypeScript | 82 | very active | Hot | 2 |
-| [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) | 13,036 (▲40) | TypeScript | 79 | very active | Mature | 1 |
-| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 10,510 (▲545) | JavaScript | 79 | very active | Hot | 1 |
-| [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 8,967 (▲48) | Go | 55 | active | Declining | 1 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 177,675 (▲14,906) | TypeScript | 86 | very active | Hot | 3 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,396 (▲170) | Python | 89 | very active | Hot | 11 |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84,181 (▲1,102) | TypeScript | 79 | very active | Hot | 1 |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,499 (▲145) | TypeScript | 77 | very active | Mature | 1 |
+| [wshobson/agents](https://github.com/wshobson/agents) | 43,515 (▲196) | Python | 68 | very active | Hot | 2 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,337 (▲93) | TypeScript | 85 | very active | Hot | 2 |
+| [gastownhall/beads](https://github.com/gastownhall/beads) | 29,606 (▲151) | Go | 76 | very active | Hot | 1 |
+| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,163 (▲58) | Swift | 75 | very active | Hot | 1 |
+| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 28,984 (▲51) | Rust | 70 | very active | Hot | 1 |
+| [openai/symphony](https://github.com/openai/symphony) | 28,397 (▲80) | Elixir | 43 | slowing | Declining | 1 |
+| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27,924 (▲526) | TypeScript | 78 | very active | Hot | 1 |
+| [gastownhall/gastown](https://github.com/gastownhall/gastown) | 19,085 (▲64) | Go | 63 | active | Rising | 1 |
+| [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17,387 (▲140) | TypeScript | 77 | very active | Hot | 1 |
+| [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 16,004 (▲26) | TypeScript | 78 | very active | Hot | 1 |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15,794 (▲242) | TypeScript | 82 | very active | Hot | 2 |
+| [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) | 13,036 (▲25) | TypeScript | 79 | very active | Mature | 1 |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 10,510 (▲242) | JavaScript | 79 | very active | Hot | 1 |
+| [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) | 8,967 (▲28) | Go | 55 | active | Declining | 1 |
 | [coder/xum](https://github.com/coder/xum) | 2,082 (▼3) | TypeScript | 78 | very active | Hot | 1 |
-| [vercel-labs/coding-agent-template](https://github.com/vercel-labs/coding-agent-template) | 1,802 (▲1) | TypeScript | 26 | slowing | Declining | 0 |
-| [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo) | 1,488 (▲42) | Rust | 79 | very active | Hot | 1 |
-| [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 1,310 (▲39) | TypeScript | 53 | slowing | Hot | 1 |
-| [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | 1,003 (▲118) | TypeScript | 66 | very active | Rising | 1 |
-| [Dicklesworthstone/ntm](https://github.com/Dicklesworthstone/ntm) | 474 (▲2) | Go | 79 | very active | Mature | 1 |
+| [vercel-labs/coding-agent-template](https://github.com/vercel-labs/coding-agent-template) | 1,802 (▲3) | TypeScript | 26 | slowing | Declining | 0 |
+| [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo) | 1,488 (▲16) | Rust | 79 | very active | Hot | 1 |
+| [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 1,310 (▲23) | TypeScript | 53 | slowing | Hot | 1 |
+| [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | 1,003 (▲17) | TypeScript | 66 | very active | Rising | 1 |
+| [Dicklesworthstone/ntm](https://github.com/Dicklesworthstone/ntm) | 474 (▲1) | Go | 79 | very active | Mature | 1 |
 
 ### Agent OS / long-horizon harness
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [letta-ai/letta](https://github.com/letta-ai/letta) | 25,727 (▲88) | — | 58 | active | Mature | 1 |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19,981 (▲29) | TypeScript | 90 | very active | Mature | 3 |
+| [letta-ai/letta](https://github.com/letta-ai/letta) | 25,727 (▲51) | — | 58 | active | Mature | 1 |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19,981 (▲23) | TypeScript | 90 | very active | Mature | 3 |
 
 ### Durable / production infra
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [temporalio/temporal](https://github.com/temporalio/temporal) | 25,033 (▲169) | Go | 97 | very active | Classic | 5 |
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8,446 (▲57) | Go | 89 | very active | Mature | 3 |
-| [flyteorg/flyte](https://github.com/flyteorg/flyte) | 7,812 (▲6) | Go | 90 | very active | Classic | 3 |
-| [inngest/inngest](https://github.com/inngest/inngest) | 6,124 (▲26) | Go | 94 | very active | Classic | 4 |
-| [restatedev/restate](https://github.com/restatedev/restate) | 4,818 (▲42) | Rust | 78 | very active | Classic | 1 |
-| [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py) | 1,740 (▲22) | Python | 82 | very active | Mature | 2 |
-| [inngest/agent-kit](https://github.com/inngest/agent-kit) | 982 (▲12) | TypeScript | 16 | stale | Declining | 0 |
+| [temporalio/temporal](https://github.com/temporalio/temporal) | 25,033 (▲106) | Go | 97 | very active | Classic | 5 |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8,446 (▲45) | Go | 89 | very active | Mature | 3 |
+| [flyteorg/flyte](https://github.com/flyteorg/flyte) | 7,812 (▲3) | Go | 90 | very active | Classic | 3 |
+| [inngest/inngest](https://github.com/inngest/inngest) | 6,124 (▲19) | Go | 94 | very active | Classic | 4 |
+| [restatedev/restate](https://github.com/restatedev/restate) | 4,818 (▲26) | Rust | 78 | very active | Classic | 1 |
+| [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py) | 1,740 (▲11) | Python | 82 | very active | Mature | 2 |
+| [inngest/agent-kit](https://github.com/inngest/agent-kit) | 982 (▲9) | TypeScript | 16 | stale | Declining | 0 |
 
 ### Vertical / domain systems
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,187 (▲1,567) | TypeScript | 79 | very active | Mature | 1 |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,156 (▲106) | Python | 79 | very active | Classic | 1 |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,187 (▲483) | TypeScript | 79 | very active | Mature | 1 |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,156 (▲63) | Python | 79 | very active | Classic | 1 |
 
 ### Protocols & meta-frameworks
 
 | Tool | ★ | Lang | Health | Activity | Lifecycle | Bus factor |
 |---|---|---|---|---|---|---|
-| [a2aproject/A2A](https://github.com/a2aproject/A2A) | 26,940 (▲125) | Shell | 81 | very active | Hot | 8 |
-| [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5,199 (▼6) | Python | 13 | stale | Declining | 0 |
-| [TinyAGI/tinyagi](https://github.com/TinyAGI/tinyagi) | 3,640 (▲2) | TypeScript | 29 | stale | Declining | 0 |
+| [a2aproject/A2A](https://github.com/a2aproject/A2A) | 26,940 (▲73) | Shell | 81 | very active | Hot | 8 |
+| [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) | 5,199 | Python | 13 | stale | Declining | 0 |
+| [TinyAGI/tinyagi](https://github.com/TinyAGI/tinyagi) | 3,640 (▲4) | TypeScript | 29 | stale | Declining | 0 |
 | [veegee82/agent-workflow-protocol](https://github.com/veegee82/agent-workflow-protocol) | 19 | Python | 17 | stale | Declining | 0 |
 
 ## Details
@@ -371,20 +371,19 @@ _Standards and meta-layers above any single framework._
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 64 tools span **20 of the graph's 47 communities**.
+**Community clustering.** These 64 tools span **17 of the graph's 44 communities**.
 
-- **Community 6** (11): `langchain-ai/langgraph`, `VoltAgent/voltagent`, `i-am-bee/beeai-framework`, `FoundationAgents/MetaGPT`, `langchain-ai/deepagents`, `mastra-ai/mastra`, `langgenius/dify`, `langflow-ai/langflow`, `code-yeongyu/oh-my-openagent`, `TauricResearch/TradingAgents`, `a2aproject/A2A`
-- **Community 16** (11): `strands-agents/harness-sdk`, `liquidos-ai/AutoAgents`, `crewAIInc/crewAI`, `agno-agi/agno`, `kyegomez/swarms`, `BloopAI/vibe-kanban`, `letta-ai/letta`, `inngest/agent-kit`, `restatedev/restate`, `inngest/inngest`, `veegee82/agent-workflow-protocol`
-- **Community 3** (11): `wshobson/agents`, `Yeachan-Heo/oh-my-claudecode`, `OrchestratorInc/agent-orchestrator`, `getpaseo/paseo`, `stablyai/orca`, `manaflow-ai/cmux`, `ParadevAI/Paradev`, `smtg-ai/claude-squad`, `Dicklesworthstone/ntm`, `hatchet-dev/hatchet`, `sherwinvishesh/clara`
-- **Community 1** (4): `n8n-io/n8n`, `ruvnet/ruflo`, `TinyAGI/tinyagi`, `mdiri-ai/SoduWork`
-- **Community 2** (3): `microsoft/semantic-kernel`, `microsoft/agent-framework-go`, `sentient-agi/ROMA`
-- **Community 23** (3): `anthropics/claude-agent-sdk-python`, `gastownhall/gastown`, `gastownhall/beads`
-- **Community 13** (3): `flyteorg/flyte`, `temporalio/temporal`, `dbos-inc/dbos-transact-py`
-- **Community 26** (2): `openai/openai-agents-python`, `openai/symphony`
-- **Community 20** (2): `agentscope-ai/agentscope`, `coder/xum`
+- **Community 18** (13): `openai/openai-agents-python`, `liquidos-ai/AutoAgents`, `crewAIInc/crewAI`, `agno-agi/agno`, `assafelovic/gpt-researcher`, `langgenius/dify`, `BloopAI/vibe-kanban`, `openai/symphony`, `Continuum-AI-Corp/OrcaReplay`, `letta-ai/letta`, `inngest/agent-kit`, `restatedev/restate`, `inngest/inngest`
+- **Community 4** (11): `wshobson/agents`, `Yeachan-Heo/oh-my-claudecode`, `OrchestratorInc/agent-orchestrator`, `getpaseo/paseo`, `stablyai/orca`, `manaflow-ai/cmux`, `ParadevAI/Paradev`, `smtg-ai/claude-squad`, `Dicklesworthstone/ntm`, `hatchet-dev/hatchet`, `sherwinvishesh/clara`
+- **Community 30** (7): `langchain-ai/langgraph`, `VoltAgent/voltagent`, `i-am-bee/beeai-framework`, `langchain-ai/deepagents`, `mastra-ai/mastra`, `langflow-ai/langflow`, `a2aproject/A2A`
+- **Community 8** (7): `agentscope-ai/agentscope`, `strands-agents/harness-sdk`, `FoundationAgents/MetaGPT`, `kyegomez/swarms`, `bytedance/deer-flow`, `TauricResearch/TradingAgents`, `veegee82/agent-workflow-protocol`
+- **Community 2** (5): `n8n-io/n8n`, `code-yeongyu/oh-my-openagent`, `ruvnet/ruflo`, `TinyAGI/tinyagi`, `mdiri-ai/SoduWork`
+- **Community 3** (3): `microsoft/semantic-kernel`, `microsoft/agent-framework-go`, `sentient-agi/ROMA`
+- **Community 26** (3): `anthropics/claude-agent-sdk-python`, `gastownhall/gastown`, `gastownhall/beads`
+- **Community 15** (3): `flyteorg/flyte`, `temporalio/temporal`, `dbos-inc/dbos-transact-py`
 - **Community 31** (2): `camel-ai/camel`, `eigent-ai/eigent`
-- **Community 17** (2): `stanfordnlp/dspy`, `humanlayer/humanlayer`
-- **Community 22** (2): `vercel-labs/coding-agent-template`, `elizaOS/eliza`
+- **Community 19** (2): `stanfordnlp/dspy`, `humanlayer/humanlayer`
+- **Community 25** (2): `vercel-labs/coding-agent-template`, `elizaOS/eliza`
 
 **Centrality (PageRank in the full 1,071-repo graph)** — most 'hub-like' orchestration tools in your ecosystem:
 

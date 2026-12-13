@@ -2,7 +2,7 @@
 
 > Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph.
 >
-> Generated 2026-12-12 by `scripts/reports/hermes_vs_openclaw.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/hermes_vs_openclaw.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/hermes-vs-openclaw-top-tools.svg)
 
@@ -45,7 +45,7 @@
 
 ## Ecosystem & graph signal
 
-- **Communities:** OpenClaw is in community 11, Hermes in 1 (different clusters). PageRank — OpenClaw 0.0004 vs Hermes 0.0010.
+- **Communities:** OpenClaw is in community 13, Hermes in 2 (different clusters). PageRank — OpenClaw 0.0004 vs Hermes 0.0010.
 - **No direct similarity edge** between them in the graph.
 - **The accessory ecosystem orbits OpenClaw**, not Hermes: your stars already include `nanoclaw`, `clawhub`, `ClawRouter`, `opik-openclaw`, `openclaw-supermemory`, `NemoClaw`, `moltworker` — all OpenClaw-specific. That network effect is a real switching cost in OpenClaw's favour.
 
@@ -55,15 +55,15 @@ Where the two sit among the other personal-assistant / agent-harness projects in
 
 | Project | ★ Stars | Lang | Health | Lifecycle | Momentum (★/30d) | Note |
 |---|---|---|---|---|---|---|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,074 (▲451) | TypeScript | 94 | Hot | 65,831 | **this comparison** — the hub |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271,110 (▲3,028) | Python | 75 | Hot | 34,019 | **this comparison** — Python challenger |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,396 (▲291) | Python | 89 | Hot | 9,417 | long-horizon SuperAgent harness |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,499 (▲186) | TypeScript | 77 | Mature | 12,158 | agent harness (ex oh-my-opencode) |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,723 (▲190) | Python | 79 | Hot | 12,089 | lightweight agent |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,753 (▲79) | Rust | 88 | Hot | 8,366 | healthiest alternative (Rust) |
-| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | 31,267 (▲57) | TypeScript | 77 | Hot | 7,437 | containerized secure OpenClaw alt |
-| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19,981 (▲29) | TypeScript | 90 | Mature | 1,183 | agentic OS, always-on agents |
-| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,721 (▲1) | Rust | 47 | Declining | 1,220 | privacy/security Agent-OS (Rust) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,074 (▲282) | TypeScript | 94 | Hot | 65,831 | **this comparison** — the hub |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271,110 (▲2,155) | Python | 75 | Hot | 34,019 | **this comparison** — Python challenger |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,396 (▲170) | Python | 89 | Hot | 9,417 | long-horizon SuperAgent harness |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,499 (▲145) | TypeScript | 77 | Mature | 12,158 | agent harness (ex oh-my-opencode) |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,723 (▲109) | Python | 79 | Hot | 12,089 | lightweight agent |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,753 (▲48) | Rust | 88 | Hot | 8,366 | healthiest alternative (Rust) |
+| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | 31,267 (▲39) | TypeScript | 77 | Hot | 7,437 | containerized secure OpenClaw alt |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | 19,981 (▲23) | TypeScript | 90 | Mature | 1,183 | agentic OS, always-on agents |
+| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,721 (▼1) | Rust | 47 | Declining | 1,220 | privacy/security Agent-OS (Rust) |
 
 ## Which should you use?
 

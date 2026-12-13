@@ -1,8 +1,8 @@
 # Meeting Transcription & Conversation Analysis — Field Guide
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/meeting_transcription.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/meeting_transcription.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/meeting-transcription-top-tools.svg)
 
@@ -54,38 +54,38 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [openai/whisper](https://github.com/openai/whisper) | ASR engine / model | Python | MIT | 114,604 (▲495) | Mature | 26 | slowing | 3mo ago | 4.2y | 0 |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | ASR engine / model | C++ | MIT | 56,116 (▲261) | Classic | 99 | very active | 1d ago | 4.2y | 58 |
-| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Meeting assistant (end-to-end) | Rust | MIT | 33,459 (▲200) | Hot | 68 | very active | 5d ago | 2.0y | 5 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | ASR engine / model | Python | MIT | 27,464 (▲246) | Classic | 58 | active | 17d ago | 3.8y | 10 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Diarization & alignment | Python | BSD-2-Clause | 26,729 (▲265) | Classic | 70 | active | 21d ago | 4.0y | 4 |
-| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Meeting assistant (end-to-end) | Rust | NOASSERTION | 22,754 (▲104) | Mature | 80 | very active | 1d ago | 2.5y | 4 |
-| [modelscope/FunASR](https://github.com/modelscope/FunASR) | ASR engine / model | Python | MIT | 21,289 (▲79) | Classic | 79 | very active | 4d ago | 4.1y | 4 |
-| [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) | ASR engine / model | Python | Apache-2.0 | 18,833 (▲20) | Classic | 84 | very active | 0d ago | 7.4y | 16 |
-| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Streaming / live capture | C++ | Apache-2.0 | 16,592 (▲174) | Classic | 92 | very active | 1d ago | 4.3y | 39 |
-| [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi) | ASR engine / model | Shell | NOASSERTION | 15,518 | Abandoned | 9 | stale | 1.2y ago | 11.7y | 0 |
-| [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | ASR engine / model | Jupyter Notebook | Apache-2.0 | 15,319 (▲15) | Mature | 47 | active | 2d ago | 7.3y | 4 |
-| [speechbrain/speechbrain](https://github.com/speechbrain/speechbrain) | ASR engine / model | Python | Apache-2.0 | 11,982 (▲17) | Classic | 68 | active | 17d ago | 6.6y | 10 |
-| [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | ASR engine / model | C++ | NOASSERTION | 11,715 (▲51) | Mature | 64 | active | 1mo ago | 2.2y | 1 |
-| [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | Diarization & alignment | Jupyter Notebook | MIT | 10,899 (▲31) | Classic | 68 | active | 9d ago | 10.8y | 9 |
-| [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | Streaming / live capture | Python | MIT | 10,883 (▲59) | Classic | 64 | very active | 16d ago | 6.1y | 8 |
-| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Streaming / live capture | Python | Apache-2.0 | 10,276 (▲9) | Classic | 66 | active | 1mo ago | 3.3y | 5 |
-| [espnet/espnet](https://github.com/espnet/espnet) | ASR engine / model | Python | Apache-2.0 | 10,038 (▲9) | Classic | 80 | very active | 0d ago | 9.0y | 13 |
-| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | ASR engine / model | C | MIT | 9,918 (▲52) | Mature | 67 | active | 2d ago | 2.4y | 4 |
-| [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) | Meeting assistant (end-to-end) | Rust | MIT | 8,414 (▲98) | Mature | 73 | very active | 11d ago | 2.9y | 1 |
-| [SevaSk/ecoute](https://github.com/SevaSk/ecoute) | Meeting assistant (end-to-end) | Python | MIT | 6,023 (▼1) | Declining | 13 | stale | 8mo ago | 3.6y | 0 |
-| [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | Diarization & alignment | Jupyter Notebook | BSD-2-Clause | 5,677 | Mature | 29 | slowing | 4mo ago | 3.9y | 0 |
-| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | ASR engine / model | C++ | NOASSERTION | 4,762 (▲191) | Hot | 80 | very active | 0d ago | 5mo | 23 |
-| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | Meeting assistant (end-to-end) | TypeScript | MIT | 4,706 (▲496) | Hot | 76 | very active | 0d ago | 1mo | 3 |
-| [collabora/WhisperLive](https://github.com/collabora/WhisperLive) | Streaming / live capture | Python | MIT | 4,377 (▲6) | Classic | 82 | very active | 0d ago | 3.6y | 16 |
-| [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) | ASR engine / model | Python | MIT | 4,116 (▲1) | Abandoned | 4 | stale | 1.9y ago | 3.1y | 0 |
-| [speaches-ai/speaches](https://github.com/speaches-ai/speaches) | Transcription server / API | Python | MIT | 3,813 (▲17) | Mature | 39 | active | 0d ago | 2.6y | 0 |
-| [ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice) | Transcription server / API | Python | MIT | 3,376 (▲4) | Mature | 68 | very active | 12d ago | 4.2y | 1 |
-| [rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr) | Meeting assistant (end-to-end) | Go | MIT | 3,180 (▲4) | Mature | 38 | slowing | 2mo ago | 2.2y | 1 |
-| [pluja/anysub](https://github.com/pluja/anysub) | Meeting assistant (end-to-end) | TypeScript | AGPL-3.0 | 3,117 (▲1) | Classic | 78 | very active | 4d ago | 3.3y | 2 |
-| [kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) | ASR engine / model | Python | Apache-2.0 | 3,063 (▲5) | Declining | 10 | stale | 10mo ago | 1.5y | 0 |
-| [kaixxx/noScribe](https://github.com/kaixxx/noScribe) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 2,292 (▲19) | Classic | 66 | very active | 4d ago | 3.6y | 5 |
-| [juanmc2005/diart](https://github.com/juanmc2005/diart) | Diarization & alignment | Python | MIT | 2,052 (▲5) | Mature | 23 | slowing | 5mo ago | 5.3y | 0 |
+| [openai/whisper](https://github.com/openai/whisper) | ASR engine / model | Python | MIT | 114,604 (▲232) | Mature | 26 | slowing | 3mo ago | 4.2y | 0 |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | ASR engine / model | C++ | MIT | 56,116 (▲134) | Classic | 99 | very active | 1d ago | 4.2y | 58 |
+| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Meeting assistant (end-to-end) | Rust | MIT | 33,459 (▲125) | Hot | 68 | very active | 5d ago | 2.0y | 5 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | ASR engine / model | Python | MIT | 27,464 (▲148) | Classic | 58 | active | 17d ago | 3.8y | 10 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Diarization & alignment | Python | BSD-2-Clause | 26,729 (▲158) | Classic | 70 | active | 21d ago | 4.0y | 4 |
+| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | Meeting assistant (end-to-end) | Rust | NOASSERTION | 22,754 (▲56) | Mature | 80 | very active | 1d ago | 2.5y | 4 |
+| [modelscope/FunASR](https://github.com/modelscope/FunASR) | ASR engine / model | Python | MIT | 21,289 (▲51) | Classic | 79 | very active | 4d ago | 4.1y | 4 |
+| [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) | ASR engine / model | Python | Apache-2.0 | 18,833 (▲13) | Classic | 84 | very active | 0d ago | 7.4y | 16 |
+| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Streaming / live capture | C++ | Apache-2.0 | 16,592 (▲103) | Classic | 92 | very active | 1d ago | 4.3y | 39 |
+| [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi) | ASR engine / model | Shell | NOASSERTION | 15,518 (▲2) | Abandoned | 9 | stale | 1.2y ago | 11.7y | 0 |
+| [alphacep/vosk-api](https://github.com/alphacep/vosk-api) | ASR engine / model | Jupyter Notebook | Apache-2.0 | 15,319 (▲7) | Mature | 47 | active | 2d ago | 7.3y | 4 |
+| [speechbrain/speechbrain](https://github.com/speechbrain/speechbrain) | ASR engine / model | Python | Apache-2.0 | 11,982 (▲9) | Classic | 68 | active | 17d ago | 6.6y | 10 |
+| [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | ASR engine / model | C++ | NOASSERTION | 11,715 (▲30) | Mature | 64 | active | 1mo ago | 2.2y | 1 |
+| [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | Diarization & alignment | Jupyter Notebook | MIT | 10,899 (▲17) | Classic | 68 | active | 9d ago | 10.8y | 9 |
+| [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | Streaming / live capture | Python | MIT | 10,883 (▲45) | Classic | 64 | very active | 16d ago | 6.1y | 8 |
+| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Streaming / live capture | Python | Apache-2.0 | 10,276 (▲6) | Classic | 66 | active | 1mo ago | 3.3y | 5 |
+| [espnet/espnet](https://github.com/espnet/espnet) | ASR engine / model | Python | Apache-2.0 | 10,038 (▲2) | Classic | 80 | very active | 0d ago | 9.0y | 13 |
+| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | ASR engine / model | C | MIT | 9,918 (▲26) | Mature | 67 | active | 2d ago | 2.4y | 4 |
+| [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) | Meeting assistant (end-to-end) | Rust | MIT | 8,414 (▲72) | Mature | 73 | very active | 11d ago | 2.9y | 1 |
+| [SevaSk/ecoute](https://github.com/SevaSk/ecoute) | Meeting assistant (end-to-end) | Python | MIT | 6,023 (▲1) | Declining | 13 | stale | 8mo ago | 3.6y | 0 |
+| [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | Diarization & alignment | Jupyter Notebook | BSD-2-Clause | 5,677 (▼1) | Mature | 29 | slowing | 4mo ago | 3.9y | 0 |
+| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | ASR engine / model | C++ | NOASSERTION | 4,762 (▲132) | Hot | 80 | very active | 0d ago | 5mo | 23 |
+| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | Meeting assistant (end-to-end) | TypeScript | MIT | 4,706 (▲368) | Hot | 76 | very active | 0d ago | 1mo | 3 |
+| [collabora/WhisperLive](https://github.com/collabora/WhisperLive) | Streaming / live capture | Python | MIT | 4,377 (▲4) | Classic | 82 | very active | 0d ago | 3.6y | 16 |
+| [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) | ASR engine / model | Python | MIT | 4,116 | Abandoned | 4 | stale | 1.9y ago | 3.1y | 0 |
+| [speaches-ai/speaches](https://github.com/speaches-ai/speaches) | Transcription server / API | Python | MIT | 3,813 (▲10) | Mature | 39 | active | 0d ago | 2.6y | 0 |
+| [ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice) | Transcription server / API | Python | MIT | 3,376 (▲2) | Mature | 68 | very active | 12d ago | 4.2y | 1 |
+| [rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr) | Meeting assistant (end-to-end) | Go | MIT | 3,180 (▲1) | Mature | 38 | slowing | 2mo ago | 2.2y | 1 |
+| [pluja/anysub](https://github.com/pluja/anysub) | Meeting assistant (end-to-end) | TypeScript | AGPL-3.0 | 3,117 (▼2) | Classic | 78 | very active | 4d ago | 3.3y | 2 |
+| [kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) | ASR engine / model | Python | Apache-2.0 | 3,063 (▲2) | Declining | 10 | stale | 10mo ago | 1.5y | 0 |
+| [kaixxx/noScribe](https://github.com/kaixxx/noScribe) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 2,292 (▲14) | Classic | 66 | very active | 4d ago | 3.6y | 5 |
+| [juanmc2005/diart](https://github.com/juanmc2005/diart) | Diarization & alignment | Python | MIT | 2,052 (▲4) | Mature | 23 | slowing | 5mo ago | 5.3y | 0 |
 | [transcriptionstream/transcriptionstream](https://github.com/transcriptionstream/transcriptionstream) | Meeting assistant (end-to-end) | Python | GPL-3.0 | 950 | Declining | 11 | stale | 10mo ago | 3.1y | 0 |
 | [DrDroidLab/voicesummary](https://github.com/DrDroidLab/voicesummary) | Transcript analysis | Python | MIT | 36 | Declining | 2 | stale | 1.1y ago | 1.3y | 0 |
 
@@ -246,12 +246,11 @@ mic/system audio → silero-vad → WhisperLive or RealtimeSTT (streaming ASR)
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 34 tools span **13 of the graph's 47 communities**.
+**Community clustering.** These 34 tools span **11 of the graph's 44 communities**.
 
-- **Community 14** (17): `SevaSk/ecoute`, `kaixxx/noScribe`, `transcriptionstream/transcriptionstream`, `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `kyutai-labs/delayed-streams-modeling`, `kaldi-asr/kaldi`, `speechbrain/speechbrain`, `pyannote/pyannote-audio`, `m-bain/whisperX`, `MahmoudAshraf97/whisper-diarization`, `juanmc2005/diart`, `KoljaB/RealtimeSTT`, `collabora/WhisperLive`, `snakers4/silero-vad`, `speaches-ai/speaches`, `ahmetoner/whisper-asr-webservice`
-- **Community 6** (4): `thewh1teagle/vibe`, `modelscope/FunASR`, `alphacep/vosk-api`, `espnet/espnet`
-- **Community 28** (2): `Zackriya-Solutions/meetily`, `FrigadeHQ/yogurt`
-- **Community 5** (2): `0xShug0/audio.cpp`, `k2-fsa/sherpa-onnx`
+- **Community 16** (15): `ggml-org/whisper.cpp`, `SYSTRAN/faster-whisper`, `kyutai-labs/delayed-streams-modeling`, `alphacep/vosk-api`, `kaldi-asr/kaldi`, `espnet/espnet`, `speechbrain/speechbrain`, `pyannote/pyannote-audio`, `m-bain/whisperX`, `MahmoudAshraf97/whisper-diarization`, `juanmc2005/diart`, `KoljaB/RealtimeSTT`, `collabora/WhisperLive`, `snakers4/silero-vad`, `ahmetoner/whisper-asr-webservice`
+- **Community 6** (8): `Zackriya-Solutions/meetily`, `SevaSk/ecoute`, `kaixxx/noScribe`, `transcriptionstream/transcriptionstream`, `0xShug0/audio.cpp`, `k2-fsa/sherpa-onnx`, `speaches-ai/speaches`, `FrigadeHQ/yogurt`
+- **Community 18** (3): `thewh1teagle/vibe`, `openai/whisper`, `DrDroidLab/voicesummary`
 
 **Centrality (PageRank in the full 3,113-repo graph)** — most 'hub-like' transcription tools in your ecosystem:
 

@@ -1,8 +1,8 @@
 # Ship & Operate It Yourself — DevOps for Small Teams, Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/ship_and_operate.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/ship_and_operate.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/ship-and-operate-top-tools.svg)
 
@@ -42,39 +42,39 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Kubernetes & GitOps | Go | Apache-2.0 | 128,879 (▼317) | Classic | 84 | very active | 3d ago | 12.5y | 18 |
-| [grafana/grafana](https://github.com/grafana/grafana) | Observability | Go | AGPL-3.0 | 78,512 (▲55) | Classic | 99 | very active | 0d ago | 13.0y | 45 |
-| [nektos/act](https://github.com/nektos/act) | CI, IaC & dependency upkeep | Go | MIT | 72,924 (▲51) | Classic | 75 | very active | 12d ago | 7.9y | 6 |
-| [moby/moby](https://github.com/moby/moby) | Containers & local dev | Go | Apache-2.0 | 72,373 (▲28) | Classic | 79 | very active | 0d ago | 13.9y | 10 |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | Observability | Go | Apache-2.0 | 68,413 (▲231) | Classic | 89 | very active | 0d ago | 14.1y | 19 |
-| [traefik/traefik](https://github.com/traefik/traefik) | Serving & server management | Go | MIT | 66,027 (▲90) | Classic | 84 | very active | 0d ago | 11.3y | 24 |
-| [wagoodman/dive](https://github.com/wagoodman/dive) | Containers & local dev | Go | MIT | 54,813 (▲23) | Mature | 46 | active | 5d ago | 8.6y | 1 |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | CI, IaC & dependency upkeep | Go | NOASSERTION | 50,480 | Classic | 79 | very active | 1d ago | 12.8y | 14 |
-| [docker/awesome-compose](https://github.com/docker/awesome-compose) | Containers & local dev | HTML | CC0-1.0 | 46,839 (▲37) | Mature | 41 | active | 1d ago | 6.8y | 2 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | Product analytics | Python | NOASSERTION | 41,527 (▲176) | Classic | 98 | very active | 1d ago | 6.9y | 37 |
-| [umami-software/umami](https://github.com/umami-software/umami) | Product analytics | TypeScript | MIT | 40,753 (▲179) | Classic | 80 | very active | 1d ago | 6.4y | 11 |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | Serving & server management | Go | BSD-3-Clause | 40,727 (▲524) | Classic | 86 | very active | 0d ago | 6.9y | 37 |
-| [docker/compose](https://github.com/docker/compose) | Containers & local dev | Go | Apache-2.0 | 39,198 (▼26) | Classic | 85 | very active | 2d ago | 13.0y | 13 |
-| [harness/harness](https://github.com/harness/harness) | CI, IaC & dependency upkeep | Go | Apache-2.0 | 39,084 (▲62) | Classic | 83 | very active | 1d ago | 12.9y | 15 |
-| [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel) | Serving & server management | Go | GPL-3.0 | 37,641 (▲54) | Classic | 85 | very active | 2d ago | 4.4y | 11 |
-| [nicolargo/glances](https://github.com/nicolargo/glances) | Observability | Python | NOASSERTION | 34,102 (▲55) | Classic | 80 | very active | 0d ago | 15.0y | 20 |
-| [floci-io/floci](https://github.com/floci-io/floci) | Containers & local dev | Java | MIT | 32,498 (▲182) | Hot | 90 | very active | 0d ago | 9mo | 19 |
-| [influxdata/influxdb](https://github.com/influxdata/influxdb) | Observability | Rust | Apache-2.0 | 31,860 (▲13) | Mature | 61 | active | 1d ago | 13.2y | 2 |
-| [helm/helm](https://github.com/helm/helm) | Kubernetes & GitOps | Go | Apache-2.0 | 30,831 (▲257) | Classic | 78 | very active | 0d ago | 11.2y | 21 |
-| [hashicorp/consul](https://github.com/hashicorp/consul) | Serving & server management | Go | NOASSERTION | 30,152 (▲17) | Classic | 95 | very active | 1d ago | 13.1y | 22 |
-| [grafana/loki](https://github.com/grafana/loki) | Observability | Go | AGPL-3.0 | 29,640 (▲296) | Classic | 94 | very active | 0d ago | 8.7y | 23 |
-| [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | Kubernetes & GitOps | Go | Apache-2.0 | 24,801 (▲56) | Classic | 92 | very active | 1d ago | 8.8y | 37 |
-| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | Observability | Go | Apache-2.0 | 23,507 (▲22) | Classic | 88 | very active | 0d ago | 10.7y | 49 |
-| [renovatebot/renovate](https://github.com/renovatebot/renovate) | CI, IaC & dependency upkeep | TypeScript | AGPL-3.0 | 23,480 (▲84) | Classic | 79 | very active | 0d ago | 10.0y | 25 |
-| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | AI for operations | Python | Apache-2.0 | 18,367 (▲353) | Hot | 85 | very active | 1d ago | 11mo | 14 |
-| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | Serving & server management | Go | Apache-2.0 | 17,051 (▲150) | Classic | 80 | very active | 1d ago | 9.2y | 15 |
-| [dagger/dagger](https://github.com/dagger/dagger) | CI, IaC & dependency upkeep | Go | Apache-2.0 | 16,692 (▲18) | Classic | 85 | very active | 0d ago | 7.1y | 5 |
-| [crossplane/crossplane](https://github.com/crossplane/crossplane) | Kubernetes & GitOps | Go | Apache-2.0 | 12,316 (▲16) | Classic | 85 | very active | 1d ago | 8.3y | 9 |
-| [ClickHouse/ClickStack](https://github.com/ClickHouse/ClickStack) | Observability | TypeScript | MIT | 10,117 (▲15) | Classic | 93 | very active | 1d ago | 3.3y | 25 |
-| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | Kubernetes & GitOps | Go | Apache-2.0 | 6,060 (▲2) | Classic | 79 | very active | 4d ago | 8.9y | 4 |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Kubernetes & GitOps | Go | Apache-2.0 | 128,879 (▼91) | Classic | 84 | very active | 3d ago | 12.5y | 18 |
+| [grafana/grafana](https://github.com/grafana/grafana) | Observability | Go | AGPL-3.0 | 78,512 (▼5) | Classic | 99 | very active | 0d ago | 13.0y | 45 |
+| [nektos/act](https://github.com/nektos/act) | CI, IaC & dependency upkeep | Go | MIT | 72,924 (▲27) | Classic | 75 | very active | 12d ago | 7.9y | 6 |
+| [moby/moby](https://github.com/moby/moby) | Containers & local dev | Go | Apache-2.0 | 72,373 (▲9) | Classic | 79 | very active | 0d ago | 13.9y | 10 |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | Observability | Go | Apache-2.0 | 68,413 (▲139) | Classic | 89 | very active | 0d ago | 14.1y | 19 |
+| [traefik/traefik](https://github.com/traefik/traefik) | Serving & server management | Go | MIT | 66,027 (▼4) | Classic | 84 | very active | 0d ago | 11.3y | 24 |
+| [wagoodman/dive](https://github.com/wagoodman/dive) | Containers & local dev | Go | MIT | 54,813 (▲16) | Mature | 46 | active | 5d ago | 8.6y | 1 |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | CI, IaC & dependency upkeep | Go | NOASSERTION | 50,480 (▼36) | Classic | 79 | very active | 1d ago | 12.8y | 14 |
+| [docker/awesome-compose](https://github.com/docker/awesome-compose) | Containers & local dev | HTML | CC0-1.0 | 46,839 (▲30) | Mature | 41 | active | 1d ago | 6.8y | 2 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | Product analytics | Python | NOASSERTION | 41,527 (▲115) | Classic | 98 | very active | 1d ago | 6.9y | 37 |
+| [umami-software/umami](https://github.com/umami-software/umami) | Product analytics | TypeScript | MIT | 40,753 (▲104) | Classic | 80 | very active | 1d ago | 6.4y | 11 |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | Serving & server management | Go | BSD-3-Clause | 40,727 (▲251) | Classic | 86 | very active | 0d ago | 6.9y | 37 |
+| [docker/compose](https://github.com/docker/compose) | Containers & local dev | Go | Apache-2.0 | 39,198 (▼108) | Classic | 85 | very active | 2d ago | 13.0y | 13 |
+| [harness/harness](https://github.com/harness/harness) | CI, IaC & dependency upkeep | Go | Apache-2.0 | 39,084 (▲39) | Classic | 83 | very active | 1d ago | 12.9y | 15 |
+| [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel) | Serving & server management | Go | GPL-3.0 | 37,641 (▲28) | Classic | 85 | very active | 2d ago | 4.4y | 11 |
+| [nicolargo/glances](https://github.com/nicolargo/glances) | Observability | Python | NOASSERTION | 34,102 (▲36) | Classic | 80 | very active | 0d ago | 15.0y | 20 |
+| [floci-io/floci](https://github.com/floci-io/floci) | Containers & local dev | Java | MIT | 32,498 (▲115) | Hot | 90 | very active | 0d ago | 9mo | 19 |
+| [influxdata/influxdb](https://github.com/influxdata/influxdb) | Observability | Rust | Apache-2.0 | 31,860 (▲10) | Mature | 61 | active | 1d ago | 13.2y | 2 |
+| [helm/helm](https://github.com/helm/helm) | Kubernetes & GitOps | Go | Apache-2.0 | 30,831 (▲209) | Classic | 78 | very active | 0d ago | 11.2y | 21 |
+| [hashicorp/consul](https://github.com/hashicorp/consul) | Serving & server management | Go | NOASSERTION | 30,152 (▲9) | Classic | 95 | very active | 1d ago | 13.1y | 22 |
+| [grafana/loki](https://github.com/grafana/loki) | Observability | Go | AGPL-3.0 | 29,640 (▲251) | Classic | 94 | very active | 0d ago | 8.7y | 23 |
+| [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | Kubernetes & GitOps | Go | Apache-2.0 | 24,801 (▲34) | Classic | 92 | very active | 1d ago | 8.8y | 37 |
+| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | Observability | Go | Apache-2.0 | 23,507 (▲16) | Classic | 88 | very active | 0d ago | 10.7y | 49 |
+| [renovatebot/renovate](https://github.com/renovatebot/renovate) | CI, IaC & dependency upkeep | TypeScript | AGPL-3.0 | 23,480 (▲65) | Classic | 79 | very active | 0d ago | 10.0y | 25 |
+| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | AI for operations | Python | Apache-2.0 | 18,367 (▲71) | Hot | 85 | very active | 1d ago | 11mo | 14 |
+| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | Serving & server management | Go | Apache-2.0 | 17,051 (▲76) | Classic | 80 | very active | 1d ago | 9.2y | 15 |
+| [dagger/dagger](https://github.com/dagger/dagger) | CI, IaC & dependency upkeep | Go | Apache-2.0 | 16,692 (▲11) | Classic | 85 | very active | 0d ago | 7.1y | 5 |
+| [crossplane/crossplane](https://github.com/crossplane/crossplane) | Kubernetes & GitOps | Go | Apache-2.0 | 12,316 (▲10) | Classic | 85 | very active | 1d ago | 8.3y | 9 |
+| [ClickHouse/ClickStack](https://github.com/ClickHouse/ClickStack) | Observability | TypeScript | MIT | 10,117 (▲11) | Classic | 93 | very active | 1d ago | 3.3y | 25 |
+| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | Kubernetes & GitOps | Go | Apache-2.0 | 6,060 (▲5) | Classic | 79 | very active | 4d ago | 8.9y | 4 |
 | [cortexproject/cortex](https://github.com/cortexproject/cortex) | Observability | Go | Apache-2.0 | 5,885 (▲1) | Classic | 88 | very active | 1d ago | 10.3y | 27 |
-| [openlit/openlit](https://github.com/openlit/openlit) | Observability | TypeScript | Apache-2.0 | 3,151 (▲21) | Mature | 98 | very active | 1d ago | 2.9y | 35 |
-| [chaterm/Chaterm](https://github.com/chaterm/Chaterm) | AI for operations | TypeScript | NOASSERTION | 3,119 | Hot | 77 | very active | 3d ago | 1.7y | 4 |
+| [openlit/openlit](https://github.com/openlit/openlit) | Observability | TypeScript | Apache-2.0 | 3,151 (▲11) | Mature | 98 | very active | 1d ago | 2.9y | 35 |
+| [chaterm/Chaterm](https://github.com/chaterm/Chaterm) | AI for operations | TypeScript | NOASSERTION | 3,119 (▼2) | Hot | 77 | very active | 3d ago | 1.7y | 4 |
 
 ## Task rankings: which tool for which job
 
@@ -239,16 +239,15 @@ _Agents and assistants that investigate failures and help run infrastructure._
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 33 tools span **13 of the graph's 47 communities**.
+**Community clustering.** These 33 tools span **14 of the graph's 44 communities**.
 
-- **Community 32** (7): `prometheus/prometheus`, `grafana/grafana`, `grafana/loki`, `jaegertracing/jaeger`, `influxdata/influxdb`, `ClickHouse/ClickStack`, `cortexproject/cortex`
-- **Community 7** (6): `moby/moby`, `docker/compose`, `docker/awesome-compose`, `hashicorp/terraform`, `traefik/traefik`, `hashicorp/consul`
+- **Community 33** (6): `prometheus/prometheus`, `grafana/grafana`, `grafana/loki`, `jaegertracing/jaeger`, `influxdata/influxdb`, `cortexproject/cortex`
+- **Community 9** (5): `moby/moby`, `docker/compose`, `docker/awesome-compose`, `wagoodman/dive`, `traefik/traefik`
+- **Community 27** (5): `argoproj/argo-cd`, `hashicorp/terraform`, `dagger/dagger`, `hashicorp/consul`, `nicolargo/glances`
 - **Community 29** (3): `kubernetes/kubernetes`, `helm/helm`, `crossplane/crossplane`
-- **Community 10** (3): `stefanprodan/podinfo`, `tailscale/tailscale`, `chaterm/Chaterm`
-- **Community 3** (3): `nektos/act`, `openlit/openlit`, `PostHog/posthog`
-- **Community 19** (2): `wagoodman/dive`, `nicolargo/glances`
-- **Community 25** (2): `argoproj/argo-cd`, `dagger/dagger`
-- **Community 18** (2): `umami-software/umami`, `Tracer-Cloud/opensre`
+- **Community 4** (3): `nektos/act`, `openlit/openlit`, `PostHog/posthog`
+- **Community 12** (2): `stefanprodan/podinfo`, `chaterm/Chaterm`
+- **Community 20** (2): `umami-software/umami`, `Tracer-Cloud/opensre`
 
 **Centrality (PageRank in the full 3,113-repo graph):**
 

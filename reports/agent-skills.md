@@ -2,7 +2,7 @@
 
 > Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges).
 >
-> Generated 2026-12-12 by `scripts/reports/agent_skills.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/agent_skills.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/agent-skills-top-tools.svg)
 
@@ -35,39 +35,39 @@
 
 | Repo | Stage | ★ | Health | Activity | Lifecycle | What it does |
 |---|---|---|---|---|---|---|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Author & capture | 345,611 (▲7,023) | 78 | very active | Hot | Small, composable engineering skills that keep you in control instead of owning the whole process. A model of how short a good skill can be. |
-| [obra/superpowers](https://github.com/obra/superpowers) | Author & capture | 336,862 (▲4,622) | 65 | active | Mature | Skills framework plus a method for writing skills test-first: watch the agent fail without the skill, then write only what fixes it. |
-| [anthropics/skills](https://github.com/anthropics/skills) | Author & capture | 207,419 (▲3,386) | 48 | active | Mature | The reference for the format: `name` + `description` frontmatter, a template skill, and official examples. Start every skill here. |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Author & capture | 40,259 (▲618) | 78 | very active | Hot | Turns a book, a folder or a set of sources into one skill with per-chapter files loaded on demand. Claims 24–51× fewer tokens than pasting the book. |
-| [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) | Author & capture | 6,015 (▲47) | 63 | very active | Rising | Record yourself doing a task once; it reconstructs the intent and ordered steps and turns them into a reusable skill. |
-| [microsoft/waza](https://github.com/microsoft/waza) | Evaluate & benchmark | 1,536 (▲5) | 78 | very active | Hot | The most complete skill test bench here: graded trials, model comparisons, eval coverage against SKILL.md, token counts and budget diffs against main. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Author & capture | 345,611 (▲3,792) | 78 | very active | Hot | Small, composable engineering skills that keep you in control instead of owning the whole process. A model of how short a good skill can be. |
+| [obra/superpowers](https://github.com/obra/superpowers) | Author & capture | 336,862 (▲2,531) | 65 | active | Mature | Skills framework plus a method for writing skills test-first: watch the agent fail without the skill, then write only what fixes it. |
+| [anthropics/skills](https://github.com/anthropics/skills) | Author & capture | 207,419 (▲1,975) | 48 | active | Mature | The reference for the format: `name` + `description` frontmatter, a template skill, and official examples. Start every skill here. |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Author & capture | 40,259 (▲346) | 78 | very active | Hot | Turns a book, a folder or a set of sources into one skill with per-chapter files loaded on demand. Claims 24–51× fewer tokens than pasting the book. |
+| [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) | Author & capture | 6,015 (▲29) | 63 | very active | Rising | Record yourself doing a task once; it reconstructs the intent and ordered steps and turns them into a reusable skill. |
+| [microsoft/waza](https://github.com/microsoft/waza) | Evaluate & benchmark | 1,536 (▲3) | 78 | very active | Hot | The most complete skill test bench here: graded trials, model comparisons, eval coverage against SKILL.md, token counts and budget diffs against main. |
 | [pinchbench/skill](https://github.com/pinchbench/skill) | Evaluate & benchmark | 1,394 (▲5) | 40 | slowing | Declining | Real-task benchmark for models acting as OpenClaw agents. Useful as a task pool when you build your own skill evals. |
-| [mrtooher/fable-mode](https://github.com/mrtooher/fable-mode) | Evaluate & benchmark | 893 (▲2) | 62 | very active | Rising | A planning-and-verification skill benchmarked three times, with a README that says what the skill does not do. A good template for honest skill claims. |
+| [mrtooher/fable-mode](https://github.com/mrtooher/fable-mode) | Evaluate & benchmark | 893 (▲3) | 62 | very active | Rising | A planning-and-verification skill benchmarked three times, with a README that says what the skill does not do. A good template for honest skill claims. |
 | [stevesolun/ctx](https://github.com/stevesolun/ctx) | Evaluate & benchmark | 594 (▲1) | 45 | active | Declining | Tests candidate agent setups (instructions, skills, tools) against real tasks in your repo and applies the cheapest one that stays reliable. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Optimize context cost | 210,545 (▲6,249) | 98 | very active | Hot | A 'write less code' skill with an A/B benchmark: −45% tokens and −53% code on 39 tasks, while more risky logic shipped with a test. |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Optimize context cost | 126,387 (▲1,672) | 79 | very active | Hot | A skill that makes the agent answer tersely. Claims ~65% fewer output tokens; you trade some readability. |
-| [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) | Optimize context cost | 3,317 (▲78) | 80 | very active | Rising | Audits where context goes, including unused skills, bloated configs and stale memory, then trims it with hooks. |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Quality-gate exemplars | 128,682 (▲3,507) | 77 | very active | Hot | Design skills that ask for reference images and end with a browser check instead of trusting the first render. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Quality-gate exemplars | 125,782 (▲4,244) | 79 | very active | Hot | Design vocabulary for coding agents: steer with named moves, then review with a critique pass. |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Quality-gate exemplars | 124,369 (▲1,930) | 81 | very active | Hot | Engineering skills mapped to a lifecycle (spec → plan → build → test → review → ship), each with its own quality gate. |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Quality-gate exemplars | 86,260 (▲4,226) | 39 | active | Declining | Multi-phase security audit skill whose findings are verified independently and written in a machine-readable format. |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Quality-gate exemplars | 69,764 (▲3,577) | 55 | active | Hot | Design skill that lints its own result in a real browser against known AI-slop patterns, then hands it to a fresh-context reviewer. Gates in tiers. |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Quality-gate exemplars | 66,217 (▲2,212) | 66 | very active | Hot | One narrow output rule (answer first) packaged as a skill. Shows how small a skill that changes behaviour can be. |
-| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | Quality-gate exemplars | 19,603 (▲183) | 9 | stale | Declining | A single skill file that strips AI tells from prose. Narrow scope, easy to test. |
-| [mocasus/unprompted](https://github.com/mocasus/unprompted) | Quality-gate exemplars | 729 (▲77) | 74 | very active | Rising | Art-directed web-design skill and anti-slop gate: 6 WCAG archetypes, Tailwind v4/shadcn exporters and a 25-rule CLI check the agent must pass. |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Self-improving skills | 321,820 (▲5,901) | 79 | very active | Hot | Harness performance system that turns repeated wins into skills and 'instincts'; plan → test → review → remember → improve. |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Self-improving skills | 43,589 (▲409) | 97 | very active | Hot | Context database that stores skills next to memory and knowledge as browsable files with generated summaries. |
-| [Memento-Teams/Memento-Skills](https://github.com/Memento-Teams/Memento-Skills) | Self-improving skills | 1,595 (▲1) | 26 | slowing | Declining | A skill-centred agent runtime that writes and refines its own skills through reflection and replanning. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Optimize context cost | 210,545 (▲4,085) | 98 | very active | Hot | A 'write less code' skill with an A/B benchmark: −45% tokens and −53% code on 39 tasks, while more risky logic shipped with a test. |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Optimize context cost | 126,387 (▲981) | 79 | very active | Hot | A skill that makes the agent answer tersely. Claims ~65% fewer output tokens; you trade some readability. |
+| [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) | Optimize context cost | 3,317 (▲37) | 80 | very active | Rising | Audits where context goes, including unused skills, bloated configs and stale memory, then trims it with hooks. |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Quality-gate exemplars | 128,682 (▲1,982) | 77 | very active | Hot | Design skills that ask for reference images and end with a browser check instead of trusting the first render. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Quality-gate exemplars | 125,782 (▲2,366) | 79 | very active | Hot | Design vocabulary for coding agents: steer with named moves, then review with a critique pass. |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Quality-gate exemplars | 124,369 (▲1,127) | 81 | very active | Hot | Engineering skills mapped to a lifecycle (spec → plan → build → test → review → ship), each with its own quality gate. |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Quality-gate exemplars | 86,260 (▲3,244) | 39 | active | Declining | Multi-phase security audit skill whose findings are verified independently and written in a machine-readable format. |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Quality-gate exemplars | 69,764 (▲1,597) | 55 | active | Hot | Design skill that lints its own result in a real browser against known AI-slop patterns, then hands it to a fresh-context reviewer. Gates in tiers. |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Quality-gate exemplars | 66,217 (▲1,018) | 66 | very active | Hot | One narrow output rule (answer first) packaged as a skill. Shows how small a skill that changes behaviour can be. |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | Quality-gate exemplars | 19,603 (▲121) | 9 | stale | Declining | A single skill file that strips AI tells from prose. Narrow scope, easy to test. |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) | Quality-gate exemplars | 729 (▲22) | 74 | very active | Rising | Art-directed web-design skill and anti-slop gate: 6 WCAG archetypes, Tailwind v4/shadcn exporters and a 25-rule CLI check the agent must pass. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Self-improving skills | 321,820 (▲3,646) | 79 | very active | Hot | Harness performance system that turns repeated wins into skills and 'instincts'; plan → test → review → remember → improve. |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Self-improving skills | 43,589 (▲274) | 97 | very active | Hot | Context database that stores skills next to memory and knowledge as browsable files with generated summaries. |
+| [Memento-Teams/Memento-Skills](https://github.com/Memento-Teams/Memento-Skills) | Self-improving skills | 1,595 (▼1) | 26 | slowing | Declining | A skill-centred agent runtime that writes and refines its own skills through reflection and replanning. |
 | [HKUDS/UpSkill](https://github.com/HKUDS/UpSkill) | Self-improving skills | 105 | 23 | slowing | Declining | Captures agent failures, distils them into skills validated in a loop, and injects them so a cheaper model can do the job. |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Discover & distribute | 81,536 (▲599) | 23 | slowing | Declining | The most-starred curated list of Claude skills and tools. |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Discover & distribute | 51,405 (▲610) | 80 | very active | Hot | 2,884+ SKILL.md playbooks plus AAS Core, which lets the agent search the catalog locally and preview a plan. It does not rank skills. |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Discover & distribute | 49,710 (▲626) | 57 | very active | Hot | Anthropic's plugin directory; plugins are how skills ship with hooks, commands and updates. Third-party entries still need vetting. |
-| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Discover & distribute | 9,583 (▲10) | 80 | very active | Hot | The skill and plugin registry for OpenClaw. |
-| [arcadeai-labs/smithery-cli](https://github.com/arcadeai-labs/smithery-cli) | Discover & distribute | 848 (▼1) | 35 | stale | Declining | CLI to search, install and develop MCP servers and skills from the Smithery registry. |
-| [nextlevelbuilder/skillx](https://github.com/nextlevelbuilder/skillx) | Discover & distribute | 208 (▲3) | 76 | very active | Hot | Skill marketplace with semantic search, a leaderboard, and a CLI that reports each skill run's outcome back. |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Vet & secure | 29,570 (▲867) | 82 | very active | Hot | Scans a skill before install for prompt injection, exfiltration and supply-chain risks. Its dataset: 26.1% of 31,132 skills vulnerable, 5.2% likely malicious. |
-| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Vet & secure | 7,940 (▲70) | 94 | very active | Hot | Red-teaming platform with a dedicated skills scan next to agent, MCP and infrastructure scans. |
-| [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | Vet & secure | 7,271 (▲29) | 75 | very active | Hot | A registry that only publishes verified, tested skills, citing >13% of marketplace skills with critical vulnerabilities. |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Discover & distribute | 81,536 (▲342) | 23 | slowing | Declining | The most-starred curated list of Claude skills and tools. |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Discover & distribute | 51,405 (▲408) | 80 | very active | Hot | 2,884+ SKILL.md playbooks plus AAS Core, which lets the agent search the catalog locally and preview a plan. It does not rank skills. |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Discover & distribute | 49,710 (▲349) | 57 | very active | Hot | Anthropic's plugin directory; plugins are how skills ship with hooks, commands and updates. Third-party entries still need vetting. |
+| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Discover & distribute | 9,583 (▲6) | 80 | very active | Hot | The skill and plugin registry for OpenClaw. |
+| [arcadeai-labs/smithery-cli](https://github.com/arcadeai-labs/smithery-cli) | Discover & distribute | 848 | 35 | stale | Declining | CLI to search, install and develop MCP servers and skills from the Smithery registry. |
+| [nextlevelbuilder/skillx](https://github.com/nextlevelbuilder/skillx) | Discover & distribute | 208 (▲1) | 76 | very active | Hot | Skill marketplace with semantic search, a leaderboard, and a CLI that reports each skill run's outcome back. |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Vet & secure | 29,570 (▲475) | 82 | very active | Hot | Scans a skill before install for prompt injection, exfiltration and supply-chain risks. Its dataset: 26.1% of 31,132 skills vulnerable, 5.2% likely malicious. |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Vet & secure | 7,940 (▲39) | 94 | very active | Hot | Red-teaming platform with a dedicated skills scan next to agent, MCP and infrastructure scans. |
+| [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | Vet & secure | 7,271 (▲26) | 75 | very active | Hot | A registry that only publishes verified, tested skills, citing >13% of marketplace skills with critical vulnerabilities. |
 
 ## By stage
 
@@ -233,17 +233,18 @@ Put together from the repos above. Each step names the tool that makes it concre
 
 ## Graph analysis — how they relate
 
-**Community clustering.** 33 of these 33 repos are in the similarity graph, spread over **16 of its 47 communities** — skills cut across the agent, design and security clusters rather than forming one of their own.
+**Community clustering.** 33 of these 33 repos are in the similarity graph, spread over **17 of its 44 communities** — skills cut across the agent, design and security clusters rather than forming one of their own.
 
-- **Community 2** (4): `microsoft/skill-recorder`, `microsoft/waza`, `pinchbench/skill`, `Memento-Teams/Memento-Skills`
-- **Community 3** (4): `stevesolun/ctx`, `JuliusBrussee/caveman`, `DietrichGebert/ponytail`, `affaan-m/ECC`
-- **Community 1** (4): `mrtooher/fable-mode`, `volcengine/OpenViking`, `nextlevelbuilder/skillx`, `arcadeai-labs/smithery-cli`
-- **Community 7** (4): `addyosmani/agent-skills`, `Leonxlnx/taste-skill`, `tech-leads-club/agent-skills`, `mocasus/unprompted`
-- **Community 23** (2): `anthropics/skills`, `anthropics/claude-plugins-official`
-- **Community 17** (2): `mattpocock/skills`, `pbakaus/impeccable`
-- **Community 20** (2): `alexgreensh/token-optimizer`, `HKUDS/UpSkill`
-- **Community 10** (2): `ayghri/i-have-adhd`, `openclaw/clawhub`
+- **Community 3** (4): `microsoft/skill-recorder`, `microsoft/waza`, `pinchbench/skill`, `Memento-Teams/Memento-Skills`
+- **Community 4** (4): `stevesolun/ctx`, `JuliusBrussee/caveman`, `DietrichGebert/ponytail`, `affaan-m/ECC`
+- **Community 9** (4): `addyosmani/agent-skills`, `Leonxlnx/taste-skill`, `tech-leads-club/agent-skills`, `mocasus/unprompted`
+- **Community 26** (2): `anthropics/skills`, `anthropics/claude-plugins-official`
+- **Community 19** (2): `mattpocock/skills`, `pbakaus/impeccable`
+- **Community 1** (2): `mrtooher/fable-mode`, `volcengine/OpenViking`
+- **Community 23** (2): `alexgreensh/token-optimizer`, `HKUDS/UpSkill`
+- **Community 12** (2): `ayghri/i-have-adhd`, `openclaw/clawhub`
 - **Community 0** (2): `sickn33/agentic-awesome-skills`, `ComposioHQ/awesome-claude-skills`
+- **Community 2** (2): `nextlevelbuilder/skillx`, `arcadeai-labs/smithery-cli`
 
 **Centrality (PageRank in the full graph):**
 

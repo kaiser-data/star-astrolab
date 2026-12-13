@@ -1,8 +1,8 @@
 # Fine-Tuning & Post-Training Stack — Which Trainer for Which Task
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities). Task rankings are additionally backed by external 2026 framework comparisons and agent-RL surveys — see Methodology.
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities). Task rankings are additionally backed by external 2026 framework comparisons and agent-RL surveys — see Methodology.
 >
-> Generated 2026-12-12 by `scripts/reports/finetuning_stack.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/finetuning_stack.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/finetuning-stack-top-tools.svg)
 
@@ -41,32 +41,32 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [huggingface/transformers](https://github.com/huggingface/transformers) | Full-stack fine-tuning framework | Python | Apache-2.0 | 169,760 (▲171) | Classic | 100 | very active | 0d ago | 8.1y | 50 |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Learn-by-building | Jupyter Notebook | NOASSERTION | 109,897 (▲385) | Classic | 64 | very active | 2d ago | 3.4y | 14 |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Full-stack fine-tuning framework | Python | Apache-2.0 | 83,653 (▲2,752) | Classic | 79 | very active | 0d ago | 3.0y | 3 |
-| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Full-stack fine-tuning framework | Python | Apache-2.0 | 76,529 (▲145) | Classic | 77 | very active | 2d ago | 3.5y | 20 |
-| [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Learn-by-building | Python | MIT | 67,854 (▲34) | Mature | 45 | active | 1mo ago | 6.3y | 2 |
-| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | Learn-by-building | Python | MIT | 65,540 (▲216) | Abandoned | 3 | stale | 1.1y ago | 4.0y | 0 |
-| [lyogavin/airllm](https://github.com/lyogavin/airllm) | Hardware fit & serving | Jupyter Notebook | Apache-2.0 | 44,233 (▲348) | Classic | 74 | very active | 1d ago | 3.5y | 8 |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hardware fit & serving | Rust | MIT | 39,864 (▲282) | Hot | 94 | very active | 0d ago | 10mo | 33 |
-| [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Full-stack fine-tuning framework | Python | Apache-2.0 | 31,511 (▲21) | Classic | 89 | very active | 5d ago | 7.7y | 48 |
-| [huggingface/peft](https://github.com/huggingface/peft) | PEFT & alignment library | Python | Apache-2.0 | 22,008 (▲62) | Classic | 99 | very active | 1d ago | 4.1y | 51 |
-| [huggingface/trl](https://github.com/huggingface/trl) | PEFT & alignment library | Python | Apache-2.0 | 19,981 (▲83) | Classic | 84 | very active | 0d ago | 6.7y | 9 |
-| [PaddlePaddle/PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP) | Full-stack fine-tuning framework | Python | Apache-2.0 | 13,005 (▲7) | Declining | 23 | stale | 6mo ago | 5.9y | 0 |
-| [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Full-stack fine-tuning framework | Python | Apache-2.0 | 12,791 (▲24) | Classic | 79 | very active | 1d ago | 3.7y | 9 |
-| [OpenPipe/ART](https://github.com/OpenPipe/ART) | RL post-training for agents | Python | Apache-2.0 | 10,934 (▲26) | Hot | 76 | very active | 1d ago | 1.8y | 10 |
-| [roboflow/rf-detr](https://github.com/roboflow/rf-detr) | Domain & on-device tuning | Python | Apache-2.0 | 10,312 (▲85) | Hot | 79 | very active | 0d ago | 1.7y | 19 |
-| [yandexdataschool/Practical_RL](https://github.com/yandexdataschool/Practical_RL) | Learn-by-building | Jupyter Notebook | Unlicense | 6,631 (▲3) | Mature | 40 | active | 1mo ago | 9.9y | 1 |
-| [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | Domain & on-device tuning | Python | MIT | 6,007 (▲43) | Mature | 79 | very active | 0d ago | 2.7y | 24 |
-| [unslothai/notebooks](https://github.com/unslothai/notebooks) | Learn-by-building | Jupyter Notebook | LGPL-3.0 | 5,920 (▲38) | Mature | 61 | very active | 2d ago | 2.0y | 21 |
-| [Gen-Verse/OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) | RL post-training for agents | Python | Apache-2.0 | 5,754 (▲2) | Declining | 15 | stale | 6mo ago | 9mo | 0 |
-| [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) | Hardware fit & serving | Python | AGPL-3.0 | 5,204 (▲4) | Mature | 52 | active | 1mo ago | 3.0y | 0 |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | Full-stack fine-tuning framework | Python | Apache-2.0 | 169,760 (▲62) | Classic | 100 | very active | 0d ago | 8.1y | 50 |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Learn-by-building | Jupyter Notebook | NOASSERTION | 109,897 (▲221) | Classic | 64 | very active | 2d ago | 3.4y | 14 |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Full-stack fine-tuning framework | Python | Apache-2.0 | 83,653 (▲1,644) | Classic | 79 | very active | 0d ago | 3.0y | 3 |
+| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Full-stack fine-tuning framework | Python | Apache-2.0 | 76,529 (▲96) | Classic | 77 | very active | 2d ago | 3.5y | 20 |
+| [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Learn-by-building | Python | MIT | 67,854 (▲15) | Mature | 45 | active | 1mo ago | 6.3y | 2 |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | Learn-by-building | Python | MIT | 65,540 (▲122) | Abandoned | 3 | stale | 1.1y ago | 4.0y | 0 |
+| [lyogavin/airllm](https://github.com/lyogavin/airllm) | Hardware fit & serving | Jupyter Notebook | Apache-2.0 | 44,233 (▲202) | Classic | 74 | very active | 1d ago | 3.5y | 8 |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hardware fit & serving | Rust | MIT | 39,864 (▲211) | Hot | 94 | very active | 0d ago | 10mo | 33 |
+| [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Full-stack fine-tuning framework | Python | Apache-2.0 | 31,511 (▲17) | Classic | 89 | very active | 5d ago | 7.7y | 48 |
+| [huggingface/peft](https://github.com/huggingface/peft) | PEFT & alignment library | Python | Apache-2.0 | 22,008 (▲52) | Classic | 99 | very active | 1d ago | 4.1y | 51 |
+| [huggingface/trl](https://github.com/huggingface/trl) | PEFT & alignment library | Python | Apache-2.0 | 19,981 (▲61) | Classic | 84 | very active | 0d ago | 6.7y | 9 |
+| [PaddlePaddle/PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP) | Full-stack fine-tuning framework | Python | Apache-2.0 | 13,005 (▲4) | Declining | 23 | stale | 6mo ago | 5.9y | 0 |
+| [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Full-stack fine-tuning framework | Python | Apache-2.0 | 12,791 (▲12) | Classic | 79 | very active | 1d ago | 3.7y | 9 |
+| [OpenPipe/ART](https://github.com/OpenPipe/ART) | RL post-training for agents | Python | Apache-2.0 | 10,934 (▲21) | Hot | 76 | very active | 1d ago | 1.8y | 10 |
+| [roboflow/rf-detr](https://github.com/roboflow/rf-detr) | Domain & on-device tuning | Python | Apache-2.0 | 10,312 (▲49) | Hot | 79 | very active | 0d ago | 1.7y | 19 |
+| [yandexdataschool/Practical_RL](https://github.com/yandexdataschool/Practical_RL) | Learn-by-building | Jupyter Notebook | Unlicense | 6,631 (▲2) | Mature | 40 | active | 1mo ago | 9.9y | 1 |
+| [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | Domain & on-device tuning | Python | MIT | 6,007 (▲25) | Mature | 79 | very active | 0d ago | 2.7y | 24 |
+| [unslothai/notebooks](https://github.com/unslothai/notebooks) | Learn-by-building | Jupyter Notebook | LGPL-3.0 | 5,920 (▲20) | Mature | 61 | very active | 2d ago | 2.0y | 21 |
+| [Gen-Verse/OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) | RL post-training for agents | Python | Apache-2.0 | 5,754 (▲1) | Declining | 15 | stale | 6mo ago | 9mo | 0 |
+| [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) | Hardware fit & serving | Python | AGPL-3.0 | 5,204 (▲3) | Mature | 52 | active | 1mo ago | 3.0y | 0 |
 | [SylphAI-Inc/LLM-engineer-handbook](https://github.com/SylphAI-Inc/LLM-engineer-handbook) | Learn-by-building | — | MIT | 5,065 (▼2) | Abandoned | 5 | stale | 1.3y ago | 2.1y | 0 |
-| [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) | Domain & on-device tuning | Python | MIT | 4,116 (▲1) | Abandoned | 4 | stale | 1.9y ago | 3.1y | 0 |
-| [openenv/OpenEnv](https://github.com/openenv/OpenEnv) | RL post-training for agents | Python | BSD-3-Clause | 2,962 (▲35) | Hot | 78 | very active | 2d ago | 1.2y | 9 |
-| [Memento-Teams/Memento](https://github.com/Memento-Teams/Memento) | RL post-training for agents | Python | MIT | 2,718 (▼1) | Abandoned | 5 | stale | 1.2y ago | 1.5y | 0 |
+| [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) | Domain & on-device tuning | Python | MIT | 4,116 | Abandoned | 4 | stale | 1.9y ago | 3.1y | 0 |
+| [openenv/OpenEnv](https://github.com/openenv/OpenEnv) | RL post-training for agents | Python | BSD-3-Clause | 2,962 (▲17) | Hot | 78 | very active | 2d ago | 1.2y | 9 |
+| [Memento-Teams/Memento](https://github.com/Memento-Teams/Memento) | RL post-training for agents | Python | MIT | 2,718 (▼2) | Abandoned | 5 | stale | 1.2y ago | 1.5y | 0 |
 | [pico-lm/pico-train](https://github.com/pico-lm/pico-train) | Learn-by-building | Python | Apache-2.0 | 321 | Declining | 12 | stale | 9mo ago | 2.2y | 0 |
-| [VectorInstitute/fed-rag](https://github.com/VectorInstitute/fed-rag) | Domain & on-device tuning | Python | Apache-2.0 | 149 (▼1) | Declining | 23 | slowing | 5mo ago | 1.9y | 0 |
+| [VectorInstitute/fed-rag](https://github.com/VectorInstitute/fed-rag) | Domain & on-device tuning | Python | Apache-2.0 | 149 | Declining | 23 | slowing | 5mo ago | 1.9y | 0 |
 
 ## Task rankings — which stack for which job
 
@@ -205,13 +205,13 @@ Fine-tuning in 2024 meant one thing: LoRA on instruction data. The 2026 stack is
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 26 tools span **9 of the graph's 47 communities**.
+**Community clustering.** These 26 tools span **9 of the graph's 44 communities**.
 
-- **Community 15** (9): `hiyouga/LlamaFactory`, `unslothai/unsloth`, `huggingface/transformers`, `huggingface/peft`, `huggingface/trl`, `openenv/OpenEnv`, `unslothai/notebooks`, `huggingface/distil-whisper`, `transformerlab/transformerlab-app`
-- **Community 14** (6): `Lightning-AI/pytorch-lightning`, `rasbt/LLMs-from-scratch`, `labmlai/annotated_deep_learning_paper_implementations`, `yandexdataschool/Practical_RL`, `roboflow/rf-detr`, `VectorInstitute/fed-rag`
-- **Community 6** (3): `Gen-Verse/OpenClaw-RL`, `Neywa-Labs/mlx-vlm`, `lyogavin/airllm`
-- **Community 3** (2): `axolotl-ai-cloud/axolotl`, `AlexsJones/llmfit`
-- **Community 2** (2): `Memento-Teams/Memento`, `pico-lm/pico-train`
+- **Community 17** (9): `hiyouga/LlamaFactory`, `unslothai/unsloth`, `huggingface/transformers`, `PaddlePaddle/PaddleNLP`, `huggingface/peft`, `huggingface/trl`, `openenv/OpenEnv`, `unslothai/notebooks`, `huggingface/distil-whisper`
+- **Community 16** (7): `Lightning-AI/pytorch-lightning`, `rasbt/LLMs-from-scratch`, `labmlai/annotated_deep_learning_paper_implementations`, `yandexdataschool/Practical_RL`, `Neywa-Labs/mlx-vlm`, `roboflow/rf-detr`, `VectorInstitute/fed-rag`
+- **Community 4** (2): `axolotl-ai-cloud/axolotl`, `AlexsJones/llmfit`
+- **Community 18** (2): `Gen-Verse/OpenClaw-RL`, `lyogavin/airllm`
+- **Community 3** (2): `Memento-Teams/Memento`, `pico-lm/pico-train`
 
 **Centrality (PageRank in the full 3,113-repo graph)** — most 'hub-like' training tools in your ecosystem:
 

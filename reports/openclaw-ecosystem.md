@@ -1,8 +1,8 @@
 # OpenClaw Ecosystem — What to Use Now
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/openclaw_ecosystem.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/openclaw_ecosystem.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/openclaw-ecosystem-top-tools.svg)
 
@@ -17,14 +17,14 @@ Opinionated picks — filtered for **healthy + actively maintained** (high healt
 
 | Layer | Pick | ★ | Health | Why |
 |---|---|---|---|---|
-| Core assistant | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,074 (▲451) | 94 | The OpenClaw assistant itself — your own personal AI, any OS/platform. Everything else extends this. |
-| Secure runtime | [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | 31,267 (▲57) | 77 | Lightweight OpenClaw alternative that runs in containers for security; WhatsApp/Telegram/Slack connectors. |
-| Serverless host | [cloudflare/moltworker](https://github.com/cloudflare/moltworker) | 9,943 (▼6) | 17 | Run OpenClaw on Cloudflare Workers (serverless edge). |
-| Skills directory | [openclaw/clawhub](https://github.com/openclaw/clawhub) | 9,583 (▲10) | 80 | The official skill directory for OpenClaw. |
+| Core assistant | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,074 (▲282) | 94 | The OpenClaw assistant itself — your own personal AI, any OS/platform. Everything else extends this. |
+| Secure runtime | [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | 31,267 (▲39) | 77 | Lightweight OpenClaw alternative that runs in containers for security; WhatsApp/Telegram/Slack connectors. |
+| Serverless host | [cloudflare/moltworker](https://github.com/cloudflare/moltworker) | 9,943 (▲3) | 17 | Run OpenClaw on Cloudflare Workers (serverless edge). |
+| Skills directory | [openclaw/clawhub](https://github.com/openclaw/clawhub) | 9,583 (▲6) | 80 | The official skill directory for OpenClaw. |
 | LLM router | [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 6,674 (▼3) | 80 | Agent-native LLM router for OpenClaw — 41+ models, <1ms routing, on-chain payments. |
-| Memory | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,472 (▲141) | 91 | Fully-local long-term memory (4-tier pipeline); ships as an OpenClaw plugin. |
-| Observability | [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry) | 443 (▲3) | 85 | Real-time observability dashboard — 'see your agent think' (OpenTelemetry). |
-| Desktop hub | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,741 (▲1,749) | 79 | Cross-platform desktop hub for OpenClaw + Claude Code + Codex + Gemini CLI + Hermes. |
+| Memory | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,472 (▲83) | 91 | Fully-local long-term memory (4-tier pipeline); ships as an OpenClaw plugin. |
+| Observability | [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry) | 443 (▲2) | 85 | Real-time observability dashboard — 'see your agent think' (OpenTelemetry). |
+| Desktop hub | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,741 (▲1,058) | 79 | Cross-platform desktop hub for OpenClaw + Claude Code + Codex + Gemini CLI + Hermes. |
 
 **One-liner:** keep `openclaw/openclaw` as the core; run it via **nanoclaw** (security) or **moltworker** (serverless); add **clawhub** skills, **ClawRouter** routing, and **clawmetry** observability. Want a fresh start? **zeroclaw-labs/zeroclaw** is the highest-health alternative you've starred.
 
@@ -34,34 +34,34 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Project | Category | Lang | ★ Stars | Lifecycle | Health | Activity | Last push | Bus factor |
 |---|---|---|---|---|---|---|---|---|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Core | TypeScript | 396,074 (▲451) | Hot | 94 | very active | 0d ago | 4 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Alternative agent / OS | Python | 271,110 (▲3,028) | Hot | 75 | very active | 0d ago | 1 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Desktop / orchestration | Rust | 160,741 (▲1,749) | Hot | 79 | very active | 0d ago | 1 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Specialized agent | Python | 67,068 (▲1,654) | Hot | 88 | very active | 0d ago | 3 |
-| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | Desktop / orchestration | TypeScript | 54,369 (▲273) | Mature | 83 | very active | 0d ago | 2 |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | Alternative agent / OS | Python | 50,723 (▲190) | Hot | 79 | very active | 0d ago | 1 |
-| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | Desktop / orchestration | TypeScript | 34,824 (▲171) | Mature | 61 | active | 1mo ago | 1 |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | Memory | TypeScript | 34,261 (▲406) | Rising | 79 | very active | 0d ago | 1 |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | Alternative agent / OS | Rust | 33,753 (▲79) | Hot | 88 | very active | 0d ago | 3 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Core | TypeScript | 396,074 (▲282) | Hot | 94 | very active | 0d ago | 4 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Alternative agent / OS | Python | 271,110 (▲2,155) | Hot | 75 | very active | 0d ago | 1 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Desktop / orchestration | Rust | 160,741 (▲1,058) | Hot | 79 | very active | 0d ago | 1 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Specialized agent | Python | 67,068 (▲908) | Hot | 88 | very active | 0d ago | 3 |
+| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | Desktop / orchestration | TypeScript | 54,369 (▲155) | Mature | 83 | very active | 0d ago | 2 |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | Alternative agent / OS | Python | 50,723 (▲109) | Hot | 79 | very active | 0d ago | 1 |
+| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | Desktop / orchestration | TypeScript | 34,824 (▲129) | Mature | 61 | active | 1mo ago | 1 |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | Memory | TypeScript | 34,261 (▲242) | Rising | 79 | very active | 0d ago | 1 |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | Alternative agent / OS | Rust | 33,753 (▲48) | Hot | 88 | very active | 0d ago | 3 |
 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | Skills / directory | — | 31,636 (▼2) | Declining | 13 | stale | 8mo ago | 0 |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Memory | TypeScript | 31,472 (▲141) | Hot | 91 | very active | 0d ago | 8 |
-| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Hosting / secure runtime | TypeScript | 31,267 (▲57) | Hot | 77 | very active | 1d ago | 1 |
-| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Hosting / secure runtime | Rust | 23,198 (▲55) | Hot | 82 | very active | 0d ago | 4 |
-| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | Specialized agent | Python | 15,071 (▲30) | Declining | 44 | slowing | 3mo ago | 0 |
-| [nearai/ironclaw](https://github.com/nearai/ironclaw) | Alternative agent / OS | Rust | 12,721 (▲1) | Declining | 47 | active | 1mo ago | 0 |
-| [cloudflare/moltworker](https://github.com/cloudflare/moltworker) | Hosting / secure runtime | TypeScript | 9,943 (▼6) | Declining | 17 | stale | 7mo ago | 0 |
-| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Skills / directory | TypeScript | 9,583 (▲10) | Hot | 80 | very active | 1d ago | 1 |
-| [HKUDS/ClawWork](https://github.com/HKUDS/ClawWork) | Specialized agent | Python | 8,567 | Declining | 9 | stale | 9mo ago | 0 |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Memory | TypeScript | 31,472 (▲83) | Hot | 91 | very active | 0d ago | 8 |
+| [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | Hosting / secure runtime | TypeScript | 31,267 (▲39) | Hot | 77 | very active | 1d ago | 1 |
+| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Hosting / secure runtime | Rust | 23,198 (▲37) | Hot | 82 | very active | 0d ago | 4 |
+| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | Specialized agent | Python | 15,071 (▲23) | Declining | 44 | slowing | 3mo ago | 0 |
+| [nearai/ironclaw](https://github.com/nearai/ironclaw) | Alternative agent / OS | Rust | 12,721 (▼1) | Declining | 47 | active | 1mo ago | 0 |
+| [cloudflare/moltworker](https://github.com/cloudflare/moltworker) | Hosting / secure runtime | TypeScript | 9,943 (▲3) | Declining | 17 | stale | 7mo ago | 0 |
+| [openclaw/clawhub](https://github.com/openclaw/clawhub) | Skills / directory | TypeScript | 9,583 (▲6) | Hot | 80 | very active | 1d ago | 1 |
+| [HKUDS/ClawWork](https://github.com/HKUDS/ClawWork) | Specialized agent | Python | 8,567 (▲5) | Declining | 9 | stale | 9mo ago | 0 |
 | [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | Routing | TypeScript | 6,674 (▼3) | Hot | 80 | very active | 0d ago | 1 |
-| [Gen-Verse/OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) | Specialized agent | Python | 5,754 (▲2) | Declining | 15 | stale | 6mo ago | 0 |
-| [crshdn/mission-control](https://github.com/crshdn/mission-control) | Desktop / orchestration | TypeScript | 2,164 (▲1) | Declining | 60 | active | 12d ago | 1 |
+| [Gen-Verse/OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) | Specialized agent | Python | 5,754 (▲1) | Declining | 15 | stale | 6mo ago | 0 |
+| [crshdn/mission-control](https://github.com/crshdn/mission-control) | Desktop / orchestration | TypeScript | 2,164 (▲2) | Declining | 60 | active | 12d ago | 1 |
 | [pinchbench/skill](https://github.com/pinchbench/skill) | Observability | Python | 1,394 (▲5) | Declining | 40 | slowing | 5mo ago | 0 |
 | [SAIL-Research-Lab/cheetahclaws](https://github.com/SAIL-Research-Lab/cheetahclaws) | Specialized agent | Python | 803 (▲1) | Hot | 72 | very active | 9d ago | 1 |
-| [supermemoryai/openclaw-supermemory](https://github.com/supermemoryai/openclaw-supermemory) | Memory | TypeScript | 802 (▲3) | Rising | 49 | active | 2d ago | 1 |
-| [comet-ml/opik-openclaw](https://github.com/comet-ml/opik-openclaw) | Observability | TypeScript | 725 (▲1) | Rising | 64 | active | 2d ago | 1 |
-| [hydro13/tandem-browser](https://github.com/hydro13/tandem-browser) | Specialized agent | TypeScript | 639 (▲2) | Rising | 70 | very active | 3d ago | 1 |
+| [supermemoryai/openclaw-supermemory](https://github.com/supermemoryai/openclaw-supermemory) | Memory | TypeScript | 802 (▲2) | Rising | 49 | active | 2d ago | 1 |
+| [comet-ml/opik-openclaw](https://github.com/comet-ml/opik-openclaw) | Observability | TypeScript | 725 | Rising | 64 | active | 2d ago | 1 |
+| [hydro13/tandem-browser](https://github.com/hydro13/tandem-browser) | Specialized agent | TypeScript | 639 | Rising | 70 | very active | 3d ago | 1 |
 | [rohitg00/awesome-openclaw](https://github.com/rohitg00/awesome-openclaw) | Skills / directory | Python | 563 | Declining | 17 | stale | 6mo ago | 0 |
-| [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry) | Observability | Python | 443 (▲3) | Hot | 85 | very active | 0d ago | 2 |
+| [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry) | Observability | Python | 443 (▲2) | Hot | 85 | very active | 0d ago | 2 |
 
 ## By category
 
@@ -215,14 +215,14 @@ Low health and/or not pushed recently — verify before wiring into anything you
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 28 projects span **15 of the graph's 47 communities** — the OpenClaw ecosystem is spread across agent-infra rather than forming one isolated cluster.
+**Community clustering.** These 28 projects span **15 of the graph's 44 communities** — the OpenClaw ecosystem is spread across agent-infra rather than forming one isolated cluster.
 
-- **Community 20** (5): `HKUDS/nanobot`, `hesamsheikh/awesome-openclaw-usecases`, `supermemoryai/openclaw-supermemory`, `HKUDS/DeepTutor`, `HKUDS/ClawWork`
-- **Community 16** (4): `zeroclaw-labs/zeroclaw`, `rohitg00/awesome-openclaw`, `TencentCloud/TencentDB-Agent-Memory`, `SAIL-Research-Lab/cheetahclaws`
-- **Community 1** (4): `NousResearch/hermes-agent`, `iOfficeAI/AionUi`, `aiming-lab/AutoResearchClaw`, `hydro13/tandem-browser`
-- **Community 5** (2): `nearai/ironclaw`, `farion1231/cc-switch`
-- **Community 10** (2): `openclaw/clawhub`, `BlockRunAI/ClawRouter`
-- **Community 0** (2): `comet-ml/opik-openclaw`, `CherryHQ/cherry-studio`
+- **Community 18** (6): `zeroclaw-labs/zeroclaw`, `hesamsheikh/awesome-openclaw-usecases`, `supermemoryai/openclaw-supermemory`, `TencentCloud/TencentDB-Agent-Memory`, `comet-ml/opik-openclaw`, `Gen-Verse/OpenClaw-RL`
+- **Community 2** (4): `NousResearch/hermes-agent`, `rohitg00/awesome-openclaw`, `iOfficeAI/AionUi`, `CherryHQ/cherry-studio`
+- **Community 23** (3): `HKUDS/nanobot`, `HKUDS/DeepTutor`, `HKUDS/ClawWork`
+- **Community 6** (2): `nearai/ironclaw`, `farion1231/cc-switch`
+- **Community 12** (2): `openclaw/clawhub`, `BlockRunAI/ClawRouter`
+- **Community 1** (2): `aiming-lab/AutoResearchClaw`, `hydro13/tandem-browser`
 
 **Centrality (PageRank in the full 1,071-repo graph)** — most 'hub-like' OpenClaw projects in your ecosystem:
 

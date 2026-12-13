@@ -1,8 +1,8 @@
 # Memory Frameworks for LLMs & Agents — Comparative Report
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/memory_frameworks.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/memory_frameworks.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/memory-frameworks-for-llm-agents-top-tools.svg)
 
@@ -22,28 +22,28 @@ Sorted by stars. `Health` and `Momentum` come from the dataset's computed metric
 
 | Project | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Coding-agent memory | TypeScript | Apache-2.0 | 122,711 (▲1,107) | Hot | 95 | very active | 0d ago | 1.3y | 20 |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | General memory layer | Python | Apache-2.0 | 70,408 (▲393) | Classic | 88 | very active | 1d ago | 3.5y | 25 |
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | General memory layer | Python | MIT | 60,924 (▲116) | Hot | 82 | very active | 2d ago | 8mo | 28 |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | General memory layer | Python | Apache-2.0 | 33,974 (▲145) | Classic | 84 | very active | 0d ago | 3.3y | 8 |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | General memory layer | Python | Apache-2.0 | 33,508 (▲220) | Mature | 81 | very active | 1d ago | 2.3y | 12 |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | General memory layer | TypeScript | NOASSERTION | 31,472 (▲141) | Hot | 91 | very active | 0d ago | 8mo | 34 |
-| [gastownhall/beads](https://github.com/gastownhall/beads) | Coding-agent memory | Go | MIT | 29,606 (▲245) | Hot | 76 | very active | 0d ago | 1.2y | 7 |
-| [letta-ai/letta](https://github.com/letta-ai/letta) | General memory layer | — | Apache-2.0 | 25,727 (▲88) | Mature | 58 | active | 1mo ago | 3.2y | 2 |
-| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | General memory layer | Python | NOASSERTION | 18,493 (▲549) | Declining | 53 | slowing | 2mo ago | 1.4y | 1 |
-| [memvid/memvid](https://github.com/memvid/memvid) | General memory layer | Rust | Apache-2.0 | 17,461 (▲11) | Declining | 41 | slowing | 5mo ago | 1.5y | 0 |
-| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Knowledge-graph memory | Python | MIT | 15,030 (▲81) | Hot | 99 | very active | 2d ago | 1.5y | 37 |
-| [andrewyng/context-hub](https://github.com/andrewyng/context-hub) | Coding-agent memory | JavaScript | MIT | 14,007 (▲8) | Declining | 20 | stale | 6mo ago | 1.1y | 0 |
-| [plastic-labs/honcho](https://github.com/plastic-labs/honcho) | General memory layer | Python | AGPL-3.0 | 8,473 (▲86) | Classic | 87 | very active | 1d ago | 3.3y | 8 |
-| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Coding-agent memory | Go | MIT | 4,460 (▲544) | Hot | 88 | very active | 0d ago | 7mo | 22 |
-| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Knowledge-graph memory | Python | Apache-2.0 | 3,541 (▲51) | Mature | 66 | very active | 0d ago | 2.4y | 16 |
-| [Einsia/OpenChronicle](https://github.com/Einsia/OpenChronicle) | General memory layer | Python | MIT | 2,788 (▲2) | Declining | 14 | stale | 7mo ago | 7mo | 0 |
-| [MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent) | General memory layer | TypeScript | MIT | 2,388 (▲9) | Hot | 88 | very active | 2d ago | 5mo | 13 |
-| [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Knowledge-graph memory | JavaScript | MIT | 887 (▲2) | Declining | 33 | stale | 6mo ago | 2.0y | 0 |
-| [supermemoryai/openclaw-supermemory](https://github.com/supermemoryai/openclaw-supermemory) | General memory layer | TypeScript | — | 802 (▲3) | Rising | 49 | active | 2d ago | 10mo | 4 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Coding-agent memory | TypeScript | Apache-2.0 | 122,711 (▲589) | Hot | 95 | very active | 0d ago | 1.3y | 20 |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | General memory layer | Python | Apache-2.0 | 70,408 (▲237) | Classic | 88 | very active | 1d ago | 3.5y | 25 |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | General memory layer | Python | MIT | 60,924 (▲60) | Hot | 82 | very active | 2d ago | 8mo | 28 |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | General memory layer | Python | Apache-2.0 | 33,974 (▲93) | Classic | 84 | very active | 0d ago | 3.3y | 8 |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | General memory layer | Python | Apache-2.0 | 33,508 (▲136) | Mature | 81 | very active | 1d ago | 2.3y | 12 |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | General memory layer | TypeScript | NOASSERTION | 31,472 (▲83) | Hot | 91 | very active | 0d ago | 8mo | 34 |
+| [gastownhall/beads](https://github.com/gastownhall/beads) | Coding-agent memory | Go | MIT | 29,606 (▲151) | Hot | 76 | very active | 0d ago | 1.2y | 7 |
+| [letta-ai/letta](https://github.com/letta-ai/letta) | General memory layer | — | Apache-2.0 | 25,727 (▲51) | Mature | 58 | active | 1mo ago | 3.2y | 2 |
+| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | General memory layer | Python | NOASSERTION | 18,493 (▲288) | Declining | 53 | slowing | 2mo ago | 1.4y | 1 |
+| [memvid/memvid](https://github.com/memvid/memvid) | General memory layer | Rust | Apache-2.0 | 17,461 (▲3) | Declining | 41 | slowing | 5mo ago | 1.5y | 0 |
+| [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | Knowledge-graph memory | Python | MIT | 15,030 (▲55) | Hot | 99 | very active | 2d ago | 1.5y | 37 |
+| [andrewyng/context-hub](https://github.com/andrewyng/context-hub) | Coding-agent memory | JavaScript | MIT | 14,007 (▲9) | Declining | 20 | stale | 6mo ago | 1.1y | 0 |
+| [plastic-labs/honcho](https://github.com/plastic-labs/honcho) | General memory layer | Python | AGPL-3.0 | 8,473 (▲57) | Classic | 87 | very active | 1d ago | 3.3y | 8 |
+| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Coding-agent memory | Go | MIT | 4,460 (▲317) | Hot | 88 | very active | 0d ago | 7mo | 22 |
+| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | Knowledge-graph memory | Python | Apache-2.0 | 3,541 (▲25) | Mature | 66 | very active | 0d ago | 2.4y | 16 |
+| [Einsia/OpenChronicle](https://github.com/Einsia/OpenChronicle) | General memory layer | Python | MIT | 2,788 (▼1) | Declining | 14 | stale | 7mo ago | 7mo | 0 |
+| [MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent) | General memory layer | TypeScript | MIT | 2,388 (▲5) | Hot | 88 | very active | 2d ago | 5mo | 13 |
+| [shaneholloman/mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph) | Knowledge-graph memory | JavaScript | MIT | 887 (▲1) | Declining | 33 | stale | 6mo ago | 2.0y | 0 |
+| [supermemoryai/openclaw-supermemory](https://github.com/supermemoryai/openclaw-supermemory) | General memory layer | TypeScript | — | 802 (▲2) | Rising | 49 | active | 2d ago | 10mo | 4 |
 | [zmedelis/bosquet](https://github.com/zmedelis/bosquet) | LLM framework w/ memory | Clojure | EPL-1.0 | 378 | Mature | 42 | slowing | 2mo ago | 3.9y | 2 |
 | [needle-ai/needle-mcp](https://github.com/needle-ai/needle-mcp) | Knowledge-graph memory | — | — | 110 (▲2) | Mature | 56 | active | 9d ago | 2.0y | 4 |
-| [ActiveMemory/ctx](https://github.com/ActiveMemory/ctx) | General memory layer | HTML | NOASSERTION | 81 (▲1) | Hot | 79 | very active | 1d ago | 10mo | 7 |
+| [ActiveMemory/ctx](https://github.com/ActiveMemory/ctx) | General memory layer | HTML | NOASSERTION | 81 (▲2) | Hot | 79 | very active | 1d ago | 10mo | 7 |
 
 ## By category
 
@@ -135,14 +135,12 @@ _Broader LLMOps toolkits that ship memory as one module._
 
 ## Graph analysis — how they relate
 
-**Community clustering.** The 22 frameworks fall into **13 of the graph's 47 communities** — meaning memory tooling does *not* form one tight cluster but is spread across the AI-infra landscape (each tends to cluster with its neighbors: vector DBs, agent frameworks, or MCP tooling).
+**Community clustering.** The 22 frameworks fall into **12 of the graph's 44 communities** — meaning memory tooling does *not* form one tight cluster but is spread across the AI-infra landscape (each tends to cluster with its neighbors: vector DBs, agent frameworks, or MCP tooling).
 
-- **Community 6** (3): `mem0ai/mem0`, `MemoriLabs/Memori`, `zmedelis/bosquet`
-- **Community 16** (3): `letta-ai/letta`, `TencentCloud/TencentDB-Agent-Memory`, `MemPalace/mempalace`
-- **Community 1** (3): `plastic-labs/honcho`, `MemTensor/memmy-agent`, `thedotmack/claude-mem`
-- **Community 0** (2): `topoteretes/cognee`, `andrewyng/context-hub`
-- **Community 21** (2): `memvid/memvid`, `needle-ai/needle-mcp`
-- **Community 9** (2): `trustgraph-ai/trustgraph`, `semantica-agi/semantica`
+- **Community 2** (5): `mem0ai/mem0`, `topoteretes/cognee`, `MemoriLabs/Memori`, `MemTensor/memmy-agent`, `thedotmack/claude-mem`
+- **Community 18** (5): `letta-ai/letta`, `TencentCloud/TencentDB-Agent-Memory`, `MemPalace/mempalace`, `supermemoryai/openclaw-supermemory`, `zmedelis/bosquet`
+- **Community 24** (2): `memvid/memvid`, `needle-ai/needle-mcp`
+- **Community 32** (2): `trustgraph-ai/trustgraph`, `semantica-agi/semantica`
 
 **Centrality (PageRank in the full 1,071-repo graph).** Higher = more connected to the rest of your starred ecosystem (a proxy for how 'hub-like' the project is):
 
@@ -206,11 +204,11 @@ Not memory *frameworks*, but the databases these layers typically sit on. Severa
 
 | Store | ★ Stars | Lang | Role |
 |---|---|---|---|
-| [redis/redis](https://github.com/redis/redis) | 77,935 (▼5) | C | In-memory data store; common KV/vector backing for memory layers. |
-| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | 42,106 (▲80) | C++ | Dense-vector similarity search library; embedding index substrate. |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29,868 (▲37) | Rust | AI-native search/vector DB used as memory storage. |
+| [redis/redis](https://github.com/redis/redis) | 77,935 (▼91) | C | In-memory data store; common KV/vector backing for memory layers. |
+| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | 42,106 (▲45) | C++ | Dense-vector similarity search library; embedding index substrate. |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29,868 (▲26) | Rust | AI-native search/vector DB used as memory storage. |
 | [alibaba/zvec](https://github.com/alibaba/zvec) | 16,342 (▲20) | C++ | Lightweight in-process vector database. |
-| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | 10,590 (▲11) | Rust | Fast graph database (GraphBLAS) for graph-shaped memory. |
+| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | 10,590 (▲7) | Rust | Fast graph database (GraphBLAS) for graph-shaped memory. |
 
 ## Methodology & caveats
 

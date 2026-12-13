@@ -1,8 +1,8 @@
 # Security for Builders & Their AI Agents — Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 47 communities).
+> Derived from **kaiser-data**'s 3,113 starred repos (snapshot `2026-12-12T23:32:31.551Z`), cross-referenced with the repo-similarity graph (3,113 nodes / 10,448 edges, 44 communities).
 >
-> Generated 2026-12-12 by `scripts/reports/security_for_builders.py` (regenerate any time — no API cost).
+> Generated 2026-12-13 by `scripts/reports/security_for_builders.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/security-for-builders-top-tools.svg)
 
@@ -43,43 +43,43 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Layer | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | AI pentesting & security review | JavaScript | MIT | 86,260 (▲4,226) | Declining | 39 | active | 3d ago | 5mo | 1 |
-| [usestrix/strix](https://github.com/usestrix/strix) | AI pentesting & security review | Python | Apache-2.0 | 80,170 (▲1,226) | Hot | 79 | very active | 0d ago | 1.4y | 7 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Code & dependency scanning | Go | Apache-2.0 | 59,310 (▲1,263) | Hot | 93 | very active | 1d ago | 6mo | 40 |
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | AI pentesting & security review | TypeScript | AGPL-3.0 | 53,069 (▲427) | Hot | 73 | very active | 11d ago | 1.2y | 3 |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | Access & network | Go | BSD-3-Clause | 40,727 (▲524) | Classic | 86 | very active | 0d ago | 6.9y | 37 |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Code & dependency scanning | Go | Apache-2.0 | 40,177 (▲164) | Classic | 89 | very active | 1d ago | 7.7y | 35 |
-| [Infisical/infisical](https://github.com/Infisical/infisical) | Secrets & credentials | TypeScript | NOASSERTION | 33,878 (▲2,811) | Classic | 93 | very active | 1d ago | 4.4y | 19 |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | AI pentesting & security review | Go | MIT | 33,735 (▲191) | Classic | 80 | very active | 1d ago | 6.7y | 16 |
-| [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | Access & network | Python | GPL-3.0 | 32,128 (▲48) | Classic | 90 | very active | 0d ago | 12.5y | 13 |
-| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Secrets & credentials | Go | AGPL-3.0 | 30,038 (▲173) | Classic | 82 | very active | 1d ago | 10.0y | 23 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Agent & skill supply chain | Python | Apache-2.0 | 29,570 (▲867) | Hot | 82 | very active | 1d ago | 8mo | 26 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | LLM red-teaming & guardrails | TypeScript | MIT | 28,298 (▲314) | Classic | 79 | very active | 0d ago | 3.6y | 31 |
-| [osquery/osquery](https://github.com/osquery/osquery) | Cloud & fleet posture | C++ | NOASSERTION | 23,872 (▲49) | Classic | 88 | very active | 1d ago | 12.4y | 34 |
-| [gravitational/teleport](https://github.com/gravitational/teleport) | Access & network | Go | AGPL-3.0 | 21,189 (▲27) | Mature | 53 | active | 2d ago | 11.8y | 0 |
-| [semgrep/semgrep](https://github.com/semgrep/semgrep) | Code & dependency scanning | C | LGPL-2.1 | 18,317 (▲142) | Classic | 87 | very active | 2d ago | 7.0y | 22 |
-| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | Access & network | Go | Apache-2.0 | 17,051 (▲150) | Classic | 80 | very active | 1d ago | 9.2y | 15 |
-| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Cloud & fleet posture | Python | Apache-2.0 | 15,441 (▲54) | Classic | 93 | very active | 1d ago | 10.3y | 27 |
-| [openai/codex-security](https://github.com/openai/codex-security) | AI pentesting & security review | TypeScript | Apache-2.0 | 14,696 (▲134) | Hot | 78 | very active | 0d ago | 5mo | 7 |
-| [sullo/nikto](https://github.com/sullo/nikto) | AI pentesting & security review | Perl | NOASSERTION | 10,919 (▲18) | Mature | 44 | active | 3d ago | 14.1y | 0 |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | LLM red-teaming & guardrails | Python | Apache-2.0 | 10,411 (▲109) | Classic | 77 | very active | 1d ago | 3.6y | 17 |
-| [anchore/syft](https://github.com/anchore/syft) | Code & dependency scanning | Go | Apache-2.0 | 10,054 (▲35) | Classic | 77 | very active | 1d ago | 6.6y | 30 |
-| [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | AI pentesting & security review | Python | NOASSERTION | 8,055 (▲206) | Declining | 21 | slowing | 4mo ago | 6mo | 0 |
-| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | LLM red-teaming & guardrails | Python | Apache-2.0 | 7,940 (▲70) | Hot | 94 | very active | 2d ago | 2.0y | 25 |
-| [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | LLM red-teaming & guardrails | Python | Apache-2.0 | 7,683 (▲19) | Mature | 54 | active | 4d ago | 3.9y | 0 |
-| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | LLM red-teaming & guardrails | Python | NOASSERTION | 7,679 (▲47) | Classic | 81 | very active | 0d ago | 3.7y | 14 |
-| [fleetdm/fleet](https://github.com/fleetdm/fleet) | Cloud & fleet posture | Go | NOASSERTION | 7,355 (▲52) | Classic | 88 | very active | 0d ago | 6.1y | 30 |
-| [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | AI pentesting & security review | Python | MIT | 7,336 (▲82) | Declining | 7 | stale | 10mo ago | 1.4y | 0 |
-| [dmno-dev/varlock](https://github.com/dmno-dev/varlock) | Secrets & credentials | TypeScript | MIT | 5,411 (▲200) | Hot | 78 | very active | 2d ago | 1.7y | 16 |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | LLM red-teaming & guardrails | Python | MIT | 5,345 (▲81) | Classic | 99 | very active | 0d ago | 3.0y | 43 |
-| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Agent & skill supply chain | Python | Apache-2.0 | 3,337 (▲29) | Hot | 83 | very active | 1d ago | 1.7y | 10 |
-| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | LLM red-teaming & guardrails | Python | Apache-2.0 | 3,150 (▲17) | Hot | 56 | very active | 3d ago | 1.8y | 9 |
-| [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) | Secrets & credentials | Ruby | MIT | 3,009 (▲6) | Classic | 83 | very active | 0d ago | 13.9y | 3 |
-| [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | Agent & skill supply chain | Python | NOASSERTION | 2,829 (▲31) | Hot | 79 | very active | 5d ago | 10mo | 14 |
-| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Agent & skill supply chain | Rust | AGPL-3.0 | 2,792 (▼2) | Rising | 79 | very active | 1d ago | 10mo | 2 |
-| [BishopFox/cloudfox](https://github.com/BishopFox/cloudfox) | Cloud & fleet posture | Go | MIT | 2,648 (▲11) | Mature | 61 | active | 1mo ago | 4.3y | 2 |
-| [Infisical/agent-vault](https://github.com/Infisical/agent-vault) | Secrets & credentials | Go | NOASSERTION | 2,637 (▲49) | Mature | 64 | active | 5d ago | 8mo | 5 |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Agent & skill supply chain | TypeScript | MIT | 2,227 (▲61) | Hot | 80 | very active | 0d ago | 11mo | 3 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | AI pentesting & security review | JavaScript | MIT | 86,260 (▲3,244) | Declining | 39 | active | 3d ago | 5mo | 1 |
+| [usestrix/strix](https://github.com/usestrix/strix) | AI pentesting & security review | Python | Apache-2.0 | 80,170 (▲694) | Hot | 79 | very active | 0d ago | 1.4y | 7 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Code & dependency scanning | Go | Apache-2.0 | 59,310 (▲673) | Hot | 93 | very active | 1d ago | 6mo | 40 |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | AI pentesting & security review | TypeScript | AGPL-3.0 | 53,069 (▲318) | Hot | 73 | very active | 11d ago | 1.2y | 3 |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | Access & network | Go | BSD-3-Clause | 40,727 (▲251) | Classic | 86 | very active | 0d ago | 6.9y | 37 |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Code & dependency scanning | Go | Apache-2.0 | 40,177 (▲99) | Classic | 89 | very active | 1d ago | 7.7y | 35 |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | Secrets & credentials | TypeScript | NOASSERTION | 33,878 (▲938) | Classic | 93 | very active | 1d ago | 4.4y | 19 |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | AI pentesting & security review | Go | MIT | 33,735 (▲117) | Classic | 80 | very active | 1d ago | 6.7y | 16 |
+| [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | Access & network | Python | GPL-3.0 | 32,128 (▲31) | Classic | 90 | very active | 0d ago | 12.5y | 13 |
+| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Secrets & credentials | Go | AGPL-3.0 | 30,038 (▲130) | Classic | 82 | very active | 1d ago | 10.0y | 23 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Agent & skill supply chain | Python | Apache-2.0 | 29,570 (▲475) | Hot | 82 | very active | 1d ago | 8mo | 26 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | LLM red-teaming & guardrails | TypeScript | MIT | 28,298 (▲186) | Classic | 79 | very active | 0d ago | 3.6y | 31 |
+| [osquery/osquery](https://github.com/osquery/osquery) | Cloud & fleet posture | C++ | NOASSERTION | 23,872 (▲33) | Classic | 88 | very active | 1d ago | 12.4y | 34 |
+| [gravitational/teleport](https://github.com/gravitational/teleport) | Access & network | Go | AGPL-3.0 | 21,189 (▲17) | Mature | 53 | active | 2d ago | 11.8y | 0 |
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | Code & dependency scanning | C | LGPL-2.1 | 18,317 (▲79) | Classic | 87 | very active | 2d ago | 7.0y | 22 |
+| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | Access & network | Go | Apache-2.0 | 17,051 (▲76) | Classic | 80 | very active | 1d ago | 9.2y | 15 |
+| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Cloud & fleet posture | Python | Apache-2.0 | 15,441 (▲37) | Classic | 93 | very active | 1d ago | 10.3y | 27 |
+| [openai/codex-security](https://github.com/openai/codex-security) | AI pentesting & security review | TypeScript | Apache-2.0 | 14,696 (▲91) | Hot | 78 | very active | 0d ago | 5mo | 7 |
+| [sullo/nikto](https://github.com/sullo/nikto) | AI pentesting & security review | Perl | NOASSERTION | 10,919 (▲13) | Mature | 44 | active | 3d ago | 14.1y | 0 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | LLM red-teaming & guardrails | Python | Apache-2.0 | 10,411 (▲68) | Classic | 77 | very active | 1d ago | 3.6y | 17 |
+| [anchore/syft](https://github.com/anchore/syft) | Code & dependency scanning | Go | Apache-2.0 | 10,054 (▲19) | Classic | 77 | very active | 1d ago | 6.6y | 30 |
+| [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | AI pentesting & security review | Python | NOASSERTION | 8,055 (▲31) | Declining | 21 | slowing | 4mo ago | 6mo | 0 |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | LLM red-teaming & guardrails | Python | Apache-2.0 | 7,940 (▲39) | Hot | 94 | very active | 2d ago | 2.0y | 25 |
+| [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | LLM red-teaming & guardrails | Python | Apache-2.0 | 7,683 (▲8) | Mature | 54 | active | 4d ago | 3.9y | 0 |
+| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | LLM red-teaming & guardrails | Python | NOASSERTION | 7,679 (▲21) | Classic | 81 | very active | 0d ago | 3.7y | 14 |
+| [fleetdm/fleet](https://github.com/fleetdm/fleet) | Cloud & fleet posture | Go | NOASSERTION | 7,355 (▲36) | Classic | 88 | very active | 0d ago | 6.1y | 30 |
+| [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | AI pentesting & security review | Python | MIT | 7,336 (▲43) | Declining | 7 | stale | 10mo ago | 1.4y | 0 |
+| [dmno-dev/varlock](https://github.com/dmno-dev/varlock) | Secrets & credentials | TypeScript | MIT | 5,411 (▲89) | Hot | 78 | very active | 2d ago | 1.7y | 16 |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | LLM red-teaming & guardrails | Python | MIT | 5,345 (▲49) | Classic | 99 | very active | 0d ago | 3.0y | 43 |
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Agent & skill supply chain | Python | Apache-2.0 | 3,337 (▲13) | Hot | 83 | very active | 1d ago | 1.7y | 10 |
+| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | LLM red-teaming & guardrails | Python | Apache-2.0 | 3,150 (▲11) | Hot | 56 | very active | 3d ago | 1.8y | 9 |
+| [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) | Secrets & credentials | Ruby | MIT | 3,009 (▲4) | Classic | 83 | very active | 0d ago | 13.9y | 3 |
+| [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | Agent & skill supply chain | Python | NOASSERTION | 2,829 (▲21) | Hot | 79 | very active | 5d ago | 10mo | 14 |
+| [sheeki03/tirith](https://github.com/sheeki03/tirith) | Agent & skill supply chain | Rust | AGPL-3.0 | 2,792 (▲2) | Rising | 79 | very active | 1d ago | 10mo | 2 |
+| [BishopFox/cloudfox](https://github.com/BishopFox/cloudfox) | Cloud & fleet posture | Go | MIT | 2,648 (▲4) | Mature | 61 | active | 1mo ago | 4.3y | 2 |
+| [Infisical/agent-vault](https://github.com/Infisical/agent-vault) | Secrets & credentials | Go | NOASSERTION | 2,637 (▲28) | Mature | 64 | active | 5d ago | 8mo | 5 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | Agent & skill supply chain | TypeScript | MIT | 2,227 (▲34) | Hot | 80 | very active | 0d ago | 11mo | 3 |
 
 ## Task rankings: which tool for which job
 
@@ -260,17 +260,17 @@ A coding agent runs with your shell, your git credentials and your API keys. Fou
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 37 tools span **19 of the graph's 47 communities**.
+**Community clustering.** These 37 tools span **17 of the graph's 44 communities**.
 
-- **Community 23** (5): `anthropics/claude-code-security-review`, `anthropics/defending-code-reference-harness`, `cisco-ai-defense/skill-scanner`, `BishopFox/cloudfox`, `osquery/osquery`
-- **Community 7** (4): `aquasecurity/trivy`, `anchore/syft`, `sullo/nikto`, `gravitational/teleport`
-- **Community 3** (4): `dmno-dev/varlock`, `usestrix/strix`, `KeygraphHQ/shannon`, `prowler-cloud/prowler`
-- **Community 21** (3): `alibaba/open-code-review`, `projectdiscovery/nuclei`, `Tencent/AI-Infra-Guard`
-- **Community 10** (3): `confident-ai/deepteam`, `fleetdm/fleet`, `tailscale/tailscale`
-- **Community 2** (2): `semgrep/semgrep`, `microsoft/PyRIT`
-- **Community 16** (2): `Infisical/infisical`, `Infisical/agent-vault`
+- **Community 18** (5): `Infisical/infisical`, `Infisical/agent-vault`, `openai/codex-security`, `promptfoo/promptfoo`, `guardrails-ai/guardrails`
+- **Community 26** (5): `anthropics/claude-code-security-review`, `anthropics/defending-code-reference-harness`, `cisco-ai-defense/skill-scanner`, `BishopFox/cloudfox`, `osquery/osquery`
+- **Community 9** (4): `aquasecurity/trivy`, `anchore/syft`, `sullo/nikto`, `gravitational/teleport`
+- **Community 4** (4): `dmno-dev/varlock`, `usestrix/strix`, `KeygraphHQ/shannon`, `prowler-cloud/prowler`
+- **Community 24** (3): `alibaba/open-code-review`, `projectdiscovery/nuclei`, `Tencent/AI-Infra-Guard`
+- **Community 27** (2): `semgrep/semgrep`, `jumpserver/jumpserver`
 - **Community 31** (2): `cloudflare/security-audit-skill`, `cloudflare/cloudflared`
 - **Community 29** (2): `NVIDIA/garak`, `NVIDIA/SkillSpector`
+- **Community 12** (2): `confident-ai/deepteam`, `fleetdm/fleet`
 
 **Centrality (PageRank in the full 3,113-repo graph):**
 

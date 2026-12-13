@@ -3,37 +3,37 @@
   "title": "Hermes Agent vs OpenClaw \u2014 Head-to-Head",
   "file": "hermes-vs-openclaw.md",
   "category": "AI / Comparison",
-  "summary": "Head-to-head: OpenClaw (395,623\u2605) vs Hermes Agent (268,082\u2605) on adoption, velocity, health, maintenance & ecosystem, plus the broader field of personal-assistant agents. Verdict: default OpenClaw; Hermes if Python-first.",
-  "tool_count": 10,
-  "total_stars": 987517,
+  "summary": "Head-to-head: OpenClaw (396,074\u2605) vs Hermes Agent (271,110\u2605) on adoption, velocity, health, maintenance & ecosystem, plus the broader field of personal-assistant agents. Verdict: default OpenClaw; Hermes if Python-first.",
+  "tool_count": 9,
+  "total_stars": 973524,
   "categories": {
     "Principals": 2,
-    "Field": 8
+    "Field": 7
   },
   "top_tools": [
     {
       "name": "openclaw/openclaw",
-      "stars": 395623
+      "stars": 396074
     },
     {
       "name": "NousResearch/hermes-agent",
-      "stars": 268082
+      "stars": 271110
     },
     {
       "name": "bytedance/deer-flow",
-      "stars": 86105
+      "stars": 86396
     },
     {
       "name": "code-yeongyu/oh-my-openagent",
-      "stars": 71313
+      "stars": 71499
     },
     {
       "name": "HKUDS/nanobot",
-      "stars": 50533
+      "stars": 50723
     }
   ],
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-12T23:32:31.551Z",
+  "generated": "2026-12-12",
   "generator": "scripts/reports/hermes_vs_openclaw.py",
   "created": "2026-06-02"
 }

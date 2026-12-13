@@ -3,75 +3,75 @@
   "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
   "file": "trending-now.md",
   "category": "AI / Trends",
-  "summary": "Measured star momentum across 33 data vintages: the 13-day movers, relative breakouts, sustained climbers, 36 new entrants, and what has gone flat.",
-  "tool_count": 103,
-  "total_stars": 7931601,
+  "summary": "Measured star momentum across 34 data vintages: the 7-day movers, relative breakouts, sustained climbers, 71 new entrants, and what has gone flat.",
+  "tool_count": 107,
+  "total_stars": 8495411,
   "categories": {
-    "Risers": 2248,
-    "Breakouts": 2075,
-    "New entrants": 36,
-    "Cooling": 170
+    "Risers": 2250,
+    "Breakouts": 2088,
+    "New entrants": 71,
+    "Cooling": 118
   },
   "top_tools": [
     {
       "name": "stablyai/orca",
-      "stars": 154164
+      "stars": 177675
+    },
+    {
+      "name": "Niko1221/Strata",
+      "stars": 61521
     },
     {
       "name": "morluto/rea",
-      "stars": 488495
+      "stars": 497420
     },
     {
-      "name": "firecrawl/firecrawl",
-      "stars": 216234
+      "name": "magnitudedev/magnitude",
+      "stars": 18362
     },
     {
-      "name": "cathrynlavery/diagram-design",
-      "stars": 78554
-    },
-    {
-      "name": "obra/superpowers",
-      "stars": 332240
+      "name": "VoltAgent/awesome-design-md",
+      "stars": 139649
     }
   ],
   "chart_top_series": [
     {
       "name": "stablyai/orca",
-      "value": 20016
+      "value": 23511
+    },
+    {
+      "name": "Niko1221/Strata",
+      "value": 11167
     },
     {
       "name": "morluto/rea",
-      "value": 13311
+      "value": 8925
     },
     {
-      "name": "firecrawl/firecrawl",
-      "value": 8608
+      "name": "magnitudedev/magnitude",
+      "value": 8711
     },
     {
-      "name": "cathrynlavery/diagram-design",
-      "value": 7773
+      "name": "VoltAgent/awesome-design-md",
+      "value": 7494
     },
     {
-      "name": "obra/superpowers",
-      "value": 7437
+      "name": "hindsightai/hindsight",
+      "value": 7343
     },
     {
       "name": "mattpocock/skills",
-      "value": 7434
-    },
-    {
-      "name": "HKUDS/CLI-Anything",
-      "value": 7164
+      "value": 7023
     },
     {
       "name": "DietrichGebert/ponytail",
-      "value": 6925
+      "value": 6249
     }
   ],
-  "chart_top_title": "Biggest star gains (13d)",
+  "chart_top_title": "Biggest star gains (7d)",
   "chart_cat_title": "Repos by movement type",
-  "snapshot": "2026-12-06T19:52:21.170Z",
-  "generated": "2026-12-06",
+  "snapshot": "2026-12-12T23:32:31.551Z",
+  "generated": "2026-12-12",
   "generator": "scripts/reports/trending_now.py",
   "created": "2026-08-08"
 }

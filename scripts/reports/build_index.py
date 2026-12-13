@@ -67,6 +67,7 @@ GENERATORS = [
     "knowledge_graphs.py",
     "ship_and_operate.py",
     "learning_ai_engineering.py",
+    "ai_design_and_slides.py",
 ]
 
 def run_generators():

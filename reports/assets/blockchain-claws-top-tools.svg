@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">openclaw/openclaw</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">396,074</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">396,180</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">NousResearch/hermes-agent</text>
-<path d="M244,67 h231.5 q4,0 4,4 v10 q0,4 -4,4 h-231.5 z" class="bar"/>
-<text x="485.5" y="76.0" class="val" dominant-baseline="central">271,110</text>
+<path d="M244,67 h232.4 q4,0 4,4 v10 q0,4 -4,4 h-232.4 z" class="bar"/>
+<text x="486.4" y="76.0" class="val" dominant-baseline="central">272,263</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">TauricResearch/TradingAgents</text>
-<path d="M244,94 h105.6 q4,0 4,4 v10 q0,4 -4,4 h-105.6 z" class="bar"/>
-<text x="359.6" y="103.0" class="val" dominant-baseline="central">126,187</text>
+<path d="M244,94 h105.7 q4,0 4,4 v10 q0,4 -4,4 h-105.7 z" class="bar"/>
+<text x="359.7" y="103.0" class="val" dominant-baseline="central">126,348</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">punkpeye/awesome-mcp-servers</text>
 <path d="M244,121 h82.1 q4,0 4,4 v10 q0,4 -4,4 h-82.1 z" class="bar"/>
-<text x="336.1" y="130.0" class="val" dominant-baseline="central">99,108</text>
+<text x="336.1" y="130.0" class="val" dominant-baseline="central">99,182</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">modelcontextprotocol/servers</text>
 <path d="M244,148 h76.6 q4,0 4,4 v10 q0,4 -4,4 h-76.6 z" class="bar"/>
-<text x="330.6" y="157.0" class="val" dominant-baseline="central">92,797</text>
+<text x="330.6" y="157.0" class="val" dominant-baseline="central">92,870</text>
 </svg>

@@ -3,9 +3,9 @@
   "title": "Security for Builders & Their AI Agents \u2014 Landscape & Task Rankings",
   "file": "security-for-builders.md",
   "category": "Engineering",
-  "summary": "37 security tools (768,743\u2605) for builders and their AI agents, in seven layers \u2014 code scanning, secrets, AI pentesting, LLM red-teaming, agent/skill supply chain, cloud posture and access \u2014 ranked per task.",
+  "summary": "37 security tools (772,418\u2605) for builders and their AI agents, in seven layers \u2014 code scanning, secrets, AI pentesting, LLM red-teaming, agent/skill supply chain, cloud posture and access \u2014 ranked per task.",
   "tool_count": 37,
-  "total_stars": 768743,
+  "total_stars": 772418,
   "categories": {
     "Code & dependency scanning": 4,
     "Secrets & credentials": 5,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "cloudflare/security-audit-skill",
-      "stars": 86260
+      "stars": 87631
     },
     {
       "name": "usestrix/strix",
-      "stars": 80170
+      "stars": 80454
     },
     {
       "name": "alibaba/open-code-review",
-      "stars": 59310
+      "stars": 59421
     },
     {
       "name": "KeygraphHQ/shannon",
-      "stars": 53069
+      "stars": 54031
     },
     {
       "name": "tailscale/tailscale",
-      "stars": 40727
+      "stars": 40787
     }
   ],
-  "snapshot": "2026-12-12T23:32:31.551Z",
-  "generated": "2026-12-13",
+  "snapshot": "2026-12-14T23:11:43.276Z",
+  "generated": "2026-12-14",
   "generator": "scripts/reports/security_for_builders.py",
-  "created": "2026-12-05"
+  "created": "2026-12-13"
 }

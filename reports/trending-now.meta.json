@@ -3,75 +3,75 @@
   "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
   "file": "trending-now.md",
   "category": "AI / Trends",
-  "summary": "Measured star momentum across 35 data vintages: the 7-day movers, relative breakouts, sustained climbers, 44 new entrants, and what has gone flat.",
-  "tool_count": 106,
-  "total_stars": 8238578,
+  "summary": "Measured star momentum across 36 data vintages: the 7-day movers, relative breakouts, sustained climbers, 9 new entrants, and what has gone flat.",
+  "tool_count": 72,
+  "total_stars": 7528569,
   "categories": {
-    "Risers": 2250,
-    "Breakouts": 2088,
-    "New entrants": 44,
-    "Cooling": 118
+    "Risers": 2238,
+    "Breakouts": 2090,
+    "New entrants": 9,
+    "Cooling": 157
   },
   "top_tools": [
     {
       "name": "stablyai/orca",
-      "stars": 177675
+      "stars": 182788
     },
     {
-      "name": "Niko1221/Strata",
-      "stars": 61521
-    },
-    {
-      "name": "morluto/rea",
-      "stars": 497420
+      "name": "wrong-nebula/sculta",
+      "stars": 26058
     },
     {
       "name": "magnitudedev/magnitude",
-      "stars": 18362
+      "stars": 19594
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "stars": 139649
+      "name": "hindsightai/hindsight",
+      "stars": 73236
+    },
+    {
+      "name": "Niko1221/Strata",
+      "stars": 63468
     }
   ],
   "chart_top_series": [
     {
       "name": "stablyai/orca",
-      "value": 23511
+      "value": 20019
     },
     {
-      "name": "Niko1221/Strata",
-      "value": 11167
-    },
-    {
-      "name": "morluto/rea",
-      "value": 8925
+      "name": "wrong-nebula/sculta",
+      "value": 13641
     },
     {
       "name": "magnitudedev/magnitude",
-      "value": 8711
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "value": 7494
+      "value": 8156
     },
     {
       "name": "hindsightai/hindsight",
-      "value": 7343
+      "value": 7888
     },
     {
-      "name": "mattpocock/skills",
-      "value": 7023
+      "name": "Niko1221/Strata",
+      "value": 7662
+    },
+    {
+      "name": "morluto/rea",
+      "value": 7195
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "value": 6996
     },
     {
       "name": "DietrichGebert/ponytail",
-      "value": 6249
+      "value": 6691
     }
   ],
   "chart_top_title": "Biggest star gains (7d)",
   "chart_cat_title": "Repos by movement type",
-  "snapshot": "2026-12-12T23:32:31.551Z",
-  "generated": "2026-12-13",
+  "snapshot": "2026-12-14T23:11:43.276Z",
+  "generated": "2026-12-14",
   "generator": "scripts/reports/trending_now.py",
-  "created": "2026-08-08"
+  "created": "2026-12-13"
 }

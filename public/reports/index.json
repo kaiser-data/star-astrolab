@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "count": 39,
   "reports": [
     {
@@ -7,86 +7,86 @@
       "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
       "file": "trending-now.md",
       "category": "AI / Trends",
-      "summary": "Measured star momentum across 35 data vintages: the 7-day movers, relative breakouts, sustained climbers, 44 new entrants, and what has gone flat.",
-      "tool_count": 106,
-      "total_stars": 8238578,
+      "summary": "Measured star momentum across 36 data vintages: the 7-day movers, relative breakouts, sustained climbers, 9 new entrants, and what has gone flat.",
+      "tool_count": 72,
+      "total_stars": 7528569,
       "categories": {
-        "Risers": 2250,
-        "Breakouts": 2088,
-        "New entrants": 44,
-        "Cooling": 118
+        "Risers": 2238,
+        "Breakouts": 2090,
+        "New entrants": 9,
+        "Cooling": 157
       },
       "top_tools": [
         {
           "name": "stablyai/orca",
-          "stars": 177675
+          "stars": 182788
         },
         {
-          "name": "Niko1221/Strata",
-          "stars": 61521
-        },
-        {
-          "name": "morluto/rea",
-          "stars": 497420
+          "name": "wrong-nebula/sculta",
+          "stars": 26058
         },
         {
           "name": "magnitudedev/magnitude",
-          "stars": 18362
+          "stars": 19594
         },
         {
-          "name": "VoltAgent/awesome-design-md",
-          "stars": 139649
+          "name": "hindsightai/hindsight",
+          "stars": 73236
+        },
+        {
+          "name": "Niko1221/Strata",
+          "stars": 63468
         }
       ],
       "chart_top_series": [
         {
           "name": "stablyai/orca",
-          "value": 23511
+          "value": 20019
         },
         {
-          "name": "Niko1221/Strata",
-          "value": 11167
-        },
-        {
-          "name": "morluto/rea",
-          "value": 8925
+          "name": "wrong-nebula/sculta",
+          "value": 13641
         },
         {
           "name": "magnitudedev/magnitude",
-          "value": 8711
-        },
-        {
-          "name": "VoltAgent/awesome-design-md",
-          "value": 7494
+          "value": 8156
         },
         {
           "name": "hindsightai/hindsight",
-          "value": 7343
+          "value": 7888
         },
         {
-          "name": "mattpocock/skills",
-          "value": 7023
+          "name": "Niko1221/Strata",
+          "value": 7662
+        },
+        {
+          "name": "morluto/rea",
+          "value": 7195
+        },
+        {
+          "name": "heygen-com/hyperframes",
+          "value": 6996
         },
         {
           "name": "DietrichGebert/ponytail",
-          "value": 6249
+          "value": 6691
         }
       ],
       "chart_top_title": "Biggest star gains (7d)",
       "chart_cat_title": "Repos by movement type",
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/trending_now.py",
-      "created": "2026-08-08"
+      "created": "2026-12-13"
     },
     {
       "slug": "agent-orchestration",
       "title": "AI Agent Orchestration \u2014 Landscape Report",
       "file": "agent-orchestration.md",
       "category": "AI / Agents",
-      "summary": "64 agent-orchestration tools (2,173,189\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
+      "summary": "64 agent-orchestration tools (2,180,457\u2605) by approach: code-first frameworks (langgraph, openai-agents, semantic-kernel), visual platforms (n8n, dify), coding-agent swarms (ruflo), agent OS, and durable infra (flyte).",
       "tool_count": 64,
-      "total_stars": 2173189,
+      "total_stars": 2180457,
       "categories": {
         "Code-first": 21,
         "Visual": 4,
@@ -97,38 +97,38 @@
       "top_tools": [
         {
           "name": "n8n-io/n8n",
-          "stars": 213961
+          "stars": 214164
         },
         {
           "name": "stablyai/orca",
-          "stars": 177675
+          "stars": 182788
         },
         {
           "name": "langgenius/dify",
-          "stars": 162921
+          "stars": 163070
         },
         {
           "name": "langflow-ai/langflow",
-          "stars": 157245
+          "stars": 157280
         },
         {
           "name": "TauricResearch/TradingAgents",
-          "stars": 126187
+          "stars": 126348
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/agent_orchestration.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "charting-stack",
       "title": "Charting & Data-Visualization Tools \u2014 Advantages, Disadvantages & Use Cases",
       "file": "charting-stack.md",
       "category": "AI / Apps",
-      "summary": "61 charting and data-visualization tools (1,358,745\u2605) compared head-to-head on advantages, disadvantages, and use cases: web and React chart libraries, high-performance renderers, grammar-of-graphics stacks, Python plotting, BI platforms, data-app frameworks, dashboards-as-code, and native/desktop plotting.",
+      "summary": "61 charting and data-visualization tools (1,359,190\u2605) compared head-to-head on advantages, disadvantages, and use cases: web and React chart libraries, high-performance renderers, grammar-of-graphics stacks, Python plotting, BI platforms, data-app frameworks, dashboards-as-code, and native/desktop plotting.",
       "tool_count": 61,
-      "total_stars": 1358745,
+      "total_stars": 1359190,
       "categories": {
         "Web charting library": 9,
         "React charting library": 4,
@@ -144,38 +144,38 @@
       "top_tools": [
         {
           "name": "excalidraw/excalidraw",
-          "stars": 137323
+          "stars": 137420
         },
         {
           "name": "d3/d3",
-          "stars": 114123
+          "stars": 114138
         },
         {
           "name": "grafana/grafana",
-          "stars": 78512
+          "stars": 78551
         },
         {
           "name": "apache/superset",
-          "stars": 75906
+          "stars": 75921
         },
         {
           "name": "apache/echarts",
-          "stars": 67935
+          "stars": 67949
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/charting_stack.py",
-      "created": "2026-08-11"
+      "created": "2026-12-13"
     },
     {
       "slug": "claude-code-setups",
       "title": "Claude Code Superpowers \u2014 Setup Strategies from Your Stars",
       "file": "claude-code-setups.md",
       "category": "AI / Agents",
-      "summary": "60 Claude-Code 'superpower' projects (5,647,332\u2605) organized into 9 setup layers \u2014 harnesses, skills, memory, token-savers, code-graph, MCP, observability, config kits, local runtimes \u2014 plus three ready-to-run setup strategies (token-saver / balanced / max-performance).",
+      "summary": "60 Claude-Code 'superpower' projects (5,657,916\u2605) organized into 9 setup layers \u2014 harnesses, skills, memory, token-savers, code-graph, MCP, observability, config kits, local runtimes \u2014 plus three ready-to-run setup strategies (token-saver / balanced / max-performance).",
       "tool_count": 60,
-      "total_stars": 5647332,
+      "total_stars": 5657916,
       "categories": {
         "Harness / coding agent": 13,
         "Skills framework": 7,
@@ -190,38 +190,38 @@
       "top_tools": [
         {
           "name": "openclaw/openclaw",
-          "stars": 396074
+          "stars": 396180
         },
         {
           "name": "obra/superpowers",
-          "stars": 336862
+          "stars": 337860
         },
         {
           "name": "affaan-m/ECC",
-          "stars": 321820
+          "stars": 322915
         },
         {
           "name": "NousResearch/hermes-agent",
-          "stars": 271110
+          "stars": 272263
         },
         {
           "name": "multica-ai/andrej-karpathy-skills",
-          "stars": 240619
+          "stars": 241199
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/claude_code_setups.py",
-      "created": "2026-06-13"
+      "created": "2026-12-13"
     },
     {
       "slug": "ai-engineer-stack",
       "title": "The AI Engineer's Stack \u2014 What's Fundamental, Must-Have, and Trending",
       "file": "ai-engineer-stack.md",
       "category": "AI / Engineering",
-      "summary": "57 repos every AI engineer should know (4,800,829\u2605), sorted into Fundamental / Must-have / Trending \u2014 plus a map of what's already solved (integrate, don't build) vs. still frontier, and 9 buildable project ideas.",
+      "summary": "57 repos every AI engineer should know (4,807,348\u2605), sorted into Fundamental / Must-have / Trending \u2014 plus a map of what's already solved (integrate, don't build) vs. still frontier, and 9 buildable project ideas.",
       "tool_count": 57,
-      "total_stars": 4800829,
+      "total_stars": 4807348,
       "categories": {
         "Fundamental": 13,
         "Must-have": 20,
@@ -230,29 +230,29 @@
       "top_tools": [
         {
           "name": "obra/superpowers",
-          "stars": 336862
+          "stars": 337860
         },
         {
           "name": "firecrawl/firecrawl",
-          "stars": 219763
+          "stars": 220401
         },
         {
           "name": "anthropics/skills",
-          "stars": 207419
+          "stars": 208077
         },
         {
           "name": "ollama/ollama",
-          "stars": 189992
+          "stars": 190166
         },
         {
           "name": "huggingface/transformers",
-          "stars": 169760
+          "stars": 169821
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/ai_engineer_stack.py",
-      "created": "2026-06-29"
+      "created": "2026-12-13"
     },
     {
       "slug": "agentic-terminals",
@@ -261,7 +261,7 @@
       "category": "AI / Comparison",
       "summary": "Which terminal to run coding agents in, decided by OS first and concurrent-session count second: a per-OS matrix (macOS/Linux/Windows/remote/mobile), a session-count ladder from 1 to 12+ agents, an 8-criterion scorecard across cmux/Warp/Ghostty/Kitty/WezTerm/tmux/Zellij/herdr, and a gap analysis showing 7 terminal apps (34,747\u2605) missing from the stars against 53 present.",
       "tool_count": 53,
-      "total_stars": 1478129,
+      "total_stars": 1478176,
       "categories": {
         "Agent-aware terminal": 3,
         "Emulator": 11,
@@ -276,38 +276,38 @@
       "top_tools": [
         {
           "name": "ohmyzsh/ohmyzsh",
-          "stars": 191167
+          "stars": 191206
         },
         {
           "name": "microsoft/terminal",
-          "stars": 105644
+          "stars": 105658
         },
         {
           "name": "junegunn/fzf",
-          "stars": 84950
+          "stars": 84904
         },
         {
           "name": "Eugeny/tabby",
-          "stars": 75834
+          "stars": 75856
         },
         {
           "name": "alacritty/alacritty",
-          "stars": 66518
+          "stars": 66475
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/agentic_terminals.py",
-      "created": "2026-08-23"
+      "created": "2026-12-13"
     },
     {
       "slug": "agent-threats",
       "title": "AI Agent Threats: Attackers, Targets & Defences \u2014 Landscape & Task Rankings",
       "file": "agent-threats.md",
       "category": "Agents",
-      "summary": "49 tools (546,347\u2605) for AI agent threats: agents as attackers (autonomous attack frameworks and how to detect them), agents as targets (red-teaming), and agents as insiders (skill/MCP supply chain, runtime gates, sandboxes) \u2014 ranked per task.",
+      "summary": "49 tools (556,499\u2605) for AI agent threats: agents as attackers (autonomous attack frameworks and how to detect them), agents as targets (red-teaming), and agents as insiders (skill/MCP supply chain, runtime gates, sandboxes) \u2014 ranked per task.",
       "tool_count": 49,
-      "total_stars": 546347,
+      "total_stars": 556499,
       "categories": {
         "Agentic attack frameworks": 13,
         "Detection, audit & threat intel": 6,
@@ -319,38 +319,38 @@
       "top_tools": [
         {
           "name": "usestrix/strix",
-          "stars": 80170
+          "stars": 80454
         },
         {
           "name": "KeygraphHQ/shannon",
-          "stars": 53069
+          "stars": 54031
         },
         {
           "name": "ifixai-ai/iFixAi",
-          "stars": 47509
+          "stars": 47497
         },
         {
           "name": "mukul975/Anthropic-Cybersecurity-Skills",
-          "stars": 37480
+          "stars": 37563
         },
         {
           "name": "vxcontrol/pentagi",
-          "stars": 35783
+          "stars": 36221
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/agent_threats.py",
-      "created": "2026-12-06"
+      "created": "2026-12-13"
     },
     {
       "slug": "harness-engineering",
       "title": "Harness Engineering \u2014 Ten Methods That Make an Agent Harness Good",
       "file": "harness-engineering.md",
       "category": "AI / Agents",
-      "summary": "Ten evidence-backed methods for building a good agent harness \u2014 minimal loops, small instruction budgets, context engineering, lean tools, external verification, state on disk, sub-agent isolation, guards, durable runs, and harness evals \u2014 mapped to 48 repos (2,043,404\u2605).",
+      "summary": "Ten evidence-backed methods for building a good agent harness \u2014 minimal loops, small instruction budgets, context engineering, lean tools, external verification, state on disk, sub-agent isolation, guards, durable runs, and harness evals \u2014 mapped to 48 repos (2,050,280\u2605).",
       "tool_count": 48,
-      "total_stars": 2043404,
+      "total_stars": 2050280,
       "categories": {
         "1. Minimal loop first": 5,
         "2. Small instruction budget": 4,
@@ -366,38 +366,38 @@
       "top_tools": [
         {
           "name": "obra/superpowers",
-          "stars": 336862
+          "stars": 337860
         },
         {
           "name": "multica-ai/andrej-karpathy-skills",
-          "stars": 240619
+          "stars": 241199
         },
         {
           "name": "anthropics/skills",
-          "stars": 207419
+          "stars": 208077
         },
         {
           "name": "github/spec-kit",
-          "stars": 155340
+          "stars": 155559
         },
         {
           "name": "earendil-works/pi",
-          "stars": 126905
+          "stars": 127151
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/harness_engineering.py",
-      "created": "2026-10-01"
+      "created": "2026-12-13"
     },
     {
       "slug": "video-creation",
       "title": "How the Best Videos Are Made \u2014 The Open Video-Creation Stack",
       "file": "video-creation.md",
       "category": "AI / Apps",
-      "summary": "48 open tools (1,811,967\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
+      "summary": "48 open tools (1,823,637\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
       "tool_count": 48,
-      "total_stars": 1811967,
+      "total_stars": 1823637,
       "categories": {
         "Real footage": 4,
         "Generated b-roll": 9,
@@ -410,38 +410,38 @@
       "top_tools": [
         {
           "name": "Genymobile/scrcpy",
-          "stars": 157207
+          "stars": 157754
         },
         {
           "name": "Comfy-Org/ComfyUI",
-          "stars": 151059
+          "stars": 151339
         },
         {
           "name": "harry0703/MoneyPrinterTurbo",
-          "stars": 148947
+          "stars": 149191
         },
         {
           "name": "debpalash/VoiceStudio",
-          "stars": 126453
+          "stars": 127862
         },
         {
-          "name": "microsoft/playwright",
-          "stars": 102397
+          "name": "heygen-com/hyperframes",
+          "stars": 104005
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/video_creation.py",
-      "created": "2026-11-18"
+      "created": "2026-12-13"
     },
     {
       "slug": "agent-harnesses",
       "title": "Agent Harnesses \u2014 Six Approaches to Running Autonomous Agents",
       "file": "agent-harnesses.md",
       "category": "AI / Agents",
-      "summary": "42 harness projects (1,820,044\u2605) across six approaches: harness-as-SDK, meta-harnesses over coding agents, fleet orchestration, spec-driven determinism, sandbox substrates, and long-horizon autonomy.",
+      "summary": "42 harness projects (1,823,900\u2605) across six approaches: harness-as-SDK, meta-harnesses over coding agents, fleet orchestration, spec-driven determinism, sandbox substrates, and long-horizon autonomy.",
       "tool_count": 42,
-      "total_stars": 1820044,
+      "total_stars": 1823900,
       "categories": {
         "Harness-as-SDK": 11,
         "Meta-harness over coding agents": 7,
@@ -453,38 +453,38 @@
       "top_tools": [
         {
           "name": "obra/superpowers",
-          "stars": 336862
+          "stars": 337860
         },
         {
           "name": "affaan-m/ECC",
-          "stars": 321820
+          "stars": 322915
         },
         {
           "name": "github/spec-kit",
-          "stars": 155340
+          "stars": 155559
         },
         {
           "name": "earendil-works/pi",
-          "stars": 126905
+          "stars": 127151
         },
         {
           "name": "bytedance/deer-flow",
-          "stars": 86396
+          "stars": 86456
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/agent_harnesses.py",
-      "created": "2026-07-19"
+      "created": "2026-12-13"
     },
     {
       "slug": "knowledge-graphs",
       "title": "Knowledge Graphs & Ontologies for AI \u2014 Landscape & Task Rankings",
       "file": "knowledge-graphs.md",
       "category": "AI / RAG",
-      "summary": "39 knowledge-graph and ontology tools (720,202\u2605) in six layers \u2014 code graphs for coding agents, GraphRAG, graph memory, ontologies, graph databases and data catalogs \u2014 ranked per task.",
+      "summary": "39 knowledge-graph and ontology tools (721,717\u2605) in six layers \u2014 code graphs for coding agents, GraphRAG, graph memory, ontologies, graph databases and data catalogs \u2014 ranked per task.",
       "tool_count": 39,
-      "total_stars": 720202,
+      "total_stars": 721717,
       "categories": {
         "Code knowledge graph": 11,
         "GraphRAG & document-to-graph": 5,
@@ -496,38 +496,38 @@
       "top_tools": [
         {
           "name": "Graphify-Labs/graphify",
-          "stars": 160265
+          "stars": 160952
         },
         {
           "name": "Egonex-AI/Understand-Anything",
-          "stars": 96277
+          "stars": 96415
         },
         {
           "name": "colbymchenry/codegraph",
-          "stars": 80117
+          "stars": 80202
         },
         {
           "name": "DeusData/codebase-memory-mcp",
-          "stars": 49952
+          "stars": 50018
         },
         {
           "name": "HKUDS/LightRAG",
-          "stars": 41139
+          "stars": 41174
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/knowledge_graphs.py",
-      "created": "2026-12-05"
+      "created": "2026-12-13"
     },
     {
       "slug": "local-vs-infra-stack",
       "title": "Local vs High-Infra AI Stack \u2014 A Deployment-Tier Comparison",
       "file": "local-vs-infra-stack.md",
       "category": "AI / Infrastructure",
-      "summary": "39 stack tools (1,919,749\u2605) mapped to every layer (runtime, serving, gateway, vector store, fine-tuning, agents, observability) and tagged by deployment tier \u2014 16 local / 15 both / 8 high-infra \u2014 with two ready-to-use reference stacks.",
+      "summary": "39 stack tools (1,921,771\u2605) mapped to every layer (runtime, serving, gateway, vector store, fine-tuning, agents, observability) and tagged by deployment tier \u2014 16 local / 15 both / 8 high-infra \u2014 with two ready-to-use reference stacks.",
       "tool_count": 39,
-      "total_stars": 1919749,
+      "total_stars": 1921771,
       "categories": {
         "Inference runtime": 12,
         "Scaling / serving infra": 2,
@@ -545,38 +545,38 @@
       "top_tools": [
         {
           "name": "ollama/ollama",
-          "stars": 189992
+          "stars": 190166
         },
         {
           "name": "huggingface/transformers",
-          "stars": 169760
+          "stars": 169821
         },
         {
           "name": "open-webui/open-webui",
-          "stars": 160916
+          "stars": 161078
         },
         {
           "name": "ggml-org/llama.cpp",
-          "stars": 138985
+          "stars": 139194
         },
         {
           "name": "vllm-project/vllm",
-          "stars": 98739
+          "stars": 98831
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/local_vs_infra_stack.py",
-      "created": "2026-06-05"
+      "created": "2026-12-13"
     },
     {
       "slug": "mcp-tooling",
       "title": "MCP (Model Context Protocol) Tooling \u2014 Landscape Report",
       "file": "mcp-tooling.md",
       "category": "AI / MCP",
-      "summary": "39 MCP projects (632,637\u2605): SDKs/frameworks, clients, gateways, and 25 domain servers (browser, DB, dev-tools, code-intel, docs, game engines) \u2014 incl. official GitHub/Microsoft/Google servers.",
+      "summary": "39 MCP projects (636,086\u2605): SDKs/frameworks, clients, gateways, and 25 domain servers (browser, DB, dev-tools, code-intel, docs, game engines) \u2014 incl. official GitHub/Microsoft/Google servers.",
       "tool_count": 39,
-      "total_stars": 632637,
+      "total_stars": 636086,
       "categories": {
         "SDK/framework": 5,
         "Client/host": 3,
@@ -587,38 +587,38 @@
       "top_tools": [
         {
           "name": "punkpeye/awesome-mcp-servers",
-          "stars": 99108
+          "stars": 99182
         },
         {
           "name": "modelcontextprotocol/servers",
-          "stars": 92797
+          "stars": 92870
         },
         {
           "name": "upstash/context7",
-          "stars": 66307
+          "stars": 66415
         },
         {
           "name": "microsoft/playwright-mcp",
-          "stars": 40959
+          "stars": 41029
         },
         {
           "name": "mksglu/context-mode",
-          "stars": 37870
+          "stars": 40269
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/mcp_tooling.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "agent-memory",
       "title": "Agent Memory & Conversational Knowledge Graphs",
       "file": "agent-memory.md",
       "category": "AI / RAG",
-      "summary": "37 agent-memory and conversational-knowledge-graph tools (842,641\u2605): graph-native vs vector-first memory, the stores underneath, chat connectors and meeting capture \u2014 plus a primitive-coverage matrix of which chat signals each tool actually consumes, and a ranked analysis of the ones nobody consumes at all.",
+      "summary": "37 agent-memory and conversational-knowledge-graph tools (844,645\u2605): graph-native vs vector-first memory, the stores underneath, chat connectors and meeting capture \u2014 plus a primitive-coverage matrix of which chat signals each tool actually consumes, and a ranked analysis of the ones nobody consumes at all.",
       "tool_count": 37,
-      "total_stars": 842641,
+      "total_stars": 844645,
       "categories": {
         "Graph-native memory": 7,
         "Vector-first memory": 9,
@@ -631,29 +631,29 @@
       "top_tools": [
         {
           "name": "hindsightai/hindsight",
-          "stars": 71991
+          "stars": 73236
         },
         {
           "name": "mem0ai/mem0",
-          "stars": 70408
+          "stars": 70494
         },
         {
           "name": "MemPalace/mempalace",
-          "stars": 60924
+          "stars": 60939
         },
         {
           "name": "milvus-io/milvus",
-          "stars": 46856
+          "stars": 46875
         },
         {
           "name": "HKUDS/LightRAG",
-          "stars": 41139
+          "stars": 41174
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/agent_memory.py",
-      "created": "2026-08-12"
+      "created": "2026-12-13"
     },
     {
       "slug": "blockchain-essentials",
@@ -662,7 +662,7 @@
       "category": "AI / Comparison",
       "summary": "A layered field guide to the 37 essential blockchain/web3/DeFi repos in the dataset \u2014 languages, toolchains, libraries, clients, DeFi protocols, ZK, Solana \u2014 plus the hottest AI\u00d7crypto trends (x402 agentic payments, autonomous trading) and a where-to-start learning path.",
       "tool_count": 37,
-      "total_stars": 473356,
+      "total_stars": 473606,
       "categories": {
         "Languages & compilers": 2,
         "Dev toolkits": 2,
@@ -681,38 +681,38 @@
       "top_tools": [
         {
           "name": "TauricResearch/TradingAgents",
-          "stars": 126187
+          "stars": 126348
         },
         {
           "name": "openbq-org/OpenBB",
-          "stars": 76310
+          "stars": 76364
         },
         {
           "name": "ethereum/go-ethereum",
-          "stars": 51508
+          "stars": 51509
         },
         {
           "name": "OpenZeppelin/openzeppelin-contracts",
-          "stars": 27391
+          "stars": 27394
         },
         {
           "name": "argotorg/solidity",
-          "stars": 25779
+          "stars": 25781
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/blockchain_essentials.py",
-      "created": "2026-06-03"
+      "created": "2026-12-13"
     },
     {
       "slug": "security-for-builders",
       "title": "Security for Builders & Their AI Agents \u2014 Landscape & Task Rankings",
       "file": "security-for-builders.md",
       "category": "Engineering",
-      "summary": "37 security tools (768,743\u2605) for builders and their AI agents, in seven layers \u2014 code scanning, secrets, AI pentesting, LLM red-teaming, agent/skill supply chain, cloud posture and access \u2014 ranked per task.",
+      "summary": "37 security tools (772,418\u2605) for builders and their AI agents, in seven layers \u2014 code scanning, secrets, AI pentesting, LLM red-teaming, agent/skill supply chain, cloud posture and access \u2014 ranked per task.",
       "tool_count": 37,
-      "total_stars": 768743,
+      "total_stars": 772418,
       "categories": {
         "Code & dependency scanning": 4,
         "Secrets & credentials": 5,
@@ -725,38 +725,38 @@
       "top_tools": [
         {
           "name": "cloudflare/security-audit-skill",
-          "stars": 86260
+          "stars": 87631
         },
         {
           "name": "usestrix/strix",
-          "stars": 80170
+          "stars": 80454
         },
         {
           "name": "alibaba/open-code-review",
-          "stars": 59310
+          "stars": 59421
         },
         {
           "name": "KeygraphHQ/shannon",
-          "stars": 53069
+          "stars": 54031
         },
         {
           "name": "tailscale/tailscale",
-          "stars": 40727
+          "stars": 40787
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/security_for_builders.py",
-      "created": "2026-12-05"
+      "created": "2026-12-13"
     },
     {
       "slug": "3d-printing-stack",
       "title": "LLM-Driven 3D Modelling for 3D Printing \u2014 Landscape Report",
       "file": "3d-printing-stack.md",
       "category": "Engineering",
-      "summary": "35 tools (421,898\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
+      "summary": "35 tools (429,854\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
       "tool_count": 35,
-      "total_stars": 421898,
+      "total_stars": 429854,
       "categories": {
         "Code-CAD authoring": 6,
         "Parametric component library": 3,
@@ -769,36 +769,36 @@
       "top_tools": [
         {
           "name": "Comfy-Org/ComfyUI",
-          "stars": 151059
+          "stars": 151339
         },
         {
           "name": "ahujasid/mcp-for-blender",
-          "stars": 38582
+          "stars": 39028
         },
         {
           "name": "FreeCAD/FreeCAD",
-          "stars": 36495
-        },
-        {
-          "name": "img2threejs/img2threejs",
-          "stars": 23147
+          "stars": 36554
         },
         {
           "name": "wrong-nebula/sculta",
-          "stars": 19449
+          "stars": 26058
+        },
+        {
+          "name": "img2threejs/img2threejs",
+          "stars": 23215
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/printing_stack.py",
-      "created": "2026-09-12"
+      "created": "2026-12-13"
     },
     {
       "slug": "learning-ai-engineering",
       "title": "Learning AI Engineering \u2014 Courses, From-Scratch Repos & Learning Paths",
       "file": "learning-ai-engineering.md",
       "category": "AI / Engineering",
-      "summary": "35 courses, books and from-scratch repos (1,731,130\u2605) for learning AI engineering \u2014 foundations, how LLMs work, building with LLMs, agents, coding agents and production \u2014 with a starting point for each goal.",
+      "summary": "35 courses, books and from-scratch repos (1,733,060\u2605) for learning AI engineering \u2014 foundations, how LLMs work, building with LLMs, agents, coding agents and production \u2014 with a starting point for each goal.",
       "learning": {
         "microsoft/AI-For-Beginners": "evolving",
         "microsoft/ML-For-Beginners": "evolving",
@@ -837,7 +837,7 @@
         "harvard-edge/cs249r_book": "evolving"
       },
       "tool_count": 35,
-      "total_stars": 1731130,
+      "total_stars": 1733060,
       "categories": {
         "ML & deep-learning foundations": 6,
         "How LLMs work, from scratch": 9,
@@ -849,38 +849,38 @@
       "top_tools": [
         {
           "name": "microsoft/generative-ai-for-beginners",
-          "stars": 125280
+          "stars": 125415
         },
         {
           "name": "rasbt/LLMs-from-scratch",
-          "stars": 109897
+          "stars": 109983
         },
         {
           "name": "microsoft/ML-For-Beginners",
-          "stars": 92760
+          "stars": 92820
         },
         {
           "name": "datawhalechina/hello-agents",
-          "stars": 89812
+          "stars": 89932
         },
         {
           "name": "mlabonne/llm-course",
-          "stars": 85677
+          "stars": 85731
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/learning_ai_engineering.py",
-      "created": "2026-12-07"
+      "created": "2026-12-13"
     },
     {
       "slug": "meeting-transcription",
       "title": "Meeting Transcription & Conversation Analysis \u2014 Field Guide",
       "file": "meeting-transcription.md",
       "category": "AI / Voice",
-      "summary": "34 meeting-transcription & conversation-analysis projects (504,342\u2605) across the pipeline: end-to-end notetakers, ASR engines, diarization, live streaming, servers, and transcript analytics \u2014 with a verdict per use case.",
+      "summary": "34 meeting-transcription & conversation-analysis projects (504,997\u2605) across the pipeline: end-to-end notetakers, ASR engines, diarization, live streaming, servers, and transcript analytics \u2014 with a verdict per use case.",
       "tool_count": 34,
-      "total_stars": 504342,
+      "total_stars": 504997,
       "categories": {
         "Meeting assistant (end-to-end)": 9,
         "ASR engine / model": 14,
@@ -892,7 +892,7 @@
       "top_tools": [
         {
           "name": "openai/whisper",
-          "stars": 114604
+          "stars": 114737
         },
         {
           "name": "ggml-org/whisper.cpp",
@@ -900,30 +900,30 @@
         },
         {
           "name": "Zackriya-Solutions/meetily",
-          "stars": 33459
+          "stars": 33496
         },
         {
           "name": "SYSTRAN/faster-whisper",
-          "stars": 27464
+          "stars": 27509
         },
         {
           "name": "m-bain/whisperX",
-          "stars": 26729
+          "stars": 26814
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/meeting_transcription.py",
-      "created": "2026-06-12"
+      "created": "2026-12-13"
     },
     {
       "slug": "agent-skills",
       "title": "Agent Skills \u2014 How to Write, Measure, Slim Down and Secure Them",
       "file": "agent-skills.md",
       "category": "AI / Agents",
-      "summary": "33 repos (2,507,418\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
+      "summary": "33 repos (2,519,452\u2605) for writing, measuring, slimming, gating, sharing, vetting and evolving agent skills \u2014 with task rankings and a step-by-step skill optimization loop.",
       "tool_count": 33,
-      "total_stars": 2507418,
+      "total_stars": 2519452,
       "categories": {
         "Author & capture": 5,
         "Evaluate & benchmark": 4,
@@ -936,38 +936,38 @@
       "top_tools": [
         {
           "name": "mattpocock/skills",
-          "stars": 345611
+          "stars": 347146
         },
         {
           "name": "obra/superpowers",
-          "stars": 336862
+          "stars": 337860
         },
         {
           "name": "affaan-m/ECC",
-          "stars": 321820
+          "stars": 322915
         },
         {
           "name": "DietrichGebert/ponytail",
-          "stars": 210545
+          "stars": 213151
         },
         {
           "name": "anthropics/skills",
-          "stars": 207419
+          "stars": 208077
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/agent_skills.py",
-      "created": "2026-11-18"
+      "created": "2026-12-13"
     },
     {
       "slug": "ai-coding-tuis",
       "title": "Terminal AI Coding Agents (TUIs) \u2014 Best Picks, Advantages & Disadvantages",
       "file": "ai-coding-tuis.md",
       "category": "AI / Comparison",
-      "summary": "33 terminal AI coding tools (1,577,574\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
+      "summary": "33 terminal AI coding tools (1,583,846\u2605): the TUI agents themselves with per-agent advantages/disadvantages and Terminal-Bench-backed task rankings, plus the token-ops, safety, and launcher ecosystem around them.",
       "tool_count": 33,
-      "total_stars": 1577574,
+      "total_stars": 1583846,
       "categories": {
         "Terminal coding agent": 14,
         "Session / token ops": 8,
@@ -978,38 +978,38 @@
       "top_tools": [
         {
           "name": "anomalyco/opencode",
-          "stars": 232662
+          "stars": 233088
         },
         {
           "name": "farion1231/cc-switch",
-          "stars": 160741
+          "stars": 161236
         },
         {
           "name": "anthropics/claude-code",
-          "stars": 159086
+          "stars": 159289
         },
         {
           "name": "openai/codex",
-          "stars": 138093
+          "stars": 138485
         },
         {
           "name": "earendil-works/pi",
-          "stars": 126905
+          "stars": 127151
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/ai_coding_tuis.py",
-      "created": "2026-07-19"
+      "created": "2026-12-13"
     },
     {
       "slug": "browser-automation",
       "title": "Browser Automation for AI Agents \u2014 Landscape & Task Rankings",
       "file": "browser-automation.md",
       "category": "AI / Agents",
-      "summary": "33 browser-automation tools (1,335,921\u2605) for AI agents, in seven layers \u2014 engines, MCP/CLI control, LLM browser agents, computer use, scraping for LLMs, anti-bot and testing \u2014 ranked per task.",
+      "summary": "33 browser-automation tools (1,339,197\u2605) for AI agents, in seven layers \u2014 engines, MCP/CLI control, LLM browser agents, computer use, scraping for LLMs, anti-bot and testing \u2014 ranked per task.",
       "tool_count": 33,
-      "total_stars": 1335921,
+      "total_stars": 1339197,
       "categories": {
         "Browser engine & driver": 4,
         "Agent control layer (MCP / CLI)": 7,
@@ -1022,38 +1022,38 @@
       "top_tools": [
         {
           "name": "firecrawl/firecrawl",
-          "stars": 219763
+          "stars": 220401
         },
         {
           "name": "browser-use/browser-use",
-          "stars": 123322
+          "stars": 123478
         },
         {
           "name": "D4Vinci/Scrapling",
-          "stars": 109176
+          "stars": 109436
         },
         {
           "name": "microsoft/playwright",
-          "stars": 102397
+          "stars": 102520
         },
         {
           "name": "unclecode/crawl4ai",
-          "stars": 88918
+          "stars": 89007
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/browser_automation.py",
-      "created": "2026-12-05"
+      "created": "2026-12-13"
     },
     {
       "slug": "notebooklm-stack",
       "title": "Build Your Own NotebookLM \u2014 The Repo Stack for a Source-Grounded Notebook Clone",
       "file": "notebooklm-stack.md",
       "category": "AI / Apps",
-      "summary": "33 repos (1,534,016\u2605) to build a NotebookLM clone \u2014 reference apps, source ingestion, cited retrieval, Audio Overview TTS, live voice mode, mind maps \u2014 plus a free-vs-paid managed-service menu (LLM/embeddings/vector/STT/TTS/hosting) and three low-cost payable stacks (from $0 to a ~$15\u201325/mo commercial build).",
+      "summary": "33 repos (1,537,063\u2605) to build a NotebookLM clone \u2014 reference apps, source ingestion, cited retrieval, Audio Overview TTS, live voice mode, mind maps \u2014 plus a free-vs-paid managed-service menu (LLM/embeddings/vector/STT/TTS/hosting) and three low-cost payable stacks (from $0 to a ~$15\u201325/mo commercial build).",
       "tool_count": 33,
-      "total_stars": 1534016,
+      "total_stars": 1537063,
       "categories": {
         "Clone / reference app": 5,
         "Source ingestion & parsing": 6,
@@ -1067,38 +1067,38 @@
       "top_tools": [
         {
           "name": "yt-dlp/yt-dlp",
-          "stars": 214989
+          "stars": 215549
         },
         {
           "name": "microsoft/markitdown",
-          "stars": 201250
+          "stars": 201905
         },
         {
           "name": "openai/whisper",
-          "stars": 114604
+          "stars": 114737
         },
         {
           "name": "bytedance/deer-flow",
-          "stars": 86396
+          "stars": 86456
         },
         {
           "name": "opendatalab/MinerU",
-          "stars": 85122
+          "stars": 85199
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/notebooklm_stack.py",
-      "created": "2026-07-19"
+      "created": "2026-12-13"
     },
     {
       "slug": "ship-and-operate",
       "title": "Ship & Operate It Yourself \u2014 DevOps for Small Teams, Landscape & Task Rankings",
       "file": "ship-and-operate.md",
       "category": "Engineering",
-      "summary": "33 tools (1,231,819\u2605) for shipping and operating software as a small team \u2014 containers, Kubernetes & GitOps, CI/IaC, serving, observability, product analytics and AI for ops \u2014 ranked per task.",
+      "summary": "33 tools (1,232,045\u2605) for shipping and operating software as a small team \u2014 containers, Kubernetes & GitOps, CI/IaC, serving, observability, product analytics and AI for ops \u2014 ranked per task.",
       "tool_count": 33,
-      "total_stars": 1231819,
+      "total_stars": 1232045,
       "categories": {
         "Containers & local dev": 5,
         "Kubernetes & GitOps": 5,
@@ -1111,38 +1111,38 @@
       "top_tools": [
         {
           "name": "kubernetes/kubernetes",
-          "stars": 128879
+          "stars": 128902
         },
         {
           "name": "grafana/grafana",
-          "stars": 78512
+          "stars": 78551
         },
         {
           "name": "nektos/act",
-          "stars": 72924
+          "stars": 72934
         },
         {
           "name": "moby/moby",
-          "stars": 72373
+          "stars": 72381
         },
         {
           "name": "prometheus/prometheus",
-          "stars": 68413
+          "stars": 68379
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/ship_and_operate.py",
-      "created": "2026-12-05"
+      "created": "2026-12-13"
     },
     {
       "slug": "decision-classifiers",
       "title": "Decision Classifiers & Guard Models \u2014 Landscape Report",
       "file": "decision-classifiers.md",
       "category": "AI / Evaluation",
-      "summary": "32 tools (86,818\u2605) that turn text into typed decisions: Jev and open System One copies, zero-shot and few-shot classifiers, guard models, policy, routers, calibration \u2014 ranked by task with sprint evidence.",
+      "summary": "32 tools (86,916\u2605) that turn text into typed decisions: Jev and open System One copies, zero-shot and few-shot classifiers, guard models, policy, routers, calibration \u2014 ranked by task with sprint evidence.",
       "tool_count": 32,
-      "total_stars": 86818,
+      "total_stars": 86916,
       "categories": {
         "Typed decision API": 6,
         "Open decision model": 6,
@@ -1157,38 +1157,38 @@
       "top_tools": [
         {
           "name": "BoundaryML/baml",
-          "stars": 9670
-        },
-        {
-          "name": "guardrails-ai/guardrails",
-          "stars": 7683
+          "stars": 9684
         },
         {
           "name": "NVIDIA-NeMo/Guardrails",
-          "stars": 7679
+          "stars": 7697
+        },
+        {
+          "name": "guardrails-ai/guardrails",
+          "stars": 7690
         },
         {
           "name": "mizorewww/laya-mlx",
-          "stars": 7154
+          "stars": 7151
         },
         {
           "name": "katanemo/plano",
           "stars": 7148
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/decision_classifiers.py",
-      "created": "2026-09-25"
+      "created": "2026-12-13"
     },
     {
       "slug": "rag-tooling",
       "title": "RAG (Retrieval-Augmented Generation) Tooling \u2014 Landscape Report",
       "file": "rag-tooling.md",
       "category": "AI / RAG",
-      "summary": "31 RAG tools (770,224\u2605) across the pipeline: frameworks/engines, vector DBs, ingestion/chunking, embeddings/rerankers, and novel retrieval approaches.",
+      "summary": "31 RAG tools (771,068\u2605) across the pipeline: frameworks/engines, vector DBs, ingestion/chunking, embeddings/rerankers, and novel retrieval approaches.",
       "tool_count": 31,
-      "total_stars": 770224,
+      "total_stars": 771068,
       "categories": {
         "RAG framework / engine": 11,
         "Vector DB / search": 10,
@@ -1199,38 +1199,38 @@
       "top_tools": [
         {
           "name": "infiniflow/ragflow",
-          "stars": 95480
+          "stars": 95543
         },
         {
           "name": "PaddlePaddle/PaddleOCR",
-          "stars": 94285
+          "stars": 94443
         },
         {
           "name": "run-llama/llama_index",
-          "stars": 53243
+          "stars": 53264
         },
         {
           "name": "milvus-io/milvus",
-          "stars": 46856
+          "stars": 46875
         },
         {
           "name": "facebookresearch/faiss",
-          "stars": 42106
+          "stars": 42116
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/rag_tooling.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "llm-evaluation-tooling",
       "title": "LLM Evaluation Tooling \u2014 Landscape Report",
       "file": "llm-evaluation-tooling.md",
       "category": "AI / Evaluation",
-      "summary": "29 LLM evaluation tools (235,755\u2605): observability+eval platforms, eval frameworks, benchmarks/leaderboards, and safety/red-team \u2014 framed online vs. offline.",
+      "summary": "29 LLM evaluation tools (236,162\u2605): observability+eval platforms, eval frameworks, benchmarks/leaderboards, and safety/red-team \u2014 framed online vs. offline.",
       "tool_count": 29,
-      "total_stars": 235755,
+      "total_stars": 236162,
       "categories": {
         "Observability + eval platform": 6,
         "Evaluation framework": 10,
@@ -1240,38 +1240,38 @@
       "top_tools": [
         {
           "name": "langfuse/langfuse",
-          "stars": 38526
+          "stars": 38602
         },
         {
           "name": "mlflow/mlflow",
-          "stars": 29204
+          "stars": 29230
         },
         {
           "name": "promptfoo/promptfoo",
-          "stars": 28298
+          "stars": 28395
         },
         {
           "name": "comet-ml/opik",
-          "stars": 23608
+          "stars": 23624
         },
         {
           "name": "confident-ai/deepeval",
-          "stars": 20212
+          "stars": 20243
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/llm_evaluation.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "voice-agents",
       "title": "Voice AI Agents \u2014 Landscape Report",
       "file": "voice-agents.md",
       "category": "AI / Voice",
-      "summary": "29 voice-AI projects (786,744\u2605) across the voice-agent loop: realtime frameworks, STT/ASR, TTS, voice cloning, speech-LLM/omni models, and voice-capable runtimes.",
+      "summary": "29 voice-AI projects (788,877\u2605) across the voice-agent loop: realtime frameworks, STT/ASR, TTS, voice cloning, speech-LLM/omni models, and voice-capable runtimes.",
       "tool_count": 29,
-      "total_stars": 786744,
+      "total_stars": 788877,
       "categories": {
         "Realtime voice-agent framework": 5,
         "Speech-to-text / ASR": 7,
@@ -1283,38 +1283,38 @@
       "top_tools": [
         {
           "name": "debpalash/VoiceStudio",
-          "stars": 126453
+          "stars": 127862
         },
         {
           "name": "openai/whisper",
-          "stars": 114604
+          "stars": 114737
         },
         {
           "name": "jamiepine/voicebox",
-          "stars": 62713
+          "stars": 62842
         },
         {
           "name": "CorentinJ/Real-Time-Voice-Cloning",
-          "stars": 60269
+          "stars": 60275
         },
         {
           "name": "ggml-org/whisper.cpp",
           "stars": 56116
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/voice_agents.py",
-      "created": "2026-06-04"
+      "created": "2026-12-13"
     },
     {
       "slug": "openclaw-ecosystem",
       "title": "OpenClaw Ecosystem \u2014 What to Use Now",
       "file": "openclaw-ecosystem.md",
       "category": "AI / OpenClaw",
-      "summary": "28 OpenClaw (\ud83e\udd9e) ecosystem projects (1,296,342\u2605): the core assistant, alternative agent-OSes, secure runtimes, skills, routing, memory, observability, UIs & specialized agents \u2014 with an opinionated 'use now' stack and risk flags.",
+      "summary": "28 OpenClaw (\ud83e\udd9e) ecosystem projects (1,298,773\u2605): the core assistant, alternative agent-OSes, secure runtimes, skills, routing, memory, observability, UIs & specialized agents \u2014 with an opinionated 'use now' stack and risk flags.",
       "tool_count": 28,
-      "total_stars": 1296342,
+      "total_stars": 1298773,
       "categories": {
         "Core": 1,
         "Alternative agent / OS": 4,
@@ -1329,38 +1329,38 @@
       "top_tools": [
         {
           "name": "openclaw/openclaw",
-          "stars": 396074
+          "stars": 396180
         },
         {
           "name": "NousResearch/hermes-agent",
-          "stars": 271110
+          "stars": 272263
         },
         {
           "name": "farion1231/cc-switch",
-          "stars": 160741
+          "stars": 161236
         },
         {
           "name": "HKUDS/DeepTutor",
-          "stars": 67068
+          "stars": 67438
         },
         {
           "name": "CherryHQ/cherry-studio",
-          "stars": 54369
+          "stars": 54428
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/openclaw_ecosystem.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "document-extraction",
       "title": "Document Extraction Frameworks \u2014 Landscape & Task Rankings",
       "file": "document-extraction.md",
       "category": "AI / Documents",
-      "summary": "26 document-extraction tools (746,100\u2605) compared and ranked per task: conversion frameworks, OCR/layout models, VLM parsers, field extractors, and serving glue \u2014 with OmniDocBench-backed task rankings.",
+      "summary": "26 document-extraction tools (747,233\u2605) compared and ranked per task: conversion frameworks, OCR/layout models, VLM parsers, field extractors, and serving glue \u2014 with OmniDocBench-backed task rankings.",
       "tool_count": 26,
-      "total_stars": 746100,
+      "total_stars": 747233,
       "categories": {
         "Conversion framework": 7,
         "OCR / layout model": 3,
@@ -1371,72 +1371,29 @@
       "top_tools": [
         {
           "name": "microsoft/markitdown",
-          "stars": 201250
+          "stars": 201905
         },
         {
           "name": "PaddlePaddle/PaddleOCR",
-          "stars": 94285
+          "stars": 94443
         },
         {
           "name": "opendatalab/MinerU",
-          "stars": 85122
+          "stars": 85199
         },
         {
           "name": "tesseract-ocr/tesseract",
-          "stars": 77906
+          "stars": 77919
         },
         {
           "name": "docling-project/docling",
-          "stars": 71890
+          "stars": 71965
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/document_extraction.py",
-      "created": "2026-07-19"
-    },
-    {
-      "slug": "finetuning-stack",
-      "title": "Fine-Tuning & Post-Training Stack \u2014 Which Trainer for Which Task",
-      "file": "finetuning-stack.md",
-      "category": "AI / Engineering",
-      "summary": "26 fine-tuning & post-training tools (822,719\u2605) compared and ranked per task: full-stack trainers, PEFT/alignment libraries, agent RL (GRPO), learn-by-building repos, on-device tuning, and the adapter-serving layer \u2014 with 2026 benchmark-backed task rankings.",
-      "tool_count": 26,
-      "total_stars": 822719,
-      "categories": {
-        "Full-stack fine-tuning framework": 6,
-        "PEFT & alignment library": 2,
-        "RL post-training for agents": 4,
-        "Learn-by-building": 7,
-        "Domain & on-device tuning": 4,
-        "Hardware fit & serving": 3
-      },
-      "top_tools": [
-        {
-          "name": "huggingface/transformers",
-          "stars": 169760
-        },
-        {
-          "name": "rasbt/LLMs-from-scratch",
-          "stars": 109897
-        },
-        {
-          "name": "unslothai/unsloth",
-          "stars": 83653
-        },
-        {
-          "name": "hiyouga/LlamaFactory",
-          "stars": 76529
-        },
-        {
-          "name": "labmlai/annotated_deep_learning_paper_implementations",
-          "stars": 67854
-        }
-      ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
-      "generator": "scripts/reports/finetuning_stack.py",
-      "created": "2026-07-20"
+      "created": "2026-12-13"
     },
     {
       "slug": "jetson-inference-engines",
@@ -1445,7 +1402,7 @@
       "category": "AI / Infrastructure",
       "summary": "Which inference engine to run on a Jetson Orin Nano 8GB, argued against first-party measurements (36.8 tok/s at 0.8B, 14.3 at 4.7B): llama.cpp is the answer, TensorRT-LLM does not target this SKU, the datacenter tier is the wrong machine class \u2014 and the three biggest throughput levers are not engine swaps at all. Covers 26 engines in the dataset plus 3 missing (18,455\u2605).",
       "tool_count": 26,
-      "total_stars": 1005061,
+      "total_stars": 1006770,
       "categories": {
         "Edge-viable LLM runtime": 7,
         "NVIDIA / Jetson path": 4,
@@ -1458,38 +1415,81 @@
       "top_tools": [
         {
           "name": "ollama/ollama",
-          "stars": 189992
+          "stars": 190166
         },
         {
           "name": "ggml-org/llama.cpp",
-          "stars": 138985
+          "stars": 139194
         },
         {
           "name": "vllm-project/vllm",
-          "stars": 98739
+          "stars": 98831
         },
         {
           "name": "nomic-ai/gpt4all",
-          "stars": 77325
+          "stars": 77328
         },
         {
           "name": "ggml-org/whisper.cpp",
           "stars": 56116
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/jetson_inference.py",
-      "created": "2026-08-23"
+      "created": "2026-12-13"
+    },
+    {
+      "slug": "finetuning-stack",
+      "title": "Fine-Tuning & Post-Training Stack \u2014 Which Trainer for Which Task",
+      "file": "finetuning-stack.md",
+      "category": "AI / Engineering",
+      "summary": "25 fine-tuning & post-training tools (819,173\u2605) compared and ranked per task: full-stack trainers, PEFT/alignment libraries, agent RL (GRPO), learn-by-building repos, on-device tuning, and the adapter-serving layer \u2014 with 2026 benchmark-backed task rankings.",
+      "tool_count": 25,
+      "total_stars": 819173,
+      "categories": {
+        "Full-stack fine-tuning framework": 6,
+        "PEFT & alignment library": 2,
+        "RL post-training for agents": 4,
+        "Learn-by-building": 7,
+        "Domain & on-device tuning": 4,
+        "Hardware fit & serving": 2
+      },
+      "top_tools": [
+        {
+          "name": "huggingface/transformers",
+          "stars": 169821
+        },
+        {
+          "name": "rasbt/LLMs-from-scratch",
+          "stars": 109983
+        },
+        {
+          "name": "unslothai/unsloth",
+          "stars": 84027
+        },
+        {
+          "name": "hiyouga/LlamaFactory",
+          "stars": 76567
+        },
+        {
+          "name": "labmlai/annotated_deep_learning_paper_implementations",
+          "stars": 67852
+        }
+      ],
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
+      "generator": "scripts/reports/finetuning_stack.py",
+      "created": "2026-12-13"
     },
     {
       "slug": "data-anonymization",
       "title": "Pseudonymizing & Anonymizing Data \u2014 How-To, Landscape & Task Rankings",
       "file": "data-anonymization.md",
       "category": "Engineering",
-      "summary": "How to pseudonymize or anonymize data properly, plus 23 tools (109,582\u2605) ranked per task: PII engines and models, LLM privacy gateways, database masking, k-anonymity and differential privacy, synthetic data, and image/PDF redaction.",
+      "summary": "How to pseudonymize or anonymize data properly, plus 23 tools (109,641\u2605) ranked per task: PII engines and models, LLM privacy gateways, database masking, k-anonymity and differential privacy, synthetic data, and image/PDF redaction.",
       "tool_count": 23,
-      "total_stars": 109582,
+      "total_stars": 109641,
       "categories": {
         "PII engine": 3,
         "Detection model": 5,
@@ -1503,38 +1503,38 @@
       "top_tools": [
         {
           "name": "explosion/spaCy",
-          "stars": 34139
+          "stars": 34147
         },
         {
           "name": "joke2k/faker",
-          "stars": 19547
+          "stars": 19550
         },
         {
           "name": "data-privacy-stack/presidio",
-          "stars": 12290
+          "stars": 12315
         },
         {
           "name": "OpenMined/PySyft",
-          "stars": 10071
+          "stars": 10070
         },
         {
           "name": "flwrlabs/flower",
-          "stars": 7243
+          "stars": 7244
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/data_anonymization.py",
-      "created": "2026-12-05"
+      "created": "2026-12-13"
     },
     {
       "slug": "ai-design-and-slides",
       "title": "Your Agent Makes the Deck \u2014 AI for Slides, Documents & Design",
       "file": "ai-design-and-slides.md",
       "category": "AI / Apps",
-      "summary": "22 tools (704,169\u2605) that let agents make decks, documents, diagrams and designs \u2014 workspaces, taste inputs, slide generators, Office files, diagram skills and generative UI. Includes an article kit.",
+      "summary": "22 tools (708,348\u2605) that let agents make decks, documents, diagrams and designs \u2014 workspaces, taste inputs, slide generators, Office files, diagram skills and generative UI. Includes an article kit.",
       "tool_count": 22,
-      "total_stars": 704169,
+      "total_stars": 708348,
       "categories": {
         "Design-agent workspace": 4,
         "Taste & design systems": 5,
@@ -1546,27 +1546,27 @@
       "top_tools": [
         {
           "name": "VoltAgent/awesome-design-md",
-          "stars": 139649
+          "stars": 140548
         },
         {
           "name": "nexu-io/open-design",
-          "stars": 112065
+          "stars": 112248
         },
         {
           "name": "tt-a1i/archify",
-          "stars": 108765
+          "stars": 110295
         },
         {
           "name": "cathrynlavery/diagram-design",
-          "stars": 81720
+          "stars": 82121
         },
         {
           "name": "CopilotKit/CopilotKit",
-          "stars": 39257
+          "stars": 39277
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/ai_design_and_slides.py",
       "created": "2026-12-13"
     },
@@ -1575,9 +1575,9 @@
       "title": "Memory Frameworks for LLMs & Agents \u2014 Comparative Report",
       "file": "memory-frameworks-for-llm-agents.md",
       "category": "AI / Agents",
-      "summary": "22 LLM/agent memory frameworks (497,229\u2605) across general memory layers, coding-agent memory, knowledge-graph memory, and framework-bundled memory \u2014 plus storage substrates.",
+      "summary": "22 LLM/agent memory frameworks (497,851\u2605) across general memory layers, coding-agent memory, knowledge-graph memory, and framework-bundled memory \u2014 plus storage substrates.",
       "tool_count": 22,
-      "total_stars": 497229,
+      "total_stars": 497851,
       "categories": {
         "General memory layer": 13,
         "Coding-agent memory": 4,
@@ -1587,29 +1587,29 @@
       "top_tools": [
         {
           "name": "thedotmack/claude-mem",
-          "stars": 122711
+          "stars": 122921
         },
         {
           "name": "mem0ai/mem0",
-          "stars": 70408
+          "stars": 70494
         },
         {
           "name": "MemPalace/mempalace",
-          "stars": 60924
+          "stars": 60939
         },
         {
           "name": "topoteretes/cognee",
-          "stars": 33974
+          "stars": 34000
         },
         {
           "name": "getzep/graphiti",
-          "stars": 33508
+          "stars": 33549
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/memory_frameworks.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "blockchain-claws",
@@ -1618,7 +1618,7 @@
       "category": "AI / Comparison",
       "summary": "Which claw is best for blockchain/web3/DeFi (eliza = crypto-native; openclaw = MCP + on-chain-payments analysis hub) plus a skills-by-purpose map \u2014 on-chain data (blockscout), valuation (OpenBB), trading (TradingAgents), payments (ClawRouter/x402) \u2014 and ready-made stacks for analyzing DeFi positions.",
       "tool_count": 17,
-      "total_stars": 1294615,
+      "total_stars": 1296410,
       "categories": {
         "On-chain data & explorer": 1,
         "Valuation, market data & quant": 1,
@@ -1630,42 +1630,42 @@
       "top_tools": [
         {
           "name": "openclaw/openclaw",
-          "stars": 396074
+          "stars": 396180
         },
         {
           "name": "NousResearch/hermes-agent",
-          "stars": 271110
+          "stars": 272263
         },
         {
           "name": "TauricResearch/TradingAgents",
-          "stars": 126187
+          "stars": 126348
         },
         {
           "name": "punkpeye/awesome-mcp-servers",
-          "stars": 99108
+          "stars": 99182
         },
         {
           "name": "modelcontextprotocol/servers",
-          "stars": 92797
+          "stars": 92870
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/blockchain_claws.py",
-      "created": "2026-06-03"
+      "created": "2026-12-13"
     },
     {
       "slug": "token-savings",
       "title": "Token-Savings & Context-Efficiency Tooling",
       "file": "token-savings.md",
       "category": "AI / Efficiency",
-      "summary": "15 token-savings tools (549,462\u2605), organized by workload \u2014 coding agents/codebases, generation/prompting, retrieval/RAG, long-running memory, and model-level. Includes a stacking guide and risk flags.",
-      "tool_count": 15,
-      "total_stars": 549462,
+      "summary": "14 token-savings tools (552,464\u2605), organized by workload \u2014 coding agents/codebases, generation/prompting, retrieval/RAG, long-running memory, and model-level. Includes a stacking guide and risk flags.",
+      "tool_count": 14,
+      "total_stars": 552464,
       "categories": {
         "Coding": 8,
         "Generation": 1,
-        "Retrieval": 3,
+        "Retrieval": 2,
         "Memory": 1,
         "Model-level": 1,
         "Methodology": 1
@@ -1673,29 +1673,29 @@
       "top_tools": [
         {
           "name": "JuliusBrussee/caveman",
-          "stars": 126387
+          "stars": 126768
         },
         {
           "name": "thedotmack/claude-mem",
-          "stars": 122711
+          "stars": 122921
         },
         {
           "name": "rtk-ai/rtk",
-          "stars": 89699
+          "stars": 89887
         },
         {
           "name": "colbymchenry/codegraph",
-          "stars": 80117
+          "stars": 80202
         },
         {
           "name": "mksglu/context-mode",
-          "stars": 37870
+          "stars": 40269
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/token_savings.py",
-      "created": "2026-05-31"
+      "created": "2026-12-13"
     },
     {
       "slug": "which-claw",
@@ -1704,7 +1704,7 @@
       "category": "AI / Comparison",
       "summary": "Decision report ranking 12 standalone OpenClaw-family claws (incl. functional ones like Hermes) on a transparent composite (health, adoption, resilience, maturity, momentum). Winner: openclaw \u2014 robust across 6 weight profiles. Adds weight-sensitivity, Pareto-dominance & graph analysis, plus a per-claw 'where each shines' table.",
       "tool_count": 12,
-      "total_stars": 1143382,
+      "total_stars": 1144663,
       "categories": {
         "General assistant": 7,
         "Secure runtime": 3,
@@ -1713,38 +1713,38 @@
       "top_tools": [
         {
           "name": "openclaw/openclaw",
-          "stars": 396074
-        },
-        {
-          "name": "zeroclaw-labs/zeroclaw",
-          "stars": 33753
-        },
-        {
-          "name": "ultraworkers/claw-code",
-          "stars": 194586
-        },
-        {
-          "name": "elizaOS/eliza",
-          "stars": 19981
+          "stars": 396180
         },
         {
           "name": "NVIDIA/NemoClaw",
-          "stars": 23198
+          "stars": 23207
+        },
+        {
+          "name": "zeroclaw-labs/zeroclaw",
+          "stars": 33775
+        },
+        {
+          "name": "NousResearch/hermes-agent",
+          "stars": 272263
+        },
+        {
+          "name": "ultraworkers/claw-code",
+          "stars": 194483
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/which_claw.py",
-      "created": "2026-06-03"
+      "created": "2026-12-13"
     },
     {
       "slug": "hermes-vs-openclaw",
       "title": "Hermes Agent vs OpenClaw \u2014 Head-to-Head",
       "file": "hermes-vs-openclaw.md",
       "category": "AI / Comparison",
-      "summary": "Head-to-head: OpenClaw (396,074\u2605) vs Hermes Agent (271,110\u2605) on adoption, velocity, health, maintenance & ecosystem, plus the broader field of personal-assistant agents. Verdict: default OpenClaw; Hermes if Python-first.",
+      "summary": "Head-to-head: OpenClaw (396,180\u2605) vs Hermes Agent (272,263\u2605) on adoption, velocity, health, maintenance & ecosystem, plus the broader field of personal-assistant agents. Verdict: default OpenClaw; Hermes if Python-first.",
       "tool_count": 9,
-      "total_stars": 973524,
+      "total_stars": 974951,
       "categories": {
         "Principals": 2,
         "Field": 7
@@ -1752,29 +1752,29 @@
       "top_tools": [
         {
           "name": "openclaw/openclaw",
-          "stars": 396074
+          "stars": 396180
         },
         {
           "name": "NousResearch/hermes-agent",
-          "stars": 271110
+          "stars": 272263
         },
         {
           "name": "bytedance/deer-flow",
-          "stars": 86396
+          "stars": 86456
         },
         {
           "name": "code-yeongyu/oh-my-openagent",
-          "stars": 71499
+          "stars": 71523
         },
         {
           "name": "HKUDS/nanobot",
-          "stars": 50723
+          "stars": 50768
         }
       ],
-      "snapshot": "2026-12-12T23:32:31.551Z",
-      "generated": "2026-12-13",
+      "snapshot": "2026-12-14T23:11:43.276Z",
+      "generated": "2026-12-14",
       "generator": "scripts/reports/hermes_vs_openclaw.py",
-      "created": "2026-06-02"
+      "created": "2026-12-13"
     }
   ]
 }

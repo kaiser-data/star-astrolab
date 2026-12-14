@@ -3,9 +3,9 @@
   "title": "Decision Classifiers & Guard Models \u2014 Landscape Report",
   "file": "decision-classifiers.md",
   "category": "AI / Evaluation",
-  "summary": "32 tools (86,818\u2605) that turn text into typed decisions: Jev and open System One copies, zero-shot and few-shot classifiers, guard models, policy, routers, calibration \u2014 ranked by task with sprint evidence.",
+  "summary": "32 tools (86,916\u2605) that turn text into typed decisions: Jev and open System One copies, zero-shot and few-shot classifiers, guard models, policy, routers, calibration \u2014 ranked by task with sprint evidence.",
   "tool_count": 32,
-  "total_stars": 86818,
+  "total_stars": 86916,
   "categories": {
     "Typed decision API": 6,
     "Open decision model": 6,
@@ -20,27 +20,27 @@
   "top_tools": [
     {
       "name": "BoundaryML/baml",
-      "stars": 9670
-    },
-    {
-      "name": "guardrails-ai/guardrails",
-      "stars": 7683
+      "stars": 9684
     },
     {
       "name": "NVIDIA-NeMo/Guardrails",
-      "stars": 7679
+      "stars": 7697
+    },
+    {
+      "name": "guardrails-ai/guardrails",
+      "stars": 7690
     },
     {
       "name": "mizorewww/laya-mlx",
-      "stars": 7154
+      "stars": 7151
     },
     {
       "name": "katanemo/plano",
       "stars": 7148
     }
   ],
-  "snapshot": "2026-12-12T23:32:31.551Z",
-  "generated": "2026-12-13",
+  "snapshot": "2026-12-14T23:11:43.276Z",
+  "generated": "2026-12-14",
   "generator": "scripts/reports/decision_classifiers.py",
-  "created": "2026-09-25"
+  "created": "2026-12-13"
 }

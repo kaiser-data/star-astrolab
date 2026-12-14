@@ -3,9 +3,9 @@
   "title": "How the Best Videos Are Made \u2014 The Open Video-Creation Stack",
   "file": "video-creation.md",
   "category": "AI / Apps",
-  "summary": "48 open tools (1,811,967\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
+  "summary": "48 open tools (1,823,637\u2605) for making a film, step by step: real footage, generated b-roll, narration, music, sound checks and code editing \u2014 ranked per task with Hugging Face evidence, licences, and eight rules measured on our own promo films.",
   "tool_count": 48,
-  "total_stars": 1811967,
+  "total_stars": 1823637,
   "categories": {
     "Real footage": 4,
     "Generated b-roll": 9,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "Genymobile/scrcpy",
-      "stars": 157207
+      "stars": 157754
     },
     {
       "name": "Comfy-Org/ComfyUI",
-      "stars": 151059
+      "stars": 151339
     },
     {
       "name": "harry0703/MoneyPrinterTurbo",
-      "stars": 148947
+      "stars": 149191
     },
     {
       "name": "debpalash/VoiceStudio",
-      "stars": 126453
+      "stars": 127862
     },
     {
-      "name": "microsoft/playwright",
-      "stars": 102397
+      "name": "heygen-com/hyperframes",
+      "stars": 104005
     }
   ],
-  "snapshot": "2026-12-12T23:32:31.551Z",
-  "generated": "2026-12-13",
+  "snapshot": "2026-12-14T23:11:43.276Z",
+  "generated": "2026-12-14",
   "generator": "scripts/reports/video_creation.py",
-  "created": "2026-11-18"
+  "created": "2026-12-13"
 }

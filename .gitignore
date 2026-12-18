@@ -59,3 +59,4 @@ reports/*.err
 # private astrolab-products repo (docs/from-stars-analyzer/)
 docs/HANDOFF-*.md
 HANDOFF*.md
+reports/star-overview.html

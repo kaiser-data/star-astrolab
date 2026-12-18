@@ -7,6 +7,7 @@ import RepoDetail from './RepoDetail';
 import AllRepos from './AllRepos';
 import HealthHistogram from './HealthHistogram';
 import RiskQuadrant from './RiskQuadrant';
+import StarOfTheDay from './StarOfTheDay';
 import { hasWebGL, NoWebGLNotice, GraphErrorBoundary } from './NoWebGL';
 
 // Lazy: both pull in react-force-graph-3d + three (~1.36 MB chunk).
@@ -423,6 +424,7 @@ function LabContent() {
         ))}
       </div>
       <p className="-mt-3 mb-5 text-sm text-gray-400">{TABS.find((t) => t.key === tab)?.hint}</p>
+      {tab === 'map' && <StarOfTheDay onSelect={select} />}
       {tab === 'insights' && <InsightFeed onSelect={select} />}
       {tab === 'risk' && <RiskQuadrant onSelect={select} />}
       {tab === 'all' && <AllRepos onSelect={select} />}

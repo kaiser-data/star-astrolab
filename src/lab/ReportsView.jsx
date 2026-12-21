@@ -23,7 +23,7 @@ function ReportCard({ report, onOpen }) {
   return (
     <button
       onClick={() => onOpen(report)}
-      className="min-w-0 text-left bg-gray-800/60 hover:bg-gray-800 border border-gray-700 hover:border-blue-500 rounded-xl p-4 sm:p-5 transition-colors group flex flex-col break-words"
+      className="min-w-0 text-left bg-gray-800/60 hover:bg-gray-800 border border-gray-700 hover:border-blue-500 rounded-xl p-3.5 sm:p-5 transition-colors group flex flex-col break-words"
     >
       <div className="flex items-start justify-between gap-2">
         <span className="text-[11px] uppercase tracking-wide text-blue-400 font-medium">
@@ -31,11 +31,11 @@ function ReportCard({ report, onOpen }) {
         </span>
         <span className="text-gray-500 group-hover:text-blue-400 transition-colors">→</span>
       </div>
-      <h3 className="text-lg font-semibold text-white mt-1 leading-snug">
+      <h3 className="text-base sm:text-lg font-semibold text-white mt-1 leading-snug">
         {report.title.split('—')[0].trim()}
       </h3>
-      <p className="text-sm text-gray-400 mt-2 flex-1">{report.summary}</p>
-      <div className="flex flex-wrap items-baseline gap-3 mt-4 text-sm">
+      <p className="text-sm text-gray-400 mt-1.5 sm:mt-2 flex-1 line-clamp-2 sm:line-clamp-none">{report.summary}</p>
+      <div className="flex flex-wrap items-baseline gap-3 mt-2.5 sm:mt-4 text-sm">
         <span className="text-gray-300">
           <span className="font-semibold text-white">{report.tool_count}</span> tools
         </span>
@@ -49,7 +49,7 @@ function ReportCard({ report, onOpen }) {
         )}
       </div>
       {Object.keys(cats).length > 0 && (
-        <div className="flex flex-wrap gap-1.5 mt-3">
+        <div className="hidden sm:flex flex-wrap gap-1.5 mt-3">
           {Object.entries(cats).map(([name, count]) => (
             <span key={name} className="text-[11px] bg-gray-900 border border-gray-700 rounded px-2 py-0.5 text-gray-400">
               {name} · {count}
@@ -192,7 +192,7 @@ export default function ReportsView() {
           ))}
         </div>
       </div>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-3 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {[...index.reports].sort(SORTS[sort].fn).map((r) => (
           <ReportCard key={r.slug} report={r} onOpen={setActive} />
         ))}

@@ -429,8 +429,11 @@ export default function MapView({ onSelectNode, focusedRepoName }) {
         ref={containerRef}
         onPointerDown={() => tour.running && tour.stop()}
         onWheel={() => tour.running && tour.stop()}
+        // Phones: shorter, so there is always page above or below to swipe on;
+        // a full-screen canvas swallows every scroll gesture.
+        className="h-[min(62vh,62dvh)] md:h-[min(78vh,78dvh)]"
         style={{
-          width: '100%', height: 'min(78vh, 78dvh)', borderRadius: 12, overflow: 'hidden',
+          width: '100%', borderRadius: 12, overflow: 'hidden',
           background: look.custom
             ? `radial-gradient(ellipse at 50% 45%, #0a0f22 0%, ${look.background} 72%)`
             : 'radial-gradient(ellipse at 50% 40%, #131826 0%, #0b0e17 70%)',

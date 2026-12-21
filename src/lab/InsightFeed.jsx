@@ -137,7 +137,9 @@ export default function InsightFeed({ onSelect }) {
       <div className="lg:col-span-1">
         <h3 className="hidden lg:block text-sm font-bold text-gray-300 mb-3 uppercase tracking-wide">Quick answers</h3>
         {/* phones: one swipeable row of chips instead of a full-screen list */}
-        <div className="-mx-4 px-4 lg:mx-0 lg:px-0 flex lg:flex-col gap-1.5 lg:gap-1 overflow-x-auto lg:overflow-visible no-scrollbar">
+        <div className="relative -mx-4 lg:mx-0">
+        <span aria-hidden className="lg:hidden pointer-events-none absolute inset-y-0 right-0 w-10 z-10 bg-gradient-to-l from-[#0b0e17] to-transparent" />
+        <div className="px-4 lg:px-0 flex lg:flex-col gap-1.5 lg:gap-1 overflow-x-auto lg:overflow-visible no-scrollbar">
           {Object.entries(QUERIES).map(([key, q]) => (
             <button
               key={key}
@@ -149,6 +151,7 @@ export default function InsightFeed({ onSelect }) {
               {q.title}
             </button>
           ))}
+        </div>
         </div>
       </div>
       <div className="min-w-0 lg:col-span-3 bg-gray-800 rounded-lg p-3 sm:p-5">

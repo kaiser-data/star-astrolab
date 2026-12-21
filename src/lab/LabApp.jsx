@@ -328,9 +328,9 @@ function StatusBanner() {
     return <div className="bg-red-900/30 border border-red-500/50 text-red-200 px-4 py-2 rounded-lg text-sm mb-4">Error: {error}</div>;
   }
   return (
-    <div className="bg-gray-800/50 border border-gray-700 px-4 py-2 rounded-lg text-sm mb-4 flex items-center justify-between">
-      <span className="text-gray-300">
-        <strong className="text-white">{stats.nodeCount.toLocaleString('en-US')}</strong> projects · <strong className="text-white">{stats.edgeCount.toLocaleString('en-US')}</strong> connections · <strong className="text-white">{stats.communityCount}</strong> constellations
+    <div className="md:bg-gray-800/50 md:border md:border-gray-700 md:px-4 py-1 md:py-2 md:rounded-lg text-xs md:text-sm mb-3 md:mb-4 flex flex-wrap items-center justify-between gap-x-4">
+      <span className="text-gray-400 md:text-gray-300">
+        <strong className="text-white">{stats.nodeCount.toLocaleString('en-US')}</strong> projects · <strong className="text-white">{stats.edgeCount.toLocaleString('en-US')}</strong> <span className="sm:hidden">links</span><span className="hidden sm:inline">connections</span> · <strong className="text-white">{stats.communityCount}</strong> constellations
       </span>
       <span className="text-xs">
         {hasEnrichment ? (
@@ -373,6 +373,14 @@ function LabContent() {
 
   // On phones the tab bar scrolls sideways; keep the active tab in view.
   const tabBarRef = useRef(null);
+  const [edges, setEdges] = useState({ left: false, right: false });
+  const updateEdges = useCallback(() => {
+    const bar = tabBarRef.current;
+    if (!bar) return;
+    const left = bar.scrollLeft > 4;
+    const right = bar.scrollLeft + bar.clientWidth < bar.scrollWidth - 4;
+    setEdges((e) => (e.left === left && e.right === right ? e : { left, right }));
+  }, []);
   useEffect(() => {
     // scrollLeft, not scrollIntoView: that would also scroll the page vertically.
     const bar = tabBarRef.current;
@@ -380,6 +388,7 @@ function LabContent() {
     if (bar && btn && bar.scrollWidth > bar.clientWidth) {
       bar.scrollLeft = btn.offsetLeft - (bar.clientWidth - btn.offsetWidth) / 2;
     }
+    updateEdges();
   }, [tab]);
 
   // Compare writes its pair back to the URL (replace, not push: picking is not navigation).
@@ -407,7 +416,11 @@ function LabContent() {
     <div>
       <StatusBanner />
       <div className="hidden md:block"><HealthHistogram /></div>
-      <div ref={tabBarRef} className="sticky top-14 z-30 -mx-4 px-2 md:px-4 mb-6 bg-black/95 border-b border-gray-700 flex flex-nowrap md:flex-wrap gap-0.5 md:gap-1 overflow-x-auto no-scrollbar">
+      <div className="sticky top-14 z-30 -mx-4 mb-6 bg-black/95 border-b border-gray-700">
+      {/* phones: soft edges say "there is more this way" while the bar scrolls sideways */}
+      <span aria-hidden className={`md:hidden pointer-events-none absolute inset-y-0 left-0 w-8 z-10 bg-gradient-to-r from-black to-transparent transition-opacity ${edges.left ? 'opacity-100' : 'opacity-0'}`} />
+      <span aria-hidden className={`md:hidden pointer-events-none absolute inset-y-0 right-0 w-10 z-10 bg-gradient-to-l from-black to-transparent transition-opacity ${edges.right ? 'opacity-100' : 'opacity-0'}`} />
+      <div ref={tabBarRef} onScroll={updateEdges} className="px-2 md:px-4 flex flex-nowrap md:flex-wrap gap-0.5 md:gap-1 overflow-x-auto no-scrollbar">
         {TABS.map((t) => (
           <button
             key={t.key}
@@ -423,7 +436,8 @@ function LabContent() {
           </button>
         ))}
       </div>
-      <p className="-mt-3 mb-5 text-sm text-gray-400">{TABS.find((t) => t.key === tab)?.hint}</p>
+      </div>
+      <p className="-mt-3 mb-4 md:mb-5 text-sm text-gray-400">{TABS.find((t) => t.key === tab)?.hint}</p>
       {tab === 'map' && <StarOfTheDay onSelect={select} />}
       {tab === 'insights' && <InsightFeed onSelect={select} />}
       {tab === 'risk' && <RiskQuadrant onSelect={select} />}
@@ -468,12 +482,12 @@ function LabContent() {
 
 export default function LabApp() {
   return (
-    <div className="min-h-screen text-white py-5 md:py-8 px-4">
+    <div className="min-h-screen text-white py-4 md:py-8 px-4">
       <div className="max-w-[1920px] mx-auto">
-        <div className="mb-4 md:mb-6">
+        <div className="mb-3 md:mb-6">
           <div className="hidden sm:block font-mono text-[11px] tracking-[0.35em] uppercase text-blue-400">One developer's collection, mapped like a night sky</div>
-          <h1 className="text-3xl md:text-5xl text-white sm:mt-2">The Lab</h1>
-          <p className="font-display italic text-blue-300 text-base md:text-lg mt-1">Don't rebuild what already shines. Build on it.</p>
+          <h1 className="text-2xl md:text-5xl text-white sm:mt-2">The Lab</h1>
+          <p className="font-display italic text-blue-300 text-[15px] md:text-lg mt-0.5 md:mt-1">Don't rebuild what already shines. Build on it.</p>
           <p className="hidden sm:block text-gray-400 text-sm mt-1">Every project here is free software one developer starred and kept. See how they connect, which are thriving, and which one to reach for.</p>
         </div>
         <GraphProvider>

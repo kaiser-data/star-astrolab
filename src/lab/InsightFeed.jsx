@@ -28,18 +28,62 @@ function rowsToCsv(rows) {
   return lines.join('\n');
 }
 
+// Plain-English column names; the exports keep the raw keys.
+const LABELS = {
+  full_name: 'Project', repo: 'Project', stars: 'Stars', stage: 'Stage', authors_90d: 'People (3 mo)',
+  commits_90d: 'Changes (3 mo)', community: 'Constellation', age_days: 'Age (days)', age_years: 'Age (years)',
+  top_topics: 'Top subjects', top_share_pct: 'Top person share %', top_repos: 'Top projects', top_author: 'Top person',
+  stage_rank_diff: 'Rank gap', size: 'Projects', same_community: 'Same constellation', pagerank: 'Influence',
+  health: 'Health', health_score: 'Health', diff: 'Difference', degree: 'Links', days_since_push: 'Days since update',
+  owner: 'Owner', count: 'Projects', on: 'On',
+};
+const label = (h) => LABELS[h] ?? h.replace(/_/g, ' ');
+
+function show(v) {
+  if (Array.isArray(v)) return v.join(', ');
+  if (typeof v === 'number') return v.toLocaleString('en-US');
+  if (typeof v === 'boolean') return v ? 'yes' : 'no';
+  return v;
+}
+
 function ResultTable({ rows, onSelect }) {
   if (!rows || rows.length === 0) {
     return <div className="text-gray-500 text-sm">No results.</div>;
   }
   const headers = Object.keys(rows[0]);
+  const [head, ...rest] = headers;
   return (
-    <div className="overflow-x-auto">
+    <>
+    {/* phones: one card per row, the first column as its title, no sideways scrolling */}
+    <ol className="sm:hidden divide-y divide-gray-700/70 -mx-1">
+      {rows.map((row, i) => {
+        const fullName = typeof row.full_name === 'string' ? row.full_name : null;
+        const clickable = fullName && onSelect;
+        const Tag = clickable ? 'button' : 'div';
+        return (
+          <li key={i}>
+            <Tag type={clickable ? 'button' : undefined} onClick={clickable ? () => onSelect(fullName) : undefined}
+                 className={`w-full text-left px-1 py-3 ${clickable ? 'active:bg-gray-700/40' : ''}`}>
+              <div className={`break-words ${clickable ? 'text-blue-400' : 'text-gray-100'}`}>{show(row[head])}</div>
+              <dl className="flex flex-wrap gap-x-4 gap-y-0.5 mt-1 text-xs">
+                {rest.map((h) => (
+                  <div key={h} className="flex gap-1 min-w-0">
+                    <dt className="text-gray-500 shrink-0">{label(h)}</dt>
+                    <dd className="text-gray-200 break-words min-w-0">{show(row[h])}</dd>
+                  </div>
+                ))}
+              </dl>
+            </Tag>
+          </li>
+        );
+      })}
+    </ol>
+    <div className="hidden sm:block overflow-x-auto">
       <table className="w-full text-sm">
         <thead>
           <tr className="text-gray-400 border-b border-gray-700">
             {headers.map((h) => (
-              <th key={h} className="text-left py-2 pr-4 font-medium">{h}</th>
+              <th key={h} className="text-left py-2 pr-4 font-medium">{label(h)}</th>
             ))}
           </tr>
         </thead>
@@ -71,6 +115,7 @@ function ResultTable({ rows, onSelect }) {
         </tbody>
       </table>
     </div>
+    </>
   );
 }
 
@@ -106,14 +151,14 @@ export default function InsightFeed({ onSelect }) {
           ))}
         </div>
       </div>
-      <div className="min-w-0 lg:col-span-3 bg-gray-800 rounded-lg p-4 sm:p-5">
+      <div className="min-w-0 lg:col-span-3 bg-gray-800 rounded-lg p-3 sm:p-5">
         <div className="flex flex-col sm:flex-row items-start justify-between gap-3 mb-4">
           <div>
             <h2 className="text-lg sm:text-xl font-bold text-white">{QUERIES[activeKey].title}</h2>
             <p className="text-sm text-gray-400 mt-1">{QUERIES[activeKey].description}</p>
           </div>
           {result && result.length > 0 && (
-            <div className="flex gap-2 flex-shrink-0">
+            <div className="hidden sm:flex gap-2 flex-shrink-0">
               <button
                 onClick={() => downloadBlob(JSON.stringify(result, null, 2), `${activeKey}.json`, 'application/json')}
                 className="px-3 py-1.5 bg-gray-700 hover:bg-gray-600 text-xs rounded font-medium"
@@ -126,7 +171,7 @@ export default function InsightFeed({ onSelect }) {
           )}
         </div>
         <ResultTable rows={result} onSelect={onSelect} />
-        <div className="text-xs text-gray-500 mt-3">Click any project name to see its details.</div>
+        <div className="text-xs text-gray-500 mt-3"><span className="sm:hidden">Tap</span><span className="hidden sm:inline">Click</span> any project name to see its details.</div>
       </div>
     </div>
   );

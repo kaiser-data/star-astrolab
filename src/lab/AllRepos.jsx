@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useGraph, STAGE_COLOR } from './GraphProvider';
 
 const ALL_STAGES = ['Hot', 'Rising', 'Classic', 'Mature', 'Declining', 'Abandoned'];
@@ -23,6 +23,11 @@ export default function AllRepos({ onSelect }) {
   const [stages, setStages] = useState(new Set(ALL_STAGES));
   const [sortKey, setSortKey] = useState('stars');
   const [lang, setLang] = useState('');
+  // Render in batches: 3,000 cards at once is slow on a phone, and on phones the
+  // list flows with the page instead of sitting in its own scroll box.
+  const BATCH = 60;
+  const [shown, setShown] = useState(BATCH);
+  useEffect(() => { setShown(BATCH); }, [q, stages, sortKey, lang]);
 
   // Languages with their project counts, most common first.
   const languages = useMemo(() => {
@@ -86,20 +91,20 @@ export default function AllRepos({ onSelect }) {
   if (status !== 'ready') return <div className="text-gray-400 p-4">Waiting for graph…</div>;
 
   return (
-    <div className="bg-gray-800 rounded-lg p-5">
-      <div className="flex flex-wrap items-center gap-3 mb-4">
+    <div className="-mx-1 md:mx-0 bg-gray-800 rounded-lg p-3 md:p-5">
+      <div className="flex flex-wrap items-center gap-2 md:gap-3 mb-4">
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search by name, description or subject…"
           aria-label="Search projects"
-          className="flex-1 min-w-[260px] px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700 focus:outline-none focus:border-blue-500"
+          className="basis-full md:basis-auto flex-1 md:min-w-[260px] px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700 focus:outline-none focus:border-blue-500"
         />
         <select
           value={lang}
           onChange={(e) => setLang(e.target.value)}
           aria-label="Programming language"
-          className="px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700"
+          className="flex-1 md:flex-none min-w-0 px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700"
         >
           <option value="">All languages</option>
           {languages.map(([l, n]) => <option key={l} value={l}>{l} ({n})</option>)}
@@ -108,7 +113,7 @@ export default function AllRepos({ onSelect }) {
           value={sortKey}
           aria-label="Sort order"
           onChange={(e) => setSortKey(e.target.value)}
-          className="px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700"
+          className="flex-1 md:flex-none min-w-0 px-3 py-2 bg-gray-900 text-white rounded-lg border border-gray-700"
         >
           <option value="stars">Sort: most stars</option>
           <option value="pagerank">Sort: most influential</option>
@@ -127,7 +132,7 @@ export default function AllRepos({ onSelect }) {
             <button
               key={s}
               onClick={() => toggleStage(s)}
-              className={`px-3 py-1 rounded-full text-xs font-bold border transition-opacity ${active ? '' : 'opacity-40'}`}
+              className={`px-3 py-1.5 md:py-1 rounded-full text-xs font-bold border transition-opacity ${active ? '' : 'opacity-40'}`}
               style={{
                 backgroundColor: active ? STAGE_COLOR[s] : 'transparent',
                 borderColor: STAGE_COLOR[s],
@@ -140,14 +145,14 @@ export default function AllRepos({ onSelect }) {
         })}
         <button
           onClick={() => setStages(new Set(ALL_STAGES))}
-          className="px-3 py-1 rounded-full text-xs text-gray-400 hover:text-white"
+          className="px-3 py-1.5 md:py-1 rounded-full text-xs text-gray-400 hover:text-white"
         >
           all
         </button>
       </div>
 
       <div className="text-xs text-gray-400 mb-3 flex items-center gap-3">
-        <span aria-live="polite">{filtered.length.toLocaleString('en-US')} of {repos.length.toLocaleString('en-US')} projects · click any to open it</span>
+        <span aria-live="polite">{filtered.length.toLocaleString('en-US')} of {repos.length.toLocaleString('en-US')} projects · <span className="md:hidden">tap</span><span className="hidden md:inline">click</span> any to open it</span>
         {filtersActive && filtered.length > 0 && (
           <button onClick={clearAll} className="text-blue-400 hover:text-blue-300 underline">clear filters</button>
         )}
@@ -161,8 +166,8 @@ export default function AllRepos({ onSelect }) {
         </div>
       )}
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 max-h-[60vh] overflow-y-auto overscroll-contain pr-2 layer">
-        {filtered.map((r) => (
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:max-h-[60vh] md:overflow-y-auto md:overscroll-contain md:pr-2 layer">
+        {filtered.slice(0, shown).map((r) => (
           <button
             key={r.id}
             onClick={() => onSelect && onSelect(r.full_name)}
@@ -185,6 +190,14 @@ export default function AllRepos({ onSelect }) {
             </div>
           </button>
         ))}
+        {filtered.length > shown && (
+          <button
+            onClick={() => setShown((n) => n + BATCH * 2)}
+            className="md:col-span-2 py-3 rounded-lg border border-gray-700 text-sm text-gray-300 hover:text-white hover:border-gray-500 transition-colors"
+          >
+            Show more · {(filtered.length - shown).toLocaleString('en-US')} left
+          </button>
+        )}
       </div>
     </div>
   );

@@ -78,7 +78,7 @@ function Sky({ dayKey, nb, onSelect }) {
   });
   const R = 14;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto max-h-[300px] block overflow-visible" role="img"
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto max-h-[200px] md:max-h-[300px] block overflow-visible" role="img"
          aria-label={`Its ${nb.length} nearest neighbours in the collection`}>
       {field.map(([x, y, r, o], i) => <circle key={i} cx={x} cy={y} r={r} fill="#c8c6be" opacity={o} />)}
       {pts.map((p, i) => (
@@ -133,10 +133,10 @@ export default function StarOfTheDay({ onSelect }) {
     [star.primary_language || 'n/a', 'language'],
     [pushWord(star.days_since_push), 'last push'],
   ];
-  const btn = 'px-3 py-1.5 text-sm rounded border border-gray-700 text-gray-300 hover:text-white hover:border-gray-500 transition-colors';
+  const btn = 'px-3 py-2 md:py-1.5 text-sm rounded border border-gray-700 text-gray-300 hover:text-white hover:border-gray-500 transition-colors';
 
   return (
-    <section aria-labelledby="sotd-title" className="mb-6 overflow-hidden rounded-lg bg-[#0c0f1a] border border-gray-800 px-5 py-5 md:px-8 md:py-6">
+    <section aria-labelledby="sotd-title" className="mb-4 md:mb-6 overflow-hidden rounded-lg bg-[#0c0f1a] border border-gray-800 px-4 py-4 md:px-8 md:py-6">
       <style>{`
         .sotd-lbl{font:400 15px "Geist Variable",system-ui,sans-serif;fill:#c8c6be}
         .sotd-why{font-size:12.5px;fill:#7d8296}
@@ -150,28 +150,28 @@ export default function StarOfTheDay({ onSelect }) {
           @keyframes sotd-in{to{opacity:1}}
         }
       `}</style>
-      <div className="grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] gap-4 md:gap-10 items-center">
+      <div className="grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] gap-2 md:gap-10 items-center">
         <div>
-          <h2 id="sotd-title" className="font-display text-2xl md:text-3xl text-[#e9c46a]">Star of the day</h2>
-          <p className="text-gray-400 text-sm mt-1">{when}. One healthy, active project from the collection, and the ones it sits closest to.</p>
-          <p className="text-gray-400 mt-4">{owner}</p>
-          <h3 className="font-display text-3xl md:text-4xl text-white leading-tight break-words">
+          <h2 id="sotd-title" className="font-display text-xl md:text-3xl text-[#e9c46a]">Star of the day<span className="md:hidden text-sm text-gray-400 font-sans"> · {when}</span></h2>
+          <p className="hidden md:block text-gray-400 text-sm mt-1">{when}. One healthy, active project from the collection, and the ones it sits closest to.</p>
+          <p className="text-gray-400 text-sm md:text-base mt-3 md:mt-4">{owner}</p>
+          <h3 className="font-display text-2xl md:text-4xl text-white leading-tight break-words">
             <button type="button" onClick={() => onSelect(star.full_name)} className="text-left hover:text-[#e9c46a] transition-colors">
               {name}
             </button>
           </h3>
-          <p className="font-display text-lg text-gray-200 mt-2 max-w-[44ch] line-clamp-3">{star.description}</p>
-          <dl className="flex flex-wrap gap-x-7 gap-y-3 mt-4">
+          <p className="font-display text-base md:text-lg text-gray-200 mt-1 md:mt-2 max-w-[44ch] line-clamp-2 md:line-clamp-3">{star.description}</p>
+          <dl className="flex flex-wrap gap-x-5 md:gap-x-7 gap-y-2 md:gap-y-3 mt-3 md:mt-4">
             {facts.map(([v, k]) => (
-              <div key={k} className="flex flex-col-reverse">
+              <div key={k} className={`flex flex-col-reverse ${k === 'language' ? 'hidden md:flex' : ''}`}>
                 <dt className="text-xs text-gray-400">{k}</dt>
-                <dd className="font-mono tabular-nums text-[#fff8e6]">{v}</dd>
+                <dd className="font-mono tabular-nums text-sm md:text-base text-[#fff8e6]">{v}</dd>
               </div>
             ))}
           </dl>
-          <div className="flex flex-wrap items-center gap-2 mt-5">
+          <div className="flex flex-wrap items-center gap-2 mt-4 md:mt-5">
             <button type="button" onClick={() => onSelect(star.full_name)}
-                    className="px-3 py-1.5 text-sm rounded bg-[#e9c46a] text-black font-medium hover:bg-[#f3d98c] transition-colors">
+                    className="px-3 py-2 md:py-1.5 text-sm rounded bg-[#e9c46a] text-black font-medium hover:bg-[#f3d98c] transition-colors">
               Open {name}
             </button>
             <button type="button" className={btn} onClick={() => setOffset((o) => o - 1)} aria-label="Previous day's star">Previous day</button>

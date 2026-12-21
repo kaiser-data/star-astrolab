@@ -3,9 +3,9 @@
   "title": "Charting & Data-Visualization Tools \u2014 Advantages, Disadvantages & Use Cases",
   "file": "charting-stack.md",
   "category": "AI / Apps",
-  "summary": "61 charting and data-visualization tools (1,359,190\u2605) compared head-to-head on advantages, disadvantages, and use cases: web and React chart libraries, high-performance renderers, grammar-of-graphics stacks, Python plotting, BI platforms, data-app frameworks, dashboards-as-code, and native/desktop plotting.",
+  "summary": "61 charting and data-visualization tools (1,360,771\u2605) compared head-to-head on advantages, disadvantages, and use cases: web and React chart libraries, high-performance renderers, grammar-of-graphics stacks, Python plotting, BI platforms, data-app frameworks, dashboards-as-code, and native/desktop plotting.",
   "tool_count": 61,
-  "total_stars": 1359190,
+  "total_stars": 1360771,
   "categories": {
     "Web charting library": 9,
     "React charting library": 4,
@@ -21,27 +21,27 @@
   "top_tools": [
     {
       "name": "excalidraw/excalidraw",
-      "stars": 137420
+      "stars": 137770
     },
     {
       "name": "d3/d3",
-      "stars": 114138
+      "stars": 114171
     },
     {
       "name": "grafana/grafana",
-      "stars": 78551
+      "stars": 78643
     },
     {
       "name": "apache/superset",
-      "stars": 75921
+      "stars": 76047
     },
     {
       "name": "apache/echarts",
-      "stars": 67949
+      "stars": 67998
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/charting_stack.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

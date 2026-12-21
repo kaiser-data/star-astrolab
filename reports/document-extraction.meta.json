@@ -3,9 +3,9 @@
   "title": "Document Extraction Frameworks \u2014 Landscape & Task Rankings",
   "file": "document-extraction.md",
   "category": "AI / Documents",
-  "summary": "26 document-extraction tools (747,233\u2605) compared and ranked per task: conversion frameworks, OCR/layout models, VLM parsers, field extractors, and serving glue \u2014 with OmniDocBench-backed task rankings.",
+  "summary": "26 document-extraction tools (749,964\u2605) compared and ranked per task: conversion frameworks, OCR/layout models, VLM parsers, field extractors, and serving glue \u2014 with OmniDocBench-backed task rankings.",
   "tool_count": 26,
-  "total_stars": 747233,
+  "total_stars": 749964,
   "categories": {
     "Conversion framework": 7,
     "OCR / layout model": 3,
@@ -16,27 +16,27 @@
   "top_tools": [
     {
       "name": "microsoft/markitdown",
-      "stars": 201905
+      "stars": 203253
     },
     {
       "name": "PaddlePaddle/PaddleOCR",
-      "stars": 94443
+      "stars": 94777
     },
     {
       "name": "opendatalab/MinerU",
-      "stars": 85199
+      "stars": 85505
     },
     {
       "name": "tesseract-ocr/tesseract",
-      "stars": 77919
+      "stars": 78021
     },
     {
       "name": "docling-project/docling",
-      "stars": 71965
+      "stars": 72240
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/document_extraction.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">openclaw/openclaw</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">396,180</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">396,555</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">NousResearch/hermes-agent</text>
-<path d="M244,67 h232.4 q4,0 4,4 v10 q0,4 -4,4 h-232.4 z" class="bar"/>
-<text x="486.4" y="76.0" class="val" dominant-baseline="central">272,263</text>
+<path d="M244,67 h234.6 q4,0 4,4 v10 q0,4 -4,4 h-234.6 z" class="bar"/>
+<text x="488.6" y="76.0" class="val" dominant-baseline="central">275,071</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">farion1231/cc-switch</text>
-<path d="M244,94 h136.0 q4,0 4,4 v10 q0,4 -4,4 h-136.0 z" class="bar"/>
-<text x="390.0" y="103.0" class="val" dominant-baseline="central">161,236</text>
+<path d="M244,94 h137.3 q4,0 4,4 v10 q0,4 -4,4 h-137.3 z" class="bar"/>
+<text x="391.3" y="103.0" class="val" dominant-baseline="central">162,936</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">HKUDS/DeepTutor</text>
-<path d="M244,121 h54.6 q4,0 4,4 v10 q0,4 -4,4 h-54.6 z" class="bar"/>
-<text x="308.6" y="130.0" class="val" dominant-baseline="central">67,438</text>
+<path d="M244,121 h55.5 q4,0 4,4 v10 q0,4 -4,4 h-55.5 z" class="bar"/>
+<text x="309.5" y="130.0" class="val" dominant-baseline="central">68,550</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">CherryHQ/cherry-studio</text>
-<path d="M244,148 h43.3 q4,0 4,4 v10 q0,4 -4,4 h-43.3 z" class="bar"/>
-<text x="297.3" y="157.0" class="val" dominant-baseline="central">54,428</text>
+<path d="M244,148 h43.4 q4,0 4,4 v10 q0,4 -4,4 h-43.4 z" class="bar"/>
+<text x="297.4" y="157.0" class="val" dominant-baseline="central">54,662</text>
 </svg>

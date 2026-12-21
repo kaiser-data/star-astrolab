@@ -3,9 +3,9 @@
   "title": "Voice AI Agents \u2014 Landscape Report",
   "file": "voice-agents.md",
   "category": "AI / Voice",
-  "summary": "29 voice-AI projects (788,877\u2605) across the voice-agent loop: realtime frameworks, STT/ASR, TTS, voice cloning, speech-LLM/omni models, and voice-capable runtimes.",
+  "summary": "29 voice-AI projects (796,669\u2605) across the voice-agent loop: realtime frameworks, STT/ASR, TTS, voice cloning, speech-LLM/omni models, and voice-capable runtimes.",
   "tool_count": 29,
-  "total_stars": 788877,
+  "total_stars": 796669,
   "categories": {
     "Realtime voice-agent framework": 5,
     "Speech-to-text / ASR": 7,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "debpalash/VoiceStudio",
-      "stars": 127862
+      "stars": 132483
     },
     {
       "name": "openai/whisper",
-      "stars": 114737
+      "stars": 115249
     },
     {
       "name": "jamiepine/voicebox",
-      "stars": 62842
+      "stars": 63372
     },
     {
       "name": "CorentinJ/Real-Time-Voice-Cloning",
-      "stars": 60275
+      "stars": 60287
     },
     {
       "name": "ggml-org/whisper.cpp",
-      "stars": 56116
+      "stars": 56314
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/voice_agents.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

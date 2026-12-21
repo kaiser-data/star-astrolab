@@ -3,9 +3,9 @@
   "title": "LLM-Driven 3D Modelling for 3D Printing \u2014 Landscape Report",
   "file": "3d-printing-stack.md",
   "category": "Engineering",
-  "summary": "35 tools (429,854\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
+  "summary": "35 tools (443,540\u2605) for driving 3D modelling with LLMs: code-CAD authoring, parametric libraries, implicit/SDF modelling, generative image-to-3D, mesh validation & repair, and print prep & slicing.",
   "tool_count": 35,
-  "total_stars": 429854,
+  "total_stars": 443540,
   "categories": {
     "Code-CAD authoring": 6,
     "Parametric component library": 3,
@@ -18,27 +18,27 @@
   "top_tools": [
     {
       "name": "Comfy-Org/ComfyUI",
-      "stars": 151339
+      "stars": 152292
     },
     {
       "name": "ahujasid/mcp-for-blender",
-      "stars": 39028
+      "stars": 40436
     },
     {
       "name": "FreeCAD/FreeCAD",
-      "stars": 36554
+      "stars": 36764
     },
     {
       "name": "wrong-nebula/sculta",
-      "stars": 26058
+      "stars": 34801
     },
     {
       "name": "img2threejs/img2threejs",
-      "stars": 23215
+      "stars": 23525
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/printing_stack.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

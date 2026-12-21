@@ -3,75 +3,75 @@
   "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
   "file": "trending-now.md",
   "category": "AI / Trends",
-  "summary": "Measured star momentum across 36 data vintages: the 7-day movers, relative breakouts, sustained climbers, 9 new entrants, and what has gone flat.",
-  "tool_count": 72,
-  "total_stars": 7528569,
+  "summary": "Measured star momentum across 37 data vintages: the 7-day movers, relative breakouts, sustained climbers, 88 new entrants, and what has gone flat.",
+  "tool_count": 105,
+  "total_stars": 8839524,
   "categories": {
-    "Risers": 2238,
-    "Breakouts": 2090,
-    "New entrants": 9,
-    "Cooling": 157
+    "Risers": 2270,
+    "Breakouts": 2129,
+    "New entrants": 88,
+    "Cooling": 176
   },
   "top_tools": [
     {
       "name": "stablyai/orca",
-      "stars": 182788
+      "stars": 201168
     },
     {
       "name": "wrong-nebula/sculta",
-      "stars": 26058
+      "stars": 34801
     },
     {
-      "name": "magnitudedev/magnitude",
-      "stars": 19594
+      "name": "BitterSecurity/Decepticon",
+      "stars": 21456
     },
     {
-      "name": "hindsightai/hindsight",
-      "stars": 73236
+      "name": "heygen-com/hyperframes",
+      "stars": 111372
     },
     {
-      "name": "Niko1221/Strata",
-      "stars": 63468
+      "name": "mattpocock/skills",
+      "stars": 354312
     }
   ],
   "chart_top_series": [
     {
       "name": "stablyai/orca",
-      "value": 20019
+      "value": 18380
     },
     {
       "name": "wrong-nebula/sculta",
-      "value": 13641
+      "value": 8743
     },
     {
-      "name": "magnitudedev/magnitude",
-      "value": 8156
-    },
-    {
-      "name": "hindsightai/hindsight",
-      "value": 7888
-    },
-    {
-      "name": "Niko1221/Strata",
-      "value": 7662
-    },
-    {
-      "name": "morluto/rea",
-      "value": 7195
+      "name": "BitterSecurity/Decepticon",
+      "value": 7669
     },
     {
       "name": "heygen-com/hyperframes",
-      "value": 6996
+      "value": 7367
     },
     {
-      "name": "DietrichGebert/ponytail",
-      "value": 6691
+      "name": "mattpocock/skills",
+      "value": 7166
+    },
+    {
+      "name": "morluto/rea",
+      "value": 6818
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "value": 6606
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "value": 4743
     }
   ],
   "chart_top_title": "Biggest star gains (7d)",
   "chart_cat_title": "Repos by movement type",
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/trending_now.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

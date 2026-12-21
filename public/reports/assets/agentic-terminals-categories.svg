@@ -36,6 +36,6 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <path d="M244,229 h58.5 q4,0 4,4 v10 q0,4 -4,4 h-58.5 z" class="bar"/>
 <text x="312.5" y="238.0" class="val" dominant-baseline="central">2</text>
 <text x="236" y="265.0" class="lbl" text-anchor="end" dominant-baseline="central">Terminal hardening</text>
-<path d="M244,256 h58.5 q4,0 4,4 v10 q0,4 -4,4 h-58.5 z" class="bar"/>
-<text x="312.5" y="265.0" class="val" dominant-baseline="central">2</text>
+<path d="M244,256 h27.3 q4,0 4,4 v10 q0,4 -4,4 h-27.3 z" class="bar"/>
+<text x="281.3" y="265.0" class="val" dominant-baseline="central">1</text>
 </svg>

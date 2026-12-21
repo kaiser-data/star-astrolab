@@ -1,8 +1,8 @@
 # Your Agent Makes the Deck — AI for Slides, Documents & Design
 
-> Derived from **kaiser-data**'s 3,118 starred repos (snapshot `2026-12-14T23:11:43.276Z`), cross-referenced with the repo-similarity graph (3,118 nodes / 10,433 edges).
+> Derived from **kaiser-data**'s 3,192 starred repos (snapshot `2026-12-21T13:48:02.367Z`), cross-referenced with the repo-similarity graph (3,192 nodes / 10,651 edges).
 >
-> Generated 2026-12-14 by `scripts/reports/ai_design_and_slides.py` (regenerate any time — no API cost).
+> Generated 2026-12-21 by `scripts/reports/ai_design_and_slides.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/ai-design-and-slides-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- **22 tools** (708,348★ combined) that let an AI agent make the things people actually look at — decks, documents, diagrams, UI mockups and full designs.
+- **22 tools** (719,371★ combined) that let an AI agent make the things people actually look at — decks, documents, diagrams, UI mockups and full designs.
 - **16 of 22 were created in 2026** and hold **86% of the stars**. This field barely existed a year ago.
 - **Agent skills hold 37% of the stars** (7 repos: `archify`, `diagram-design`, `huashu-design`, `visual-explainer`, `anti-slop`, `floorplan`, `unslop-anything`). That is the largest single form, ahead of standalone apps (21%): much of this design work now gets installed into Claude Code, Codex or Cursor.
 - **HTML is a common working format.** 3 of 7 skills name HTML as their output: they write one self-contained HTML/SVG file, and some export to PPTX at the end. Markdown (`marp`) and JSON (`json-render`) are the other formats agents write well.
@@ -41,28 +41,28 @@ Sorted by stars. `Form` says how the tool reaches you; `Health`/`Lifecycle` are 
 
 | Tool | Category | Form | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Taste & design systems | Collection | — | MIT | 140,548 (▲899) | Rising | 46 | active | 3d ago | 8mo |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | Design-agent workspace | App / workspace | TypeScript | Apache-2.0 | 112,248 (▲183) | Hot | 83 | very active | 0d ago | 7mo |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Diagrams & explainers | Agent skill | JavaScript | Apache-2.0 | 110,295 (▲1,530) | Rising | 76 | very active | 0d ago | 8mo |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Diagrams & explainers | Agent skill | HTML | MIT | 82,121 (▲401) | Hot | 64 | very active | 1d ago | 8mo |
-| [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) | Generative UI | Library / tool | TypeScript | MIT | 39,277 (▲20) | Classic | 84 | very active | 0d ago | 3.5y |
-| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | Office files for agents | Library / tool | C# | Apache-2.0 | 34,045 (▲57) | Hot | 79 | very active | 0d ago | 9mo |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Design-agent workspace | Agent skill | HTML | MIT | 32,276 (▲110) | Hot | 75 | very active | 4d ago | 7mo |
-| [vercel-labs/json-render](https://github.com/vercel-labs/json-render) | Generative UI | Library / tool | TypeScript | Apache-2.0 | 20,119 (▲17) | Hot | 79 | very active | 1d ago | 11mo |
-| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | Taste & design systems | Library / tool | TypeScript | MIT | 16,441 (▲48) | Declining | 54 | active | 7d ago | 1.8y |
-| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | Office files for agents | App / workspace | TypeScript | Apache-2.0 | 14,868 (▲254) | Hot | 89 | very active | 0d ago | 4mo |
-| [marp-team/marp](https://github.com/marp-team/marp) | Slides & decks | Library / tool | TypeScript | MIT | 12,846 (▲4) | Mature | 40 | active | 1mo ago | 8.7y |
-| [presenton/presenton](https://github.com/presenton/presenton) | Slides & decks | App / workspace | TypeScript | Apache-2.0 | 12,304 (▲33) | Hot | 84 | very active | 0d ago | 1.6y |
-| [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | Slides & decks | Agent skill | JavaScript | MIT | 11,749 (▲25) | Hot | 72 | very active | 19d ago | 10mo |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Taste & design systems | Agent skill | Python | MIT | 11,413 (▲117) | Hot | 77 | very active | 2d ago | 4mo |
-| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | Office files for agents | Library / tool | Python | AGPL-3.0 | 11,320 (▲21) | Classic | 80 | very active | 0d ago | 14.2y |
-| [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | Design-agent workspace | App / workspace | TypeScript | MIT | 11,201 (▲17) | Hot | 64 | very active | 13d ago | 3mo |
-| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | Diagrams & explainers | Agent skill | JavaScript | MIT | 8,262 (▲208) | Hot | 72 | very active | 28d ago | 1mo |
-| [likec4/likec4](https://github.com/likec4/likec4) | Diagrams & explainers | Library / tool | TypeScript | MIT | 6,556 (▲18) | Classic | 78 | very active | 0d ago | 3.7y |
-| [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) | Design-agent workspace | Library / tool | TypeScript | MIT | 6,187 (▲14) | Hot | 71 | very active | 0d ago | 2mo |
-| [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | Taste & design systems | Library / tool | JavaScript | MIT | 5,323 (▲5) | Rising | 76 | very active | 6d ago | 8mo |
-| [obsidianmd/pele](https://github.com/obsidianmd/pele) | Diagrams & explainers | Library / tool | TypeScript | NOASSERTION | 5,052 (▲9) | Hot | 73 | active | 1mo ago | 2mo |
-| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | Taste & design systems | Agent skill | JavaScript | MIT | 3,897 (▲189) | Hot | 80 | very active | 0d ago | 1mo |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Taste & design systems | Collection | — | MIT | 143,588 (▲3,040) | Rising | 45 | active | 10d ago | 8mo |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | Design-agent workspace | App / workspace | TypeScript | Apache-2.0 | 112,985 (▲737) | Hot | 83 | very active | 0d ago | 7mo |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Diagrams & explainers | Agent skill | JavaScript | Apache-2.0 | 112,897 (▲2,602) | Rising | 76 | very active | 0d ago | 8mo |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Diagrams & explainers | Agent skill | HTML | MIT | 83,335 (▲1,214) | Hot | 64 | very active | 2d ago | 8mo |
+| [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) | Generative UI | Library / tool | TypeScript | MIT | 39,355 (▲78) | Classic | 84 | very active | 0d ago | 3.5y |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | Office files for agents | Library / tool | C# | Apache-2.0 | 34,192 (▲147) | Hot | 79 | very active | 7d ago | 9mo |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Design-agent workspace | Agent skill | HTML | MIT | 32,639 (▲363) | Hot | 76 | very active | 0d ago | 8mo |
+| [vercel-labs/json-render](https://github.com/vercel-labs/json-render) | Generative UI | Library / tool | TypeScript | Apache-2.0 | 20,170 (▲51) | Hot | 76 | very active | 1d ago | 11mo |
+| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | Taste & design systems | Library / tool | TypeScript | MIT | 16,469 (▲28) | Declining | 64 | active | 1d ago | 1.9y |
+| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | Office files for agents | App / workspace | TypeScript | Apache-2.0 | 15,567 (▲699) | Hot | 89 | very active | 0d ago | 4mo |
+| [marp-team/marp](https://github.com/marp-team/marp) | Slides & decks | Library / tool | TypeScript | MIT | 12,851 (▲5) | Mature | 39 | active | 1mo ago | 8.7y |
+| [presenton/presenton](https://github.com/presenton/presenton) | Slides & decks | App / workspace | TypeScript | Apache-2.0 | 12,391 (▲87) | Hot | 80 | very active | 0d ago | 1.6y |
+| [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | Slides & decks | Agent skill | JavaScript | MIT | 11,856 (▲107) | Hot | 71 | very active | 26d ago | 10mo |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Taste & design systems | Agent skill | Python | MIT | 11,718 (▲305) | Hot | 78 | very active | 0d ago | 4mo |
+| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | Office files for agents | Library / tool | Python | AGPL-3.0 | 11,364 (▲44) | Classic | 85 | very active | 1d ago | 14.2y |
+| [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | Design-agent workspace | App / workspace | TypeScript | MIT | 11,252 (▲51) | Hot | 63 | very active | 20d ago | 3mo |
+| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | Diagrams & explainers | Agent skill | JavaScript | MIT | 8,577 (▲315) | Hot | 71 | active | 1mo ago | 1mo |
+| [likec4/likec4](https://github.com/likec4/likec4) | Diagrams & explainers | Library / tool | TypeScript | MIT | 6,612 (▲56) | Classic | 82 | very active | 2d ago | 3.7y |
+| [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) | Design-agent workspace | Library / tool | TypeScript | MIT | 6,207 (▲20) | Hot | 74 | very active | 3d ago | 2mo |
+| [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | Taste & design systems | Library / tool | JavaScript | MIT | 5,377 (▲54) | Rising | 75 | very active | 12d ago | 8mo |
+| [obsidianmd/pele](https://github.com/obsidianmd/pele) | Diagrams & explainers | Library / tool | TypeScript | NOASSERTION | 5,097 (▲45) | Hot | 72 | active | 1mo ago | 2mo |
+| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | Taste & design systems | Agent skill | JavaScript | MIT | 4,872 (▲975) | Hot | 80 | very active | 0d ago | 1mo |
 
 ## By category
 
@@ -70,16 +70,16 @@ Sorted by stars. `Form` says how the tool reaches you; `Health`/`Lifecycle` are 
 
 _You describe the result; the agent designs it. Apps keep a canvas and a team in the loop, skills do the same inside the coding agent you already use._
 
-- **[nexu-io/open-design](https://github.com/nexu-io/open-design)** · 112,248★ · App / workspace · TypeScript · Hot  
+- **[nexu-io/open-design](https://github.com/nexu-io/open-design)** · 112,985★ · App / workspace · TypeScript · Hot  
   Local-first, collaborative design-agent workspace: prototypes, sites, dashboards, decks, images and motion from one prompt, shared with a team.  
   <sub>topics: ai-design, byok, design-systems, claude-design, hermes-agent, agent-skills, desktop-app, figma-alternative</sub>
-- **[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)** · 32,276★ · Agent skill · HTML · Hot  
+- **[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)** · 32,639★ · Agent skill · HTML · Hot  
   HTML-native design skill: one sentence in, three of six candidate directions out — web, app prototypes, editable PPTX, infographics; 92 sample styles.  
   <sub>topics: agent-skills, ai-design, claude-code, claude-skills, codex, cursor, design, html</sub>
-- **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** · 11,201★ · App / workspace · TypeScript · Hot  
+- **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** · 11,252★ · App / workspace · TypeScript · Hot  
   Sketch Material 3 Expressive screens in the browser, link and tap through them, then copy a prompt for your coding agent.  
   <sub>topics: design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding</sub>
-- **[shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders)** · 6,187★ · Library / tool · TypeScript · Hot  
+- **[shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders)** · 6,207★ · Library / tool · TypeScript · Hot  
   Design WebGPU effects together with your agent, then ship them as components (npm `shaders`).  
   <sub>topics: shaders, cli, javascript, mcp, react, solid, svelte, vue</sub>
 
@@ -87,19 +87,19 @@ _You describe the result; the agent designs it. Apps keep a canvas and a team in
 
 _Inputs that decide whether the output looks designed or generated. Cheap to adopt, and they improve every other tool in this report._
 
-- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · 140,548★ · Collection · — · Rising  
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · 143,588★ · Collection · — · Rising  
   134 DESIGN.md files distilled from well-known brand design systems — drop one into a project and the agent builds a matching UI.  
   <sub>topics: awesome-list, design-md, design-system, landing-page, design-tokens, figma, vibe-coding, vibe-design</sub>
-- **[GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)** · 16,441★ · Library / tool · TypeScript · Declining  
+- **[GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)** · 16,469★ · Library / tool · TypeScript · Declining  
   Framelink MCP: hands Figma layout data to a coding agent so it can implement a design in one shot.  
   <sub>topics: ai, cursor, figma, mcp, typescript</sub>
-- **[miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)** · 11,413★ · Agent skill · Python · Hot  
+- **[miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)** · 11,718★ · Agent skill · Python · Hot  
   Rules that stop a coding agent producing generic AI-looking UI, text and code (`npx antislop-ai`).  
   <sub>topics: accessibility, agent-skills, ai-agents, ai-coding-agent, ai-slop, anti-slop, claude-code, copywriting</sub>
-- **[Manavarya09/design-extract](https://github.com/Manavarya09/design-extract)** · 5,323★ · Library / tool · JavaScript · Rising  
+- **[Manavarya09/design-extract](https://github.com/Manavarya09/design-extract)** · 5,377★ · Library / tool · JavaScript · Rising  
   `designlang`: read any site's design system into DTCG tokens, Tailwind, Figma variables or shadcn — with an MCP server for your editor.  
   <sub>topics: ai, claude-code-plugin, cli, css, design-system, design-tokens, npx, playwright</sub>
-- **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** · 3,897★ · Agent skill · JavaScript · Hot  
+- **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** · 4,872★ · Agent skill · JavaScript · Hot  
   Agent skill that finds and fixes AI-looking UI and UX in an existing app.  
   <sub>topics: agent-skills, ai-slop, claude-code, expo, flutter, jetpack-compose, mobile, react-native</sub>
 
@@ -107,13 +107,13 @@ _Inputs that decide whether the output looks designed or generated. Cheap to ado
 
 _From full generators with an API to Markdown slides an agent can write in one go._
 
-- **[marp-team/marp](https://github.com/marp-team/marp)** · 12,846★ · Library / tool · TypeScript · Mature  
+- **[marp-team/marp](https://github.com/marp-team/marp)** · 12,851★ · Library / tool · TypeScript · Mature  
   Write slides in plain Markdown; the format agents already produce best.  
   <sub>topics: marp, markdown, presentation, slides, deck</sub>
-- **[presenton/presenton](https://github.com/presenton/presenton)** · 12,304★ · App / workspace · TypeScript · Hot  
+- **[presenton/presenton](https://github.com/presenton/presenton)** · 12,391★ · App / workspace · TypeScript · Hot  
   Open-source AI presentation generator with an API — the self-hosted answer to Gamma, Canva and Beautiful.ai.  
   <sub>topics: ai-agent, api, powerpoint-generation, presentation, ai-presentation, gamma, powerpoint-ai, presentation-agent</sub>
-- **[nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)** · 11,749★ · Agent skill · JavaScript · Hot  
+- **[nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)** · 11,856★ · Agent skill · JavaScript · Hot  
   Agent skill that turns terminal output, diffs and plans into styled HTML pages or slide decks.  
   <sub>topics: —</sub>
 
@@ -121,13 +121,13 @@ _From full generators with an API to Markdown slides an agent can write in one g
 
 _When the reader expects a .docx, .xlsx or .pptx. The key trick is rendering: an agent that can see its own slide can fix it._
 
-- **[iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** · 34,045★ · Library / tool · C# · Hot  
+- **[iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** · 34,192★ · Library / tool · C# · Hot  
   Single binary that lets agents read, edit and render Word, Excel and PowerPoint without Office — renders to HTML/PNG so the agent can look at its own work.  
   <sub>topics: agent, ai, cli, office, skills, openclaw, claude-code, codex</sub>
-- **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** · 14,868★ · App / workspace · TypeScript · Hot  
+- **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** · 15,567★ · App / workspace · TypeScript · Hot  
   Open-source AI office suite — docs, sheets, slides, PDF, Markdown and HTML editors with a built-in agent.  
   <sub>topics: office-suite, ai-agent, ai, spreadsheet, pdf-editor, docx, xlsx, pptx</sub>
-- **[pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF)** · 11,320★ · Library / tool · Python · Classic  
+- **[pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF)** · 11,364★ · Library / tool · Python · Classic  
   Layout-aware PDF engine: extract, render and edit PDFs and Office files; the dependable last mile for exports.  
   <sub>topics: mupdf, xps, pdf-documents, epub, ocr, pdf, font, python</sub>
 
@@ -135,19 +135,19 @@ _When the reader expects a .docx, .xlsx or .pptx. The key trick is rendering: an
 
 _The fastest-growing corner: skills that turn a plan or a codebase into a diagram or a one-page explainer._
 
-- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** · 110,295★ · Agent skill · JavaScript · Rising  
+- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** · 112,897★ · Agent skill · JavaScript · Rising  
   Turn an idea, plan or codebase into an interactive diagram or one-page answer — 10 diagram types, PR walkthroughs, story videos.  
   <sub>topics: architecture-diagram, developer-tools, system-design, agent-skills, codex, opencode, deepseek-harness, dsh-plugin</sub>
-- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** · 82,121★ · Agent skill · HTML · Hot  
+- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** · 83,335★ · Agent skill · HTML · Hot  
   Editorial diagrams as one self-contained HTML + SVG file in your brand; 54 types, explicitly 'no Mermaid slop'.  
   <sub>topics: agent-skills, claude-code, codex, data-visualization, diagrams, drawio, mermaid, svg</sub>
-- **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** · 8,262★ · Agent skill · JavaScript · Hot  
+- **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** · 8,577★ · Agent skill · JavaScript · Hot  
   Claude or Codex reads your codebase and draws an interactive, plain-English map of it.  
   <sub>topics: ai-coding, architecture-diagram, claude, claude-code, claude-code-plugin, codebase-visualization, developer-tools, onboarding</sub>
-- **[likec4/likec4](https://github.com/likec4/likec4)** · 6,556★ · Library / tool · TypeScript · Classic  
+- **[likec4/likec4](https://github.com/likec4/likec4)** · 6,612★ · Library / tool · TypeScript · Classic  
   Architecture-as-code: live diagrams generated from a model kept next to your code.  
   <sub>topics: architecture, architecture-as-code, c4, diagrams</sub>
-- **[obsidianmd/pele](https://github.com/obsidianmd/pele)** · 5,052★ · Library / tool · TypeScript · Hot  
+- **[obsidianmd/pele](https://github.com/obsidianmd/pele)** · 5,097★ · Library / tool · TypeScript · Hot  
   Small, synchronous, dependency-free Mermaid-to-SVG renderer, themable with CSS variables.  
   <sub>topics: charts, mermaid, mermaid-diagrams, mermaidjs, diagramming, diagrams</sub>
 
@@ -155,10 +155,10 @@ _The fastest-growing corner: skills that turn a plan or a codebase into a diagra
 
 _Skip the file entirely: the model returns structured UI that your app renders live._
 
-- **[CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)** · 39,277★ · Library / tool · TypeScript · Classic  
+- **[CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)** · 39,355★ · Library / tool · TypeScript · Classic  
   Frontend stack for agents and generative UI (React, Angular, mobile, Slack); makers of the AG-UI protocol.  
   <sub>topics: ai, llm, nextjs, open-source, react, reactjs, ts, typescript</sub>
-- **[vercel-labs/json-render](https://github.com/vercel-labs/json-render)** · 20,119★ · Library / tool · TypeScript · Hot  
+- **[vercel-labs/json-render](https://github.com/vercel-labs/json-render)** · 20,170★ · Library / tool · TypeScript · Hot  
   Vercel Labs' generative-UI framework: the model emits JSON, your component catalogue renders it.  
   <sub>topics: —</sub>
 
@@ -166,33 +166,32 @@ _Skip the file entirely: the model returns structured UI that your app renders l
 
 | Form | Repos | ★ combined | Share of stars |
 |---|---|---|---|
-| Agent skill | 7 | 260,013 | 37% |
-| App / workspace | 4 | 150,621 | 21% |
-| Library / tool | 10 | 157,166 | 22% |
-| Collection | 1 | 140,548 | 20% |
+| Agent skill | 7 | 265,894 | 37% |
+| App / workspace | 4 | 152,195 | 21% |
+| Library / tool | 10 | 157,694 | 22% |
+| Collection | 1 | 143,588 | 20% |
 
 A skill is a folder of instructions and templates that a coding agent loads on demand. It needs no server, no account and no new app, which is why three of the biggest newcomers here (`archify`, `diagram-design`, `huashu-design`) are skills. The trade-off: output quality depends on the model running the skill, and there is no shared canvas for a team.
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 22 tools span **12 of the graph's 39 communities** — the field is spread out, not one cluster yet.
+**Community clustering.** These 22 tools span **14 of the graph's 43 communities** — the field is spread out, not one cluster yet.
 
-- **Community 2** (4): `nexu-io/open-design`, `presenton/presenton`, `iOfficeAI/OfficeCLI`, `genspark-ai/genoffice`
-- **Community 9** (3): `alchaincyf/huashu-design`, `miqdadbadjuber/anti-slop`, `obsidianmd/pele`
-- **Community 23** (3): `shader-effects-inc/shaders`, `marp-team/marp`, `vercel-labs/json-render`
-- **Community 10** (3): `tt-a1i/archify`, `cathrynlavery/diagram-design`, `haydenschmitty/floorplan`
-- **Community 6** (2): `GLips/Figma-Context-MCP`, `CopilotKit/CopilotKit`
+- **Community 12** (5): `nexu-io/open-design`, `erkamyaman/unslop-anything`, `marp-team/marp`, `tt-a1i/archify`, `haydenschmitty/floorplan`
+- **Community 4** (3): `GLips/Figma-Context-MCP`, `iOfficeAI/OfficeCLI`, `genspark-ai/genoffice`
+- **Community 3** (2): `lnkiai/m3e-canvas`, `shader-effects-inc/shaders`
+- **Community 1** (2): `miqdadbadjuber/anti-slop`, `obsidianmd/pele`
 
 **Centrality (PageRank in the full graph)** — the most hub-like tools here:
 
-- `genspark-ai/genoffice` — PageRank 0.0020
-- `erkamyaman/unslop-anything` — PageRank 0.0011
-- `vercel-labs/json-render` — PageRank 0.0007
+- `vercel-labs/json-render` — PageRank 0.0005
+- `erkamyaman/unslop-anything` — PageRank 0.0005
 - `Manavarya09/design-extract` — PageRank 0.0004
-- `iOfficeAI/OfficeCLI` — PageRank 0.0004
-- `alchaincyf/huashu-design` — PageRank 0.0003
+- `nexu-io/open-design` — PageRank 0.0004
 - `CopilotKit/CopilotKit` — PageRank 0.0003
-- `cathrynlavery/diagram-design` — PageRank 0.0003
+- `alchaincyf/huashu-design` — PageRank 0.0003
+- `iOfficeAI/OfficeCLI` — PageRank 0.0003
+- `GLips/Figma-Context-MCP` — PageRank 0.0003
 
 **Direct links between these tools** (strongest similarity edges):
 
@@ -200,10 +199,7 @@ A skill is a folder of instructions and templates that a coding agent loads on d
 - `shader-effects-inc/shaders` ⇄ `lnkiai/m3e-canvas` (w=0.255) — topics: react
 - `shader-effects-inc/shaders` ⇄ `obsidianmd/pele` (w=0.232)
 - `obsidianmd/pele` ⇄ `cathrynlavery/diagram-design` (w=0.167) — topics: mermaid, diagrams
-- `likec4/likec4` ⇄ `obsidianmd/pele` (w=0.161) — topics: diagrams
 - `marp-team/marp` ⇄ `presenton/presenton` (w=0.127) — topics: presentation
-- `Manavarya09/design-extract` ⇄ `VoltAgent/awesome-design-md` (w=0.115) — topics: design-system, design-tokens, figma
-- `erkamyaman/unslop-anything` ⇄ `nicobailon/visual-explainer` (w=0.050)
 
 ## Maintenance & risk signal
 
@@ -211,28 +207,28 @@ Bus factor = commit concentration (1 = single-maintainer risk). Most of this fie
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| genspark-ai/genoffice | 89 | Hot | very active | 3 | 32% | 49 |
-| presenton/presenton | 84 | Hot | very active | 2 | 44% | 83 |
-| CopilotKit/CopilotKit | 84 | Classic | very active | 2 | 33% | 1504 |
-| nexu-io/open-design | 83 | Hot | very active | 2 | 45% | 46 |
-| erkamyaman/unslop-anything | 80 | Hot | very active | 1 | 56% | 11 |
-| pymupdf/PyMuPDF | 80 | Classic | very active | 1 | 52% | 176 |
+| genspark-ai/genoffice | 89 | Hot | very active | 3 | 29% | 51 |
+| pymupdf/PyMuPDF | 85 | Classic | very active | 2 | 49% | 177 |
+| CopilotKit/CopilotKit | 84 | Classic | very active | 2 | 45% | 1507 |
+| nexu-io/open-design | 83 | Hot | very active | 2 | 44% | 46 |
+| likec4/likec4 | 82 | Classic | very active | 2 | 49% | 188 |
+| erkamyaman/unslop-anything | 80 | Hot | very active | 1 | 73% | 11 |
+| presenton/presenton | 80 | Hot | very active | 1 | 81% | 85 |
 | iOfficeAI/OfficeCLI | 79 | Hot | very active | 1 | 96% | 159 |
-| vercel-labs/json-render | 79 | Hot | very active | 2 | 45% | 242 |
-| likec4/likec4 | 78 | Classic | very active | 1 | 60% | 187 |
-| miqdadbadjuber/anti-slop | 77 | Hot | very active | 1 | 68% | 56 |
-| Manavarya09/design-extract | 76 | Rising | very active | 1 | 99% | 36 |
-| tt-a1i/archify | 76 | Rising | very active | 1 | 99% | 31 |
-| alchaincyf/huashu-design | 75 | Hot | very active | 1 | 82% | 9 |
-| obsidianmd/pele | 73 | Hot | active | 1 | 92% | 22 |
-| nicobailon/visual-explainer | 72 | Hot | very active | 1 | 86% | 26 |
-| haydenschmitty/floorplan | 72 | Hot | very active | 1 | 89% | 25 |
-| shader-effects-inc/shaders | 71 | Hot | very active | 1 | 86% | 11 |
-| lnkiai/m3e-canvas | 64 | Hot | very active | 1 | 66% | 1 |
+| miqdadbadjuber/anti-slop | 78 | Hot | very active | 1 | 62% | 59 |
+| alchaincyf/huashu-design | 76 | Hot | very active | 1 | 82% | 9 |
+| tt-a1i/archify | 76 | Rising | very active | 1 | 99% | 32 |
+| vercel-labs/json-render | 76 | Hot | very active | 1 | 64% | 242 |
+| Manavarya09/design-extract | 75 | Rising | very active | 1 | 99% | 36 |
+| shader-effects-inc/shaders | 74 | Hot | very active | 1 | 89% | 14 |
+| obsidianmd/pele | 72 | Hot | active | 1 | 92% | 22 |
+| nicobailon/visual-explainer | 71 | Hot | very active | 1 | 86% | 26 |
+| haydenschmitty/floorplan | 71 | Hot | active | 1 | 89% | 25 |
+| GLips/Figma-Context-MCP | 64 | Declining | active | 1 | 100% | 30 |
 | cathrynlavery/diagram-design | 64 | Hot | very active | 1 | 50% | 0 |
-| GLips/Figma-Context-MCP | 54 | Declining | active | 0 | 0% | 29 |
-| VoltAgent/awesome-design-md | 46 | Rising | active | 1 | 92% | 0 |
-| marp-team/marp | 40 | Mature | active | 1 | 100% | 0 |
+| lnkiai/m3e-canvas | 63 | Hot | very active | 1 | 66% | 1 |
+| VoltAgent/awesome-design-md | 45 | Rising | active | 1 | 92% | 0 |
+| marp-team/marp | 39 | Mature | active | 1 | 100% | 0 |
 
 **Watch:** `GLips/Figma-Context-MCP` (Declining) — still useful, but check for a maintained fork or alternative first.
 
@@ -263,30 +259,30 @@ Ready-made material for a post or article, computed from the same snapshot as th
 
 **Five findings, with numbers**
 
-1. 22 open-source tools in this space hold 708,348 GitHub stars; 16 of them were created in 2026 and hold 86% of those stars.
-2. Agent skills are the largest form at 37% of the stars, against 21% for standalone apps. The three biggest repos are `awesome-design-md` (140,548★), `open-design` (112,248★), `archify` (110,295★).
+1. 22 open-source tools in this space hold 719,371 GitHub stars; 16 of them were created in 2026 and hold 86% of those stars.
+2. Agent skills are the largest form at 37% of the stars, against 21% for standalone apps. The three biggest repos are `awesome-design-md` (143,588★), `open-design` (112,985★), `archify` (112,897★).
 3. 3 of the 7 skills name HTML as their output format: for those, the agent designs a web page first and converts to Office or PDF only when a reader needs it.
-4. 5 tools exist only to give agents taste (brand files, design tokens, anti-slop rules); the most-starred of them, `awesome-design-md`, has 140,548★.
+4. 5 tools exist only to give agents taste (brand files, design tokens, anti-slop rules); the most-starred of them, `awesome-design-md`, has 143,588★.
 5. The missing piece is seeing: tools that render the result back to the agent (`OfficeCLI`'s render-to-PNG) close the loop that makes output usable without a human redo.
 
 **Caveats to state in the article**
 
 - Stars measure attention, not quality or usage; several of the biggest repos are under a year old.
 - This is one curated collection of starred repos, not a census of GitHub.
-- Numbers are from the `2026-12-14` snapshot and move weekly.
+- Numbers are from the `2026-12-21` snapshot and move weekly.
 
 ## Adjacent (deliberately not listed)
 
-- **excalidraw/excalidraw** (137,420★) — hand-drawn whiteboard — covered in the *charting stack* report
-- **jgraph/drawio-desktop** (64,426★) — classic diagram editor — covered in the *charting stack* report
-- **microsoft/markitdown** (201,905★) — Office → Markdown for reading, not making — see *document extraction*
-- **python-openxml/python-docx** (5,794★) — Word files from Python — see *document extraction*; no push for months
-- **lemomo-ai/lemo-opuscar** (29,734★) — film styles for Claude Code — see *video creation*
-- **veedstudio/open-edit** (1,883★) — agent video pipeline that also makes slides — see *video creation*
-- **serenakeyitan/awesome-notebookLM-prompts** (4,857★) — NotebookLM slide prompts — a prompt list, no push in ~6 months
-- **officecli/officecli** (116★) — different project from iOfficeAI/OfficeCLI despite the name; 116★, no push in ~4 months
-- **meta/lexical** (24,097★) — text-editor framework — a building block, not AI design
-- **konvajs/konva** (15,202★) — canvas framework for editors and whiteboards — a building block, not AI design
+- **excalidraw/excalidraw** (137,770★) — hand-drawn whiteboard — covered in the *charting stack* report
+- **jgraph/drawio-desktop** (64,549★) — classic diagram editor — covered in the *charting stack* report
+- **microsoft/markitdown** (203,253★) — Office → Markdown for reading, not making — see *document extraction*
+- **python-openxml/python-docx** (5,796★) — Word files from Python — see *document extraction*; no push for months
+- **lemomo-ai/lemo-opuscar** (31,522★) — film styles for Claude Code — see *video creation*
+- **veedstudio/open-edit** (1,887★) — agent video pipeline that also makes slides — see *video creation*
+- **serenakeyitan/awesome-notebookLM-prompts** (4,866★) — NotebookLM slide prompts — a prompt list, no push in ~6 months
+- **officecli/officecli** (117★) — different project from iOfficeAI/OfficeCLI despite the name; 116★, no push in ~4 months
+- **meta/lexical** (24,111★) — text-editor framework — a building block, not AI design
+- **konvajs/konva** (15,428★) — canvas framework for editors and whiteboards — a building block, not AI design
 
 ## Methodology & caveats
 
@@ -296,4 +292,4 @@ Ready-made material for a post or article, computed from the same snapshot as th
 - **HTML count** matches 'html' in a skill's description or curated blurb — a lower bound, not a full audit.
 - Health, lifecycle and bus factor are precomputed at snapshot time and may lag GitHub.
 
-<sub>Tools covered: 22 · Snapshot: 2026-12-14T23:11:43.276Z</sub>
+<sub>Tools covered: 22 · Snapshot: 2026-12-21T13:48:02.367Z</sub>

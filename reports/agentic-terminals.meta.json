@@ -3,9 +3,9 @@
   "title": "Terminals for Agentic Programming \u2014 Which Terminal App, on Which OS, for How Many Sessions?",
   "file": "agentic-terminals.md",
   "category": "AI / Comparison",
-  "summary": "Which terminal to run coding agents in, decided by OS first and concurrent-session count second: a per-OS matrix (macOS/Linux/Windows/remote/mobile), a session-count ladder from 1 to 12+ agents, an 8-criterion scorecard across cmux/Warp/Ghostty/Kitty/WezTerm/tmux/Zellij/herdr, and a gap analysis showing 7 terminal apps (34,747\u2605) missing from the stars against 53 present.",
-  "tool_count": 53,
-  "total_stars": 1478176,
+  "summary": "Which terminal to run coding agents in, decided by OS first and concurrent-session count second: a per-OS matrix (macOS/Linux/Windows/remote/mobile), a session-count ladder from 1 to 12+ agents, an 8-criterion scorecard across cmux/Warp/Ghostty/Kitty/WezTerm/tmux/Zellij/herdr, and a gap analysis showing 7 terminal apps (34,747\u2605) missing from the stars against 52 present.",
+  "tool_count": 52,
+  "total_stars": 1477048,
   "categories": {
     "Agent-aware terminal": 3,
     "Emulator": 11,
@@ -14,33 +14,33 @@
     "Remote & web sessions": 8,
     "Windows & shells": 2,
     "Shell & history": 10,
-    "Terminal hardening": 2,
+    "Terminal hardening": 1,
     "Terminal capability / reference": 4
   },
   "top_tools": [
     {
       "name": "ohmyzsh/ohmyzsh",
-      "stars": 191206
+      "stars": 191447
     },
     {
       "name": "microsoft/terminal",
-      "stars": 105658
+      "stars": 105711
     },
     {
       "name": "junegunn/fzf",
-      "stars": 84904
+      "stars": 85010
     },
     {
       "name": "Eugeny/tabby",
-      "stars": 75856
+      "stars": 75942
     },
     {
       "name": "alacritty/alacritty",
-      "stars": 66475
+      "stars": 66562
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/agentic_terminals.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

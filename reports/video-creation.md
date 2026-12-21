@@ -1,8 +1,8 @@
 # How the Best Videos Are Made — The Open Video-Creation Stack
 
-> Derived from **kaiser-data**'s 3,118 starred repos (snapshot `2026-12-14T23:11:43.276Z`), cross-referenced with the repo-similarity graph (3,118 nodes / 10,433 edges, 39 communities). Model choices are backed by Hugging Face adoption numbers and licences, and the craft rules by measurements from our own promo films — see Methodology.
+> Derived from **kaiser-data**'s 3,192 starred repos (snapshot `2026-12-21T13:48:02.367Z`), cross-referenced with the repo-similarity graph (3,192 nodes / 10,651 edges, 43 communities). Model choices are backed by Hugging Face adoption numbers and licences, and the craft rules by measurements from our own promo films — see Methodology.
 >
-> Generated 2026-12-14 by `scripts/reports/video_creation.py` (regenerate any time — no API cost).
+> Generated 2026-12-21 by `scripts/reports/video_creation.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/video-creation-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- **48 video-making tools** in your stars (**1,823,637★** combined), arranged along the way a film is made:
+- **48 video-making tools** in your stars (**1,850,767★** combined), arranged along the way a film is made:
   - **Real footage** (4): `scrcpy`, `playwright`, `gitlogue`, `reelbird`
   - **Generated b-roll** (9): `ComfyUI`, `diffusers`, `Wan2.2`, `WanGP`, `LTX-2`, `seedance-2.0`, `FastVideo`, `LightX2V`, `LTX-Desktop`
   - **Narration (TTS)** (11): `VoiceStudio`, `voicebox`, `VibeVoice`, `VoxCPM`, `fish-speech`, `chatterbox`, `index-tts`, `F5-TTS`, `Qwen3-TTS`, `pocket-tts`, `mlx-audio`
@@ -58,54 +58,54 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Real footage | C | Apache-2.0 | 157,754 (▲547) | Classic | 72 | very active | 0d ago | 9.1y | 16 |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Generated b-roll | Python | GPL-3.0 | 151,339 (▲280) | Classic | 85 | very active | 0d ago | 3.9y | 18 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Agentic pipeline | Python | MIT | 149,191 (▲244) | Mature | 100 | very active | 1d ago | 2.8y | 48 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Narration (TTS) | Python | AGPL-3.0 | 127,862 (▲1,409) | Hot | 80 | very active | 0d ago | 8mo | 5 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Edit & render | TypeScript | Apache-2.0 | 104,005 (▲4,883) | Hot | 79 | very active | 0d ago | 9mo | 8 |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | Real footage | TypeScript | Apache-2.0 | 102,520 (▲123) | Classic | 85 | very active | 0d ago | 7.1y | 13 |
-| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | Edit & render | TypeScript | MIT | 100,456 (▲99) | Declining | 40 | slowing | 2mo ago | 1.5y | 1 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agentic pipeline | Python | AGPL-3.0 | 87,630 (▲420) | Hot | 60 | very active | 0d ago | 8mo | 18 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | Edit & render | TypeScript | NOASSERTION | 79,502 (▲351) | Classic | 85 | very active | 0d ago | 6.5y | 12 |
-| [juliangarnier/anime](https://github.com/juliangarnier/anime) | Edit & render | JavaScript | MIT | 75,835 (▲154) | Mature | 64 | active | 6d ago | 10.8y | 1 |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | Narration (TTS) | Python | MIT | 62,842 (▲129) | Hot | 75 | very active | 1d ago | 10mo | 9 |
-| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | Narration (TTS) | Python | MIT | 57,835 (▲22) | Declining | 37 | slowing | 2mo ago | 1.3y | 1 |
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Narration (TTS) | Python | Apache-2.0 | 44,122 (▲92) | Mature | 57 | active | 1mo ago | 1.2y | 4 |
-| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Edit & render | Python | MIT | 44,113 (▲154) | Classic | 84 | very active | 1d ago | 6.6y | 28 |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | Edit & render | TypeScript | MIT | 36,546 (▲213) | Classic | 65 | very active | 0d ago | 8.1y | 3 |
-| [huggingface/diffusers](https://github.com/huggingface/diffusers) | Generated b-roll | Python | Apache-2.0 | 35,106 (▲13) | Classic | 93 | very active | 0d ago | 4.5y | 40 |
-| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | Narration (TTS) | Python | NOASSERTION | 34,161 (▲33) | Mature | 60 | active | 7d ago | 3.2y | 6 |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Agentic pipeline | JavaScript | NOASSERTION | 29,734 (▲807) | Hot | 75 | very active | 19d ago | 2mo | 8 |
-| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Narration (TTS) | Python | MIT | 28,773 (▲65) | Declining | 35 | active | 1mo ago | 1.6y | 1 |
-| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Listening & QA | Python | MIT | 27,509 (▲45) | Classic | 58 | active | 19d ago | 3.8y | 10 |
-| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Listening & QA | Python | BSD-2-Clause | 26,814 (▲85) | Classic | 70 | active | 23d ago | 4.0y | 4 |
-| [index-tts/index-tts](https://github.com/index-tts/index-tts) | Narration (TTS) | Python | NOASSERTION | 25,564 (▲22) | Mature | 48 | slowing | 2mo ago | 1.9y | 6 |
-| [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | Listening & QA | Python | MIT | 23,644 (▲205) | Rising | 56 | slowing | 2mo ago | 7mo | 1 |
-| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Generated b-roll | Python | Apache-2.0 | 19,929 (▲284) | Declining | 32 | slowing | 2mo ago | 1.4y | 2 |
-| [storytold/filmcraft](https://github.com/storytold/filmcraft) | Edit & render | Rust | Apache-2.0 | 19,917 (▲91) | Hot | 74 | very active | 0d ago | 2mo | 12 |
-| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Music & sound | Python | MIT | 15,992 (▲148) | Declining | 60 | active | 1d ago | 1.3y | 1 |
-| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | Narration (TTS) | Python | MIT | 15,755 (▲8) | Mature | 69 | active | 7d ago | 2.2y | 4 |
-| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Narration (TTS) | Python | Apache-2.0 | 15,100 (▲42) | Declining | 16 | stale | 9mo ago | 10mo | 0 |
-| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Agentic pipeline | Python | MIT | 13,450 (▲23) | Hot | 56 | very active | 0d ago | 1.7y | 3 |
-| [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) | Generated b-roll | Python | NOASSERTION | 13,138 (▲92) | Mature | 74 | very active | 2d ago | 1.8y | 2 |
-| [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) | Generated b-roll | Python | Apache-2.0 | 10,648 (▲28) | Rising | 66 | active | 20d ago | 11mo | 4 |
-| [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts) | Narration (TTS) | Python | MIT | 10,598 (▲12) | Hot | 73 | very active | 1d ago | 11mo | 29 |
-| [mutonby/openshorts](https://github.com/mutonby/openshorts) | Agentic pipeline | Python | MIT | 10,569 (▲73) | Hot | 69 | very active | 0d ago | 12mo | 10 |
-| [Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) | Generated b-roll | Python | MIT | 8,626 (▲13) | Rising | 48 | slowing | 2mo ago | 9mo | 1 |
-| [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | Narration (TTS) | Python | MIT | 8,437 (▲5) | Mature | 78 | very active | 0d ago | 2.0y | 16 |
-| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Listening & QA | Python | MIT | 7,167 (▲174) | Rising | 73 | very active | 23d ago | 2mo | 1 |
-| [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) | Agentic pipeline | Python | NOASSERTION | 6,555 (▲8) | Hot | 77 | very active | 1d ago | 8mo | 7 |
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Edit & render | TypeScript | NOASSERTION | 6,348 (▲56) | Rising | 80 | very active | 0d ago | 1mo | 1 |
-| [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) | Real footage | Rust | ISC | 5,306 (▲2) | Hot | 75 | very active | 1d ago | 1.1y | 3 |
-| [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | Generated b-roll | Python | Apache-2.0 | 4,891 (▲5) | Mature | 73 | very active | 6d ago | 2.1y | 32 |
-| [HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib) | Music & sound | Python | Apache-2.0 | 3,879 | Rising | 48 | very active | 7d ago | 11mo | 4 |
-| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Agentic pipeline | HTML | NOASSERTION | 3,589 (▲34) | Mature | 37 | slowing | 2mo ago | 8mo | 1 |
-| [HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim) | Edit & render | Python | MIT | 3,246 (▲18) | Hot | 80 | very active | 1d ago | 1.9y | 4 |
-| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | Generated b-roll | Python | Apache-2.0 | 3,093 (▲6) | Hot | 71 | very active | 0d ago | 1.7y | 20 |
-| [Lightricks/LTX-Desktop](https://github.com/Lightricks/LTX-Desktop) | Generated b-roll | Python | Apache-2.0 | 2,508 (▲36) | Mature | 60 | active | 21d ago | 9mo | 3 |
-| [WordPress/openverse](https://github.com/WordPress/openverse) | Music & sound | Python | MIT | 1,172 (▲65) | Classic | 77 | very active | 0d ago | 5.7y | 16 |
-| [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | Agentic pipeline | JavaScript | MIT | 812 (▲52) | Rising | 60 | very active | 1d ago | 17d | 1 |
-| [btahir/reelbird](https://github.com/btahir/reelbird) | Real footage | Swift | MIT | 55 | Rising | 75 | very active | 1d ago | 2mo | 1 |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Real footage | C | Apache-2.0 | 158,740 (▲986) | Classic | 70 | very active | 0d ago | 9.1y | 16 |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Generated b-roll | Python | GPL-3.0 | 152,292 (▲953) | Classic | 80 | very active | 0d ago | 3.9y | 15 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Agentic pipeline | Python | MIT | 150,106 (▲915) | Mature | 100 | very active | 0d ago | 2.8y | 56 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Narration (TTS) | Python | AGPL-3.0 | 132,483 (▲4,621) | Rising | 80 | very active | 0d ago | 8mo | 1 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Edit & render | TypeScript | Apache-2.0 | 111,372 (▲7,367) | Hot | 79 | very active | 0d ago | 9mo | 9 |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Real footage | TypeScript | Apache-2.0 | 103,039 (▲519) | Classic | 80 | very active | 0d ago | 7.1y | 11 |
+| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | Edit & render | TypeScript | MIT | 100,799 (▲343) | Declining | 40 | slowing | 2mo ago | 1.5y | 1 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Agentic pipeline | Python | AGPL-3.0 | 90,139 (▲2,509) | Hot | 60 | very active | 3d ago | 8mo | 17 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | Edit & render | TypeScript | NOASSERTION | 80,684 (▲1,182) | Classic | 79 | very active | 0d ago | 6.5y | 3 |
+| [juliangarnier/anime](https://github.com/juliangarnier/anime) | Edit & render | JavaScript | MIT | 76,245 (▲410) | Mature | 65 | active | 5d ago | 10.8y | 1 |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | Narration (TTS) | Python | MIT | 63,372 (▲530) | Hot | 74 | very active | 5d ago | 11mo | 11 |
+| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | Narration (TTS) | Python | MIT | 57,887 (▲52) | Declining | 36 | slowing | 2mo ago | 1.3y | 1 |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Edit & render | Python | MIT | 44,614 (▲501) | Classic | 84 | very active | 0d ago | 6.6y | 28 |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Narration (TTS) | Python | Apache-2.0 | 44,380 (▲258) | Mature | 57 | active | 1mo ago | 1.3y | 4 |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | Edit & render | TypeScript | MIT | 37,079 (▲533) | Classic | 65 | very active | 1d ago | 8.1y | 3 |
+| [huggingface/diffusers](https://github.com/huggingface/diffusers) | Generated b-roll | Python | Apache-2.0 | 35,151 (▲45) | Classic | 98 | very active | 0d ago | 4.6y | 41 |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | Narration (TTS) | Python | NOASSERTION | 34,261 (▲100) | Mature | 59 | active | 14d ago | 3.2y | 5 |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Agentic pipeline | JavaScript | NOASSERTION | 31,522 (▲1,788) | Hot | 74 | very active | 25d ago | 2mo | 8 |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | Narration (TTS) | Python | MIT | 29,066 (▲293) | Declining | 34 | active | 1mo ago | 1.7y | 1 |
+| [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Listening & QA | Python | MIT | 27,676 (▲167) | Classic | 70 | active | 0d ago | 3.9y | 13 |
+| [m-bain/whisperX](https://github.com/m-bain/whisperX) | Listening & QA | Python | BSD-2-Clause | 27,020 (▲206) | Classic | 64 | active | 1mo ago | 4.0y | 4 |
+| [index-tts/index-tts](https://github.com/index-tts/index-tts) | Narration (TTS) | Python | NOASSERTION | 25,625 (▲61) | Mature | 48 | slowing | 2mo ago | 1.9y | 6 |
+| [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | Listening & QA | Python | MIT | 24,060 (▲416) | Rising | 53 | slowing | 2mo ago | 8mo | 1 |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Generated b-roll | Python | Apache-2.0 | 20,443 (▲514) | Declining | 24 | slowing | 3mo ago | 1.4y | 0 |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | Edit & render | Rust | Apache-2.0 | 20,183 (▲266) | Hot | 79 | very active | 0d ago | 2mo | 11 |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Music & sound | Python | MIT | 16,363 (▲371) | Declining | 59 | active | 8d ago | 1.3y | 1 |
+| [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | Narration (TTS) | Python | MIT | 15,790 (▲35) | Mature | 69 | active | 3d ago | 2.2y | 5 |
+| [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Narration (TTS) | Python | Apache-2.0 | 15,285 (▲185) | Declining | 16 | stale | 9mo ago | 11mo | 0 |
+| [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Agentic pipeline | Python | MIT | 13,526 (▲76) | Hot | 61 | very active | 3d ago | 1.7y | 3 |
+| [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) | Generated b-roll | Python | NOASSERTION | 13,419 (▲281) | Mature | 74 | very active | 0d ago | 1.8y | 1 |
+| [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) | Generated b-roll | Python | Apache-2.0 | 10,749 (▲101) | Rising | 66 | active | 27d ago | 11mo | 4 |
+| [mutonby/openshorts](https://github.com/mutonby/openshorts) | Agentic pipeline | Python | MIT | 10,741 (▲172) | Hot | 69 | very active | 2d ago | 1.0y | 5 |
+| [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts) | Narration (TTS) | Python | MIT | 10,706 (▲108) | Hot | 78 | very active | 3d ago | 11mo | 31 |
+| [Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) | Generated b-roll | Python | MIT | 8,677 (▲51) | Rising | 47 | slowing | 2mo ago | 10mo | 1 |
+| [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | Narration (TTS) | Python | MIT | 8,481 (▲44) | Mature | 78 | very active | 0d ago | 2.1y | 13 |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Listening & QA | Python | MIT | 7,592 (▲425) | Rising | 75 | very active | 2d ago | 2mo | 1 |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Edit & render | TypeScript | NOASSERTION | 6,484 (▲136) | Rising | 79 | very active | 2d ago | 2mo | 1 |
+| [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) | Agentic pipeline | Python | NOASSERTION | 5,557 (▼998) | Hot | 77 | very active | 3d ago | 8mo | 7 |
+| [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) | Real footage | Rust | ISC | 5,312 (▲6) | Hot | 76 | very active | 0d ago | 1.1y | 3 |
+| [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | Generated b-roll | Python | Apache-2.0 | 4,900 (▲9) | Mature | 72 | very active | 12d ago | 2.2y | 32 |
+| [HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib) | Music & sound | Python | Apache-2.0 | 3,884 (▲5) | Rising | 45 | active | 13d ago | 11mo | 3 |
+| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Agentic pipeline | HTML | NOASSERTION | 3,707 (▲118) | Mature | 36 | slowing | 2mo ago | 8mo | 1 |
+| [HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim) | Edit & render | Python | MIT | 3,348 (▲102) | Hot | 80 | very active | 1d ago | 1.9y | 4 |
+| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | Generated b-roll | Python | Apache-2.0 | 3,108 (▲15) | Hot | 71 | very active | 0d ago | 1.7y | 20 |
+| [Lightricks/LTX-Desktop](https://github.com/Lightricks/LTX-Desktop) | Generated b-roll | Python | Apache-2.0 | 2,554 (▲46) | Mature | 60 | active | 28d ago | 9mo | 3 |
+| [WordPress/openverse](https://github.com/WordPress/openverse) | Music & sound | Python | MIT | 1,320 (▲148) | Classic | 77 | very active | 4d ago | 5.7y | 12 |
+| [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | Agentic pipeline | JavaScript | MIT | 969 (▲157) | Rising | 75 | very active | 3d ago | 24d | 1 |
+| [btahir/reelbird](https://github.com/btahir/reelbird) | Real footage | Swift | MIT | 57 (▲2) | Rising | 75 | very active | 1d ago | 2mo | 1 |
 
 ## Task rankings — which tool for which job
 
@@ -149,16 +149,16 @@ A model's GitHub repo goes quiet once the weights ship, so commit-based health c
 
 _The part of the film that must be true. Record the product doing exactly what the narration says — these tools make that repeatable and sharp._
 
-- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · 157,754★ · C · Classic  
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · 158,740★ · C · Classic  
   Mirrors and records an Android phone from the desktop — real mobile-app footage.  
   <sub>topics: android, c, libav, ffmpeg, screen, mirroring, recording, camera</sub>
-- **[microsoft/playwright](https://github.com/microsoft/playwright)** · 102,520★ · TypeScript · Classic  
+- **[microsoft/playwright](https://github.com/microsoft/playwright)** · 103,039★ · TypeScript · Classic  
   Drives a real browser; its CDP screencast gives crisp 30 fps product footage (its built-in record_video is too soft for UI text).  
   <sub>topics: playwright, testing, automation, webkit, firefox, e2e-testing, web, chrome</sub>
-- **[unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue)** · 5,306★ · Rust · Hot  
+- **[unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue)** · 5,312★ · Rust · Hot  
   Replays a Git history as a cinematic terminal scene — footage for projects that have no UI.  
   <sub>topics: cli-tool, code-animation, developer-tools, git, git-history, git-visualization, productivity, ratatui</sub>
-- **[btahir/reelbird](https://github.com/btahir/reelbird)** · 55★ · Swift · Rising  
+- **[btahir/reelbird](https://github.com/btahir/reelbird)** · 57★ · Swift · Rising  
   Free macOS screen recorder with auto-zoom and an instant share link — the quickest honest demo.  
   <sub>topics: auto-zoom, captions, cloudflare-r2, loom-alternative, macos, macos-app, mcp, mcp-server</sub>
 
@@ -166,31 +166,31 @@ _The part of the film that must be true. Record the product doing exactly what t
 
 _Open video models and the runners around them. Use them for mood (light, sky, objects), never for the product itself._
 
-- **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** · 151,339★ · Python · Classic  
+- **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** · 152,292★ · Python · Classic  
   Node-graph GUI and backend for diffusion models — where most open video workflows are shared.  
   <sub>topics: stable-diffusion, pytorch, ai, python, comfy, comfyui</sub>
-- **[huggingface/diffusers](https://github.com/huggingface/diffusers)** · 35,106★ · Python · Classic  
+- **[huggingface/diffusers](https://github.com/huggingface/diffusers)** · 35,151★ · Python · Classic  
   The PyTorch library most open video/image/audio diffusion models ship through.  
   <sub>topics: deep-learning, diffusion, image-generation, pytorch, score-based-generative-modeling, image2image, text2image, stable-diffusion</sub>
-- **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** · 19,929★ · Python · Declining  
+- **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** · 20,443★ · Python · Declining  
   Alibaba's Apache-2.0 video models (T2V/I2V/TI2V); quiet on GitHub, still heavily used through ComfyUI.  
   <sub>topics: aigc, video-generation</sub>
-- **[deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP)** · 13,138★ · Python · Mature  
+- **[deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP)** · 13,419★ · Python · Mature  
   'Video generator for the GPU poor' — one runner for Wan, LTX-2.x, MiniMax H3, Hunyuan and more on consumer cards.  
   <sub>topics: ai, flux, generative-ai, hunyuan-video, ltx-video, video, wan, flux2</sub>
-- **[Lightricks/LTX-2](https://github.com/Lightricks/LTX-2)** · 10,648★ · Python · Rising  
+- **[Lightricks/LTX-2](https://github.com/Lightricks/LTX-2)** · 10,749★ · Python · Rising  
   Inference + LoRA trainer for the LTX-2.x audio-video models; LTX-2.5 is the most-downloaded open video model on Hugging Face.  
   <sub>topics: generative-ai, ltx, ltx-2</sub>
-- **[Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0)** · 8,626★ · Python · Rising  
+- **[Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0)** · 8,677★ · Python · Rising  
   A prompt-and-shot production pipeline for Seedance 2.0 (a paid, closed model) — useful as a shot-writing method.  
   <sub>topics: —</sub>
-- **[hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo)** · 4,891★ · Python · Mature  
+- **[hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo)** · 4,900★ · Python · Mature  
   Unified inference + post-training framework for accelerated (sparse-attention, distilled) video generation.  
   <sub>topics: diffusers, diffusion-models, video-generation, distillation, inference, post-training</sub>
-- **[ModelTC/LightX2V](https://github.com/ModelTC/LightX2V)** · 3,093★ · Python · Hot  
+- **[ModelTC/LightX2V](https://github.com/ModelTC/LightX2V)** · 3,108★ · Python · Hot  
   Lightweight inference framework; its 4-step Lightning LoRAs turn a 25-minute Wan shot into ~85 s.  
   <sub>topics: video-generation, wan-video, diffusion-models, auto-regressive-diffusion-model, world-models, qwen-image, ltx-video, hunyuan-video</sub>
-- **[Lightricks/LTX-Desktop](https://github.com/Lightricks/LTX-Desktop)** · 2,508★ · Python · Mature  
+- **[Lightricks/LTX-Desktop](https://github.com/Lightricks/LTX-Desktop)** · 2,554★ · Python · Mature  
   Desktop app for LTX models — generate shots locally without writing code.  
   <sub>topics: generative-ai, ltx, ltx-2, non-linear-editing</sub>
 
@@ -198,37 +198,37 @@ _Open video models and the runners around them. Use them for mood (light, sky, o
 
 _Open voices. Pick by licence first, then by ear: cast two lines in several voices before rendering the script._
 
-- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** · 127,862★ · Python · Hot  
+- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** · 132,483★ · Python · Rising  
   Fully local ElevenLabs-style studio (cloning, voice design); AGPL-3.0.  
   <sub>topics: tts, voice-cloning, voice-generation, voice-ai, ai, cuda, mlx, huggingface</sub>
-- **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** · 62,842★ · Python · Hot  
+- **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** · 63,372★ · Python · Hot  
   Open voice studio app: clone, dictate, create — a GUI around open TTS models.  
   <sub>topics: ai, voice-clone, qwen3-tts, voice-ai, whisper, qwen3-tts-ui, cuda, mlx</sub>
-- **[microsoft/VibeVoice](https://github.com/microsoft/VibeVoice)** · 57,835★ · Python · Declining  
+- **[microsoft/VibeVoice](https://github.com/microsoft/VibeVoice)** · 57,887★ · Python · Declining  
   Microsoft's open voice models (MIT); long-form TTS was withdrawn, Realtime-0.5B with preset voices remains.  
   <sub>topics: —</sub>
-- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** · 44,122★ · Python · Mature  
+- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** · 44,380★ · Python · Mature  
   VoxCPM2: tokenizer-free multilingual TTS with voice design and cloning; Apache-2.0. Our calm-documentary default.  
   <sub>topics: audio, deeplearning, minicpm, python, pytorch, speech, speech-synthesis, text-to-speech</sub>
-- **[fishaudio/fish-speech](https://github.com/fishaudio/fish-speech)** · 34,161★ · Python · Mature  
+- **[fishaudio/fish-speech](https://github.com/fishaudio/fish-speech)** · 34,261★ · Python · Mature  
   Strong expressive TTS; weights are CC-BY-NC-SA — research and personal films only.  
   <sub>topics: llama, transformer, tts, valle, vits, vqgan, vqvae</sub>
-- **[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)** · 28,773★ · Python · Declining  
+- **[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)** · 29,066★ · Python · Declining  
   MIT TTS with an emotion/exaggeration knob — a warm alternative take.  
   <sub>topics: —</sub>
-- **[index-tts/index-tts](https://github.com/index-tts/index-tts)** · 25,564★ · Python · Mature  
+- **[index-tts/index-tts](https://github.com/index-tts/index-tts)** · 25,625★ · Python · Mature  
   Industrial zero-shot TTS with duration control — useful when a line must fit an exact scene length.  
   <sub>topics: bigvgan, cross-lingual, indextts, text-to-speech, tts, voice-clone, zero-shot-tts</sub>
-- **[SWivid/F5-TTS](https://github.com/SWivid/F5-TTS)** · 15,755★ · Python · Mature  
+- **[SWivid/F5-TTS](https://github.com/SWivid/F5-TTS)** · 15,790★ · Python · Mature  
   Flow-matching TTS with fast zero-shot cloning; weights CC-BY-NC — not for commercial promos.  
   <sub>topics: —</sub>
-- **[QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** · 15,100★ · Python · Declining  
+- **[QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** · 15,285★ · Python · Declining  
   Apache-2.0 TTS with VoiceDesign (describe a voice in words) and Base cloning; the steadiest loudness across takes we measured.  
   <sub>topics: —</sub>
-- **[kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts)** · 10,598★ · Python · Hot  
+- **[kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts)** · 10,706★ · Python · Hot  
   Small TTS that runs on a CPU — drafts and scratch narration without a GPU.  
   <sub>topics: —</sub>
-- **[Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio)** · 8,437★ · Python · Mature  
+- **[Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio)** · 8,481★ · Python · Mature  
   TTS/STT/STS on Apple Silicon via MLX — narration drafts on a Mac.  
   <sub>topics: apple-silicon, audio-processing, mlx, multimodal, speech-recognition, speech-synthesis, speech-to-text, text-to-speech</sub>
 
@@ -236,13 +236,13 @@ _Open voices. Pick by licence first, then by ear: cast two lines in several voic
 
 _The score and the sound around the voice — generated to the cut, or found with a licence attached._
 
-- **[ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** · 15,992★ · Python · Declining  
+- **[ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** · 16,363★ · Python · Declining  
   MIT music model: a full instrumental take in seconds; section tags in the lyrics field shape the arc. Our score engine.  
   <sub>topics: text2music</sub>
-- **[HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib)** · 3,879★ · Python · Rising  
+- **[HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib)** · 3,884★ · Python · Rising  
   Apache-2.0 music-generation family (model, codec, lyric transcriber) — the main open rival in ACE-Step's own benchmark.  
   <sub>topics: ai-music, audio-codec, cover-song, music-ai, music-generation, music-remix, pytorch, text-to-music</sub>
-- **[WordPress/openverse](https://github.com/WordPress/openverse)** · 1,172★ · Python · Classic  
+- **[WordPress/openverse](https://github.com/WordPress/openverse)** · 1,320★ · Python · Classic  
   Search engine for openly licensed images and audio (CC0/CC-BY) — music and effects with a licence trail.  
   <sub>topics: openverse, creative-commons, search-engine, python, javascript, hacktoberfest, typescript</sub>
 
@@ -250,16 +250,16 @@ _The score and the sound around the voice — generated to the cut, or found wit
 
 _Tools that hear and read the result, so problems are caught before a person has to listen to every take._
 
-- **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** · 27,509★ · Python · Classic  
+- **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** · 27,676★ · Python · Classic  
   Fast Whisper transcription — the WER and product-name check on every narration take.  
   <sub>topics: deep-learning, inference, quantization, speech-recognition, speech-to-text, transformer, whisper, openai</sub>
-- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** · 26,814★ · Python · Classic  
+- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** · 27,020★ · Python · Classic  
   Whisper with word-level timestamps — exact caption timing and line lengths.  
   <sub>topics: asr, speech, speech-recognition, speech-to-text, whisper</sub>
-- **[bradautomates/claude-video](https://github.com/bradautomates/claude-video)** · 23,644★ · Python · Rising  
+- **[bradautomates/claude-video](https://github.com/bradautomates/claude-video)** · 24,060★ · Python · Rising  
   Lets Claude 'watch' a video: frames + transcript — a second pair of eyes on a render.  
   <sub>topics: —</sub>
-- **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** · 7,167★ · Python · Rising  
+- **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** · 7,592★ · Python · Rising  
   'Ears for coding agents': describes audio in words, checks whether music cuts land on the beat, critiques a mix, and renders sound effects in code.  
   <sub>topics: ai-agents, audio, claude-code, mcp, sound-design, sfx, sound-effects</sub>
 
@@ -267,60 +267,60 @@ _Tools that hear and read the result, so problems are caught before a person has
 
 _Where the film is assembled. Code-based editors make every change re-runnable in both formats._
 
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · 104,005★ · TypeScript · Hot  
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · 111,372★ · TypeScript · Hot  
   Write HTML, render video — a composition format built for agents.  
   <sub>topics: ai, animation, ffmpeg, gsap, html, mcp, puppeteer, rendering</sub>
-- **[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)** · 100,456★ · TypeScript · Declining  
+- **[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)** · 100,799★ · TypeScript · Declining  
   The open-source CapCut alternative — quick manual edits.  
   <sub>topics: editor, oss, videoeditor</sub>
-- **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** · 79,502★ · TypeScript · Classic  
+- **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** · 80,684★ · TypeScript · Classic  
   Videos as React components: titles, counters and cuts in code, rendered headless (on Modal for us).  
   <sub>topics: react, video, javascript</sub>
-- **[juliangarnier/anime](https://github.com/juliangarnier/anime)** · 75,835★ · JavaScript · Mature  
+- **[juliangarnier/anime](https://github.com/juliangarnier/anime)** · 76,245★ · JavaScript · Mature  
   Light JS animation engine for SVG/DOM — logo and title motion.  
   <sub>topics: animation, anime, javascript-library, svg, canvas, css, javascript</sub>
-- **[ManimCommunity/manim](https://github.com/ManimCommunity/manim)** · 44,113★ · Python · Classic  
+- **[ManimCommunity/manim](https://github.com/ManimCommunity/manim)** · 44,614★ · Python · Classic  
   Precise animated diagrams and math — the explainer engine.  
   <sub>topics: math, python, manim, animations, hacktoberfest</sub>
-- **[motiondivision/motion](https://github.com/motiondivision/motion)** · 36,546★ · TypeScript · Classic  
+- **[motiondivision/motion](https://github.com/motiondivision/motion)** · 37,079★ · TypeScript · Classic  
   React/JS animation library — the motion inside a coded scene.  
   <sub>topics: animation, animation-js, motion, react, reactanimations, spring</sub>
-- **[storytold/filmcraft](https://github.com/storytold/filmcraft)** · 19,917★ · Rust · Hot  
+- **[storytold/filmcraft](https://github.com/storytold/filmcraft)** · 20,183★ · Rust · Hot  
   Open non-linear video editor written in Rust — a timeline when you want hands-on cutting.  
   <sub>topics: art, rust, video, video-editing, video-editor, video-processing</sub>
-- **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** · 6,348★ · TypeScript · Rising  
+- **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** · 6,484★ · TypeScript · Rising  
   Render Anything Engine: the agent writes videos, motion graphics and 3D scenes as React/TypeScript, rendered on your own GPU. Remotion-like, agent-first.  
   <sub>topics: agent-skills, bevy, claude-code, game-engine, gpu, motion-graphics, react, rust</sub>
-- **[HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)** · 3,246★ · Python · Hot  
+- **[HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)** · 3,348★ · Python · Hot  
   Turns a prompt or image into manim scenes and study notes.  
-  <sub>topics: —</sub>
+  <sub>topics: animation, llm, manim, mathematics, physics, python</sub>
 
 ### Agentic pipeline
 
 _Brief-to-film systems. Fast for drafts and shorts; none of them checks that what the film claims is true._
 
-- **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** · 149,191★ · Python · Mature  
+- **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** · 150,106★ · Python · Mature  
   Topic or keyword → short video with stock footage, TTS and subtitles in one click.  
   <sub>topics: python, tiktok, ai-video-generator, content-creation, ffmpeg, instagram-reels, llm, short-video</sub>
-- **[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** · 87,630★ · Python · Hot  
+- **[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** · 90,139★ · Python · Hot  
   Agentic video production system: 12 pipelines from brief to finished film.  
   <sub>topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg</sub>
-- **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** · 29,734★ · JavaScript · Hot  
+- **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** · 31,522★ · JavaScript · Hot  
   99 film styles made in code for Claude Code — each a style prompt plus a demo film made entirely in code. Pick a look, then let the agent build the film.  
   <sub>topics: ai-agents, ai-video, animation, canvas, claude, claude-code, creative-coding, ffmpeg</sub>
-- **[HKUDS/ViMax](https://github.com/HKUDS/ViMax)** · 13,450★ · Python · Hot  
+- **[HKUDS/ViMax](https://github.com/HKUDS/ViMax)** · 13,526★ · Python · Hot  
   Director, screenwriter and producer agents around a video generator.  
   <sub>topics: agentic-aigc, video-generation</sub>
-- **[mutonby/openshorts](https://github.com/mutonby/openshorts)** · 10,569★ · Python · Hot  
+- **[mutonby/openshorts](https://github.com/mutonby/openshorts)** · 10,741★ · Python · Hot  
   Finds the strongest moments in a long video and cuts 9:16 shorts.  
   <sub>topics: clip-generator, open-source, shorts, tiktok, ugc-platform, video-editing, video-generation, ai-clip-generator</sub>
-- **[dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw)** · 6,555★ · Python · Hot  
+- **[dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw)** · 5,557★ · Python · Hot  
   Script-to-film engine for dramas, ads and explainers.  
   <sub>topics: ai-agent, ai-filmmaking, ai-video, aigc, content-creation, fastapi, generative-ai, image-to-video</sub>
-- **[nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** · 3,589★ · HTML · Mature  
+- **[nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** · 3,707★ · HTML · Mature  
   Edit reels and YouTube Shorts from Claude Code or Codex.  
   <sub>topics: claude-code, codex, hyperframes, motion-graphics, reels, video-editing, herk-edit-kit, nate-herk</sub>
-- **[lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)** · 812★ · JavaScript · Rising  
+- **[lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)** · 969★ · JavaScript · Rising  
   Text to 9:16 vertical video in 100+ styles: the AI codes each scene (HTML/SVG/WebGL), adds music and voice, renders MP4. Ships an MCP server.  
   <sub>topics: ai-agents, claude, mcp, reels, short-video, text-to-video, video-generation, vietnamese</sub>
 
@@ -335,48 +335,49 @@ Until recently an agent making a film could check the picture (screenshots, cont
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 48 tools span **18 of the graph's 39 communities** — video making borrows from many neighbourhoods of the collection.
+**Community clustering.** These 48 tools span **21 of the graph's 43 communities** — video making borrows from many neighbourhoods of the collection.
 
-- **Community 16** (12): `Genymobile/scrcpy`, `hao-ai-lab/FastVideo`, `Comfy-Org/ComfyUI`, `OpenBMB/VoxCPM`, `fishaudio/fish-speech`, `SWivid/F5-TTS`, `index-tts/index-tts`, `kyutai-labs/pocket-tts`, `HeartMuLa/heartlib`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`, `dramaclaw/dramaclaw`
-- **Community 10** (7): `heygen-com/hyperframes`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `nateherkai/herk-edit-kit`, `shinyobjectz/raea`, `lemomo-ai/lemo-opuscar`, `lumtekvn/lumreels`
-- **Community 14** (5): `Lightricks/LTX-2`, `Lightricks/LTX-Desktop`, `deepbeepmeep/WanGP`, `HarleyCoops/Math-To-Manim`, `motiondivision/motion`
-- **Community 20** (4): `Wan-Video/Wan2.2`, `jamiepine/voicebox`, `debpalash/VoiceStudio`, `HKUDS/ViMax`
-- **Community 7** (3): `microsoft/playwright`, `microsoft/VibeVoice`, `OpenCut-app/OpenCut`
-- **Community 3** (3): `Emily2040/seedance-2.0`, `resemble-ai/chatterbox`, `bradautomates/claude-video`
-- **Community 17** (2): `huggingface/diffusers`, `OpenMontageInc/OpenMontage`
-- **Community 25** (2): `WordPress/openverse`, `ManimCommunity/manim`
+- **Community 22** (9): `fishaudio/fish-speech`, `SWivid/F5-TTS`, `kyutai-labs/pocket-tts`, `jamiepine/voicebox`, `debpalash/VoiceStudio`, `Neywa-Labs/mlx-audio`, `ACE-Music/ACE-Step-1.5`, `SYSTRAN/faster-whisper`, `m-bain/whisperX`
+- **Community 23** (5): `Lightricks/LTX-2`, `Lightricks/LTX-Desktop`, `deepbeepmeep/WanGP`, `HarleyCoops/Math-To-Manim`, `motiondivision/motion`
+- **Community 20** (5): `hao-ai-lab/FastVideo`, `Comfy-Org/ComfyUI`, `OpenBMB/VoxCPM`, `index-tts/index-tts`, `HeartMuLa/heartlib`
+- **Community 10** (4): `microsoft/playwright`, `microsoft/VibeVoice`, `WordPress/openverse`, `OpenCut-app/OpenCut`
+- **Community 12** (4): `heygen-com/hyperframes`, `shinyobjectz/raea`, `lemomo-ai/lemo-opuscar`, `lumtekvn/lumreels`
+- **Community 0** (3): `Emily2040/seedance-2.0`, `resemble-ai/chatterbox`, `bradautomates/claude-video`
+- **Community 28** (2): `Genymobile/scrcpy`, `ManimCommunity/manim`
+- **Community 26** (2): `Wan-Video/Wan2.2`, `HKUDS/ViMax`
+- **Community 24** (2): `ModelTC/LightX2V`, `harry0703/MoneyPrinterTurbo`
 
-**Centrality (PageRank in the full 3,118-repo graph)** — the most connected video tools in your collection:
+**Centrality (PageRank in the full 3,192-repo graph)** — the most connected video tools in your collection:
 
+- `HarleyCoops/Math-To-Manim` — PageRank 0.0009
 - `m-bain/whisperX` — PageRank 0.0009
 - `motiondivision/motion` — PageRank 0.0008
+- `storytold/filmcraft` — PageRank 0.0007
 - `microsoft/playwright` — PageRank 0.0007
-- `HarleyCoops/Math-To-Manim` — PageRank 0.0006
 - `Lightricks/LTX-2` — PageRank 0.0006
-- `storytold/filmcraft` — PageRank 0.0006
-- `HKUDS/ViMax` — PageRank 0.0006
+- `HKUDS/ViMax` — PageRank 0.0005
 - `Emily2040/seedance-2.0` — PageRank 0.0005
 - `Leonxlnx/earshot` — PageRank 0.0005
-- `remotion-dev/remotion` — PageRank 0.0004
+- `remotion-dev/remotion` — PageRank 0.0005
 
 **Direct links between video tools** (top similarity edges where both endpoints are in this report):
 
 - `Lightricks/LTX-Desktop` ⇄ `Lightricks/LTX-2` (w=1.300) — topics: generative-ai, ltx, ltx-2
-- `motiondivision/motion` ⇄ `HarleyCoops/Math-To-Manim` (w=0.800) — authors: claude, dependabot[bot]
+- `motiondivision/motion` ⇄ `HarleyCoops/Math-To-Manim` (w=0.891) — topics: animation; authors: claude, dependabot[bot]
 - `HKUDS/ViMax` ⇄ `Wan-Video/Wan2.2` (w=0.383) — topics: video-generation
 - `m-bain/whisperX` ⇄ `SYSTRAN/faster-whisper` (w=0.350) — topics: speech-recognition, speech-to-text, whisper
-- `SWivid/F5-TTS` ⇄ `m-bain/whisperX` (w=0.336) — authors: li-lizhe
+- `HarleyCoops/Math-To-Manim` ⇄ `ManimCommunity/manim` (w=0.337) — topics: manim, python; authors: dependabot[bot]
+- `SWivid/F5-TTS` ⇄ `m-bain/whisperX` (w=0.300) — authors: li-lizhe
+- `fishaudio/fish-speech` ⇄ `m-bain/whisperX` (w=0.300) — authors: li-lizhe
 - `SWivid/F5-TTS` ⇄ `fishaudio/fish-speech` (w=0.272) — authors: li-lizhe
-- `fishaudio/fish-speech` ⇄ `m-bain/whisperX` (w=0.272) — authors: li-lizhe
 - `shinyobjectz/raea` ⇄ `heygen-com/hyperframes` (w=0.269) — topics: agent-skills, claude-code, motion-graphics, typescript
 - `lumtekvn/lumreels` ⇄ `lemomo-ai/lemo-opuscar` (w=0.226) — topics: ai-agents, claude, webgl, ai-video
 - `jamiepine/voicebox` ⇄ `debpalash/VoiceStudio` (w=0.224) — topics: ai, voice-ai, cuda, mlx
+- `Neywa-Labs/mlx-audio` ⇄ `m-bain/whisperX` (w=0.217) — topics: speech-recognition, speech-to-text
 - `lemomo-ai/lemo-opuscar` ⇄ `heygen-com/hyperframes` (w=0.212) — topics: ai-agents, ai-video, animation, claude-code
-- `Neywa-Labs/mlx-audio` ⇄ `harry0703/MoneyPrinterTurbo` (w=0.194) — topics: text-to-speech; authors: leninworld, dsmolchanov, samuelrojas-dev
 - `Lightricks/LTX-2` ⇄ `deepbeepmeep/WanGP` (w=0.193) — topics: generative-ai, ltx-2
 - `hao-ai-lab/FastVideo` ⇄ `ModelTC/LightX2V` (w=0.193) — topics: diffusion-models, video-generation
-- `Lightricks/LTX-Desktop` ⇄ `deepbeepmeep/WanGP` (w=0.183) — topics: generative-ai, ltx-2
-- …and 7 more.
+- …and 8 more.
 
 ## Maintenance & risk signal
 
@@ -384,53 +385,53 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| harry0703/MoneyPrinterTurbo | 100 | Mature | very active | 6 | 25% | 25 |
-| huggingface/diffusers | 93 | Classic | very active | 4 | 29% | 97 |
-| microsoft/playwright | 85 | Classic | very active | 2 | 39% | 172 |
-| Comfy-Org/ComfyUI | 85 | Classic | very active | 3 | 24% | 169 |
-| remotion-dev/remotion | 85 | Classic | very active | 2 | 42% | 709 |
-| ManimCommunity/manim | 84 | Classic | very active | 3 | 24% | 37 |
-| debpalash/VoiceStudio | 80 | Hot | very active | 1 | 59% | 71 |
-| HarleyCoops/Math-To-Manim | 80 | Hot | very active | 1 | 87% | 10 |
-| shinyobjectz/raea | 80 | Rising | very active | 1 | 100% | 46 |
-| heygen-com/hyperframes | 79 | Hot | very active | 1 | 83% | 732 |
-| Neywa-Labs/mlx-audio | 78 | Mature | very active | 1 | 60% | 50 |
-| WordPress/openverse | 77 | Classic | very active | 1 | 53% | 327 |
-| dramaclaw/dramaclaw | 77 | Hot | very active | 1 | 75% | 32 |
-| btahir/reelbird | 75 | Rising | very active | 1 | 100% | 11 |
-| unhappychoice/gitlogue | 75 | Hot | very active | 1 | 62% | 18 |
-| jamiepine/voicebox | 75 | Hot | very active | 1 | 87% | 31 |
-| lemomo-ai/lemo-opuscar | 75 | Hot | very active | 1 | 87% | 6 |
-| deepbeepmeep/WanGP | 74 | Mature | very active | 1 | 98% | 14 |
-| storytold/filmcraft | 74 | Hot | very active | 1 | 50% | 35 |
-| hao-ai-lab/FastVideo | 73 | Mature | very active | 2 | 41% | 8 |
-| kyutai-labs/pocket-tts | 73 | Hot | very active | 1 | 51% | 16 |
-| Leonxlnx/earshot | 73 | Rising | very active | 1 | 100% | 5 |
-| Genymobile/scrcpy | 72 | Classic | very active | 1 | 76% | 55 |
-| ModelTC/LightX2V | 71 | Hot | very active | 2 | 31% | 3 |
-| m-bain/whisperX | 70 | Classic | active | 2 | 46% | 44 |
-| SWivid/F5-TTS | 69 | Mature | active | 1 | 65% | 24 |
-| mutonby/openshorts | 69 | Hot | very active | 2 | 48% | 0 |
+| harry0703/MoneyPrinterTurbo | 100 | Mature | very active | 10 | 23% | 26 |
+| huggingface/diffusers | 98 | Classic | very active | 5 | 26% | 97 |
+| ManimCommunity/manim | 84 | Classic | very active | 3 | 25% | 37 |
+| microsoft/playwright | 80 | Classic | very active | 1 | 65% | 173 |
+| Comfy-Org/ComfyUI | 80 | Classic | very active | 2 | 27% | 170 |
+| debpalash/VoiceStudio | 80 | Rising | very active | 1 | 100% | 72 |
+| HarleyCoops/Math-To-Manim | 80 | Hot | very active | 1 | 87% | 11 |
+| remotion-dev/remotion | 79 | Classic | very active | 1 | 54% | 709 |
+| heygen-com/hyperframes | 79 | Hot | very active | 1 | 69% | 743 |
+| storytold/filmcraft | 79 | Hot | very active | 2 | 31% | 40 |
+| shinyobjectz/raea | 79 | Rising | very active | 1 | 100% | 46 |
+| kyutai-labs/pocket-tts | 78 | Hot | very active | 2 | 47% | 16 |
+| Neywa-Labs/mlx-audio | 78 | Mature | very active | 1 | 66% | 51 |
+| WordPress/openverse | 77 | Classic | very active | 1 | 60% | 332 |
+| dramaclaw/dramaclaw | 77 | Hot | very active | 1 | 72% | 33 |
+| unhappychoice/gitlogue | 76 | Hot | very active | 1 | 61% | 18 |
+| btahir/reelbird | 75 | Rising | very active | 1 | 100% | 12 |
+| Leonxlnx/earshot | 75 | Rising | very active | 1 | 100% | 5 |
+| lumtekvn/lumreels | 75 | Rising | very active | 1 | 100% | 6 |
+| deepbeepmeep/WanGP | 74 | Mature | very active | 1 | 100% | 17 |
+| jamiepine/voicebox | 74 | Hot | very active | 1 | 85% | 31 |
+| lemomo-ai/lemo-opuscar | 74 | Hot | very active | 1 | 87% | 6 |
+| hao-ai-lab/FastVideo | 72 | Mature | very active | 2 | 41% | 8 |
+| ModelTC/LightX2V | 71 | Hot | very active | 2 | 34% | 3 |
+| Genymobile/scrcpy | 70 | Classic | very active | 1 | 76% | 55 |
+| SYSTRAN/faster-whisper | 70 | Classic | active | 4 | 32% | 21 |
+| SWivid/F5-TTS | 69 | Mature | active | 1 | 63% | 24 |
+| mutonby/openshorts | 69 | Hot | very active | 2 | 46% | 0 |
 | Lightricks/LTX-2 | 66 | Rising | active | 1 | 67% | 10 |
-| motiondivision/motion | 65 | Classic | very active | 1 | 53% | 0 |
-| juliangarnier/anime | 64 | Mature | active | 1 | 100% | 38 |
+| motiondivision/motion | 65 | Classic | very active | 1 | 52% | 0 |
+| juliangarnier/anime | 65 | Mature | active | 1 | 100% | 39 |
+| m-bain/whisperX | 64 | Classic | active | 1 | 55% | 44 |
+| HKUDS/ViMax | 61 | Hot | very active | 1 | 83% | 4 |
 | Lightricks/LTX-Desktop | 60 | Mature | active | 1 | 50% | 16 |
-| fishaudio/fish-speech | 60 | Mature | active | 2 | 38% | 15 |
-| ACE-Music/ACE-Step-1.5 | 60 | Declining | active | 1 | 100% | 13 |
 | OpenMontageInc/OpenMontage | 60 | Hot | very active | 1 | 75% | 0 |
-| lumtekvn/lumreels | 60 | Rising | very active | 1 | 100% | 4 |
-| SYSTRAN/faster-whisper | 58 | Classic | active | 2 | 38% | 21 |
+| fishaudio/fish-speech | 59 | Mature | active | 2 | 43% | 15 |
+| ACE-Music/ACE-Step-1.5 | 59 | Declining | active | 1 | 100% | 13 |
 | OpenBMB/VoxCPM | 57 | Mature | active | 2 | 33% | 14 |
-| bradautomates/claude-video | 56 | Rising | slowing | 1 | 100% | 8 |
-| HKUDS/ViMax | 56 | Hot | very active | 1 | 87% | 2 |
-| Emily2040/seedance-2.0 | 48 | Rising | slowing | 1 | 100% | 2 |
+| bradautomates/claude-video | 53 | Rising | slowing | 1 | 100% | 8 |
 | index-tts/index-tts | 48 | Mature | slowing | 2 | 25% | 3 |
-| HeartMuLa/heartlib | 48 | Rising | very active | 1 | 84% | 0 |
+| Emily2040/seedance-2.0 | 47 | Rising | slowing | 1 | 100% | 2 |
+| HeartMuLa/heartlib | 45 | Rising | active | 1 | 79% | 0 |
 | OpenCut-app/OpenCut | 40 | Declining | slowing | 1 | 100% | 4 |
-| microsoft/VibeVoice | 37 | Declining | slowing | 1 | 100% | 0 |
-| nateherkai/herk-edit-kit | 37 | Mature | slowing | 1 | 100% | 0 |
-| resemble-ai/chatterbox | 35 | Declining | active | 1 | 100% | 1 |
-| Wan-Video/Wan2.2 | 32 | Declining | slowing | 1 | 50% | 0 |
+| microsoft/VibeVoice | 36 | Declining | slowing | 1 | 100% | 0 |
+| nateherkai/herk-edit-kit | 36 | Mature | slowing | 1 | 100% | 0 |
+| resemble-ai/chatterbox | 34 | Declining | active | 1 | 100% | 1 |
+| Wan-Video/Wan2.2 | 24 | Declining | slowing | 0 | 0% | 0 |
 | QwenLM/Qwen3-TTS | 16 | Declining | stale | 0 | 0% | 0 |
 
 Watch items: `ViMax` and `OpenCut` read *Declining* as tools (not models) — check recent commits before building on them; `VoiceStudio` and `OpenMontage` are AGPL-3.0, which matters if you ship them inside a product; GitHub detects no standard licence for `herk-edit-kit`, `dramaclaw` or `index-tts` — read their terms before commercial use.
@@ -438,16 +439,16 @@ Watch items: `ViMax` and `OpenCut` read *Declining* as tools (not models) — ch
 ## Adjacent (deliberately not listed as video tools)
 
 - **MiniMax-AI/MiniMax-H3** — not starred, but the most-downloaded open video model of 2026 (6.3M downloads/30 days, native stereo audio, 2K). Its licence **excludes the EU, the UK, the USA and South Korea** — outputs may not even be used there. Out for us
-- **Lightricks/LTX-Video** (11,695★) — the first LTX generation, superseded by `LTX-2`
-- **lllyasviel/FramePack** (17,453★) — influential long-video trick, unmaintained since 2025
-- **NVIDIA/cosmos-framework** (696★) — world-model framework for robotics and physical AI, not film b-roll
+- **Lightricks/LTX-Video** (11,783★) — the first LTX generation, superseded by `LTX-2`
+- **lllyasviel/FramePack** (17,503★) — influential long-video trick, unmaintained since 2025
+- **NVIDIA/cosmos-framework** (706★) — world-model framework for robotics and physical AI, not film b-roll
 - **SamurAIGPT/seedance-2-generator** (116★) — a SaaS shell around a paid reseller API — no model inside
-- **SamurAIGPT/muapi-comfyui** (88★) — ComfyUI nodes that call a paid API (muapi.ai), not open weights
-- **Anil-matcha/Open-Generative-AI** (38,949★) — front-end for many hosted image/video models
-- **duixcom/Duix-Avatar** (16,806★) — talking-head avatars: a generated person presenting is out of scope (and needs clear labelling)
-- **Nutlope/hallmark** (70,307★) — anti-AI-slop *design* skill for web UIs — good for the product you film, not for the film
-- **yt-dlp/yt-dlp** (215,549★) — downloads other people's videos — fine for study, not as footage without a licence
-- **pipecat-ai/pipecat** (17,807★) — real-time voice agents — see the *Voice agents* report
+- **SamurAIGPT/muapi-comfyui** (89★) — ComfyUI nodes that call a paid API (muapi.ai), not open weights
+- **Anil-matcha/Open-Generative-AI** (39,649★) — front-end for many hosted image/video models
+- **duixcom/Duix-Avatar** (16,868★) — talking-head avatars: a generated person presenting is out of scope (and needs clear labelling)
+- **Nutlope/hallmark** (71,801★) — anti-AI-slop *design* skill for web UIs — good for the product you film, not for the film
+- **yt-dlp/yt-dlp** (217,215★) — downloads other people's videos — fine for study, not as footage without a licence
+- **pipecat-ai/pipecat** (18,016★) — real-time voice agents — see the *Voice agents* report
 
 ## Methodology & caveats
 
@@ -457,4 +458,4 @@ Watch items: `ViMax` and `OpenCut` read *Declining* as tools (not models) — ch
 - **Craft rules and timings** come from our own productions (Astrolab promo, 2026-11): Modal run logs, ffmpeg `ebur128` loudness measurements and `earshot` reports. ACE-Step 1.5 benchmark claims are vendor-reported ([paper](https://arxiv.org/abs/2602.00744)).
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state. Model numbers and licences are frozen text — re-check them when a major model ships.
 
-<sub>Tools covered: 48 · Snapshot: 2026-12-14T23:11:43.276Z</sub>
+<sub>Tools covered: 48 · Snapshot: 2026-12-21T13:48:02.367Z</sub>

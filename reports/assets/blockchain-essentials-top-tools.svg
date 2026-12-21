@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">TauricResearch/TradingAgents</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">126,348</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">126,944</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">openbq-org/OpenBB</text>
 <path d="M244,67 h203.9 q4,0 4,4 v10 q0,4 -4,4 h-203.9 z" class="bar"/>
-<text x="457.9" y="76.0" class="val" dominant-baseline="central">76,364</text>
+<text x="457.9" y="76.0" class="val" dominant-baseline="central">76,706</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">ethereum/go-ethereum</text>
-<path d="M244,94 h136.2 q4,0 4,4 v10 q0,4 -4,4 h-136.2 z" class="bar"/>
-<text x="390.2" y="103.0" class="val" dominant-baseline="central">51,509</text>
+<path d="M244,94 h135.6 q4,0 4,4 v10 q0,4 -4,4 h-135.6 z" class="bar"/>
+<text x="389.6" y="103.0" class="val" dominant-baseline="central">51,509</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">OpenZeppelin/openzeppelin-contr…</text>
-<path d="M244,121 h70.6 q4,0 4,4 v10 q0,4 -4,4 h-70.6 z" class="bar"/>
-<text x="324.6" y="130.0" class="val" dominant-baseline="central">27,394</text>
+<path d="M244,121 h70.2 q4,0 4,4 v10 q0,4 -4,4 h-70.2 z" class="bar"/>
+<text x="324.2" y="130.0" class="val" dominant-baseline="central">27,397</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">argotorg/solidity</text>
-<path d="M244,148 h66.2 q4,0 4,4 v10 q0,4 -4,4 h-66.2 z" class="bar"/>
-<text x="320.2" y="157.0" class="val" dominant-baseline="central">25,781</text>
+<path d="M244,148 h65.9 q4,0 4,4 v10 q0,4 -4,4 h-65.9 z" class="bar"/>
+<text x="319.9" y="157.0" class="val" dominant-baseline="central">25,778</text>
 </svg>

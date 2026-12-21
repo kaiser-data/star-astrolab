@@ -30,8 +30,8 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <path d="M244,175 h154.8 q4,0 4,4 v10 q0,4 -4,4 h-154.8 z" class="bar"/>
 <text x="408.8" y="184.0" class="val" dominant-baseline="central">6</text>
 <text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">Code-graph / retrieval</text>
-<path d="M244,202 h128.3 q4,0 4,4 v10 q0,4 -4,4 h-128.3 z" class="bar"/>
-<text x="382.3" y="211.0" class="val" dominant-baseline="central">5</text>
+<path d="M244,202 h101.8 q4,0 4,4 v10 q0,4 -4,4 h-101.8 z" class="bar"/>
+<text x="355.8" y="211.0" class="val" dominant-baseline="central">4</text>
 <text x="236" y="238.0" class="lbl" text-anchor="end" dominant-baseline="central">MCP ecosystem</text>
 <path d="M244,229 h75.4 q4,0 4,4 v10 q0,4 -4,4 h-75.4 z" class="bar"/>
 <text x="329.4" y="238.0" class="val" dominant-baseline="central">3</text>

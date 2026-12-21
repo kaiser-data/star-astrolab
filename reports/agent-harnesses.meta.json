@@ -3,13 +3,13 @@
   "title": "Agent Harnesses \u2014 Six Approaches to Running Autonomous Agents",
   "file": "agent-harnesses.md",
   "category": "AI / Agents",
-  "summary": "42 harness projects (1,823,900\u2605) across six approaches: harness-as-SDK, meta-harnesses over coding agents, fleet orchestration, spec-driven determinism, sandbox substrates, and long-horizon autonomy.",
-  "tool_count": 42,
-  "total_stars": 1823900,
+  "summary": "41 harness projects (1,833,610\u2605) across six approaches: harness-as-SDK, meta-harnesses over coding agents, fleet orchestration, spec-driven determinism, sandbox substrates, and long-horizon autonomy.",
+  "tool_count": 41,
+  "total_stars": 1833610,
   "categories": {
     "Harness-as-SDK": 11,
     "Meta-harness over coding agents": 7,
-    "Fleet / parallel orchestration": 7,
+    "Fleet / parallel orchestration": 6,
     "Determinism & spec-driven": 5,
     "Sandbox substrate": 7,
     "Autonomous long-horizon": 5
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "obra/superpowers",
-      "stars": 337860
+      "stars": 341602
     },
     {
       "name": "affaan-m/ECC",
-      "stars": 322915
+      "stars": 326042
     },
     {
       "name": "github/spec-kit",
-      "stars": 155559
+      "stars": 156449
     },
     {
       "name": "earendil-works/pi",
-      "stars": 127151
+      "stars": 127990
     },
     {
       "name": "bytedance/deer-flow",
-      "stars": 86456
+      "stars": 86671
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/agent_harnesses.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

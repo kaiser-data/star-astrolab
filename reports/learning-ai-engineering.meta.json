@@ -3,7 +3,7 @@
   "title": "Learning AI Engineering \u2014 Courses, From-Scratch Repos & Learning Paths",
   "file": "learning-ai-engineering.md",
   "category": "AI / Engineering",
-  "summary": "35 courses, books and from-scratch repos (1,733,060\u2605) for learning AI engineering \u2014 foundations, how LLMs work, building with LLMs, agents, coding agents and production \u2014 with a starting point for each goal.",
+  "summary": "35 courses, books and from-scratch repos (1,738,591\u2605) for learning AI engineering \u2014 foundations, how LLMs work, building with LLMs, agents, coding agents and production \u2014 with a starting point for each goal.",
   "learning": {
     "microsoft/AI-For-Beginners": "evolving",
     "microsoft/ML-For-Beginners": "evolving",
@@ -42,7 +42,7 @@
     "harvard-edge/cs249r_book": "evolving"
   },
   "tool_count": 35,
-  "total_stars": 1733060,
+  "total_stars": 1738591,
   "categories": {
     "ML & deep-learning foundations": 6,
     "How LLMs work, from scratch": 9,
@@ -54,27 +54,27 @@
   "top_tools": [
     {
       "name": "microsoft/generative-ai-for-beginners",
-      "stars": 125415
+      "stars": 125771
     },
     {
       "name": "rasbt/LLMs-from-scratch",
-      "stars": 109983
+      "stars": 110319
     },
     {
       "name": "microsoft/ML-For-Beginners",
-      "stars": 92820
+      "stars": 92941
     },
     {
       "name": "datawhalechina/hello-agents",
-      "stars": 89932
+      "stars": 90444
     },
     {
       "name": "mlabonne/llm-course",
-      "stars": 85731
+      "stars": 85896
     }
   ],
-  "snapshot": "2026-12-14T23:11:43.276Z",
-  "generated": "2026-12-14",
+  "snapshot": "2026-12-21T13:48:02.367Z",
+  "generated": "2026-12-21",
   "generator": "scripts/reports/learning_ai_engineering.py",
-  "created": "2026-12-13"
+  "created": "2026-12-18"
 }

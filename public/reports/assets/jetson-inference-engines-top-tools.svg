@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">ollama/ollama</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">190,166</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">190,934</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">ggml-org/llama.cpp</text>
-<path d="M244,67 h247.8 q4,0 4,4 v10 q0,4 -4,4 h-247.8 z" class="bar"/>
-<text x="501.8" y="76.0" class="val" dominant-baseline="central">139,194</text>
+<path d="M244,67 h248.4 q4,0 4,4 v10 q0,4 -4,4 h-248.4 z" class="bar"/>
+<text x="502.4" y="76.0" class="val" dominant-baseline="central">140,068</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">vllm-project/vllm</text>
 <path d="M244,94 h174.8 q4,0 4,4 v10 q0,4 -4,4 h-174.8 z" class="bar"/>
-<text x="428.8" y="103.0" class="val" dominant-baseline="central">98,831</text>
+<text x="428.8" y="103.0" class="val" dominant-baseline="central">99,260</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">nomic-ai/gpt4all</text>
-<path d="M244,121 h135.9 q4,0 4,4 v10 q0,4 -4,4 h-135.9 z" class="bar"/>
-<text x="389.9" y="130.0" class="val" dominant-baseline="central">77,328</text>
+<path d="M244,121 h135.3 q4,0 4,4 v10 q0,4 -4,4 h-135.3 z" class="bar"/>
+<text x="389.3" y="130.0" class="val" dominant-baseline="central">77,330</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">ggml-org/whisper.cpp</text>
 <path d="M244,148 h97.5 q4,0 4,4 v10 q0,4 -4,4 h-97.5 z" class="bar"/>
-<text x="351.5" y="157.0" class="val" dominant-baseline="central">56,116</text>
+<text x="351.5" y="157.0" class="val" dominant-baseline="central">56,314</text>
 </svg>

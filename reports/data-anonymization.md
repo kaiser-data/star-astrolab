@@ -1,8 +1,8 @@
 # Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings
 
-> Derived from **kaiser-data**'s 3,118 starred repos (snapshot `2026-12-14T23:11:43.276Z`), cross-referenced with the repo-similarity graph (3,118 nodes / 10,433 edges, 39 communities). The how-to sections draw on GDPR, EDPB/Article 29 guidance and HIPAA; see Methodology.
+> Derived from **kaiser-data**'s 3,192 starred repos (snapshot `2026-12-21T13:48:02.367Z`), cross-referenced with the repo-similarity graph (3,192 nodes / 10,651 edges, 43 communities). The how-to sections draw on GDPR, EDPB/Article 29 guidance and HIPAA; see Methodology.
 >
-> Generated 2026-12-14 by `scripts/reports/data_anonymization.py` (regenerate any time — no API cost).
+> Generated 2026-12-21 by `scripts/reports/data_anonymization.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/data-anonymization-top-tools.svg)
 
@@ -15,7 +15,7 @@
 - **The default recipe for text** is layered detection (rules and checksums for structured IDs, a NER model for names), then a *keyed* transformation: realistic fake values or reversible tokens, with the key kept somewhere else. Then measure what was missed.
 - **For tables** the risk is not the obvious IDs but *quasi-identifiers*: ZIP code, birth date and sex together single out most people. Generalize them (k-anonymity with `arx`), add noise (differential privacy), or release synthetic data.
 - **Never** use an unsalted hash as a pseudonym (emails and phone numbers can be brute-forced back), never treat a black box over PDF text as redaction, and never send text to a cloud LLM *in order to* anonymize it.
-- **23 tools** in your stars (**109,641★** combined), by role:
+- **23 tools** in your stars (**109,854★** combined), by role:
   - **PII engine** (3): `presidio`, `Anonymizer`, `phileas`
   - **Detection model** (5): `spaCy`, `GLiNER`, `privacy-filter`, `GLiNER2`, `rizzo-pii`
   - **LLM privacy gateway** (2): `datafog-python`, `better-privacy`
@@ -65,28 +65,28 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Category | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [explosion/spaCy](https://github.com/explosion/spaCy) | Detection model | Python | MIT | 34,147 (▲8) | Classic | 70 | very active | 5d ago | 12.5y | 2 |
-| [joke2k/faker](https://github.com/joke2k/faker) | Database & test data | Python | MIT | 19,550 (▲3) | Classic | 77 | very active | 12d ago | 14.1y | 29 |
-| [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | PII engine | Python | MIT | 12,315 (▲25) | Classic | 89 | very active | 2d ago | 8.6y | 29 |
-| [OpenMined/PySyft](https://github.com/OpenMined/PySyft) | Privacy-preserving computation | Python | Apache-2.0 | 10,070 (▼1) | Classic | 67 | very active | 0d ago | 9.4y | 4 |
-| [flwrlabs/flower](https://github.com/flwrlabs/flower) | Privacy-preserving computation | Python | Apache-2.0 | 7,244 (▲1) | Classic | 84 | very active | 0d ago | 6.8y | 14 |
-| [urchade/GLiNER](https://github.com/urchade/GLiNER) | Detection model | Python | Apache-2.0 | 4,368 (▲6) | Classic | 67 | very active | 2d ago | 3.1y | 7 |
-| [sdv-dev/SDV](https://github.com/sdv-dev/SDV) | Synthetic data | Python | NOASSERTION | 3,620 (▲1) | Classic | 81 | very active | 1d ago | 8.6y | 6 |
-| [google/differential-privacy](https://github.com/google/differential-privacy) | Statistical anonymization & DP | Go | Apache-2.0 | 3,386 (▲1) | Classic | 70 | very active | 0d ago | 7.3y | 14 |
-| [openai/privacy-filter](https://github.com/openai/privacy-filter) | Detection model | Python | Apache-2.0 | 2,840 (▲2) | Declining | 10 | stale | 7mo ago | 8mo | 0 |
-| [fastino-ai/GLiNER2](https://github.com/fastino-ai/GLiNER2) | Detection model | Python | Apache-2.0 | 2,534 (▲3) | Hot | 80 | very active | 3d ago | 1.4y | 14 |
-| [meta-pytorch/opacus](https://github.com/meta-pytorch/opacus) | Statistical anonymization & DP | Python | Apache-2.0 | 1,977 | Mature | 47 | slowing | 2mo ago | 7.0y | 3 |
-| [GreenmaskIO/greenmask](https://github.com/GreenmaskIO/greenmask) | Database & test data | Go | Apache-2.0 | 1,823 | Classic | 75 | very active | 1d ago | 3.0y | 11 |
-| [ORB-HD/deface](https://github.com/ORB-HD/deface) | Images, video & documents | Python | MIT | 1,657 (▲1) | Abandoned | 4 | stale | 2.2y ago | 6.8y | 0 |
-| [Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii) | Detection model | Python | MIT | 1,355 (▲3) | Hot | 58 | very active | 28d ago | 5mo | 3 |
-| [mostly-ai/mostlyai](https://github.com/mostly-ai/mostlyai) | Synthetic data | Python | Apache-2.0 | 806 | Mature | 71 | very active | 11d ago | 3.0y | 4 |
-| [arx-deidentifier/arx](https://github.com/arx-deidentifier/arx) | Statistical anonymization & DP | Java | Apache-2.0 | 742 | Declining | 7 | stale | 1.2y ago | 13.6y | 0 |
-| [opendp/opendp](https://github.com/opendp/opendp) | Statistical anonymization & DP | Rust | MIT | 457 (▲1) | Classic | 72 | very active | 0d ago | 5.9y | 7 |
+| [explosion/spaCy](https://github.com/explosion/spaCy) | Detection model | Python | MIT | 34,157 (▲10) | Classic | 70 | very active | 12d ago | 12.5y | 2 |
+| [joke2k/faker](https://github.com/joke2k/faker) | Database & test data | Python | MIT | 19,554 (▲4) | Classic | 79 | very active | 4d ago | 14.1y | 28 |
+| [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | PII engine | Python | MIT | 12,434 (▲119) | Classic | 89 | very active | 0d ago | 8.6y | 28 |
+| [OpenMined/PySyft](https://github.com/OpenMined/PySyft) | Privacy-preserving computation | Python | Apache-2.0 | 10,073 (▲3) | Classic | 67 | very active | 0d ago | 9.4y | 3 |
+| [flwrlabs/flower](https://github.com/flwrlabs/flower) | Privacy-preserving computation | Python | Apache-2.0 | 7,251 (▲7) | Classic | 84 | very active | 2d ago | 6.8y | 15 |
+| [urchade/GLiNER](https://github.com/urchade/GLiNER) | Detection model | Python | Apache-2.0 | 4,388 (▲20) | Classic | 69 | very active | 5d ago | 3.1y | 9 |
+| [sdv-dev/SDV](https://github.com/sdv-dev/SDV) | Synthetic data | Python | NOASSERTION | 3,621 (▲1) | Classic | 81 | very active | 1d ago | 8.6y | 6 |
+| [google/differential-privacy](https://github.com/google/differential-privacy) | Statistical anonymization & DP | Go | Apache-2.0 | 3,387 (▲1) | Classic | 74 | very active | 3d ago | 7.3y | 17 |
+| [openai/privacy-filter](https://github.com/openai/privacy-filter) | Detection model | Python | Apache-2.0 | 2,853 (▲13) | Declining | 10 | stale | 8mo ago | 8mo | 0 |
+| [fastino-ai/GLiNER2](https://github.com/fastino-ai/GLiNER2) | Detection model | Python | Apache-2.0 | 2,547 (▲13) | Hot | 78 | very active | 10d ago | 1.5y | 14 |
+| [meta-pytorch/opacus](https://github.com/meta-pytorch/opacus) | Statistical anonymization & DP | Python | Apache-2.0 | 1,977 | Mature | 46 | slowing | 2mo ago | 7.0y | 3 |
+| [GreenmaskIO/greenmask](https://github.com/GreenmaskIO/greenmask) | Database & test data | Go | Apache-2.0 | 1,824 (▲1) | Classic | 75 | very active | 5d ago | 3.1y | 11 |
+| [ORB-HD/deface](https://github.com/ORB-HD/deface) | Images, video & documents | Python | MIT | 1,659 (▲2) | Abandoned | 4 | stale | 2.2y ago | 6.8y | 0 |
+| [Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii) | Detection model | Python | MIT | 1,368 (▲13) | Hot | 57 | active | 1mo ago | 5mo | 3 |
+| [mostly-ai/mostlyai](https://github.com/mostly-ai/mostlyai) | Synthetic data | Python | Apache-2.0 | 807 (▲1) | Classic | 71 | very active | 18d ago | 3.0y | 4 |
+| [arx-deidentifier/arx](https://github.com/arx-deidentifier/arx) | Statistical anonymization & DP | Java | Apache-2.0 | 743 (▲1) | Mature | 48 | active | 4d ago | 13.7y | 2 |
+| [opendp/opendp](https://github.com/opendp/opendp) | Statistical anonymization & DP | Rust | MIT | 458 (▲1) | Classic | 74 | very active | 1d ago | 5.9y | 8 |
 | [JoshData/pdf-redactor](https://github.com/JoshData/pdf-redactor) | Images, video & documents | Python | CC0-1.0 | 214 | Abandoned | 2 | stale | 2.5y ago | 10.2y | 0 |
-| [pydicom/deid](https://github.com/pydicom/deid) | Images, video & documents | Python | MIT | 183 | Mature | 46 | active | 1mo ago | 9.5y | 2 |
-| [NVIDIA-NeMo/Anonymizer](https://github.com/NVIDIA-NeMo/Anonymizer) | PII engine | Python | Apache-2.0 | 149 (▲5) | Hot | 77 | very active | 0d ago | 10mo | 9 |
-| [philterd/phileas](https://github.com/philterd/phileas) | PII engine | Java | Apache-2.0 | 117 | Classic | 78 | very active | 1d ago | 4.5y | 6 |
-| [DataFog/datafog-python](https://github.com/DataFog/datafog-python) | LLM privacy gateway | Python | MIT | 82 | Classic | 72 | very active | 29d ago | 3.5y | 3 |
+| [pydicom/deid](https://github.com/pydicom/deid) | Images, video & documents | Python | MIT | 185 (▲2) | Mature | 45 | active | 1mo ago | 9.5y | 2 |
+| [NVIDIA-NeMo/Anonymizer](https://github.com/NVIDIA-NeMo/Anonymizer) | PII engine | Python | Apache-2.0 | 150 (▲1) | Hot | 78 | very active | 0d ago | 11mo | 10 |
+| [philterd/phileas](https://github.com/philterd/phileas) | PII engine | Java | Apache-2.0 | 117 | Classic | 78 | very active | 2d ago | 4.5y | 5 |
+| [DataFog/datafog-python](https://github.com/DataFog/datafog-python) | LLM privacy gateway | Python | MIT | 82 | Classic | 71 | active | 1mo ago | 3.5y | 3 |
 | [CarlosZiegler/better-privacy](https://github.com/CarlosZiegler/better-privacy) | LLM privacy gateway | TypeScript | Apache-2.0 | 5 | Declining | 27 | slowing | 4mo ago | 4mo | 0 |
 
 ## Task rankings: which tool for which job
@@ -115,10 +115,10 @@ Ranked picks per task. Dataset metrics say who is *healthy*; the notes say why a
 
 _Frameworks that find personal data and transform it, with pluggable detectors and operators. Start here for text._
 
-- **[data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio)** · 12,315★ · Python · Classic  
+- **[data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio)** · 12,434★ · Python · Classic  
   The reference framework (ex-Microsoft): analyzer (regex + checksums + spaCy/transformer NER) and anonymizer with replace / redact / mask / hash / encrypt operators, plus a deanonymizer, image and DICOM redactors.  
   <sub>topics: python, pii, privacy, data-anonymization, de-identification, data-masking, transformers, pii-detection</sub>
-- **[NVIDIA-NeMo/Anonymizer](https://github.com/NVIDIA-NeMo/Anonymizer)** · 149★ · Python · Hot  
+- **[NVIDIA-NeMo/Anonymizer](https://github.com/NVIDIA-NeMo/Anonymizer)** · 150★ · Python · Hot  
   Batch anonymization for datasets: GLiNER-PII detection with LLM validation, then substitute, redact, annotate or hash (keyed, local).  
   <sub>topics: anonymization-pipeline, contextual-privacy, llm, nvidia, nvidia-nemo, pii-anonymization, sdg</sub>
 - **[philterd/phileas](https://github.com/philterd/phileas)** · 117★ · Java · Classic  
@@ -129,19 +129,19 @@ _Frameworks that find personal data and transform it, with pluggable detectors a
 
 _The models that do the finding. Recall on your language and domain decides everything downstream, so test them on your own data._
 
-- **[explosion/spaCy](https://github.com/explosion/spaCy)** · 34,147★ · Python · Classic  
+- **[explosion/spaCy](https://github.com/explosion/spaCy)** · 34,157★ · Python · Classic  
   Industrial NLP: Presidio's default NER backbone. Multilingual pipelines, but small models miss many names outside English.  
   <sub>topics: natural-language-processing, data-science, machine-learning, python, cython, nlp, artificial-intelligence, ai</sub>
-- **[urchade/GLiNER](https://github.com/urchade/GLiNER)** · 4,368★ · Python · Classic  
+- **[urchade/GLiNER](https://github.com/urchade/GLiNER)** · 4,388★ · Python · Classic  
   Zero-shot NER: name the entity types at runtime. The detector inside NeMo Anonymizer and Phileas, and an optional Presidio recognizer.  
   <sub>topics: information-extraction, large-language-models, named-entity-recognition, natural-language-processing, prompt-tuning</sub>
-- **[openai/privacy-filter](https://github.com/openai/privacy-filter)** · 2,840★ · Python · Declining  
+- **[openai/privacy-filter](https://github.com/openai/privacy-filter)** · 2,853★ · Python · Declining  
   Apache-2.0 token classifier for PII (1.5B total / 50M active parameters, 128k context): runs on a laptop, fine-tunable, adjustable precision/recall.  
   <sub>topics: —</sub>
-- **[fastino-ai/GLiNER2](https://github.com/fastino-ai/GLiNER2)** · 2,534★ · Python · Hot  
+- **[fastino-ai/GLiNER2](https://github.com/fastino-ai/GLiNER2)** · 2,547★ · Python · Hot  
   Schema-based successor to GLiNER: entities, classification and structured extraction in one small model.  
   <sub>topics: —</sub>
-- **[Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii)** · 1,355★ · Python · Hot  
+- **[Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii)** · 1,368★ · Python · Hot  
   0.3B CPU-friendly model for Italian legal text (22 categories incl. codice fiscale) with a local placeholder dictionary to anonymize, call a frontier LLM, then restore.  
   <sub>topics: anonymization, gdpr, italian, legal-tech, llm, local-first, mmbert, named-entity-recognition</sub>
 
@@ -160,10 +160,10 @@ _Sit between your app or agent and a model provider: pseudonymize on the way out
 
 _Masking whole databases for dev and staging while keeping referential integrity, plus the fake-value generator most of them use._
 
-- **[joke2k/faker](https://github.com/joke2k/faker)** · 19,550★ · Python · Classic  
+- **[joke2k/faker](https://github.com/joke2k/faker)** · 19,554★ · Python · Classic  
   The fake-value generator: realistic names, addresses, IBANs per locale. The usual source of replacement values for pseudonyms.  
   <sub>topics: python, fake, testing, dataset, fake-data, test-data, test-data-generator, faker</sub>
-- **[GreenmaskIO/greenmask](https://github.com/GreenmaskIO/greenmask)** · 1,823★ · Go · Classic  
+- **[GreenmaskIO/greenmask](https://github.com/GreenmaskIO/greenmask)** · 1,824★ · Go · Classic  
   pg_dump-compatible dump proxy that masks, subsets and synthesizes Postgres (MySQL beta) data; deterministic hash engine keeps joins intact.  
   <sub>topics: golang, obfuscation, postgresql, security, security-tools, anonymization, synthetic-data, go</sub>
 
@@ -171,16 +171,16 @@ _Masking whole databases for dev and staging while keeping referential integrity
 
 _Anonymization with measurable guarantees: k-anonymity family for microdata, differential privacy for statistics and training._
 
-- **[google/differential-privacy](https://github.com/google/differential-privacy)** · 3,386★ · Go · Classic  
+- **[google/differential-privacy](https://github.com/google/differential-privacy)** · 3,387★ · Go · Classic  
   Google's DP libraries (C++/Go/Java) and Privacy on Beam: noisy counts, sums and means with a privacy budget.  
   <sub>topics: privacy, differential-privacy, anonymization</sub>
 - **[meta-pytorch/opacus](https://github.com/meta-pytorch/opacus)** · 1,977★ · Python · Mature  
   DP-SGD for PyTorch: train models whose weights cannot memorize individual training records.  
   <sub>topics: differential-privacy, privacy-preserving-machine-learning, deep-learning, machine-learning, neural-network, pytorch</sub>
-- **[arx-deidentifier/arx](https://github.com/arx-deidentifier/arx)** · 742★ · Java · Declining  
+- **[arx-deidentifier/arx](https://github.com/arx-deidentifier/arx)** · 743★ · Java · Mature  
   The classic desktop/Java tool for microdata: k-anonymity, l-diversity, t-closeness, DP, with re-identification risk analysis and utility metrics.  
   <sub>topics: arx, privacy, data-anonymization, de-identification, data-analytics, open-source, cross-platform</sub>
-- **[opendp/opendp](https://github.com/opendp/opendp)** · 457★ · Rust · Classic  
+- **[opendp/opendp](https://github.com/opendp/opendp)** · 458★ · Rust · Classic  
   Harvard/OpenDP core library (Rust, Python bindings) of vetted DP measurements, with composable privacy accounting.  
   <sub>topics: opendp, differential-privacy, privacy, dp-programming-framework</sub>
 
@@ -188,10 +188,10 @@ _Anonymization with measurable guarantees: k-anonymity family for microdata, dif
 
 _Generate new records that keep the statistical shape. Useful, but only anonymous if the generator does not copy real records._
 
-- **[sdv-dev/SDV](https://github.com/sdv-dev/SDV)** · 3,620★ · Python · Classic  
+- **[sdv-dev/SDV](https://github.com/sdv-dev/SDV)** · 3,621★ · Python · Classic  
   Synthetic Data Vault: single-table, multi-table and sequential generators plus quality and privacy metrics.  
   <sub>topics: synthetic-data, machine-learning, relational-datasets, multi-table, time-series, synthetic-data-generation, sdv, data-generation</sub>
-- **[mostly-ai/mostlyai](https://github.com/mostly-ai/mostlyai)** · 806★ · Python · Mature  
+- **[mostly-ai/mostlyai](https://github.com/mostly-ai/mostlyai)** · 807★ · Python · Classic  
   MOSTLY AI's open SDK: tabular synthetic data with built-in privacy safeguards and fidelity reports; runs locally.  
   <sub>topics: synthetic-data, differential-privacy, privacy-enhancing-technologies</sub>
 
@@ -199,13 +199,13 @@ _Generate new records that keep the statistical shape. Useful, but only anonymou
 
 _Faces, medical images and PDFs: formats where the identifying data hides in pixels, metadata or hidden text layers._
 
-- **[ORB-HD/deface](https://github.com/ORB-HD/deface)** · 1,657★ · Python · Abandoned  
+- **[ORB-HD/deface](https://github.com/ORB-HD/deface)** · 1,659★ · Python · Abandoned  
   CLI that detects and blurs faces in images and video. Simple, offline, good default.  
   <sub>topics: face-detection, video-anonymization, human-faces, video-processing</sub>
 - **[JoshData/pdf-redactor](https://github.com/JoshData/pdf-redactor)** · 214★ · Python · Abandoned  
   Regex redaction of a PDF's text layer: removes the text itself, not just a black box drawn over it.  
   <sub>topics: —</sub>
-- **[pydicom/deid](https://github.com/pydicom/deid)** · 183★ · Python · Mature  
+- **[pydicom/deid](https://github.com/pydicom/deid)** · 185★ · Python · Mature  
   Rule-based de-identification of DICOM headers (and pixel-region cleaning) for medical imaging.  
   <sub>topics: dicom, pydicom, medical, medical-images, deidentify, anonymize</sub>
 
@@ -213,10 +213,10 @@ _Faces, medical images and PDFs: formats where the identifying data hides in pix
 
 _Avoid moving the data at all: send the code or the training to where the data lives._
 
-- **[OpenMined/PySyft](https://github.com/OpenMined/PySyft)** · 10,070★ · Python · Classic  
+- **[OpenMined/PySyft](https://github.com/OpenMined/PySyft)** · 10,073★ · Python · Classic  
   Remote data science: run approved code against data that stays on the owner's server.  
   <sub>topics: deep-learning, secure-computation, pytorch, privacy, cryptography, python, syft, federated-learning</sub>
-- **[flwrlabs/flower](https://github.com/flwrlabs/flower)** · 7,244★ · Python · Classic  
+- **[flwrlabs/flower](https://github.com/flwrlabs/flower)** · 7,251★ · Python · Classic  
   Federated learning framework: train across sites without pooling the raw data.  
   <sub>topics: flower, federated-learning, federated-learning-framework, federated-analytics, fleet-learning, fleet-intelligence, deep-learning, machine-learning</sub>
 
@@ -232,38 +232,37 @@ _Avoid moving the data at all: send the code or the training to where the data l
 
 ## Graph analysis: how they relate
 
-**Community clustering.** These 23 tools span **11 of the graph's 39 communities**. Privacy tooling is spread out: it touches NLP, databases, ML training and media.
+**Community clustering.** These 23 tools span **13 of the graph's 43 communities**. Privacy tooling is spread out: it touches NLP, databases, ML training and media.
 
-- **Community 16** (5): `fastino-ai/GLiNER2`, `explosion/spaCy`, `meta-pytorch/opacus`, `sdv-dev/SDV`, `flwrlabs/flower`
-- **Community 12** (4): `data-privacy-stack/presidio`, `openai/privacy-filter`, `Rizzo-AI-Academy/rizzo-pii`, `joke2k/faker`
-- **Community 4** (3): `arx-deidentifier/arx`, `google/differential-privacy`, `opendp/opendp`
-- **Community 10** (2): `philterd/phileas`, `mostly-ai/mostlyai`
+- **Community 8** (4): `urchade/GLiNER`, `fastino-ai/GLiNER2`, `google/differential-privacy`, `opendp/opendp`
+- **Community 20** (3): `explosion/spaCy`, `meta-pytorch/opacus`, `flwrlabs/flower`
+- **Community 0** (3): `CarlosZiegler/better-privacy`, `pydicom/deid`, `JoshData/pdf-redactor`
+- **Community 22** (2): `data-privacy-stack/presidio`, `Rizzo-AI-Academy/rizzo-pii`
 - **Community 5** (2): `GreenmaskIO/greenmask`, `OpenMined/PySyft`
-- **Community 3** (2): `pydicom/deid`, `JoshData/pdf-redactor`
+- **Community 28** (2): `joke2k/faker`, `ORB-HD/deface`
 
-**Centrality (PageRank in the full 3,118-repo graph):**
+**Centrality (PageRank in the full 3,192-repo graph):**
 
-- `google/differential-privacy` — PageRank 0.0010
+- `google/differential-privacy` — PageRank 0.0011
 - `meta-pytorch/opacus` — PageRank 0.0006
 - `explosion/spaCy` — PageRank 0.0005
 - `openai/privacy-filter` — PageRank 0.0005
 - `urchade/GLiNER` — PageRank 0.0005
-- `mostly-ai/mostlyai` — PageRank 0.0004
 - `OpenMined/PySyft` — PageRank 0.0004
+- `mostly-ai/mostlyai` — PageRank 0.0003
 - `NVIDIA-NeMo/Anonymizer` — PageRank 0.0003
-- `CarlosZiegler/better-privacy` — PageRank 0.0003
 - `DataFog/datafog-python` — PageRank 0.0003
+- `CarlosZiegler/better-privacy` — PageRank 0.0003
 
 **Direct links between tools in this report** (top similarity edges):
 
-- `opendp/opendp` ⇄ `google/differential-privacy` (w=0.500) — topics: differential-privacy, privacy; authors: autoCAT6
+- `opendp/opendp` ⇄ `google/differential-privacy` (w=0.483) — topics: differential-privacy, privacy; authors: autoCAT6
 - `DataFog/datafog-python` ⇄ `data-privacy-stack/presidio` (w=0.308) — topics: data-privacy, nlp, python, pii
 - `Rizzo-AI-Academy/rizzo-pii` ⇄ `data-privacy-stack/presidio` (w=0.235) — topics: anonymization, named-entity-recognition, pii, privacy
-- `mostly-ai/mostlyai` ⇄ `philterd/phileas` (w=0.222) — authors: chenyangsu
 - `data-privacy-stack/presidio` ⇄ `explosion/spaCy` (w=0.171) — topics: python, named-entity-recognition, nlp, spacy
+- `philterd/phileas` ⇄ `data-privacy-stack/presidio` (w=0.170) — topics: phi, pii, personally-identifiable-information; authors: vamsibvv
 - `mostly-ai/mostlyai` ⇄ `opendp/opendp` (w=0.167) — topics: differential-privacy
-- `philterd/phileas` ⇄ `urchade/GLiNER` (w=0.167) — authors: chenyangsu
-- `philterd/phileas` ⇄ `data-privacy-stack/presidio` (w=0.166) — topics: phi, pii, personally-identifiable-information; authors: vamsibvv
+- `fastino-ai/GLiNER2` ⇄ `urchade/GLiNER` (w=0.141) — authors: maxwbuckley
 - `pydicom/deid` ⇄ `philterd/phileas` (w=0.133) — topics: deidentify, anonymize
 - `arx-deidentifier/arx` ⇄ `data-privacy-stack/presidio` (w=0.125) — topics: privacy, data-anonymization, de-identification
 
@@ -273,27 +272,27 @@ Bus factor = commit concentration (1 = single-maintainer risk). Pair with lifecy
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| data-privacy-stack/presidio | 89 | Classic | very active | 7 | 16% | 51 |
-| flwrlabs/flower | 84 | Classic | very active | 2 | 33% | 63 |
+| data-privacy-stack/presidio | 89 | Classic | very active | 6 | 13% | 51 |
+| flwrlabs/flower | 84 | Classic | very active | 2 | 32% | 64 |
 | sdv-dev/SDV | 81 | Classic | very active | 2 | 42% | 116 |
-| fastino-ai/GLiNER2 | 80 | Hot | very active | 2 | 43% | 14 |
+| joke2k/faker | 79 | Classic | very active | 1 | 60% | 450 |
 | philterd/phileas | 78 | Classic | very active | 1 | 88% | 21 |
-| NVIDIA-NeMo/Anonymizer | 77 | Hot | very active | 2 | 31% | 14 |
-| joke2k/faker | 77 | Classic | very active | 1 | 62% | 436 |
+| NVIDIA-NeMo/Anonymizer | 78 | Hot | very active | 2 | 43% | 14 |
+| fastino-ai/GLiNER2 | 78 | Hot | very active | 2 | 43% | 14 |
 | GreenmaskIO/greenmask | 75 | Classic | very active | 1 | 72% | 50 |
-| DataFog/datafog-python | 72 | Classic | very active | 1 | 88% | 34 |
-| opendp/opendp | 72 | Classic | very active | 1 | 74% | 28 |
-| mostly-ai/mostlyai | 71 | Mature | very active | 1 | 61% | 125 |
+| google/differential-privacy | 74 | Classic | very active | 3 | 29% | 11 |
+| opendp/opendp | 74 | Classic | very active | 1 | 71% | 29 |
+| DataFog/datafog-python | 71 | Classic | active | 1 | 91% | 34 |
+| mostly-ai/mostlyai | 71 | Classic | very active | 1 | 61% | 125 |
 | explosion/spaCy | 70 | Classic | very active | 1 | 95% | 142 |
-| google/differential-privacy | 70 | Classic | very active | 3 | 26% | 10 |
-| urchade/GLiNER | 67 | Classic | very active | 1 | 77% | 43 |
-| OpenMined/PySyft | 67 | Classic | very active | 1 | 89% | 179 |
-| Rizzo-AI-Academy/rizzo-pii | 58 | Hot | very active | 1 | 95% | 4 |
-| meta-pytorch/opacus | 47 | Mature | slowing | 2 | 33% | 27 |
-| pydicom/deid | 46 | Mature | active | 1 | 80% | 3 |
+| urchade/GLiNER | 69 | Classic | very active | 1 | 73% | 43 |
+| OpenMined/PySyft | 67 | Classic | very active | 1 | 91% | 179 |
+| Rizzo-AI-Academy/rizzo-pii | 57 | Hot | active | 1 | 95% | 4 |
+| arx-deidentifier/arx | 48 | Mature | active | 1 | 67% | 27 |
+| meta-pytorch/opacus | 46 | Mature | slowing | 2 | 33% | 27 |
+| pydicom/deid | 45 | Mature | active | 1 | 80% | 3 |
 | CarlosZiegler/better-privacy | 27 | Declining | slowing | 0 | 0% | 0 |
 | openai/privacy-filter | 10 | Declining | stale | 0 | 0% | 0 |
-| arx-deidentifier/arx | 7 | Declining | stale | 0 | 0% | 26 |
 | ORB-HD/deface | 4 | Abandoned | stale | 0 | 0% | 8 |
 | JoshData/pdf-redactor | 2 | Abandoned | stale | 0 | 0% | 0 |
 
@@ -310,11 +309,11 @@ Watch items: `neosync` is archived (see Adjacent), which leaves `greenmask` as t
 
 ## Adjacent (deliberately not listed)
 
-- **trufflesecurity/trufflehog** (30,063★) — finds leaked *credentials*, not personal data. Run it too, but it is a secrets scanner
+- **trufflesecurity/trufflehog** (30,257★) — finds leaked *credentials*, not personal data. Run it too, but it is a secrets scanner
 - **AGGIB/Stroq** (264★) — finds secrets in AI coding-agent sessions. Same reason: credentials, not PII
-- **plausible/analytics** (30,104★) — privacy-first analytics practises *data minimisation* (never collect it), which beats anonymizing it later, but it is not an anonymization tool
+- **plausible/analytics** (30,189★) — privacy-first analytics practises *data minimisation* (never collect it), which beats anonymizing it later, but it is not an anonymization tool
 - **nucleuscloud/neosync** — was a full anonymize-and-sync platform for dev databases, but it was archived upstream in 2025 (last push Aug 2025); use `greenmask`
-- **umami-software/umami** (40,802★) — same as Plausible: cookie-free analytics, not a de-identification tool
+- **umami-software/umami** (40,924★) — same as Plausible: cookie-free analytics, not a de-identification tool
 
 ## Methodology & caveats
 
@@ -324,4 +323,4 @@ Watch items: `neosync` is archived (see Adjacent), which leaves `greenmask` as t
 - **Task rankings** are judgement calls from each project's documentation as of 2026-12, not head-to-head benchmarks. Model sizes and features quoted for `privacy-filter`, `rizzo-pii` and others are vendor-reported. Check recall on your own data before relying on any detector.
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Tools covered: 23 · Snapshot: 2026-12-14T23:11:43.276Z</sub>
+<sub>Tools covered: 23 · Snapshot: 2026-12-21T13:48:02.367Z</sub>

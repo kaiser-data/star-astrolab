@@ -2,7 +2,7 @@
 
 > Derived from **kaiser-data**'s 3,192 starred repos (snapshot `2026-12-21T13:48:02.367Z`), cross-referenced with the repo-similarity graph (3,192 nodes / 10,651 edges, 43 communities). The how-to sections draw on GDPR, EDPB/Article 29 guidance and HIPAA; see Methodology.
 >
-> Generated 2026-12-21 by `scripts/reports/data_anonymization.py` (regenerate any time — no API cost).
+> Generated 2026-12-23 by `scripts/reports/data_anonymization.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/data-anonymization-top-tools.svg)
 
@@ -104,7 +104,8 @@ Ranked picks per task. Dataset metrics say who is *healthy*; the notes say why a
 | **Release tabular microdata (research, statistics)** | `arx`: k-anonymity / l-diversity with a risk report | `SDV`: synthetic alternative with privacy metrics | `mostlyai`: synthetic with built-in safeguards | Quasi-identifiers (ZIP + birth date + sex) re-identify most people; generalize them. |
 | **Publish aggregate statistics with a formal guarantee** | `differential-privacy`: battle-tested, Beam pipelines at scale | `opendp`: vetted library with privacy accounting | `arx`: DP option inside a GUI tool | Differential privacy is the only technique here with a mathematical guarantee; choose epsilon deliberately. |
 | **Train ML models on sensitive data** | `opacus`: DP-SGD stops memorization of single records | `flower`: data stays at each site | `PySyft`: code goes to the data, not the other way | Models memorize: unprotected LLM fine-tunes can reproduce training PII verbatim. |
-| **Realistic test or demo data with no real people** | `mostlyai`: keeps the statistical shape of the original | `SDV`: multi-table, relational | `faker`: pure fakes when shape doesn't matter | Synthetic data is not anonymous by default: check for copied rows and outliers. |
+| **Fake test or demo data from scratch** | `faker`: invents names, addresses, dates and more; needs no source data | — | — | Generate from a fixed seed so tests and screenshots stay the same between runs. |
+| **Realistic synthetic copy of a dataset you already have** | `mostlyai`: keeps the statistical shape of the original | `SDV`: multi-table, relational | — | Synthetic data is not anonymous by default: check for copied rows and outliers. |
 | **Faces and people in images or video** | `deface`: detect-and-blur in one command | `presidio`: image redactor covers text inside images | — | Strip EXIF/GPS metadata too; it identifies people as surely as a face. |
 | **Medical data (PHI, DICOM)** | `deid`: DICOM header rules + pixel cleaning | `presidio`: DicomImageRedactorEngine for burned-in text | `phileas`: PHI-focused text and PDF redaction | HIPAA: Safe Harbor (remove 18 identifiers) or Expert Determination. |
 | **Redact PDFs** | `pdf-redactor`: removes the text layer itself | `phileas`: policy-driven PDF redaction | `presidio`: image redactor for scanned pages | A black rectangle over text is not redaction: the text stays copyable. |

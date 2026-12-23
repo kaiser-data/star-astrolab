@@ -2,7 +2,7 @@
 
 > Derived from **kaiser-data**'s 3,192 starred repos (snapshot `2026-12-21T13:48:02.367Z`), cross-referenced with the repo-similarity graph (3,192 nodes / 10,651 edges, 43 communities).
 >
-> Generated 2026-12-21 by `scripts/reports/security_for_builders.py` (regenerate any time — no API cost).
+> Generated 2026-12-23 by `scripts/reports/security_for_builders.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/security-for-builders-top-tools.svg)
 
@@ -87,7 +87,7 @@ Ranked picks per task. Dataset metrics say who is *healthy*; the notes say why a
 
 | Task | 🥇 First pick | 🥈 Second | 🥉 Third | Evidence / note |
 |---|---|---|---|---|
-| **Catch vulnerable dependencies and images in CI** | `trivy`: one tool for CVEs, misconfig, secrets | `syft`: SBOM to know what you ship | `semgrep`: add custom rules for your own code | Fail the build on critical CVEs only; a noisy gate gets switched off. |
+| **Catch vulnerable dependencies and images in CI** | `trivy`: one tool for CVEs, misconfig, secrets | `syft`: lists what you ship (SBOM); needs a scanner to find the vulnerabilities | — | Fail the build on critical CVEs only; a noisy gate gets switched off. |
 | **Stop secrets reaching git** | `trufflehog`: verifies which leaked keys are live | `varlock`: schema-only .env, scan + git hooks | `trivy`: secret scanning in the same pass | Rotate any key that was ever committed — deleting the commit is not enough. |
 | **Keep credentials away from AI agents** | `varlock`: agents see the schema, never values | `infisical`: brokered access; the in-platform Agent Vault | `agent-vault`: the proxy idea, now deprecated standalone | An agent that holds a key can be prompt-injected into leaking it; broker the call instead. |
 | **Security review of every pull request** | `codex-security`: find, validate and fix; actively maintained | `open-code-review`: self-hosted, any model | `claude-code-security-review`: simple Claude Action, but stale upstream — pin it | AI review finds logic flaws scanners miss; keep a deterministic scanner too. |

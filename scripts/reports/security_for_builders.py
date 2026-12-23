@@ -103,8 +103,7 @@ STAGE_ORDER = [CODE, SECRETS, PENTEST, LLM, AGENT, CLOUD, ACCESS]
 TASK_RANKINGS = [
     ("Catch vulnerable dependencies and images in CI",
      [("aquasecurity/trivy", "one tool for CVEs, misconfig, secrets"),
-      ("anchore/syft", "SBOM to know what you ship"),
-      ("semgrep/semgrep", "add custom rules for your own code")],
+      ("anchore/syft", "lists what you ship (SBOM); needs a scanner to find the vulnerabilities")],
      "Fail the build on critical CVEs only; a noisy gate gets switched off."),
     ("Stop secrets reaching git",
      [("trufflesecurity/trufflehog", "verifies which leaked keys are live"),

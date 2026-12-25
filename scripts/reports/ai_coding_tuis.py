@@ -19,8 +19,8 @@ import os
 from datetime import datetime, timezone
 
 from lib import (
-    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
-    index_maps, write_meta, warn_missing)
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, warn_missing)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "ai-coding-tuis"
@@ -29,6 +29,15 @@ OUT = os.path.join(ROOT, f"reports/{SLUG}.md")
 META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 
 # ---- Curated taxonomy --------------------------------------------------------
+RETIRED = {
+    "dagger/container-use": (
+        "Safety / isolation",
+        "Archived upstream 2026-12-17; the maintainers say they are focusing on Dagger itself. "
+        "Containerized dev environments for running multiple agents.",
+        "2026-12-14",
+    ),
+}
+
 TAXONOMY = {
     # Terminal coding agents (the TUIs themselves)
     "anthropics/claude-code": ("Terminal coding agent", "Anthropic's agentic coding TUI — deep codebase understanding, subagents, hooks, skills, MCP."),
@@ -60,7 +69,6 @@ TAXONOMY = {
     # Safety & isolation
     "sheeki03/tirith": ("Safety / isolation", "Terminal security for devs and agents — intercepts homograph URLs, pipe-to-shell, ANSI injection, exfiltration."),
     "kenryu42/cc-safety-net": ("Safety / isolation", "Hook that catches destructive git/filesystem commands before they execute (Codex, Claude Code, more)."),
-    "dagger/container-use": ("Safety / isolation", "Containerized dev environments so multiple agents work safely and independently."),
     "affaan-m/agentshield": ("Safety / isolation", "Scanner for agent configs, MCP servers, and tool permissions — CLI and CI modes."),
 
     # Multi-CLI glue & launchers
@@ -254,7 +262,7 @@ A("| **The agent (TUI)** | Plan, edit, run, iterate in your terminal | "
 A("| **Token / session ops** | Cut cost, track spend, recall history | "
   "`rtk`, `context-mode`, `codeburn`, `ctx`, `opaline`, `claude-auto-resume`, `ClaudeNightsWatch` |")
 A("| **Safety** | Guard the shell the agent drives | "
-  "`tirith`, `cc-safety-net`, `container-use`, `agentshield` |")
+  "`tirith`, `cc-safety-net`, `agentshield` |")
 A("| **Glue / launchers** | Switch, combine, and provision the CLIs | "
   "`cc-switch`, `free-claude-code`, `zcf`, `terminal-jarvis`, `langchain-code` |")
 A("| **Build-your-own** | Frameworks the TUIs are made of | "
@@ -465,6 +473,8 @@ A("- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot tim
 A("- Re-run after a fresh `classified.json` to refresh stars/activity; frozen "
   "benchmark citations need manual review as new models/agents ship.")
 A("")
+for _line in retired_rows(RETIRED, by_name):
+    A(_line)
 A(f"<sub>Tools covered: {len(present)} · Snapshot: {gen}</sub>")
 
 with open(OUT, "w") as f:

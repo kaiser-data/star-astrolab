@@ -93,7 +93,7 @@ TAXONOMY = {
     "Graphify-Labs/graphify": ("Code-graph / retrieval", "Coding-assistant skill that turns a repo into a knowledge graph (you use this on this project)."),
     "colbymchenry/codegraph": ("Code-graph / retrieval", "Pre-indexed code knowledge graph for Claude Code/Codex/Cursor — structural retrieval."),
     "abhigyanpatwari/GitNexus": ("Code-graph / retrieval", "Zero-server code-intelligence engine — client-side code graph."),
-    "Egonex-AI/Understand-Anything": ("Code-graph / retrieval", "Turns any code into an interactive teaching graph — comprehension over impression."),
+    "KnowifyLab/Understand-Anything": ("Code-graph / retrieval", "Turns any code into an interactive teaching graph — comprehension over impression."),
     "DeusData/codebase-memory-mcp": ("Code-graph / retrieval", "High-performance code-intelligence MCP server — indexes codebases for retrieval."),
 
     # MCP — external reach

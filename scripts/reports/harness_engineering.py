@@ -19,8 +19,8 @@ import os
 from datetime import datetime, timezone
 
 from lib import (
-    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
-    index_maps, write_meta, warn_missing)
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, warn_missing)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "harness-engineering"
@@ -29,6 +29,15 @@ OUT = os.path.join(ROOT, f"reports/{SLUG}.md")
 META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 
 # ---- Curated taxonomy (category = the method the repo helps you apply) --------
+RETIRED = {
+    "dagger/container-use": (
+        "8. Guards & sandboxes",
+        "Archived upstream 2026-12-17; the maintainers say they are focusing on Dagger itself. "
+        "Containerized dev environments for running multiple agents.",
+        "2026-12-14",
+    ),
+}
+
 TAXONOMY = {
     # 1. Start from a minimal loop
     "earendil-works/pi": ("1. Minimal loop first", "Unified LLM API + small agent loop + TUI — a readable baseline to grow a harness from."),
@@ -78,7 +87,6 @@ TAXONOMY = {
 
     # 8. Executable guards & sandboxes
     "kenryu42/cc-safety-net": ("8. Guards & sandboxes", "Pre-execution hook that blocks destructive git and filesystem commands."),
-    "dagger/container-use": ("8. Guards & sandboxes", "Per-agent containerized environments so agents can't trample each other or the host."),
     "e2b-dev/runtime": ("8. Guards & sandboxes", "E2B's sandbox runtime — isolated microVMs for AI-generated code, cloud or self-hosted (replaces the now-archived Daytona)."),
     "Infisical/agent-vault": ("8. Guards & sandboxes", "HTTP credential proxy for agents — the agent calls APIs through the vault and never holds the raw secret."),
     "NVIDIA/SkillSpector": ("8. Guards & sandboxes", "Scans agent skills for malicious or vulnerable patterns before you load them."),
@@ -217,7 +225,6 @@ RANKINGS = [
       ("Yeachan-Heo/oh-my-claudecode", "delegation inside Claude Code")]),
     ("8. Guards & sandboxes",
      [("kenryu42/cc-safety-net", "blocks destructive commands pre-exec"),
-      ("dagger/container-use", "one container per agent"),
       ("NVIDIA/SkillSpector", "vet skills before loading")]),
     ("9. Durable runs & approvals",
      [("open-multi-agent/open-multi-agent", "durable approvals + run records"),
@@ -354,6 +361,7 @@ A("| Method | 🥇 First pick | 🥈 Second | 🥉 Third |")
 A("|---|---|---|---|")
 for m, picks in RANKINGS:
     cells = [f"`{short(repo)}` — {note}{stale_note(repo)}" for repo, note in picks]
+    cells += ["—"] * (3 - len(cells))
     A(f"| **{m}** | {cells[0]} | {cells[1]} | {cells[2]} |")
 A("")
 
@@ -508,7 +516,7 @@ guide = [
     ("picks the wrong tool or loops on tool calls", "4. Lean action space", "cut tools; `jgravelle/jcodemunch-mcp` for code reads"),
     ("ignores its CLAUDE.md", "2. Small instruction budget", "shrink it; move detail into `anthropics/skills`-style skills"),
     ("loses the thread on multi-hour tasks", "6. State on disk", "`OthmanAdi/planning-with-files`"),
-    ("has done something destructive", "8. Guards & sandboxes", "`kenryu42/cc-safety-net` + `dagger/container-use`"),
+    ("has done something destructive", "8. Guards & sandboxes", "`kenryu42/cc-safety-net`"),
     ("changed and you can't tell if it got better", "10. Observe & eval", "`harbor-framework/harbor` + `langfuse/langfuse`"),
     ("is being designed from scratch", "1. Minimal loop first", "fork `earendil-works/pi`; read `Piebald-AI/claude-code-system-prompts`"),
 ]
@@ -549,6 +557,8 @@ A("  - Peak Ji (Manus), *Context Engineering for AI Agents: Lessons from Buildin
 A("- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may "
   "lag GitHub's current state.")
 A("")
+for _line in retired_rows(RETIRED, by_name):
+    A(_line)
 A(f"<sub>Tools covered: {len(present)} · Snapshot: {gen}</sub>")
 
 with open(OUT, "w") as f:

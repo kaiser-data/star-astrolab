@@ -71,7 +71,7 @@ THEMES = [
         "This is the same insight the graph in this repo is built on, and it is now one of the "
         "fastest-moving categories in your stars.",
         ["DeusData/codebase-memory-mcp", "colbymchenry/codegraph", "topoteretes/cognee",
-         "thedotmack/claude-mem", "Egonex-AI/Understand-Anything", "Graphify-Labs/graphify",
+         "thedotmack/claude-mem", "KnowifyLab/Understand-Anything", "Graphify-Labs/graphify",
          "zilliztech/claude-context", "langchain-ai/openwiki",
          "TencentCloud/TencentDB-Agent-Memory", "repowise-dev/repowise",
          "semantica-agi/semantica"],

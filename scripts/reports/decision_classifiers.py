@@ -74,7 +74,6 @@ TAXONOMY = {
     "vllm-project/semantic-router": ("Decision router", "Mixture-of-Models router for vLLM: classifies each request to pick a model, with safety filters."),
     "katanemo/plano": ("Decision router", "AI-native proxy (formerly archgw) with small built-in router and guard models at the data plane."),
     "BlockRunAI/ClawRouter": ("Decision router", "Agent-native LLM router with <1 ms local routing across frontier models."),
-    "angel291592/Intent-Router": ("Decision router", "Intent compiler: turns a vague request into a typed IntentSpec, and decides whether to probe, ask, or halt before acting."),
 
     # Calibration & uncertainty
     "scikit-learn-contrib/MAPIE": ("Calibration / uncertainty", "Conformal prediction and risk control — wraps any classifier's scores in coverage guarantees."),

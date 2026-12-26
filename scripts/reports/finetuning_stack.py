@@ -20,8 +20,8 @@ import os
 from datetime import datetime, timezone
 
 from lib import (
-    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
-    index_maps, write_meta, warn_missing)
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, warn_missing)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "finetuning-stack"
@@ -30,6 +30,15 @@ OUT = os.path.join(ROOT, f"reports/{SLUG}.md")
 META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 
 # ---- Curated taxonomy --------------------------------------------------------
+RETIRED = {
+    "transformerlab/transformerlab-app": (
+        "Hardware fit & serving",
+        "Archived upstream 2026-12-13, marked no longer maintained. Research workbench GUI "
+        "for training, evaluating and chatting with models locally.",
+        "2026-12-12",
+    ),
+}
+
 TAXONOMY = {
     # Full-stack fine-tuning frameworks
     "hiyouga/LlamaFactory": ("Full-stack fine-tuning framework", "Unified efficient fine-tuning of 100+ LLMs & VLMs — the zero-code pick (LlamaBoard web UI, CLI, ACL 2024)."),
@@ -67,7 +76,6 @@ TAXONOMY = {
     # Hardware fit & serving tuned models
     "AlexsJones/llmfit": ("Hardware fit & serving", "One command to find which models your hardware can run or train — the planning step before any tuning run."),
     "lyogavin/airllm": ("Hardware fit & serving", "Layer-by-layer offloading: 70B-class inference on a single 4GB GPU — run what you tuned on tiny hardware."),
-    "transformerlab/transformerlab-app": ("Hardware fit & serving", "Open research workbench GUI: train, tune, evaluate and chat with models locally (CUDA + MLX backends)."),
 }
 
 # Adjacent but deliberately excluded (kept honest in the report)
@@ -92,7 +100,6 @@ TASK_RANKINGS = [
      "Llama-3.1-8B QLoRA, A100-40GB, identical configs: Unsloth 3.2 h, LLaMA-Factory 3.4 h, Axolotl 5.8 h (2026 round-ups)."),
     ("Zero-code / GUI fine-tuning",
      [("hiyouga/LlamaFactory", "LlamaBoard web UI over 100+ LLMs/VLMs"),
-      ("transformerlab/transformerlab-app", "full train/eval/chat workbench"),
       ("unslothai/unsloth", "Unsloth Studio web UI for train + run")],
      "LLaMA-Factory is the consensus no-code pick across 2026 comparisons."),
     ("Team-scale SFT (multi-GPU, reproducible)",
@@ -117,7 +124,6 @@ TASK_RANKINGS = [
      "nanoGPT is frozen by design (no push ~8 months) — that's a feature for learning, a bug for production."),
     ("Fine-tuning on Apple Silicon",
      [("Neywa-Labs/mlx-vlm", "VLM tuning on unified memory, no CUDA"),
-      ("transformerlab/transformerlab-app", "MLX backend behind a GUI"),
       ("rasbt/LLMs-from-scratch", "runs fine on MPS at teaching scale")],
      "MLX ecosystem: a Mistral-7B LoRA adapter trains in <30 min on an M2 16GB (mlx-lm docs, 2026)."),
     ("Serving fleets of tuned models on small hardware",
@@ -205,7 +211,7 @@ A("| **2 · SFT / LoRA** | Supervised fine-tune on your data | "
 A("| **3 · Preference alignment** | DPO / reward models | `trl` (+ framework wrappers) |")
 A("| **4 · RL post-training** | GRPO on tasks & tool-use rollouts | `ART`, `OpenClaw-RL`, `OpenEnv` |")
 A("| **Domain variants** | Vision, speech, RAG, Apple Silicon | `mlx-vlm`, `rf-detr`, `distil-whisper`, `fed-rag` |")
-A("| **5 · Serve the artifact** | Adapters & tuned weights in production | `airllm`, `transformerlab-app` |")
+A("| **5 · Serve the artifact** | Adapters & tuned weights in production | `airllm` |")
 A("")
 
 # --- Master comparison
@@ -391,8 +397,7 @@ A("## Which one should you use?")
 A("")
 A("- **One consumer GPU, weekend project** → `unsloth` (fastest, least VRAM), "
   "recipes from `unslothai/notebooks`.")
-A("- **You want a UI, not YAML** → `LlamaFactory` (LlamaBoard) or "
-  "`transformerlab-app` (research workbench).")
+A("- **You want a UI, not YAML** → `LlamaFactory` (LlamaBoard).")
 A("- **Team runs, reproducible configs, multi-GPU** → `axolotl`.")
 A("- **You're aligning, not just tuning** → `trl` directly (SFT→DPO→GRPO), "
   "frameworks when convenient.")
@@ -437,6 +442,8 @@ A("- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot tim
 A("- Re-run after a fresh `classified.json` to refresh stars/activity; benchmark "
   "citations are frozen text and need manual review when major releases land.")
 A("")
+for _line in retired_rows(RETIRED, by_name):
+    A(_line)
 A(f"<sub>Tools covered: {len(present)} · Snapshot: {gen}</sub>")
 
 with open(OUT, "w") as f:

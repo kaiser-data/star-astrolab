@@ -18,8 +18,8 @@ import os
 from datetime import datetime, timezone
 
 from lib import (
-    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
-    index_maps, write_meta, warn_missing)
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, warn_missing)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "agent-harnesses"
@@ -28,6 +28,15 @@ OUT = os.path.join(ROOT, f"reports/{SLUG}.md")
 META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 
 # ---- Curated taxonomy --------------------------------------------------------
+RETIRED = {
+    "dagger/container-use": (
+        "Fleet / parallel orchestration",
+        "Archived upstream 2026-12-17; the maintainers say they are focusing on Dagger itself. "
+        "Containerized dev environments for running multiple agents.",
+        "2026-12-14",
+    ),
+}
+
 TAXONOMY = {
     # 1. The harness IS the agent — SDKs where the loop is the product
     "earendil-works/pi": ("Harness-as-SDK", "Unified LLM API + agent loop + TUI + coding-agent CLI in one toolkit — the loop as a library."),
@@ -58,7 +67,6 @@ TAXONOMY = {
     "AndyMik90/Aperant": ("Fleet / parallel orchestration", "Autonomous multi-session AI coding — sessions as the unit of parallelism."),
     "automazeio/ccpm": ("Fleet / parallel orchestration", "GitHub Issues + git worktrees as the coordination fabric for parallel agents."),
     "OrchestratorInc/agent-orchestrator": ("Fleet / parallel orchestration", "Plans tasks, spawns parallel coding agents in worktrees, merges autonomously."),
-    "dagger/container-use": ("Fleet / parallel orchestration", "Containerized dev environments so multiple agents work safely and independently."),
 
     # 4. Determinism & spec-driven control
     "github/spec-kit": ("Determinism & spec-driven", "Spec-Driven Development toolkit — the spec, not the prompt, steers the agent."),
@@ -366,6 +374,8 @@ A("- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot tim
   "lag GitHub's current state.")
 A("- Re-run after a fresh `classified.json` to refresh stars/activity.")
 A("")
+for _line in retired_rows(RETIRED, by_name):
+    A(_line)
 A(f"<sub>Tools covered: {len(present)} · Snapshot: {gen}</sub>")
 
 with open(OUT, "w") as f:

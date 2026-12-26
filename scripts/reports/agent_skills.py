@@ -107,8 +107,6 @@ TAXONOMY = {
         "The skill and plugin registry for OpenClaw."),
     "nextlevelbuilder/skillx": ("Discover & distribute",
         "Skill marketplace with semantic search, a leaderboard, and a CLI that reports each skill run's outcome back."),
-    "arcadeai-labs/smithery-cli": ("Discover & distribute",
-        "CLI to search, install and develop MCP servers and skills from the Smithery registry."),
 
     # ===== Vet & secure =====
     "NVIDIA/SkillSpector": ("Vet & secure",

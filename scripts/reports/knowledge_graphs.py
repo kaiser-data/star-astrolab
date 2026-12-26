@@ -38,7 +38,7 @@ CATALOG = "Data catalog & lineage"
 TAXONOMY = {
     # Code knowledge graphs: give coding agents a map of the repo
     "Graphify-Labs/graphify": (CODE, "Turns a codebase plus its docs, SQL schemas, configs and PDFs into a queryable knowledge graph; AST extraction is free, semantic edges use an LLM. This project's own code graph is built with it."),
-    "Egonex-AI/Understand-Anything": (CODE, "Turns code into an interactive knowledge graph you can explore and learn from — 'graphs that teach'."),
+    "KnowifyLab/Understand-Anything": (CODE, "Turns code into an interactive knowledge graph you can explore and learn from — 'graphs that teach'."),
     "colbymchenry/codegraph": (CODE, "Pre-indexed code graph that auto-syncs on changes, served to Claude Code, Codex, Gemini and Cursor."),
     "DeusData/codebase-memory-mcp": (CODE, "Local code intelligence over MCP: code, docs and infrastructure in one persistent graph."),
     "tirth8205/code-review-graph": (CODE, "Local-first code graph for MCP and CLI, built to give review agents the blast radius of a change."),
@@ -111,7 +111,7 @@ TASK_RANKINGS = [
       ("potpie-ai/potpie", "plans changes over the graph")],
      "Callers and dependents from a graph are cheaper and more complete than an agent's guesses."),
     ("Onboard yourself onto unfamiliar code",
-     [("Egonex-AI/Understand-Anything", "interactive, teaching-first graph"),
+     [("KnowifyLab/Understand-Anything", "interactive, teaching-first graph"),
       ("Graphify-Labs/graphify", "community report + wiki"),
       ("vitali87/code-graph-rag", "ask questions over the monorepo")],
      "A visual map plus Q&A beats reading files in directory order."),

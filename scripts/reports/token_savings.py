@@ -64,7 +64,7 @@ TAXONOMY = {
     # ===== Retrieval, RAG & documents =====
     "bytebase/dbhub": ("Retrieval, RAG & documents", "Token-efficient DB access", "qualitative",
         "Zero-dependency, token-efficient database MCP server (Postgres/MySQL/SQL Server/…) — keeps query results lean."),
-    "iternal-technologies-partners/blockify-agentic-data-optimization": ("Retrieval, RAG & documents", "Data optimization (RAG)", "qualitative",
+    "iternal-technologies-community/blockify-agentic-data-optimization": ("Retrieval, RAG & documents", "Data optimization (RAG)", "qualitative",
         "Replaces naive chunking with dense 'blocks' so retrieved context is smaller; declining/low health."),
     "deepseek-ai/DeepSeek-OCR": ("Retrieval, RAG & documents", "Optical context compression", "research",
         "'Contexts Optical Compression' — renders document context to images to fit more in window; low health & stale."),

@@ -27,8 +27,8 @@ import os
 from datetime import datetime, timezone
 
 from lib import (
-    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
-    index_maps, write_meta, md_cell)
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, md_cell)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -52,6 +52,15 @@ META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
 EVIDENCE_DATE = "2026-08-23"
 
 # ---- Curated taxonomy (repos that ARE in the stars) --------------------------
+RETIRED = {
+    "dagger/container-use": (
+        "Terminal hardening",
+        "Archived upstream 2026-12-17; the maintainers say they are focusing on Dagger itself. "
+        "Containerized dev environments for running multiple agents.",
+        "2026-12-14",
+    ),
+}
+
 TAXONOMY = {
     # The emulator itself
     "gnachman/iTerm2": ("Emulator", "The long-standing macOS emulator — and the one Claude Code integrates with by name: `claude --worktree --tmux` uses iTerm2 native panes when available. Objective-C, single-maintainer, macOS only."),
@@ -64,7 +73,6 @@ TAXONOMY = {
 
     # Hardening the shell the agent drives
     "sheeki03/tirith": ("Terminal hardening", "Terminal security for devs and agents — intercepts homograph URLs, pipe-to-shell, ANSI injection, and exfiltration before execution."),
-    "dagger/container-use": ("Terminal hardening", "Containerized dev environments so parallel agents can't collide — the isolation half of running fleets safely."),
 
     # Shell, process and config layer around the agent
     "x-cmd/x-cmd": ("Shell & history", "'Shell superpowers for AI agents' — POSIX-portable command toolkit agents can call without installing a language runtime."),
@@ -300,8 +308,7 @@ TASK_RANKINGS = [
      "Multiple 2026 comparisons converge: past four agents the binding constraint is knowing which one needs you, not render speed."),
     ("Keeping many sessions from corrupting each other",
      [("git worktree per agent", "`claude -w` / `--worktree`, built into the CLI — verified against the installed binary"),
-      ("claude --worktree --tmux", "each session in its own tmux environment — iTerm2 native panes when available, `--tmux=classic` otherwise"),
-      ("container-use", "in your stars — full container isolation when worktrees aren't enough")],
+      ("claude --worktree --tmux", "each session in its own tmux environment — iTerm2 native panes when available, `--tmux=classic` otherwise")],
      "Running several agents in panes against one working directory is fragile: two sessions editing the same file conflict or overwrite. Worktrees give each session its own filesystem scope at near-zero cost."),
     ("Agents on a remote box, or over flaky SSH",
      [("tmux", "detach/reattach is non-negotiable and nothing beats it"),
@@ -330,7 +337,6 @@ TASK_RANKINGS = [
      "Ghostty and cmux both score zero on native graphics protocols in the agent-aware terminal scorecards."),
     ("Letting an autonomous agent drive the shell",
      [("tirith", "in your stars — intercepts pipe-to-shell, ANSI injection, homograph URLs"),
-      ("container-use", "in your stars — container isolation per agent, though declining upstream"),
       ("Alacritty or Ghostty + tmux", "small, boring, auditable surface")],
      "Terminal-layer attacks (ANSI injection, homograph URLs, malicious skill configs) are the agent-specific threat model; `tirith` is the only tool in your stars aimed at it."),
     ("Auditing what an agent actually ran",
@@ -511,8 +517,9 @@ A("2. **One git worktree per agent** — each session gets its own filesystem sc
   "branch, at near-zero cost. `claude -w` / `--worktree` creates it, and `--tmux` puts "
   "each session in its own tmux environment (iTerm2 native panes where available). "
   "**This is the right default past two agents.**")
-A("3. **One container per agent** — `container-use` (in your stars, though declining) "
-  "when agents install packages or run services that would collide on ports.")
+A("3. **One container per agent** — when agents install packages or run services that "
+  "would collide on ports. `container-use`, which covered this from your stars, was "
+  "archived upstream in December 2026.")
 A("4. **One machine per agent** — remote boxes, supervised over tmux + mosh. Only when "
   "the work is genuinely heavy.")
 A("")
@@ -637,8 +644,9 @@ A("")
 A("| Scenario | 🥇 First pick | 🥈 Second | 🥉 Third | Evidence / note |")
 A("|---|---|---|---|---|")
 for task, picks, ev in TASK_RANKINGS:
-    cells = " | ".join(f"**{cell(p)}** — {cell(note)}" for p, note in picks)
-    A(f"| {cell(task)} | {cells} | {cell(ev)} |")
+    cells = [f"**{cell(p)}** — {cell(note)}" for p, note in picks]
+    cells += ["—"] * (3 - len(cells))
+    A(f"| {cell(task)} | {' | '.join(cells)} | {cell(ev)} |")
 A("")
 
 # --- Graph analysis
@@ -728,10 +736,6 @@ def _weak(n):
 if _weak("ghostty-org/ghostling"):
     A(f"- **`ghostty-org/ghostling`** ({_facts('ghostty-org/ghostling')}) is a libghostty "
       "demo, not a terminal to depend on. The project you want starred is `ghostty-org/ghostty`.")
-if _weak("dagger/container-use"):
-    A(f"- **`dagger/container-use`** ({_facts('dagger/container-use')}) is losing momentum "
-      "despite being the isolation story for parallel agents — there is no maintained "
-      "replacement in your stars.")
 _solo = [n for n in ("gnachman/iTerm2", "tmux/tmux") if n in by_name and by_name[n].get("bus_factor") == 1]
 if _solo:
     A("- " + " and ".join(f"**`{n}`** ({_facts(n)})" for n in _solo)
@@ -864,6 +868,8 @@ A("- **`cmux` is very young** (created 2026-01-28; 1,751 open issues and 2,668 o
   "It is the top recommendation for the parallel-agent case on merit, not on "
   "stability — weigh that if you'd rather not be an early adopter.")
 A("")
+for _line in retired_rows(RETIRED, by_name):
+    A(_line)
 A(f"<sub>In-dataset tools: {len(present)} · Missing tools catalogued: {len(MISSING)} · "
   f"Snapshot: {gen}</sub>")
 

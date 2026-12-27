@@ -29,7 +29,11 @@ jobs:
     outputs:
       drift: ${{ steps.reports.outputs.drift }}
     steps:
+      # Full history: build_index.py reads each guide's first-published date from
+      # git log. With the default depth of 1, every guide gets the same date.
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v5
         with:

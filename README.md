@@ -215,8 +215,8 @@ Browser (React + Three.js)
   → loads graph.json and renders immediately (zero graph math in the browser)
 
 Vercel Function /api/ask
-  → loads graph-context.json, calls any OpenAI-compatible endpoint,
-    behind a daily/weekly spend cap kept in Upstash Redis
+  → loads graph-context.json, asks free models first and one paid model last,
+    that one behind a daily/weekly spend cap kept in Upstash Redis
 ```
 
 Snapshots in `data/snapshots/` (one per vintage) power the ▲/▼ star-trend deltas
@@ -285,17 +285,29 @@ HTML page (CSS and chart SVGs embedded, works offline).
 
 ## Ask AI setup
 
-Provider-agnostic: the Vercel Function (`api/ask.mjs`) talks to any
-**OpenAI-compatible** chat-completions endpoint. The live site runs Nebius Token
-Factory with `Qwen/Qwen3-235B-A22B-Instruct-2507`.
+Free models answer first. If one is rate limited, gone, silent or has nothing to
+say, the next one takes over; the paid model is the last resort. The list lives in
+`scripts/lib/llm-providers.mjs`. Test with `npm run test:ask` (no keys, no network).
 
-| Var            | Required | Default                                      |
-|----------------|----------|----------------------------------------------|
-| `LLM_API_KEY`  | yes      | —                                            |
-| `LLM_BASE_URL` | no       | `https://api.z.ai/api/coding/paas/v4`        |
-| `LLM_MODEL`    | no       | `glm-4.6`                                    |
+Before a model is called, `scripts/lib/ask-facts.mjs` looks up matching guide rankings,
+projects and lists in Astrolab's own data. The model is told to answer from those
+facts only. The example questions marked ✦ are stored in `public/data/questions.json`;
+refresh them with `node scripts/precompute-questions.mjs`.
 
-**Spend cap.** Every request reserves its estimated cost against a daily and a
+| Var                  | Default                                                              | Notes |
+|----------------------|----------------------------------------------------------------------|-------|
+| `GROQ_API_KEY`       | —                                                                    | free tier; use an organisation without a payment method, because these calls bypass the spend cap |
+| `GROQ_MODELS`        | `openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b`            | best first |
+| `OPENROUTER_API_KEY` | —                                                                    | free models; sent with `data_collection: "deny"` |
+| `OPENROUTER_MODELS`  | `nvidia/nemotron-3-ultra-550b-a55b:free,z-ai/glm-5.3:free`           | ids without `:free` are ignored |
+| `LLM_API_KEY`        | —                                                                    | the paid model, any **OpenAI-compatible** endpoint |
+| `LLM_BASE_URL`       | `https://api.z.ai/api/coding/paas/v4`                                | |
+| `LLM_MODEL`          | `glm-4.6`                                                            | |
+
+One key is enough. Free tiers change often: check the provider's current limits and
+terms before relying on one.
+
+**Spend cap** (paid model only). Every request reserves its estimated cost against a daily and a
 weekly budget held in Redis, so the cap holds across serverless instances. With a
 cap set but no reachable store, requests are refused (fails closed).
 
@@ -328,8 +340,8 @@ names still work as fallbacks.
 
 </details>
 
-Without `LLM_API_KEY` the tab shows a configuration notice; everything else works
-normally. Quota and billing errors are surfaced as a friendly notice, not a stack trace.
+Without any of the three keys the tab shows a configuration notice; everything else
+works normally. Quota and billing errors are surfaced as a friendly notice, not a stack trace.
 
 ---
 

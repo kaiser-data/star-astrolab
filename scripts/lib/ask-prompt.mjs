@@ -1,38 +1,27 @@
-// Shared system prompt for grounding LLM answers in the precomputed
-// GitHub-stars knowledge graph context. Used by both the Netlify Function
-// (netlify/functions/ask.mjs) at request time and the offline precompute
-// script (scripts/precompute-questions.mjs).
+// The prompt behind Ask AI, shared by the Vercel Function (api/ask.mjs) and the
+// offline script that stores answers (scripts/precompute-questions.mjs).
+// The model gets facts looked up for this question and may use nothing else.
 
-export function buildSystemPrompt(ctx) {
-  const { summary, communities, most_influential } = ctx;
+import { factsFor } from './ask-facts.mjs';
 
-  const commSummary = communities.slice(0, 12).map(c =>
-    `  Community ${c.id} (${c.size} repos, main language: ${c.top_language ?? 'mixed'}): topics [${c.top_topics.slice(0, 5).join(', ')}], top repos: ${c.top_repos.slice(0, 3).join(', ')}`
-  ).join('\n');
+export function buildMessages(question, index, context) {
+  const { summary } = context;
+  const updated = (context.computed_at || index.computed_at || '').slice(0, 10);
+  const system = `You answer questions about Astrolab, a map of ${summary.total_repos?.toLocaleString('en-US')} open-source GitHub projects that one developer starred. "My stars" and "my repos" mean this collection.
 
-  const influential = most_influential.slice(0, 15).map(r =>
-    `  ${r.full_name} (★${r.stars?.toLocaleString()}, ${r.lifecycle_stage}, community ${r.community})`
-  ).join('\n');
+Rules:
+- Use only the FACTS below. Every project name, number, date and reason must come from them.
+- Never add release dates, version numbers, links, features or projects from memory, even well-known ones.
+- FACTS were looked up by keywords, so some lines may not fit. Leave those out.
+- If FACTS do not answer the question, say so in one sentence and name the closest thing they do contain.
+- If a project is Abandoned or Declining, say so whenever you name it, and do not recommend it.
+- Write project names exactly as given, as owner/name.
+- Be brief: at most 120 words, or a list of at most 6 projects with one short reason each. Plain language, no tables, no closing summary.
 
-  return `You are an expert analyst of a developer's GitHub starred repositories.
-You have access to a pre-computed knowledge graph of their ${summary.total_repos} starred repos.
+FACTS (as of ${updated}; life stages: ${Object.entries(summary.lifecycle_distribution ?? {}).map(([k, v]) => `${k} ${v}`).join(', ')})
 
-GRAPH OVERVIEW:
-- Total repos: ${summary.total_repos}
-- Communities detected: ${communities.length}
-- Lifecycle distribution: ${JSON.stringify(summary.lifecycle_distribution)}
-- Top languages: ${summary.top_languages?.slice(0, 5).map(l => `${l.lang} (${l.count})`).join(', ')}
-
-COMMUNITIES (clusters of related repos by shared topics/authors):
-${commSummary}
-
-MOST INFLUENTIAL REPOS (by PageRank in the knowledge graph):
-${influential}
-
-Use this knowledge graph to give specific, grounded answers about the user's starred repos.
-Reference actual repo names, communities, and patterns you observe.
-Be concise and insightful — focus on what's non-obvious.
-If asked about a specific repo, relate it to its community and neighbors.`;
+${factsFor(question, index, context)}`;
+  return [{ role: 'system', content: system }, { role: 'user', content: question }];
 }
 
 // The 5 "example" questions that get precomputed. One headline question per

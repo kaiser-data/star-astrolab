@@ -114,7 +114,7 @@ ADJACENT = [
     ("gsd-build/gsd-2", "archived upstream (2026-10) — spec-driven control is still covered by `github/spec-kit`"),
     ("langchain-ai/langgraph", "agent *framework* (graphs, not harnesses) — see the agent-orchestration report"),
     ("crewAIInc/crewAI", "role-playing agent framework — agent-orchestration report"),
-    ("microsoft/autogen", "multi-agent conversation framework — agent-orchestration report"),
+    ("microsoft/autogen", "archived upstream (2026-11) — multi-agent conversation framework, see the agent-orchestration report"),
     ("eigent-ai/eigent", "cowork desktop product — agent-orchestration report"),
     ("getpaseo/paseo", "desktop/mobile agent orchestrator — agent-orchestration report"),
     ("wshobson/agents", "multi-harness plugin *marketplace* — content for harnesses, not a harness"),

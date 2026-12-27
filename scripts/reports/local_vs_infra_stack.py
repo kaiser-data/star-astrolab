@@ -135,7 +135,7 @@ ADJACENT = [
     ("comet-ml/opik", "eval/observability — see the *LLM-evaluation* report"),
     ("confident-ai/deepeval", "eval framework — see the *LLM-evaluation* report"),
     ("langchain-ai/langchain", "broad agent toolkit — see the *agent-orchestration* report"),
-    ("microsoft/autogen", "multi-agent framework — see the *agent-orchestration* report"),
+    ("microsoft/autogen", "multi-agent framework, archived upstream (2026-11) — see the *agent-orchestration* report"),
 ]
 
 # Two reference stacks (layer -> recommended pick)

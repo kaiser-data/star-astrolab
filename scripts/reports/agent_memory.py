@@ -396,7 +396,7 @@ A("- **`graphiti` is the only tool here with a serious temporal model** (bi-temp
   "treats time as a sortable field. If your hackathon thesis is temporal, that is the prior "
   "art to read.")
 A("- The connector tier and the memory tier barely overlap. Tools that *reach* Slack "
-  "(`onyx`, `airweave`) do not build memory; tools that *are* memory (`mem0`, `cognee`) "
+  "(`onyx`, and `airweave` until it was archived) do not build memory; tools that *are* memory (`mem0`, `cognee`) "
   "treat Slack as one undifferentiated text source. **The gap between them is where the "
   "chat primitives get dropped.**")
 A("- The matrix below tests the hypothesis that tools consume little beyond text, author and "
@@ -417,7 +417,7 @@ A("")
 A("| Stage | What happens | Tools in your stars |")
 A("|---|---|---|")
 A("| **Capture** | Get the conversation out of the platform | "
-  "`onyx`, `airweave`, `nanoclaw`, `eliza`, `cyrus`, `meetily`, `vexa`, `screenpipe` |")
+  "`onyx`, `nanoclaw`, `eliza`, `cyrus`, `meetily`, `vexa`, `screenpipe` |")
 A("| **Extraction** | Text → entities, relationships, atomic facts | "
   "`graphrag`, `LightRAG`, `GraphRAG-SDK`, `cocoindex`, `open-ontologies` |")
 A("| **Structure** | Facts → a graph with types, time and provenance | "
@@ -515,10 +515,10 @@ A(f"- **Confirmed on the right.** Across the other {len(rest_keys)} primitives �
   f"({density:.0%})**, with {rest_partial} partial. The right-hand side of this matrix is "
   f"mostly empty, exactly as predicted.")
 A("- **Correction 1 — you underrated the connector tier.** `thr` (thread structure) and `acl` "
-  "(permissions) are genuinely well covered by `onyx` and `airweave`. Slack's reply graph is "
+  "(permissions) are genuinely well covered by `onyx` and `airweave` (now archived). Slack's reply graph is "
   "not unexploited territory; its *social* metadata is.")
 A("- **Correction 2 — one tool does carry reaction timing, and you should know about it.** "
-  "`airweave`'s Microsoft Teams entity stores raw `chatMessageReaction` dicts, and Microsoft "
+  "The Microsoft Teams entity in `airweave` (archived upstream in August 2026) stores raw `chatMessageReaction` dicts, and Microsoft "
   "Graph includes `createdDateTime` and `user` on every reaction. So reaction identity and "
   "timing *are* being transported today — on Teams, as an opaque payload, by a tool that "
   "never reads them. Nobody **reasons** over reaction ordering anywhere in this set.")
@@ -568,7 +568,7 @@ UNBUILT = [
      "aggregates it into a directed person→person graph. It is a `GROUP BY` away.",
      "Build the reply graph from data you already ingest, run PageRank per channel, and use "
      "'who does this person actually talk to' as a retrieval prior."),
-    ("rx-who", "**Reaction identity**", "◐ — `airweave` transports it for Teams only",
+    ("rx-who", "**Reaction identity**", "◐ — `airweave` (archived) transports it for Teams only",
      "**Overlooked.** Slack gives you `users[]` for free in the same payload as the message. "
      "Beever Atlas requests `reactions:read`, then discards identity at the adapter boundary "
      "by typing reactions as `{name, count}`.",
@@ -590,7 +590,7 @@ UNBUILT = [
      "does. Signals urgency, escalation, and informal authority.",
      "Compute reply latency per thread; flag the threads where latency collapsed as candidate "
      "incidents, and use it to rank decision-bearing conversations."),
-    ("rx-when", "**Reaction ordering & timing**", "◐ — `airweave` transports it for Teams only",
+    ("rx-when", "**Reaction ordering & timing**", "◐ — `airweave` (archived) transports it for Teams only",
      "**Technically hard on Slack, and that is the whole story.** Not overlooked: structurally "
      "unavailable. History gives no per-reaction timestamps, so only a live `reaction_added` "
      "subscription can capture it. Every batch-first architecture in this category is "
@@ -832,10 +832,9 @@ A("| Wanting recall with minimum ceremony | **`mem0`** | "
   "Message list in, facts out. Shallow, fast, and it will not model your reply graph. |")
 A("| Needing ACL-correct retrieval over Slack | **`onyx`** | "
   "Genuine Slack permission sync. The only tool here that treats access control as real. |")
-A("| Needing typed per-source entity schemas | **`airweave`**, with a caveat | "
-  "Its entity definitions are the best documentation of what each SaaS API actually exposes — "
-  "but it is the slowest-moving tool in this report (67 days since last push, 6 commits in 90 "
-  "days, 2 authors). Read its schemas; do not depend on it. |")
+A("| Needing typed per-source entity schemas | **nothing maintained here** | "
+  "`airweave` covered this until it was archived upstream in August 2026. Its entity "
+  "definitions are still worth reading for what each SaaS API exposes; do not depend on it. |")
 A("| Capturing conversation off-platform | **`meetily`** or **`vexa`** | "
   "Local-first vs API-first respectively; both give speaker identity, which chat rarely does better. |")
 A("| Evaluating whether memory improved | **nothing here is sufficient** | "

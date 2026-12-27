@@ -19,14 +19,23 @@ import os
 from datetime import datetime, timezone
 
 from lib import (
-    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, load_data,
-    index_maps, write_meta, warn_missing)
+    fmt_stars, fmt_int, days_to_human, activity_label, make_node_for, retired_rows,
+    load_data, index_maps, write_meta, warn_missing)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SLUG = "data-anonymization"
 TITLE = "Pseudonymizing & Anonymizing Data — How-To, Landscape & Task Rankings"
 OUT = os.path.join(ROOT, f"reports/{SLUG}.md")
 META_OUT = os.path.join(ROOT, f"reports/{SLUG}.meta.json")
+
+# ---- Retired from the scored set (archived upstream) -------------------------
+RETIRED = {
+    "ORB-HD/deface": (
+        "Images, video & documents",
+        "Archived upstream 2026-12-22; last in the dataset 2026-12-21 (1,659★), last push October 2024. CLI that detects and blurs faces in images and video.",
+        "2026-12-21",
+    ),
+}
 
 # ---- Curated taxonomy --------------------------------------------------------
 TAXONOMY = {
@@ -61,7 +70,6 @@ TAXONOMY = {
     "mostly-ai/mostlyai": ("Synthetic data", "MOSTLY AI's open SDK: tabular synthetic data with built-in privacy safeguards and fidelity reports; runs locally."),
 
     # Images, video & documents
-    "ORB-HD/deface": ("Images, video & documents", "CLI that detects and blurs faces in images and video. Simple, offline, good default."),
     "pydicom/deid": ("Images, video & documents", "Rule-based de-identification of DICOM headers (and pixel-region cleaning) for medical imaging."),
     "JoshData/pdf-redactor": ("Images, video & documents", "Regex redaction of a PDF's text layer: removes the text itself, not just a black box drawn over it."),
 
@@ -132,9 +140,9 @@ TASK_RANKINGS = [
       ("sdv-dev/SDV", "multi-table, relational")],
      "Synthetic data is not anonymous by default: check for copied rows and outliers."),
     ("Faces and people in images or video",
-     [("ORB-HD/deface", "detect-and-blur in one command"),
-      ("data-privacy-stack/presidio", "image redactor covers text inside images")],
-     "Strip EXIF/GPS metadata too; it identifies people as surely as a face."),
+     [],  # no pick left; presidio's image redactor handles text, not faces
+     "No pick left: `deface` was archived upstream in December 2026, and nothing else in these stars "
+     "blurs faces (`presidio` only redacts text inside images). Strip EXIF/GPS metadata too; it identifies people as surely as a face."),
     ("Medical data (PHI, DICOM)",
      [("pydicom/deid", "DICOM header rules + pixel cleaning"),
       ("data-privacy-stack/presidio", "DicomImageRedactorEngine for burned-in text"),
@@ -437,8 +445,9 @@ for n in sorted(present, key=lambda x: -(by_name[x].get("health_score") or 0)):
         rel=r.get("releases_total", "—")))
 A("")
 A("Watch items: `neosync` is archived (see Adjacent), which leaves `greenmask` as the "
-  "only maintained database masker here. `deface` and `pdf-redactor` are small and stable; pin "
-  "versions. `better-privacy` is young with a single maintainer: read the code before "
+  "only maintained database masker here. `deface`, the only face blurrer here, was archived "
+  "upstream in December 2026 (see *Retired from the scored set*). `pdf-redactor` is small and "
+  "stable; pin the version. `better-privacy` is young with a single maintainer: read the code before "
   "you trust it with production prompts. `privacy-filter` is a model release, so "
   "the repo will move slowly even while the model is fine.")
 A("")
@@ -454,7 +463,8 @@ A("- **Dev/staging databases:** `greenmask`.")
 A("- **Data releases:** `arx` for microdata, `opendp` or `google/differential-privacy` "
   "for statistics, `SDV`/`mostlyai` when a synthetic copy is acceptable.")
 A("- **Model training:** `opacus`; federated with `flower` when data cannot be pooled.")
-A("- **Media:** `deface` for faces, `pydicom/deid` for DICOM, `pdf-redactor` for PDFs.")
+A("- **Media:** `pydicom/deid` for DICOM, `pdf-redactor` for PDFs. For faces there is no "
+  "maintained tool in these stars since `deface` was archived upstream in December 2026.")
 A("")
 
 # --- Adjacent
@@ -487,6 +497,8 @@ A("- **Task rankings** are judgement calls from each project's documentation as 
 A("- **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and "
   "may lag GitHub's current state.")
 A("")
+for _line in retired_rows(RETIRED, by_name):
+    A(_line)
 A(f"<sub>Tools covered: {len(present)} · Snapshot: {gen}</sub>")
 
 with open(OUT, "w") as f:

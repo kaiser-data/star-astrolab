@@ -83,7 +83,6 @@ ADJACENT = [
     ("vllm-project/vllm", "the serving standard for *finished* models — covered in the local-vs-infra-stack report"),
     ("ollama/ollama", "local inference runtime, not a trainer — see local-vs-infra-stack"),
     ("flyteorg/flyte", "general ML/data orchestration — schedules training, doesn't implement it"),
-    ("beam-cloud/beta9", "serverless GPU substrate *where* you train, not *how*"),
     ("zai-org/GLM-V", "open model weights trained with scalable RL — a result of this stack, not a tool in it"),
     ("openai/CLIP", "landmark pretraining research, effectively frozen — read it, don't build on the repo"),
     ("NVIDIA/physicsnemo", "training framework for physics/simulation models, out of LLM post-training scope"),

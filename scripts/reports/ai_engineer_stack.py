@@ -146,7 +146,7 @@ ADJACENT = [
     ("Comfy-Org/ComfyUI", "image/diffusion tooling — a different (creative) AI discipline, out of scope here"),
     ("PaddlePaddle/PaddleOCR", "OCR engine — a data-ingestion building block, folded into 'Data & ingestion'"),
     ("n8n-io/n8n", "workflow automation — orchestrates agents but isn't core AI-eng tooling (see agent-orchestration report)"),
-    ("microsoft/autogen", "multi-agent framework — slipping in activity; crewAI/langgraph lead the must-have slot now"),
+    ("microsoft/autogen", "multi-agent framework — archived upstream (2026-11); crewAI/langgraph lead the must-have slot now"),
     ("nomic-ai/gpt4all", "local-LLM app — superseded for most by ollama; kept off the must-have list"),
 ]
 

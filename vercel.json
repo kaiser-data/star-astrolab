@@ -7,7 +7,7 @@
   "trailingSlash": false,
   "functions": {
     "api/ask.mjs": {
-      "includeFiles": "public/data/graph-context.json",
+      "includeFiles": "public/data/{agent-index,graph-context}.json",
       "maxDuration": 60
     },
     "api/mcp.mjs": {

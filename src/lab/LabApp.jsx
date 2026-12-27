@@ -50,8 +50,12 @@ const TABS = [
   { key: 'ask', label: 'Ask AI', hint: 'Ask a question in your own words; the answer comes from this map.' },
 ];
 
+// Nothing is broken for good: a limit is used up or the free models are busy.
+const PAUSED_CODES = ['budget', 'budget_store', 'busy'];
+
 function AskView() {
   const { stats } = useGraph();
+  const boxRef = useRef(null);
   const [q, setQ] = useState('');
   const [loading, setLoading] = useState(false);
   const [answer, setAnswer] = useState('');
@@ -130,6 +134,8 @@ function AskView() {
 
   // Show a precomputed answer instantly if we have one; otherwise hit /api/ask.
   function askMaybeCached(question) {
+    // A suggestion may sit far below; bring the question and its answer into view.
+    boxRef.current?.scrollIntoView({ block: 'start' });
     const hit = cache?.get(question);
     if (hit) {
       setAnswer(hit.answer);
@@ -224,12 +230,13 @@ function AskView() {
       <h2 className="text-xl font-bold text-white mb-1">Ask about your stars</h2>
       <p className="text-gray-400 text-sm mb-5">Questions are answered using the knowledge graph of your {stats?.nodeCount ?? '…'} starred repos — communities, PageRank, lifecycle, connections.</p>
 
-      <div className="flex gap-2 mb-4">
+      <div ref={boxRef} className="flex gap-2 mb-2 scroll-mt-32">
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
           onKeyDown={(e) => e.key === 'Enter' && q.trim() && askMaybeCached(q)}
           placeholder="Ask anything about your starred repos…"
+          maxLength={2000}
           className="flex-1 px-4 py-2.5 bg-gray-800 border border-gray-600 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-blue-500"
         />
         <button
@@ -238,31 +245,10 @@ function AskView() {
           className="px-5 py-2.5 bg-white hover:bg-gray-200 disabled:bg-gray-700 disabled:text-gray-500 disabled:cursor-not-allowed rounded-md font-medium text-black transition-colors"
         >{loading ? '…' : 'Ask'}</button>
       </div>
+      <p className="text-xs text-gray-400 mb-5">Your question goes to an outside AI service, so please leave out anything private.</p>
 
-      <div className="space-y-3 mb-6">
-        {SUGGESTION_GROUPS.map((group) => (
-          <div key={group.label}>
-            <div className="text-[11px] uppercase tracking-wider text-gray-500 mb-1.5">{group.label}</div>
-            <div className="flex flex-wrap gap-2">
-              {group.items.map((s) => {
-                const isCached = cache?.has(s);
-                return (
-                  <button key={s} onClick={() => { setQ(s); askMaybeCached(s); }}
-                    title={isCached ? 'Instant answer — precomputed' : undefined}
-                    className={`px-3 py-1.5 border rounded-full text-xs transition-colors ${
-                      isCached
-                        ? 'bg-blue-900/30 hover:bg-blue-900/50 border-blue-700/60 text-blue-200'
-                        : 'bg-gray-800 hover:bg-gray-700 border-gray-700 text-gray-300'
-                    }`}>
-                    {isCached && <span className="mr-1 text-blue-400">✦</span>}{s}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        ))}
-      </div>
-
+      {/* The answer comes right under the question, above the suggestions, so it is in view on a phone. */}
+      <div className="mb-6 empty:hidden">
       {error && errorCode === 'billing' && (
         <div className="bg-amber-900/30 border border-amber-600/60 rounded-lg p-4 text-amber-200 text-sm">
           <div className="font-semibold mb-1">{meta?.provider ?? 'LLM provider'} reports a billing or quota issue</div>
@@ -273,16 +259,16 @@ function AskView() {
       {error && errorCode === 'no_key' && (
         <div className="bg-amber-900/30 border border-amber-600/60 rounded-lg p-4 text-amber-200 text-sm">
           <div className="font-semibold mb-1">Ask AI is not configured</div>
-          <p>Set <code className="bg-amber-950/60 px-1.5 py-0.5 rounded">LLM_API_KEY</code> in your environment (and optionally <code className="bg-amber-950/60 px-1.5 py-0.5 rounded">LLM_BASE_URL</code> / <code className="bg-amber-950/60 px-1.5 py-0.5 rounded">LLM_MODEL</code>) to enable this tab.</p>
+          <p>Set <code className="bg-amber-950/60 px-1.5 py-0.5 rounded">GROQ_API_KEY</code>, <code className="bg-amber-950/60 px-1.5 py-0.5 rounded">OPENROUTER_API_KEY</code> or <code className="bg-amber-950/60 px-1.5 py-0.5 rounded">LLM_API_KEY</code> in your environment to enable this tab.</p>
         </div>
       )}
-      {error && errorCode === 'budget' && (
+      {error && PAUSED_CODES.includes(errorCode) && (
         <div className="bg-gray-900 border border-gray-700 rounded-lg p-4 text-gray-300 text-sm">
           <div className="font-semibold text-white mb-1">Ask AI is paused for now</div>
-          <p>{error} The cached questions above still answer instantly.</p>
+          <p>{errorCode === 'budget_store' ? 'Please try again later.' : error} The questions marked ✦ below still answer instantly.</p>
         </div>
       )}
-      {error && !['billing', 'no_key', 'budget'].includes(errorCode) && (
+      {error && !['billing', 'no_key', ...PAUSED_CODES].includes(errorCode) && (
         <div className="bg-red-900/30 border border-red-700 rounded-lg p-4 text-red-300 text-sm">{error}</div>
       )}
       {loading && !answer && !error && (
@@ -315,6 +301,31 @@ function AskView() {
           )}
         </div>
       )}
+      </div>
+
+      <div className="space-y-3 mb-6">
+        {SUGGESTION_GROUPS.map((group) => (
+          <div key={group.label}>
+            <div className="text-[11px] uppercase tracking-wider text-gray-500 mb-1.5">{group.label}</div>
+            <div className="flex flex-wrap gap-2">
+              {group.items.map((s) => {
+                const isCached = cache?.has(s);
+                return (
+                  <button key={s} onClick={() => { setQ(s); askMaybeCached(s); }}
+                    title={isCached ? 'Instant answer — precomputed' : undefined}
+                    className={`px-3 py-1.5 border rounded-full text-xs transition-colors ${
+                      isCached
+                        ? 'bg-blue-900/30 hover:bg-blue-900/50 border-blue-700/60 text-blue-200'
+                        : 'bg-gray-800 hover:bg-gray-700 border-gray-700 text-gray-300'
+                    }`}>
+                    {isCached && <span className="mr-1 text-blue-400">✦</span>}{s}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }

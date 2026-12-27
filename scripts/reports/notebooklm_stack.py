@@ -220,7 +220,7 @@ PAYABLE_STACKS = [
       ("STT", "`faster-whisper` (self-host, $0)"),
       ("TTS (2-host)", "`chatterbox` / Kokoro / Coqui `XTTS` (self-host, $0)"),
       ("GPU", "Beam or Modal serverless ($30/mo free credits; A100 ~$1.30–2.80/hr)"),
-      ("OSS glue", "`Dot` · `LEANN` (tiny index) · `supertonic` · `faster-whisper`")]),
+      ("OSS glue", "`Dot` · `LEANN` (tiny index) · `faster-whisper`")]),
 ]
 
 # ---- Load --------------------------------------------------------------------
@@ -277,7 +277,7 @@ A("- The signature NotebookLM feature — the two-host **Audio Overview** — is
   "reproducible with open TTS (`chatterbox`, `VoxCPM`) plus an LLM-written dialogue script; "
   "`open-notebook` proves the end-to-end shape already exists in OSS.")
 A("- Your unfair advantages over the real NotebookLM: **fully local/private** operation "
-  "(`LEANN` + `supertonic` + `faster-whisper`), **clickable second-accurate audio citations** "
+  "(`LEANN` + `faster-whisper`), **clickable second-accurate audio citations** "
   "(`whisperX` word timestamps), **interruptible live podcasts** (`pipecat`), and "
   "**ambient source capture** (`screenpipe`).")
 A("- **Cost**: a commercial-ready clone runs **~$15–25/mo + pennies of usage** — "
@@ -296,7 +296,7 @@ A("| **Add sources** (PDF, docs, URLs, YouTube, audio) | parse anything → clea
 A("| **Grounded chat with citations** | retrieval that keeps provenance | "
   "`llama_index`, `LightRAG`, `PageIndex`, `LEANN`, `chonkie`, `lancedb` |")
 A("| **Audio Overview** (podcast) | dialogue script → two distinct voices | "
-  "`chatterbox`, `VoxCPM`, `Qwen3-TTS`, `TTS`, `supertonic` |")
+  "`chatterbox`, `VoxCPM`, `Qwen3-TTS`, `TTS` |")
 A("| **Audio/video sources** | transcribe + timestamp + diarize | "
   "`whisper`, `faster-whisper`, `whisperX` |")
 A("| **Interactive mode** (join the conversation) | realtime duplex voice | "

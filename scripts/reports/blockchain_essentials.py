@@ -217,7 +217,7 @@ P("2. **Toolchain** → `foundry` (Forge for build/test/fuzz; Anvil for a local 
 P("3. **Stand on giants** → `openzeppelin-contracts` (inherit audited standards).")
 P("4. **Make it safe** → `slither` + `echidna` (static analysis + fuzzing) before you ship.")
 P("5. **Build the app** → `viem` + `wagmi` (+ `rainbowkit` for wallet UX).")
-P("6. **Read real DeFi** → `Uniswap/v4-core`, `compound/comet` to see production patterns.")
+P("6. **Read real DeFi** → `Uniswap/v4-core`, `compound-finance/comet` to see production patterns.")
 P("7. **Get the data** → `graph-node` (subgraphs) + `blockscout` (explorer/MCP) to analyze "
   "positions.")
 P("8. **The frontier** → `coinbase/x402` + `ClawRouter` if you're wiring agents to move value.")

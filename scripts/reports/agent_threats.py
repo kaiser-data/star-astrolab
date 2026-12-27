@@ -101,10 +101,10 @@ TAXONOMY = {
 }
 
 # Frameworks the detection repo covers that were deliberately NOT starred
-# (checked via the GitHub API 2026-12-06): both look abandoned.
+# (checked via the GitHub API 2026-12-27): both are archived upstream.
 UNSTARRED_FRAMEWORKS = [
-    ("aliasrobotics/cai", "Cybersecurity AI framework for offence and defence", "no push in 3+ months, custom licence"),
-    ("westonbrown/Cyber-AutoAgent", "autonomous cyber-operations agent", "no push in a year"),
+    ("aliasrobotics/cai", "Cybersecurity AI framework for offence and defence", "archived upstream (2026-08), custom licence"),
+    ("westonbrown/Cyber-AutoAgent", "autonomous cyber-operations agent", "archived upstream (2025-11)"),
 ]
 
 ADJACENT = [
@@ -348,7 +348,7 @@ if not aad_held:
     A("_Note: starred after this data snapshot. It will show up in the tables above "
       "after the next `npm run refresh`._")
     A("")
-A("**Frameworks it covers that were left unstarred on purpose** (checked on GitHub 2026-12-06):")
+A("**Frameworks it covers that were left unstarred on purpose** (checked on GitHub 2026-12-27):")
 A("")
 A("| Framework | What it is | Why not starred |")
 A("|---|---|---|")

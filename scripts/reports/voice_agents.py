@@ -90,7 +90,7 @@ TAXONOMY = {
 
 # Adjacent but deliberately excluded (kept honest in the report)
 ADJACENT = [
-    ("Chainlit/chainlit", "conversational-AI *chat UI* (audio is secondary) — not a voice-pipeline framework"),
+    ("Chainlit/chainlit", "archived upstream (2026-10) — conversational-AI *chat UI* (audio is secondary), not a voice-pipeline framework"),
     ("mastra-ai/mastra", "general TS agent framework with a TTS module — covered by the agent-orchestration report"),
     ("VoltAgent/voltagent", "general TS agent platform that *can* do TTS — not voice-specific"),
     ("Fosowl/agenticSeek", "autonomous local agent with an optional voice front-end — general agent, not a voice stack"),
@@ -178,7 +178,7 @@ A("| **STT — ears** | Audio → text, ideally streaming + timestamps | "
 A("| **LLM / agent — brain** | Decide what to say / which tool to call | "
   "your LLM + agent frameworks (see agent-orchestration report) |")
 A("| **TTS — voice** | Text → natural, low-latency speech | "
-  "`coqui-TTS`, `chatterbox`, `bark`, `VoxCPM`, `Qwen3-TTS`, `supertonic`, `neutts` |")
+  "`coqui-TTS`, `chatterbox`, `bark`, `VoxCPM`, `Qwen3-TTS`, `neutts` |")
 A("| **Voice identity** | Clone / design a specific voice | "
   "`Real-Time-Voice-Cloning`, `voicebox`, `VoiceStudio` |")
 A("| **Collapse the stack** | One speech-native model for all of it | "

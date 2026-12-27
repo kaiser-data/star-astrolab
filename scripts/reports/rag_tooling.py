@@ -169,7 +169,7 @@ A("| **Embed / rerank** | Encode chunks & queries; reorder hits | "
 A("| **Store / index** | Persist vectors/graphs for ANN search | "
   "`qdrant`, `chroma`, `weaviate`, `pgvector`, `zvec`, `faiss`, `FalkorDB` |")
 A("| **Retrieve / generate** | Orchestrate retrieval + LLM answer | "
-  "`ragflow`, `llama_index`, `haystack`, `LightRAG`, `RAG-Anything`, `llmware`, `AdalFlow`, `airweave`, `RAGLight`, `GraphRAG-SDK` |")
+  "`ragflow`, `llama_index`, `haystack`, `LightRAG`, `RAG-Anything`, `llmware`, `AdalFlow`, `RAGLight`, `GraphRAG-SDK` |")
 A("| **Rethink** | Approaches that change the pipeline itself | "
   "`PageIndex` (vectorless), `LEANN` (tiny storage), `claude-context` (code) |")
 A("")

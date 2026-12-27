@@ -363,7 +363,7 @@ if NOTABLY_ABSENT:
 else:
     A("## Coverage")
     A("")
-    A("Your stars now cover the canonical orchestration frameworks (crewAI, AutoGen, "
+    A("Your stars now cover the canonical orchestration frameworks (crewAI, "
       "LangGraph, langflow, semantic-kernel, ADK, agentscope, …) — no major gaps left in "
       "this category.")
     A("")

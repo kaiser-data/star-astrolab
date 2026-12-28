@@ -1,8 +1,8 @@
 # Harness Engineering — Ten Methods That Make an Agent Harness Good
 
-> Derived from **kaiser-data**'s 3,192 starred repos (snapshot `2026-12-21T13:48:02.367Z`), cross-referenced with the repo-similarity graph (3,192 nodes / 10,651 edges, 43 communities). Evidence frozen 2026-10-01.
+> Derived from **kaiser-data**'s 3,472 starred repos (snapshot `2026-12-28T15:12:51.972Z`), cross-referenced with the repo-similarity graph (3,472 nodes / 11,555 edges, 48 communities). Evidence frozen 2026-10-01.
 >
-> Generated 2026-12-21 by `scripts/reports/harness_engineering.py` (regenerate any time — no API cost).
+> Generated 2026-12-28 by `scripts/reports/harness_engineering.py` (regenerate any time — no API cost).
 
 ![Top tools by stars](assets/harness-engineering-top-tools.svg)
 
@@ -11,7 +11,7 @@
 
 ## Executive summary
 
-- The **agent-harnesses** report asks *which* harness approach to pick. This one asks *how to make any harness good* — ten methods, in the order you'd apply them, each backed by published evidence and mapped to **47 repos** in your stars (**2,064,300★**) that implement it.
+- The **agent-harnesses** report asks *which* harness approach to pick. This one asks *how to make any harness good* — ten methods, in the order you'd apply them, each backed by published evidence and mapped to **47 repos** in your stars (**2,084,037★**) that implement it.
 - **The through-line: the harness should do less, and verify more.** The 2026 evidence consistently rewards *subtraction* (fewer tools, shorter instructions, elided context) and *external ground truth* (tests, browsers, hooks), and punishes self-assessment and unenforced prose.
 - **Three highest-leverage moves**, if you do nothing else:
   1. **External verification** — self-grading loops claimed progress 100% of the time while 56% of cycles made none (Park & Choi, 2026).
@@ -47,7 +47,7 @@ Top three from your stars for applying each method. ⚠ marks picks the snapshot
 | **5. External verification** | `playwright-mcp` — agent checks the running app | `ultracite` — fast deterministic lint gate | `open-code-review` — review pass on every diff |
 | **6. State on disk** | `planning-with-files` — plan/progress files out of the box | `spec-kit` — spec as the durable source of truth | `ralph` — fresh-context loop over a PRD _(⚠ declining)_ |
 | **7. Sub-agents for isolation** | `deepagents` — isolation built into the SDK | `awesome-claude-code-subagents` — patterns to copy | `oh-my-claudecode` — delegation inside Claude Code |
-| **8. Guards & sandboxes** | `cc-safety-net` — blocks destructive commands pre-exec | `container-use` — one container per agent | `SkillSpector` — vet skills before loading |
+| **8. Guards & sandboxes** | `cc-safety-net` — blocks destructive commands pre-exec | `SkillSpector` — vet skills before loading | — |
 | **9. Durable runs & approvals** | `open-multi-agent` — durable approvals + run records | `trigger.dev` — retries/resume for long jobs | `plannotator` — human approves the plan |
 | **10. Observe & eval the harness** | `langfuse` — traces + evals, self-hostable | `harbor` — frozen task-set evals | `codeburn` — token/cost per agent, local |
 
@@ -57,53 +57,53 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 | Tool | Method | Lang | License | ★ Stars | Lifecycle | Health | Activity | Last push | Age | Contrib(90d) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | 2. Small instruction budget | Shell | MIT | 341,602 (▲3,742) | Mature | 64 | active | 3d ago | 1.2y | 2 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 2. Small instruction budget | — | — | 242,352 (▲1,153) | Declining | 15 | stale | 8mo ago | 10mo | 0 |
-| [anthropics/skills](https://github.com/anthropics/skills) | 2. Small instruction budget | Python | — | 210,429 (▲2,352) | Mature | 49 | active | 4d ago | 1.2y | 5 |
-| [github/spec-kit](https://github.com/github/spec-kit) | 6. State on disk | Python | MIT | 156,449 (▲890) | Hot | 84 | very active | 4d ago | 1.3y | 35 |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 1. Minimal loop first | TypeScript | MIT | 127,990 (▲839) | Hot | 85 | very active | 0d ago | 1.4y | 7 |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 3. Context engineering | Rust | Apache-2.0 | 90,584 (▲697) | Hot | 80 | very active | 3d ago | 11mo | 8 |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 3. Context engineering | Python | Apache-2.0 | 82,420 (▲335) | Hot | 79 | very active | 0d ago | 11mo | 21 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 6. State on disk | TypeScript | MIT | 77,524 (▲444) | Hot | 83 | very active | 0d ago | 1.4y | 9 |
-| [upstash/context7](https://github.com/upstash/context7) | 4. Lean action space | TypeScript | MIT | 66,774 (▲359) | Hot | 80 | very active | 0d ago | 1.7y | 9 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 5. External verification | Go | Apache-2.0 | 59,745 (▲324) | Hot | 98 | very active | 0d ago | 7mo | 45 |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 4. Lean action space | Rust | Apache-2.0 | 56,628 (▲347) | Hot | 79 | very active | 0d ago | 11mo | 4 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 3. Context engineering | JavaScript | NOASSERTION | 43,551 (▲3,282) | Rising | 80 | very active | 0d ago | 10mo | 2 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 7. Sub-agents for isolation | TypeScript | NOASSERTION | 41,411 (▲55) | Rising | 80 | very active | 0d ago | 11mo | 2 |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 5. External verification | TypeScript | Apache-2.0 | 41,298 (▲269) | Hot | 86 | very active | 0d ago | 1.8y | 8 |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 10. Observe & eval the harness | TypeScript | NOASSERTION | 38,880 (▲278) | Classic | 94 | very active | 0d ago | 3.6y | 14 |
-| [oraios/serena](https://github.com/oraios/serena) | 4. Lean action space | Python | NOASSERTION | 32,422 (▲185) | Hot | 78 | very active | 7d ago | 1.7y | 27 |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 7. Sub-agents for isolation | Python | MIT | 32,140 (▲137) | Hot | 79 | very active | 0d ago | 1.4y | 11 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 8. Guards & sandboxes | Python | Apache-2.0 | 30,216 (▲505) | Hot | 77 | very active | 3d ago | 9mo | 7 |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 6. State on disk | Shell | MIT | 28,707 (▲127) | Hot | 79 | very active | 2d ago | 11mo | 8 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 10. Observe & eval the harness | TypeScript | MIT | 28,686 (▲291) | Classic | 79 | very active | 0d ago | 3.7y | 5 |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 7. Sub-agents for isolation | Shell | MIT | 27,447 (▲179) | Hot | 58 | very active | 8d ago | 1.4y | 14 |
-| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 2. Small instruction budget | TypeScript | MIT | 26,151 (▲131) | Declining | 23 | slowing | 3mo ago | 1.3y | 0 |
-| [snarktank/ralph](https://github.com/snarktank/ralph) | 6. State on disk | TypeScript | MIT | 22,503 (▲29) | Declining | 6 | stale | 10mo ago | 11mo | 0 |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 1. Minimal loop first | Python | MIT | 21,011 (▲30) | Mature | 38 | active | 7d ago | 2.7y | 0 |
-| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 17,666 (▲269) | Rising | 79 | very active | 0d ago | 11mo | 1 |
-| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 16,997 (▲48) | Classic | 93 | very active | 3d ago | 4.1y | 18 |
-| [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | 1. Minimal loop first | JavaScript | MIT | 13,367 (▲37) | Mature | 76 | very active | 4d ago | 1.1y | 2 |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 10. Observe & eval the harness | TypeScript | MIT | 12,158 (▲48) | Hot | 79 | very active | 2d ago | 8mo | 5 |
-| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 6. State on disk | TypeScript | MIT | 11,951 (▲26) | Hot | 68 | very active | 0d ago | 6mo | 5 |
-| [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 1. Minimal loop first | Python | MIT | 10,733 (▲167) | Mature | 69 | very active | 3d ago | 1.5y | 10 |
-| [modem-dev/hunk](https://github.com/modem-dev/hunk) | 5. External verification | TypeScript | MIT | 10,066 (▲36) | Hot | 76 | very active | 3d ago | 9mo | 18 |
-| [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | 10. Observe & eval the harness | Python | Apache-2.0 | 8,279 (▲247) | Hot | 83 | very active | 1d ago | 1.4y | 36 |
-| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 9. Durable runs & approvals | TypeScript | MIT | 7,156 (▲47) | Hot | 80 | very active | 1d ago | 8mo | 14 |
-| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 10. Observe & eval the harness | Python | MIT | 3,597 (▲61) | Classic | 98 | very active | 0d ago | 3.1y | 53 |
-| [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite) | 5. External verification | TypeScript | MIT | 3,410 (▲4) | Classic | 80 | very active | 2d ago | 4.8y | 9 |
-| [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) | 3. Context engineering | Python | NOASSERTION | 3,374 (▲42) | Hot | 80 | very active | 1d ago | 9mo | 5 |
-| [VibiumDev/vibium](https://github.com/VibiumDev/vibium) | 5. External verification | Go | Apache-2.0 | 2,974 (▲3) | Hot | 84 | very active | 3d ago | 1.0y | 6 |
-| [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | 4. Lean action space | Python | NOASSERTION | 2,916 (▲14) | Hot | 80 | very active | 0d ago | 10mo | 3 |
-| [Infisical/agent-vault](https://github.com/Infisical/agent-vault) | 8. Guards & sandboxes | Go | NOASSERTION | 2,654 (▲14) | Mature | 64 | active | 6d ago | 8mo | 4 |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 8. Guards & sandboxes | TypeScript | MIT | 2,268 (▲35) | Hot | 79 | very active | 1d ago | 12mo | 3 |
-| [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | 8. Guards & sandboxes | Go | Apache-2.0 | 1,966 (▲19) | Classic | 98 | very active | 0d ago | 3.4y | 28 |
-| [microsoft/waza](https://github.com/microsoft/waza) | 10. Observe & eval the harness | Go | MIT | 1,556 (▲15) | Hot | 77 | very active | 0d ago | 9mo | 5 |
-| [petergyang/human-review](https://github.com/petergyang/human-review) | 9. Durable runs & approvals | JavaScript | MIT | 1,515 (▲6) | Declining | 39 | slowing | 3mo ago | 4mo | 0 |
-| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | 3. Context engineering | Python | MIT | 1,477 (▲3) | Hot | 96 | very active | 0d ago | 1.5y | 42 |
-| [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 3. Context engineering | Swift | Apache-2.0 | 1,011 (▲1) | Hot | 78 | very active | 0d ago | 7mo | 4 |
-| [Nicolepcx/harness_engineering](https://github.com/Nicolepcx/harness_engineering) | 1. Minimal loop first | Jupyter Notebook | — | 216 (▲14) | Rising | 48 | active | 6d ago | 4mo | 2 |
-| [strands-labs/harness-optimizer](https://github.com/strands-labs/harness-optimizer) | 10. Observe & eval the harness | Python | Apache-2.0 | 73 (▲1) | Declining | 38 | slowing | 2mo ago | 7mo | 1 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 2. Small instruction budget | Shell | MIT | 344,827 (▲3,225) | Mature | 63 | active | 3d ago | 1.2y | 2 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 2. Small instruction budget | — | — | 243,585 (▲1,233) | Declining | 14 | stale | 8mo ago | 11mo | 0 |
+| [anthropics/skills](https://github.com/anthropics/skills) | 2. Small instruction budget | Python | — | 213,026 (▲2,597) | Mature | 48 | active | 6d ago | 1.3y | 5 |
+| [github/spec-kit](https://github.com/github/spec-kit) | 6. State on disk | Python | MIT | 157,359 (▲910) | Hot | 84 | very active | 4d ago | 1.4y | 36 |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 1. Minimal loop first | TypeScript | MIT | 130,169 (▲2,179) | Hot | 80 | very active | 1d ago | 1.4y | 4 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 3. Context engineering | Rust | Apache-2.0 | 91,479 (▲895) | Hot | 80 | very active | 0d ago | 11mo | 11 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 3. Context engineering | Python | Apache-2.0 | 82,693 (▲273) | Hot | 79 | very active | 2d ago | 11mo | 19 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 6. State on disk | TypeScript | MIT | 77,976 (▲452) | Hot | 83 | very active | 0d ago | 1.4y | 7 |
+| [upstash/context7](https://github.com/upstash/context7) | 4. Lean action space | TypeScript | MIT | 67,066 (▲292) | Hot | 80 | very active | 0d ago | 1.8y | 7 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 5. External verification | Go | Apache-2.0 | 62,206 (▲2,461) | Hot | 99 | very active | 0d ago | 7mo | 49 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 4. Lean action space | Rust | Apache-2.0 | 56,967 (▲339) | Hot | 79 | very active | 0d ago | 11mo | 4 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 3. Context engineering | JavaScript | NOASSERTION | 44,962 (▲1,411) | Rising | 79 | very active | 0d ago | 10mo | 2 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 5. External verification | TypeScript | Apache-2.0 | 41,592 (▲294) | Hot | 81 | very active | 0d ago | 1.8y | 9 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 7. Sub-agents for isolation | JavaScript | NOASSERTION | 41,451 (▲40) | Hot | 85 | very active | 0d ago | 11mo | 6 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 10. Observe & eval the harness | TypeScript | NOASSERTION | 39,144 (▲264) | Classic | 89 | very active | 0d ago | 3.6y | 14 |
+| [oraios/serena](https://github.com/oraios/serena) | 4. Lean action space | Python | NOASSERTION | 32,584 (▲162) | Hot | 79 | very active | 0d ago | 1.8y | 34 |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 7. Sub-agents for isolation | Python | MIT | 32,286 (▲146) | Hot | 79 | very active | 0d ago | 1.4y | 12 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 8. Guards & sandboxes | Python | Apache-2.0 | 30,931 (▲715) | Hot | 77 | very active | 0d ago | 9mo | 7 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 10. Observe & eval the harness | TypeScript | MIT | 28,949 (▲263) | Classic | 79 | very active | 0d ago | 3.7y | 7 |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 6. State on disk | Python | MIT | 28,849 (▲142) | Hot | 80 | very active | 1d ago | 11mo | 12 |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 7. Sub-agents for isolation | Shell | MIT | 27,577 (▲130) | Hot | 58 | very active | 7d ago | 1.4y | 13 |
+| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 2. Small instruction budget | TypeScript | MIT | 26,252 (▲101) | Declining | 23 | slowing | 3mo ago | 1.4y | 0 |
+| [snarktank/ralph](https://github.com/snarktank/ralph) | 6. State on disk | TypeScript | MIT | 22,525 (▲22) | Declining | 6 | stale | 11mo ago | 11mo | 0 |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 1. Minimal loop first | Python | MIT | 21,051 (▲40) | Mature | 38 | active | 7d ago | 2.7y | 0 |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 17,860 (▲194) | Mature | 79 | very active | 0d ago | 1.0y | 1 |
+| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 9. Durable runs & approvals | TypeScript | Apache-2.0 | 17,030 (▲33) | Classic | 92 | very active | 5d ago | 4.1y | 18 |
+| [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | 1. Minimal loop first | JavaScript | MIT | 13,401 (▲34) | Mature | 76 | very active | 1d ago | 1.1y | 2 |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 10. Observe & eval the harness | TypeScript | MIT | 12,208 (▲50) | Hot | 79 | very active | 0d ago | 8mo | 24 |
+| [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 6. State on disk | TypeScript | MIT | 11,973 (▲22) | Hot | 68 | very active | 0d ago | 6mo | 6 |
+| [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 1. Minimal loop first | Python | MIT | 10,967 (▲234) | Mature | 68 | very active | 7d ago | 1.5y | 10 |
+| [modem-dev/hunk](https://github.com/modem-dev/hunk) | 5. External verification | TypeScript | MIT | 10,099 (▲33) | Hot | 77 | very active | 0d ago | 9mo | 6 |
+| [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | 10. Observe & eval the harness | Python | Apache-2.0 | 8,482 (▲203) | Hot | 83 | very active | 4d ago | 1.4y | 34 |
+| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 9. Durable runs & approvals | TypeScript | MIT | 7,206 (▲50) | Hot | 79 | very active | 4d ago | 9mo | 17 |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 10. Observe & eval the harness | Python | MIT | 3,693 (▲96) | Classic | 98 | very active | 0d ago | 3.1y | 55 |
+| [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) | 3. Context engineering | Python | NOASSERTION | 3,418 (▲44) | Rising | 80 | very active | 0d ago | 10mo | 1 |
+| [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite) | 5. External verification | TypeScript | MIT | 3,410 | Classic | 80 | very active | 1d ago | 4.8y | 2 |
+| [VibiumDev/vibium](https://github.com/VibiumDev/vibium) | 5. External verification | Go | Apache-2.0 | 2,974 | Hot | 79 | very active | 4d ago | 1.0y | 6 |
+| [jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | 4. Lean action space | Python | NOASSERTION | 2,931 (▲15) | Rising | 80 | very active | 0d ago | 10mo | 2 |
+| [Infisical/agent-vault](https://github.com/Infisical/agent-vault) | 8. Guards & sandboxes | Go | NOASSERTION | 2,670 (▲16) | Mature | 64 | active | 6d ago | 9mo | 4 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 8. Guards & sandboxes | TypeScript | MIT | 2,311 (▲43) | Hot | 79 | very active | 0d ago | 1.0y | 3 |
+| [e2b-dev/runtime](https://github.com/e2b-dev/runtime) | 8. Guards & sandboxes | Go | Apache-2.0 | 1,999 (▲33) | Classic | 98 | very active | 0d ago | 3.4y | 24 |
+| [microsoft/waza](https://github.com/microsoft/waza) | 10. Observe & eval the harness | Go | MIT | 1,568 (▲12) | Hot | 77 | very active | 0d ago | 10mo | 3 |
+| [petergyang/human-review](https://github.com/petergyang/human-review) | 9. Durable runs & approvals | JavaScript | MIT | 1,517 (▲2) | Declining | 56 | active | 0d ago | 5mo | 1 |
+| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | 3. Context engineering | Python | MIT | 1,506 (▲29) | Hot | 95 | very active | 0d ago | 1.6y | 54 |
+| [repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce) | 3. Context engineering | Swift | Apache-2.0 | 1,013 (▲2) | Hot | 78 | very active | 0d ago | 7mo | 3 |
+| [Nicolepcx/harness_engineering](https://github.com/Nicolepcx/harness_engineering) | 1. Minimal loop first | Jupyter Notebook | — | 218 (▲2) | Rising | 47 | active | 13d ago | 5mo | 2 |
+| [strands-labs/harness-optimizer](https://github.com/strands-labs/harness-optimizer) | 10. Observe & eval the harness | Python | Apache-2.0 | 77 (▲4) | Declining | 38 | slowing | 2mo ago | 7mo | 1 |
 
 ## By method
 
@@ -113,19 +113,19 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** Practitioner consensus in 2026 (HumanLayer, marmelab survey). Fan et al. (176 configurations, 4 models) found a bash-only action space gives capable models *substantially lower cost* at equal performance; heavy scaffolding mostly helps weaker models.
 
-- **[earendil-works/pi](https://github.com/earendil-works/pi)** · 127,990★ · TypeScript · Hot  
+- **[earendil-works/pi](https://github.com/earendil-works/pi)** · 130,169★ · TypeScript · Hot  
   Unified LLM API + small agent loop + TUI — a readable baseline to grow a harness from.  
   <sub>topics: —</sub>
-- **[SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)** · 21,011★ · Python · Mature  
+- **[SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)** · 21,051★ · Python · Mature  
   The project that named the *agent-computer interface* — proof that interface design moves scores.  
   <sub>topics: agent, ai, developer-tools, llm, agent-based-model, lms, cybersecurity</sub>
-- **[Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts)** · 13,367★ · JavaScript · Mature  
+- **[Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts)** · 13,401★ · JavaScript · Mature  
   Every part of Claude Code's system prompt, tool descriptions and sub-agent prompts — a production harness to read.  
   <sub>topics: claude-code, claude-code-system-prompts, system-prompts</sub>
-- **[SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)** · 10,733★ · Python · Mature  
+- **[SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)** · 10,967★ · Python · Mature  
   The SWE-agent team's ~100-line agent — bash as the only tool, no config sprawl — and it still scores >74% on SWE-bench Verified. The strongest evidence that a minimal loop is enough.  
   <sub>topics: agent, agentic-ai, agentic-ai-cli, ai, ai-agent, textual</sub>
-- **[Nicolepcx/harness_engineering](https://github.com/Nicolepcx/harness_engineering)** · 216★ · Jupyter Notebook · Rising  
+- **[Nicolepcx/harness_engineering](https://github.com/Nicolepcx/harness_engineering)** · 218★ · Jupyter Notebook · Rising  
   Code for the O'Reilly *Harness Engineering* book — worked examples of each harness layer.  
   <sub>topics: ai, ai-agent, ai-agents, ai-governance, ai-security, harness, harness-ai, harness-design</sub>
 
@@ -135,16 +135,16 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** HumanLayer recommends <60 lines; OpenAI's harness write-up (via marmelab) lists context crowding, importance dilution, decay and untestability as failure modes of large instruction files. marmelab reports machine-generated context files *reduced* success and raised cost 20%+; human-written ones gained only ~4%.
 
-- **[obra/superpowers](https://github.com/obra/superpowers)** · 341,602★ · Shell · Mature  
+- **[obra/superpowers](https://github.com/obra/superpowers)** · 344,827★ · Shell · Mature  
   Skills + methodology (TDD, plans, review) delivered as progressively-disclosed skills.  
   <sub>topics: ai, brainstorming, coding, obra, sdlc, skills, superpowers, subagent-driven-development</sub>
-- **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** · 242,352★ · — · Declining  
+- **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** · 243,585★ · — · Declining  
   A single short CLAUDE.md of behavioural rules — the minimal-instructions end of the spectrum.  
   <sub>topics: —</sub>
-- **[anthropics/skills](https://github.com/anthropics/skills)** · 210,429★ · Python · Mature  
+- **[anthropics/skills](https://github.com/anthropics/skills)** · 213,026★ · Python · Mature  
   Reference Agent Skills: knowledge loaded on demand, not pinned in every turn.  
   <sub>topics: agent-skills</sub>
-- **[agentsmd/agents.md](https://github.com/agentsmd/agents.md)** · 26,151★ · TypeScript · Declining  
+- **[agentsmd/agents.md](https://github.com/agentsmd/agents.md)** · 26,252★ · TypeScript · Declining  
   AGENTS.md — one short, portable repo contract instead of a sprawling prompt.  
   <sub>topics: —</sub>
 
@@ -154,22 +154,22 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** Fan et al.: context management matters most as budgets shrink, and rule-based elision before summarization works best — mainly by preventing overflow failures. Manus: KV-cache hit rate is the key production metric (cached input ~10× cheaper); keep URLs/paths so dropped content can be re-fetched.
 
-- **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · 90,584★ · Rust · Hot  
+- **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · 91,479★ · Rust · Hot  
   CLI proxy that filters and condenses shell output for coding agents.  
   <sub>topics: agentic-coding, ai-coding, anthropic, claude-code, cli, command-line-tool, cost-reduction, developer-tools</sub>
-- **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · 82,420★ · Python · Hot  
+- **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · 82,693★ · Python · Hot  
   Compresses tool outputs, logs, files and RAG chunks before they reach the model.  
   <sub>topics: agent, ai, anthropic, compression, context-engineering, context-window, fastapi, langchain</sub>
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · 43,551★ · JavaScript · Rising  
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** · 44,962★ · JavaScript · Rising  
   Sandboxes tool output out of the context window (claims ~98% reduction).  
   <sub>topics: claude, claude-code, claude-code-plugins, mcp, skills, codex, copilot, opencode</sub>
-- **[alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer)** · 3,374★ · Python · Hot  
+- **[alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer)** · 3,418★ · Python · Rising  
   Finds 'ghost tokens' and helps sessions survive compaction without quality decay.  
   <sub>topics: claude-code, token-optimization, context-window, token-usage, context-engineering, token-optimizer, claude-plugin, codex</sub>
-- **[chunkhound/chunkhound](https://github.com/chunkhound/chunkhound)** · 1,477★ · Python · Hot  
+- **[chunkhound/chunkhound](https://github.com/chunkhound/chunkhound)** · 1,506★ · Python · Hot  
   Local code-aware indexing (semantic + regex) served over MCP — give the agent a map of the codebase instead of raw greps.  
   <sub>topics: agent, ai, duckdb, mcp-server, semantic-search, tree-sitter, rag</sub>
-- **[repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce)** · 1,011★ · Swift · Hot  
+- **[repoprompt/repoprompt-ce](https://github.com/repoprompt/repoprompt-ce)** · 1,013★ · Swift · Hot  
   Community edition of RepoPrompt — hand-pick files and code maps into a precise context bundle instead of letting the agent grep blindly.  
   <sub>topics: ai-agents, coding-agents, context-engineering, developer-tools, macos, mcp, model-context-protocol, prompt-engineering</sub>
 
@@ -179,16 +179,16 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** Anthropic's *code execution with MCP* (Nov 2025): a Drive→Salesforce workflow fell from ~150k to ~2k tokens (−98.7%). Vercel (as reported by marmelab) removed 80% of an agent's tools: success 80%→100%, latency 724s→141s. HumanLayer swapped the Linear MCP server for a small CLI + examples.
 
-- **[upstash/context7](https://github.com/upstash/context7)** · 66,774★ · TypeScript · Hot  
+- **[upstash/context7](https://github.com/upstash/context7)** · 67,066★ · TypeScript · Hot  
   Fetches current, version-specific docs on demand instead of stuffing them into prompts.  
   <sub>topics: llm, mcp, mcp-server, vibe-coding</sub>
-- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 56,628★ · Rust · Hot  
+- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 56,967★ · Rust · Hot  
   Browser automation as a compact CLI built for agents rather than a large MCP surface.  
   <sub>topics: —</sub>
-- **[oraios/serena](https://github.com/oraios/serena)** · 32,422★ · Python · Hot  
+- **[oraios/serena](https://github.com/oraios/serena)** · 32,584★ · Python · Hot  
   Semantic (LSP-backed) retrieval and editing tools — fewer, sharper code tools.  
   <sub>topics: agent, ai, mcp-server, ai-coding, language-server, programming, claude, claude-code</sub>
-- **[jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp)** · 2,916★ · Python · Hot  
+- **[jgravelle/jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp)** · 2,931★ · Python · Rising  
   Symbol-level code retrieval — return the function, not the file.  
   <sub>topics: claude, claude-code, ai-coding, ast, code-intelligence, context-window, cursor, developer-tools</sub>
 
@@ -198,13 +198,13 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** Park & Choi (2026): self-evaluating loops claimed improvement 100% of the time while 56% of cycles made zero or negative progress (the 'progress mirage'); LLM judges accepted 44% of real regressions. The mirage vanished on tasks with an externally verifiable boundary.
 
-- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** · 59,745★ · Go · Hot  
+- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** · 62,206★ · Go · Hot  
   Hybrid deterministic + LLM code review run against the agent's diff.  
   <sub>topics: agent, code-review, code-review-assistant, harness, repository-level-context, agent-skills</sub>
-- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · 41,298★ · TypeScript · Hot  
+- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · 41,592★ · TypeScript · Hot  
   Lets the agent drive the real app and check its own UI changes.  
   <sub>topics: mcp, playwright</sub>
-- **[modem-dev/hunk](https://github.com/modem-dev/hunk)** · 10,066★ · TypeScript · Hot  
+- **[modem-dev/hunk](https://github.com/modem-dev/hunk)** · 10,099★ · TypeScript · Hot  
   Review-first terminal diff viewer — keeps a human verifying what the agent changed.  
   <sub>topics: cli, code-review, diff, git, tui, agents, jj, jujutsu</sub>
 - **[haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite)** · 3,410★ · TypeScript · Classic  
@@ -220,19 +220,19 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** Anthropic's long-running harness (Nov 2025): an initializer agent writes a feature list + progress file + git repo; each coding session picks one item, verifies it, updates the files. JSON was edited inappropriately less often than markdown. Manus keeps a live todo.md to hold goals in recent attention.
 
-- **[github/spec-kit](https://github.com/github/spec-kit)** · 156,449★ · Python · Hot  
+- **[github/spec-kit](https://github.com/github/spec-kit)** · 157,359★ · Python · Hot  
   Spec-driven development: the spec on disk steers each session.  
   <sub>topics: ai, copilot, development, engineering, prd, spec, spec-driven</sub>
-- **[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · 77,524★ · TypeScript · Hot  
+- **[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · 77,976★ · TypeScript · Hot  
   Lightweight spec-driven workflow: change proposals and living specs in the repo carry intent across sessions.  
   <sub>topics: spec, ai, context-engineering, engineering, planning, prd, sdlc, spec-driven-development</sub>
-- **[OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files)** · 28,707★ · Shell · Hot  
+- **[OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files)** · 28,849★ · Python · Hot  
   Plans and progress persisted to files — crash-proof, resumable long tasks.  
   <sub>topics: claude, claude-code, claude-skills, manus, agent-skills, planning, autonomous-agents, codex</sub>
-- **[snarktank/ralph](https://github.com/snarktank/ralph)** · 22,503★ · TypeScript · Declining  
+- **[snarktank/ralph](https://github.com/snarktank/ralph)** · 22,525★ · TypeScript · Declining  
   Fresh-context loop that re-reads a PRD and progress file until every item is done.  
   <sub>topics: —</sub>
-- **[cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering)** · 11,951★ · TypeScript · Hot  
+- **[cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering)** · 11,973★ · TypeScript · Hot  
   Patterns and starters for designing the iteration itself.  
   <sub>topics: agentic-ai, ai-agents, claude-code, codex, devops-automation, github-actions, grok, llm</sub>
 
@@ -242,13 +242,13 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** HumanLayer: sub-agents keep the parent in the 'smart zone' and can run on cheaper models. marmelab collects counter-evidence on *reviewer* agents (one study: −8pp on a 41% baseline) and Microsoft's finding that >4 handoffs almost always failed.
 
-- **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** · 41,411★ · TypeScript · Rising  
+- **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** · 41,451★ · JavaScript · Hot  
   Multi-agent orchestration inside Claude Code — delegation via sub-agents.  
   <sub>topics: agentic-coding, ai-agents, claude, claude-code, oh-my-opencode, opencode, vibe-coding, automation</sub>
-- **[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)** · 32,140★ · Python · Hot  
+- **[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)** · 32,286★ · Python · Hot  
   Planning + filesystem + sub-agents with isolated context windows, as a library.  
   <sub>topics: deepagents, langchain, langgraph, ai, python, typescript, harness, harness-engineering</sub>
-- **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)** · 27,447★ · Shell · Hot  
+- **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)** · 27,577★ · Shell · Hot  
   100+ sub-agent definitions — useful as patterns for scoped, condensed returns.  
   <sub>topics: ai-agents, claude, claude-ai, claude-subagents, subagents, ai-agent-framework, ai-agent-tools, claude-code-subagents</sub>
 
@@ -258,16 +258,16 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** marmelab cites an analysis of 481 public CLAUDE.md files where only 4–16% of written security rules had any detectable enforcement, and reports action-by-action approval beating pre-written permission rules by 20+pp at blocking bad actions. HumanLayer warns skill registries have shipped malicious skills.
 
-- **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** · 30,216★ · Python · Hot  
+- **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** · 30,931★ · Python · Hot  
   Scans agent skills for malicious or vulnerable patterns before you load them.  
   <sub>topics: agent-security, agent-skills, agentic-ai, ai-security, claude-code, mcp, prompt-injection, security-scanner</sub>
-- **[Infisical/agent-vault](https://github.com/Infisical/agent-vault)** · 2,654★ · Go · Mature  
+- **[Infisical/agent-vault](https://github.com/Infisical/agent-vault)** · 2,670★ · Go · Mature  
   HTTP credential proxy for agents — the agent calls APIs through the vault and never holds the raw secret.  
   <sub>topics: agents, ai-agents, secrets-management</sub>
-- **[kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)** · 2,268★ · TypeScript · Hot  
+- **[kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)** · 2,311★ · TypeScript · Hot  
   Pre-execution hook that blocks destructive git and filesystem commands.  
-  <sub>topics: claude, claude-code, claude-code-plugin, security, codex, pi-extension, ai-agents, ai-safety</sub>
-- **[e2b-dev/runtime](https://github.com/e2b-dev/runtime)** · 1,966★ · Go · Classic  
+  <sub>topics: claude-code, claude-code-plugin, security, codex, pi-extension, ai-agents, ai-safety, coding-agent</sub>
+- **[e2b-dev/runtime](https://github.com/e2b-dev/runtime)** · 1,999★ · Go · Classic  
   E2B's sandbox runtime — isolated microVMs for AI-generated code, cloud or self-hosted (replaces the now-archived Daytona).  
   <sub>topics: ai-agents, code-interpreter, consul, devtools, firecracker, gcp, go, golang</sub>
 
@@ -277,16 +277,16 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** Follows from methods 6 and 8: durable state lets a crashed or rate-limited run resume, and approval at the irreversible step is where action-by-action review pays off. Evidence here is architectural rather than benchmarked.
 
-- **[backnotprop/plannotator](https://github.com/backnotprop/plannotator)** · 17,666★ · TypeScript · Rising  
+- **[backnotprop/plannotator](https://github.com/backnotprop/plannotator)** · 17,860★ · TypeScript · Mature  
   Annotate and approve agent plans and diffs before execution continues.  
   <sub>topics: claude-code, opencode, obsidian, pi-mono, plan-mode, codex, agents, code-review</sub>
-- **[triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)** · 16,997★ · TypeScript · Classic  
+- **[triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)** · 17,030★ · TypeScript · Classic  
   Durable execution for agents and workflows — retries, resumes, long waits.  
   <sub>topics: automation, orchestration, scheduler, background-jobs, nextjs, serverless, ai, ai-agents</sub>
-- **[open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent)** · 7,156★ · TypeScript · Hot  
+- **[open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent)** · 7,206★ · TypeScript · Hot  
   Agent runtime with durable approvals and verifiable run records.  
   <sub>topics: agent-framework, ai-agents, claude, llm, multi-agent, openai, typescript, anthropic</sub>
-- **[petergyang/human-review](https://github.com/petergyang/human-review)** · 1,515★ · JavaScript · Declining  
+- **[petergyang/human-review](https://github.com/petergyang/human-review)** · 1,517★ · JavaScript · Declining  
   Google-Doc-style commenting on the agent's HTML/Markdown output, sent back as feedback — a human checkpoint with a real UI.  
   <sub>topics: ai-agents, claude-code, cli, codex, feedback, html, human-in-the-loop, markdown</sub>
 
@@ -296,25 +296,25 @@ Sorted by stars. `Health`/`Lifecycle` are the dataset's computed metrics; `Activ
 
 **Evidence.** marmelab's survey: only 5 of 391 harness repos logged skill activations or blocks, and only one published before/after measurements for its rules. Fan et al. show component effects are model- and budget-dependent — so measure on *your* model.
 
-- **[langfuse/langfuse](https://github.com/langfuse/langfuse)** · 38,880★ · TypeScript · Classic  
+- **[langfuse/langfuse](https://github.com/langfuse/langfuse)** · 39,144★ · TypeScript · Classic  
   Open-source tracing + evals — see which steps, tools and rules actually fire.  
   <sub>topics: analytics, llm, llmops, large-language-models, openai, self-hosted, monitoring, observability</sub>
-- **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** · 28,686★ · TypeScript · Classic  
+- **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** · 28,949★ · TypeScript · Classic  
   Regression tests and red-teaming for prompts and agents in CI.  
   <sub>topics: llm, prompt-engineering, prompts, llmops, prompt-testing, testing, rag, evaluation</sub>
-- **[getagentseal/codeburn](https://github.com/getagentseal/codeburn)** · 12,158★ · TypeScript · Hot  
+- **[getagentseal/codeburn](https://github.com/getagentseal/codeburn)** · 12,208★ · TypeScript · Hot  
   Local token/cost tracking across 37 coding agents — measure harness overhead.  
   <sub>topics: ai-coding, claude-code, cli, codex, cost-tracking, developer-tools, observability, terminal-ui</sub>
-- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 8,279★ · Python · Hot  
+- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 8,482★ · Python · Hot  
   Framework for evaluating and improving agents on frozen task sets.  
   <sub>topics: evals, rl-environments, terminal-bench</sub>
-- **[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)** · 3,597★ · Python · Classic  
+- **[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)** · 3,693★ · Python · Classic  
   The UK AI Security Institute's eval framework — tasks, solvers, scorers and sandboxed tool use; the standard way to put a harness under repeatable test.  
   <sub>topics: —</sub>
-- **[microsoft/waza](https://github.com/microsoft/waza)** · 1,556★ · Go · Hot  
+- **[microsoft/waza](https://github.com/microsoft/waza)** · 1,568★ · Go · Hot  
   CLI and framework for creating, testing and measuring Agent Skills — evals aimed at the skill layer, not the model.  
   <sub>topics: —</sub>
-- **[strands-labs/harness-optimizer](https://github.com/strands-labs/harness-optimizer)** · 73★ · Python · Declining  
+- **[strands-labs/harness-optimizer](https://github.com/strands-labs/harness-optimizer)** · 77★ · Python · Declining  
   Tunes harness 'formulas' against evals — early, research-grade, but the right idea: optimize the harness, not the prompt.  
   <sub>topics: agentic, agentic-ai, ai, genai, llm, machine-learning, strands-agents, strands-labs</sub>
 
@@ -350,39 +350,41 @@ Ten yes/no checks, one per method. A "no" is where to work next.
 
 ## Graph analysis — how they relate
 
-**Community clustering.** These 47 tools span **17 of the graph's 43 communities** — harness methods draw on very different corners of the ecosystem (context tooling, sandboxes, observability, skills).
+**Community clustering.** These 47 tools span **20 of the graph's 48 communities** — harness methods draw on very different corners of the ecosystem (context tooling, sandboxes, observability, skills).
 
-- **Community 18** (7): `multica-ai/andrej-karpathy-skills`, `haydenbleasel/ultracite`, `modem-dev/hunk`, `VibiumDev/vibium`, `github/spec-kit`, `cobusgreyling/loop-engineering`, `triggerdotdev/trigger.dev`
-- **Community 12** (7): `repoprompt/repoprompt-ce`, `jgravelle/jcodemunch-mcp`, `alibaba/open-code-review`, `Yeachan-Heo/oh-my-claudecode`, `open-multi-agent/open-multi-agent`, `petergyang/human-review`, `getagentseal/codeburn`
-- **Community 2** (5): `earendil-works/pi`, `Piebald-AI/claude-code-system-prompts`, `agentsmd/agents.md`, `anthropics/skills`, `snarktank/ralph`
-- **Community 27** (4): `SWE-agent/SWE-agent`, `SWE-agent/mini-swe-agent`, `vercel-labs/agent-browser`, `harbor-framework/harbor`
-- **Community 5** (3): `headroomlabs-ai/headroom`, `rtk-ai/rtk`, `Fission-AI/OpenSpec`
-- **Community 24** (3): `chunkhound/chunkhound`, `oraios/serena`, `UKGovernmentBEIS/inspect_ai`
-- **Community 16** (3): `e2b-dev/runtime`, `Infisical/agent-vault`, `strands-labs/harness-optimizer`
-- **Community 17** (2): `obra/superpowers`, `promptfoo/promptfoo`
-- **Community 13** (2): `mksglu/context-mode`, `kenryu42/cc-safety-net`
-- **Community 10** (2): `microsoft/playwright-mcp`, `microsoft/waza`
-- **Community 1** (2): `OthmanAdi/planning-with-files`, `backnotprop/plannotator`
-- **Community 31** (2): `langchain-ai/deepagents`, `VoltAgent/awesome-claude-code-subagents`
+- **Community 9** (6): `SWE-agent/SWE-agent`, `SWE-agent/mini-swe-agent`, `langchain-ai/deepagents`, `VoltAgent/awesome-claude-code-subagents`, `Infisical/agent-vault`, `UKGovernmentBEIS/inspect_ai`
+- **Community 33** (5): `mksglu/context-mode`, `jgravelle/jcodemunch-mcp`, `haydenbleasel/ultracite`, `triggerdotdev/trigger.dev`, `harbor-framework/harbor`
+- **Community 22** (4): `earendil-works/pi`, `multica-ai/andrej-karpathy-skills`, `upstash/context7`, `github/spec-kit`
+- **Community 16** (4): `obra/superpowers`, `OthmanAdi/planning-with-files`, `backnotprop/plannotator`, `promptfoo/promptfoo`
+- **Community 18** (4): `VibiumDev/vibium`, `cobusgreyling/loop-engineering`, `petergyang/human-review`, `getagentseal/codeburn`
+- **Community 8** (3): `rtk-ai/rtk`, `microsoft/playwright-mcp`, `microsoft/waza`
+- **Community 11** (2): `Piebald-AI/claude-code-system-prompts`, `anthropics/skills`
+- **Community 1** (2): `agentsmd/agents.md`, `snarktank/ralph`
+- **Community 6** (2): `headroomlabs-ai/headroom`, `Fission-AI/OpenSpec`
+- **Community 7** (2): `repoprompt/repoprompt-ce`, `modem-dev/hunk`
+- **Community 10** (2): `chunkhound/chunkhound`, `oraios/serena`
+- **Community 0** (2): `alibaba/open-code-review`, `strands-labs/harness-optimizer`
+- **Community 34** (2): `Yeachan-Heo/oh-my-claudecode`, `open-multi-agent/open-multi-agent`
 
-**Centrality (PageRank in the full 3,192-repo graph)**:
+**Centrality (PageRank in the full 3,472-repo graph)**:
 
-- `multica-ai/andrej-karpathy-skills` — PageRank 0.0009
-- `open-multi-agent/open-multi-agent` — PageRank 0.0008
-- `cobusgreyling/loop-engineering` — PageRank 0.0008
-- `kenryu42/cc-safety-net` — PageRank 0.0007
-- `mksglu/context-mode` — PageRank 0.0007
-- `langchain-ai/deepagents` — PageRank 0.0006
-- `anthropics/skills` — PageRank 0.0006
-- `microsoft/playwright-mcp` — PageRank 0.0006
+- `multica-ai/andrej-karpathy-skills` — PageRank 0.0011
+- `open-multi-agent/open-multi-agent` — PageRank 0.0007
+- `langchain-ai/deepagents` — PageRank 0.0007
+- `kenryu42/cc-safety-net` — PageRank 0.0006
+- `jgravelle/jcodemunch-mcp` — PageRank 0.0006
+- `anthropics/skills` — PageRank 0.0005
+- `mksglu/context-mode` — PageRank 0.0005
+- `microsoft/playwright-mcp` — PageRank 0.0005
+- `cobusgreyling/loop-engineering` — PageRank 0.0005
 - `NVIDIA/SkillSpector` — PageRank 0.0005
-- `jgravelle/jcodemunch-mcp` — PageRank 0.0005
 
 **Direct links between repos in this report** (top similarity edges):
 
 - `SWE-agent/mini-swe-agent` ⇄ `SWE-agent/SWE-agent` (w=0.732) — topics: agent, ai
-- `Fission-AI/OpenSpec` ⇄ `github/spec-kit` (w=0.354) — topics: spec, ai, engineering, prd; authors: dependabot[bot]
+- `Fission-AI/OpenSpec` ⇄ `github/spec-kit` (w=0.355) — topics: spec, ai, engineering, prd; authors: dependabot[bot]
 - `chunkhound/chunkhound` ⇄ `oraios/serena` (w=0.250) — topics: agent, ai, mcp-server
+- `OthmanAdi/planning-with-files` ⇄ `oraios/serena` (w=0.248) — topics: claude, claude-code, codex; authors: Oscar-Williams, lumpen-mya
 - `jgravelle/jcodemunch-mcp` ⇄ `oraios/serena` (w=0.242) — topics: claude, claude-code, ai-coding, mcp-server
 - `Nicolepcx/harness_engineering` ⇄ `langchain-ai/deepagents` (w=0.200) — topics: ai, harness, harness-engineering
 - `jgravelle/jcodemunch-mcp` ⇄ `alexgreensh/token-optimizer` (w=0.161) — topics: claude-code, context-window, token-optimization, codex
@@ -394,52 +396,52 @@ Bus factor = commit concentration (1 = single-maintainer risk). Methods outlive 
 
 | Tool | Health | Lifecycle | Activity | Bus factor | Top-author share | Releases |
 |---|---|---|---|---|---|---|
-| alibaba/open-code-review | 98 | Hot | very active | 5 | 33% | 169 |
-| e2b-dev/runtime | 98 | Classic | very active | 6 | 11% | 52 |
+| alibaba/open-code-review | 99 | Hot | very active | 6 | 36% | 174 |
+| e2b-dev/runtime | 98 | Classic | very active | 6 | 16% | 52 |
 | UKGovernmentBEIS/inspect_ai | 98 | Classic | very active | 8 | 11% | 21 |
-| chunkhound/chunkhound | 96 | Hot | very active | 5 | 18% | 47 |
-| langfuse/langfuse | 94 | Classic | very active | 4 | 17% | 763 |
-| triggerdotdev/trigger.dev | 93 | Classic | very active | 4 | 19% | 742 |
-| microsoft/playwright-mcp | 86 | Hot | very active | 3 | 25% | 78 |
-| earendil-works/pi | 85 | Hot | very active | 2 | 49% | 285 |
-| VibiumDev/vibium | 84 | Hot | very active | 2 | 47% | 80 |
+| chunkhound/chunkhound | 95 | Hot | very active | 11 | 16% | 48 |
+| triggerdotdev/trigger.dev | 92 | Classic | very active | 4 | 19% | 742 |
+| langfuse/langfuse | 89 | Classic | very active | 3 | 18% | 769 |
+| Yeachan-Heo/oh-my-claudecode | 85 | Hot | very active | 2 | 47% | 318 |
 | github/spec-kit | 84 | Hot | very active | 2 | 41% | 254 |
-| Fission-AI/OpenSpec | 83 | Hot | very active | 2 | 38% | 65 |
-| harbor-framework/harbor | 83 | Hot | very active | 3 | 40% | 35 |
-| mksglu/context-mode | 80 | Rising | very active | 1 | 95% | 265 |
-| rtk-ai/rtk | 80 | Hot | very active | 2 | 38% | 548 |
-| alexgreensh/token-optimizer | 80 | Hot | very active | 1 | 56% | 327 |
-| jgravelle/jcodemunch-mcp | 80 | Hot | very active | 1 | 91% | 885 |
-| upstash/context7 | 80 | Hot | very active | 1 | 52% | 230 |
-| haydenbleasel/ultracite | 80 | Classic | very active | 1 | 86% | 402 |
-| Yeachan-Heo/oh-my-claudecode | 80 | Rising | very active | 1 | 77% | 314 |
-| open-multi-agent/open-multi-agent | 80 | Hot | very active | 1 | 51% | 38 |
-| headroomlabs-ai/headroom | 79 | Hot | very active | 1 | 57% | 180 |
-| vercel-labs/agent-browser | 79 | Hot | very active | 1 | 55% | 125 |
-| OthmanAdi/planning-with-files | 79 | Hot | very active | 1 | 76% | 141 |
-| langchain-ai/deepagents | 79 | Hot | very active | 1 | 77% | 395 |
-| kenryu42/cc-safety-net | 79 | Hot | very active | 1 | 89% | 114 |
-| backnotprop/plannotator | 79 | Rising | very active | 1 | 100% | 275 |
-| getagentseal/codeburn | 79 | Hot | very active | 1 | 94% | 88 |
-| promptfoo/promptfoo | 79 | Classic | very active | 1 | 57% | 436 |
-| repoprompt/repoprompt-ce | 78 | Hot | very active | 1 | 63% | 39 |
-| oraios/serena | 78 | Hot | very active | 1 | 65% | 18 |
+| Fission-AI/OpenSpec | 83 | Hot | very active | 2 | 35% | 66 |
+| harbor-framework/harbor | 83 | Hot | very active | 3 | 36% | 36 |
+| microsoft/playwright-mcp | 81 | Hot | very active | 2 | 26% | 78 |
+| earendil-works/pi | 80 | Hot | very active | 1 | 67% | 287 |
+| rtk-ai/rtk | 80 | Hot | very active | 2 | 38% | 551 |
+| alexgreensh/token-optimizer | 80 | Rising | very active | 1 | 100% | 329 |
+| jgravelle/jcodemunch-mcp | 80 | Rising | very active | 1 | 99% | 897 |
+| upstash/context7 | 80 | Hot | very active | 1 | 53% | 244 |
+| haydenbleasel/ultracite | 80 | Classic | very active | 1 | 97% | 404 |
+| OthmanAdi/planning-with-files | 80 | Hot | very active | 1 | 80% | 147 |
+| mksglu/context-mode | 79 | Rising | very active | 1 | 84% | 267 |
+| headroomlabs-ai/headroom | 79 | Hot | very active | 1 | 59% | 180 |
+| oraios/serena | 79 | Hot | very active | 1 | 55% | 18 |
+| vercel-labs/agent-browser | 79 | Hot | very active | 1 | 61% | 125 |
+| VibiumDev/vibium | 79 | Hot | very active | 1 | 52% | 81 |
+| langchain-ai/deepagents | 79 | Hot | very active | 1 | 68% | 401 |
+| kenryu42/cc-safety-net | 79 | Hot | very active | 1 | 61% | 123 |
+| open-multi-agent/open-multi-agent | 79 | Hot | very active | 1 | 61% | 38 |
+| backnotprop/plannotator | 79 | Mature | very active | 1 | 100% | 297 |
+| getagentseal/codeburn | 79 | Hot | very active | 1 | 74% | 94 |
+| promptfoo/promptfoo | 79 | Classic | very active | 1 | 81% | 436 |
+| repoprompt/repoprompt-ce | 78 | Hot | very active | 1 | 84% | 39 |
+| modem-dev/hunk | 77 | Hot | very active | 1 | 91% | 81 |
 | NVIDIA/SkillSpector | 77 | Hot | very active | 1 | 60% | 28 |
-| microsoft/waza | 77 | Hot | very active | 1 | 94% | 79 |
-| Piebald-AI/claude-code-system-prompts | 76 | Mature | very active | 1 | 99% | 301 |
-| modem-dev/hunk | 76 | Hot | very active | 1 | 80% | 80 |
-| SWE-agent/mini-swe-agent | 69 | Mature | very active | 1 | 57% | 68 |
-| cobusgreyling/loop-engineering | 68 | Hot | very active | 1 | 70% | 2 |
-| obra/superpowers | 64 | Mature | active | 1 | 83% | 18 |
+| microsoft/waza | 77 | Hot | very active | 1 | 90% | 79 |
+| Piebald-AI/claude-code-system-prompts | 76 | Mature | very active | 1 | 99% | 307 |
+| SWE-agent/mini-swe-agent | 68 | Mature | very active | 1 | 57% | 68 |
+| cobusgreyling/loop-engineering | 68 | Hot | very active | 1 | 71% | 2 |
 | Infisical/agent-vault | 64 | Mature | active | 2 | 29% | 58 |
-| VoltAgent/awesome-claude-code-subagents | 58 | Hot | very active | 1 | 66% | 0 |
-| anthropics/skills | 49 | Mature | active | 2 | 36% | 0 |
-| Nicolepcx/harness_engineering | 48 | Rising | active | 1 | 82% | 0 |
-| petergyang/human-review | 39 | Declining | slowing | 0 | 0% | 8 |
+| obra/superpowers | 63 | Mature | active | 1 | 80% | 18 |
+| VoltAgent/awesome-claude-code-subagents | 58 | Hot | very active | 1 | 68% | 0 |
+| petergyang/human-review | 56 | Declining | active | 1 | 100% | 8 |
+| anthropics/skills | 48 | Mature | active | 2 | 40% | 0 |
+| Nicolepcx/harness_engineering | 47 | Rising | active | 1 | 82% | 0 |
 | SWE-agent/SWE-agent | 38 | Mature | active | 0 | 0% | 10 |
 | strands-labs/harness-optimizer | 38 | Declining | slowing | 1 | 100% | 1 |
 | agentsmd/agents.md | 23 | Declining | slowing | 0 | 0% | 0 |
-| multica-ai/andrej-karpathy-skills | 15 | Declining | stale | 0 | 0% | 0 |
+| multica-ai/andrej-karpathy-skills | 14 | Declining | stale | 0 | 0% | 0 |
 | snarktank/ralph | 6 | Declining | stale | 0 | 0% | 0 |
 
 **Watch items** (snapshot reads declining/abandoned): `agentsmd/agents.md`, `multica-ai/andrej-karpathy-skills`, `snarktank/ralph`, `petergyang/human-review`, `strands-labs/harness-optimizer`.
@@ -453,18 +455,18 @@ Bus factor = commit concentration (1 = single-maintainer risk). Methods outlive 
 | picks the wrong tool or loops on tool calls | 4. Lean action space | cut tools; `jgravelle/jcodemunch-mcp` for code reads |
 | ignores its CLAUDE.md | 2. Small instruction budget | shrink it; move detail into `anthropics/skills`-style skills |
 | loses the thread on multi-hour tasks | 6. State on disk | `OthmanAdi/planning-with-files` |
-| has done something destructive | 8. Guards & sandboxes | `kenryu42/cc-safety-net` + `dagger/container-use` |
+| has done something destructive | 8. Guards & sandboxes | `kenryu42/cc-safety-net` |
 | changed and you can't tell if it got better | 10. Observe & eval | `harbor-framework/harbor` + `langfuse/langfuse` |
 | is being designed from scratch | 1. Minimal loop first | fork `earendil-works/pi`; read `Piebald-AI/claude-code-system-prompts` |
 
 ## Adjacent (deliberately not listed)
 
-- **affaan-m/ECC** (326,042★) — a full meta-harness *product* — compared in the agent-harnesses report
-- **ruvnet/ruflo** (84,866★) — swarm meta-harness — agent-harnesses / agent-orchestration reports
-- **dair-ai/Prompt-Engineering-Guide** (80,951★) — prompt-level, not harness-level — see the ai-engineer-stack report
-- **guardrails-ai/guardrails** (7,705★) — output guardrails for LLM apps, not agent-loop enforcement — decision-classifiers report
-- **topoteretes/cognee** (34,116★) — long-term memory platform — agent-memory / memory-frameworks reports
-- **openai/codex** (139,479★) — a coding agent (the thing being harnessed) — ai-coding-tuis report
+- **affaan-m/ECC** (330,798★) — a full meta-harness *product* — compared in the agent-harnesses report
+- **ruvnet/ruflo** (85,517★) — swarm meta-harness — agent-harnesses / agent-orchestration reports
+- **dair-ai/Prompt-Engineering-Guide** (81,060★) — prompt-level, not harness-level — see the ai-engineer-stack report
+- **guardrails-ai/guardrails** (7,726★) — output guardrails for LLM apps, not agent-loop enforcement — decision-classifiers report
+- **topoteretes/cognee** (34,249★) — long-term memory platform — agent-memory / memory-frameworks reports
+- **openai/codex** (140,401★) — a coding agent (the thing being harnessed) — ai-coding-tuis report
 
 ## Methodology & sources
 
@@ -480,4 +482,12 @@ Bus factor = commit concentration (1 = single-maintainer risk). Methods outlive 
   - Peak Ji (Manus), *Context Engineering for AI Agents: Lessons from Building Manus* (Jul 2025) — https://medium.com/@peakji/context-engineering-for-ai-agents-lessons-from-building-manus-71883f0a67f2
 - **Metrics** (health, lifecycle, bus_factor) are precomputed at snapshot time and may lag GitHub's current state.
 
-<sub>Tools covered: 47 · Snapshot: 2026-12-21T13:48:02.367Z</sub>
+### Retired from the scored set
+
+Archived upstream, so they no longer appear in this report's tables — `sample.mjs` excludes archived repos. Metrics are frozen at the date shown and are not refreshed.
+
+| Project | Category | Why it left | Metrics as of |
+|---|---|---|---|
+| [`dagger/container-use`](https://github.com/dagger/container-use) | 8. Guards & sandboxes | Archived upstream 2026-12-17; the maintainers say they are focusing on Dagger itself. Containerized dev environments for running multiple agents. | 2026-12-14 |
+
+<sub>Tools covered: 47 · Snapshot: 2026-12-28T15:12:51.972Z</sub>

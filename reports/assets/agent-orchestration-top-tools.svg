@@ -11,19 +11,19 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 </style>
 <rect x="0.5" y="0.5" width="679" height="179" rx="8" class="srf"/>
 <text x="14" y="25" class="ttl">Top tools by stars</text>
-<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">n8n-io/n8n</text>
+<text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">stablyai/orca</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">214,846</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">stablyai/orca</text>
-<path d="M244,67 h318.1 q4,0 4,4 v10 q0,4 -4,4 h-318.1 z" class="bar"/>
-<text x="572.1" y="76.0" class="val" dominant-baseline="central">201,168</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">219,267</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">n8n-io/n8n</text>
+<path d="M244,67 h334.6 q4,0 4,4 v10 q0,4 -4,4 h-334.6 z" class="bar"/>
+<text x="588.6" y="76.0" class="val" dominant-baseline="central">215,823</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">langgenius/dify</text>
-<path d="M244,94 h257.7 q4,0 4,4 v10 q0,4 -4,4 h-257.7 z" class="bar"/>
-<text x="511.7" y="103.0" class="val" dominant-baseline="central">163,452</text>
+<path d="M244,94 h253.1 q4,0 4,4 v10 q0,4 -4,4 h-253.1 z" class="bar"/>
+<text x="507.1" y="103.0" class="val" dominant-baseline="central">163,872</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">langflow-ai/langflow</text>
-<path d="M244,121 h248.0 q4,0 4,4 v10 q0,4 -4,4 h-248.0 z" class="bar"/>
-<text x="502.0" y="130.0" class="val" dominant-baseline="central">157,406</text>
+<path d="M244,121 h243.2 q4,0 4,4 v10 q0,4 -4,4 h-243.2 z" class="bar"/>
+<text x="497.2" y="130.0" class="val" dominant-baseline="central">157,566</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">TauricResearch/TradingAgents</text>
-<path d="M244,148 h199.3 q4,0 4,4 v10 q0,4 -4,4 h-199.3 z" class="bar"/>
-<text x="453.3" y="157.0" class="val" dominant-baseline="central">126,944</text>
+<path d="M244,148 h196.3 q4,0 4,4 v10 q0,4 -4,4 h-196.3 z" class="bar"/>
+<text x="450.3" y="157.0" class="val" dominant-baseline="central">127,656</text>
 </svg>

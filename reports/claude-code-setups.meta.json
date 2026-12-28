@@ -3,16 +3,16 @@
   "title": "Claude Code Superpowers \u2014 Setup Strategies from Your Stars",
   "file": "claude-code-setups.md",
   "category": "AI / Agents",
-  "summary": "59 Claude-Code 'superpower' projects (5,600,707\u2605) organized into 9 setup layers \u2014 harnesses, skills, memory, token-savers, code-graph, MCP, observability, config kits, local runtimes \u2014 plus three ready-to-run setup strategies (token-saver / balanced / max-performance).",
-  "tool_count": 59,
-  "total_stars": 5600707,
+  "summary": "60 Claude-Code 'superpower' projects (5,738,201\u2605) organized into 9 setup layers \u2014 harnesses, skills, memory, token-savers, code-graph, MCP, observability, config kits, local runtimes \u2014 plus three ready-to-run setup strategies (token-saver / balanced / max-performance).",
+  "tool_count": 60,
+  "total_stars": 5738201,
   "categories": {
     "Harness / coding agent": 13,
     "Skills framework": 7,
     "Config / setup kit": 11,
     "Memory / context": 6,
     "Token-saver / compression": 7,
-    "Code-graph / retrieval": 4,
+    "Code-graph / retrieval": 5,
     "MCP ecosystem": 3,
     "Observability / evals": 6,
     "Local runtime": 2
@@ -20,27 +20,27 @@
   "top_tools": [
     {
       "name": "openclaw/openclaw",
-      "stars": 396555
+      "stars": 396967
     },
     {
       "name": "obra/superpowers",
-      "stars": 341602
+      "stars": 344827
     },
     {
       "name": "affaan-m/ECC",
-      "stars": 326042
+      "stars": 330798
     },
     {
       "name": "NousResearch/hermes-agent",
-      "stars": 275071
+      "stars": 276869
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
-      "stars": 242352
+      "stars": 243585
     }
   ],
-  "snapshot": "2026-12-21T13:48:02.367Z",
-  "generated": "2026-12-21",
+  "snapshot": "2026-12-28T15:12:51.972Z",
+  "generated": "2026-12-28",
   "generator": "scripts/reports/claude_code_setups.py",
-  "created": "2026-12-18"
+  "created": "2026-06-13"
 }

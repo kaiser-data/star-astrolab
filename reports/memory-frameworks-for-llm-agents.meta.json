@@ -3,9 +3,9 @@
   "title": "Memory Frameworks for LLMs & Agents \u2014 Comparative Report",
   "file": "memory-frameworks-for-llm-agents.md",
   "category": "AI / Agents",
-  "summary": "22 LLM/agent memory frameworks (500,089\u2605) across general memory layers, coding-agent memory, knowledge-graph memory, and framework-bundled memory \u2014 plus storage substrates.",
+  "summary": "22 LLM/agent memory frameworks (502,696\u2605) across general memory layers, coding-agent memory, knowledge-graph memory, and framework-bundled memory \u2014 plus storage substrates.",
   "tool_count": 22,
-  "total_stars": 500089,
+  "total_stars": 502696,
   "categories": {
     "General memory layer": 13,
     "Coding-agent memory": 4,
@@ -15,27 +15,27 @@
   "top_tools": [
     {
       "name": "thedotmack/claude-mem",
-      "stars": 123682
+      "stars": 124399
     },
     {
       "name": "mem0ai/mem0",
-      "stars": 70787
+      "stars": 71080
     },
     {
       "name": "MemPalace/mempalace",
-      "stars": 61060
+      "stars": 61170
     },
     {
       "name": "topoteretes/cognee",
-      "stars": 34116
+      "stars": 34249
     },
     {
       "name": "getzep/graphiti",
-      "stars": 33725
+      "stars": 33993
     }
   ],
-  "snapshot": "2026-12-21T13:48:02.367Z",
-  "generated": "2026-12-21",
+  "snapshot": "2026-12-28T15:12:51.972Z",
+  "generated": "2026-12-28",
   "generator": "scripts/reports/memory_frameworks.py",
-  "created": "2026-12-18"
+  "created": "2026-05-31"
 }

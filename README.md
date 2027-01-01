@@ -1,13 +1,15 @@
 # GitHub Astrolab
 
 **Your GitHub stars, turned into a decision tool.** Astrolab maps every repo you
-have starred into a 3D knowledge graph, scores each one's health and lifecycle, and
-writes curated landscape reports that answer *"which tool should I use for X?"*,
-using only repos you have already vetted.
+have starred into a 3D knowledge graph and scores each one's health and life stage,
+so you see which projects belong together, which are thriving and which are fading.
 
-**[→ Open the live app](https://star-astrolab.vercel.app)** · no sign-up, no install
+**[→ Open the live app](https://star-astrolab.vercel.app)** · no sign-up, no install ·
+**[→ Map your own stars](#map-your-own-stars)**
 
-Currently mapping **2,896 starred repos** · 9,609 similarity edges · 48 communities · 29 landscape reports · refreshed weekly.
+The live app shows one developer's collection: over 3,400 starred repos, refreshed
+weekly, plus hand-curated field guides that answer *"which tool should I use for X?"*.
+A star is not a seal of approval, so abandoned projects stay on the map and are marked as such.
 
 ![The map in Deep Sky: every project is a star. Related projects cluster into constellations; colour shows each project's life stage, twinkle shows recent commits.](docs/screenshots/01-map.jpg)
 
@@ -36,8 +38,8 @@ search box you can ask.
 
 | You want to… | Astrolab gives you |
 |---|---|
-| Pick a library for a new project | A landscape report ranking the candidates per task, with advantages, drawbacks and "best for" |
-| Avoid adopting a dying dependency | Lifecycle stage, health score and bus factor side by side in **Risk** |
+| Pick a library for a new project | A field guide ranking the candidates per task, with advantages, drawbacks and "best for" |
+| Avoid adopting a dying dependency | Life stage, health score and bus factor side by side in **Health** |
 | See what's gaining momentum | Week-over-week star deltas and the *Trending Now* report |
 | Find what you're missing | A discovery pass that searches GitHub for repos that belong in a report but aren't in your stars |
 | Feed your tools and agents | Plain JSON and Markdown outputs that other projects and skills build on (see below) |
@@ -61,22 +63,22 @@ rather than the individual repos.
 
 ![Topics](docs/screenshots/02-topics.jpg)
 
-### Insights — named questions, answered
+### Quick answers — named questions, answered
 
 Prewritten analytical queries over the dataset: where developers actually work
 (by 90-day author counts), the classic core of your stars, hot repos, bus-factor
 risks, declining projects worth replacing, and PageRank-central cluster leaders.
 Every view exports to JSON or CSV.
 
-![Insights](docs/screenshots/03-insights.jpg)
+![Quick answers](docs/screenshots/03-insights.jpg)
 
-### Risk — what's quietly dying
+### Health — what's quietly dying
 
 Lifecycle stage, health score, bus factor, and top-author concentration surfaced
 together, so single-maintainer and abandoned dependencies stand out before you
 adopt them.
 
-![Risk](docs/screenshots/04-risk.jpg)
+![Health](docs/screenshots/04-risk.jpg)
 
 ### Browse — the whole corpus, filtered
 
@@ -92,9 +94,9 @@ which shared topics, authors, or intermediaries connect two projects.
 
 ![Compare](docs/screenshots/06-compare.jpg)
 
-### Reports — 29 curated landscape reports
+### Guides — curated landscape reports
 
-The largest feature. Each report is a **deterministic Python generator** over the
+The largest feature. Each guide is a **deterministic Python generator** over the
 local dataset — hand-curated taxonomies, master comparison tables, per-task
 rankings, graph analysis, and maintenance risk. No API calls at generation time,
 so they're fully reproducible and cost nothing to rebuild.
@@ -103,7 +105,14 @@ Covering RAG tooling, agent harnesses, MCP servers, document extraction, LLM
 evaluation, voice agents, fine-tuning stacks, charting libraries, trending
 momentum, and more.
 
-![Reports](docs/screenshots/07-reports.jpg)
+![Guides](docs/screenshots/07-reports.jpg)
+
+### Recipes — build prompts from the guides
+
+Step-by-step prompts you can hand to a coding agent to build something from the
+tools a guide selected, with their current stars, health and life stage.
+
+![Recipes](docs/screenshots/09-recipes.jpg)
 
 ### Ask AI — natural language over the graph
 
@@ -135,7 +144,7 @@ In Claude.ai or Claude Desktop, add the URL as a custom connector.
 
 | Tool | What an agent gets |
 |---|---|
-| `find_tool` | Ranked first, second and third picks for a job, from the guides' ranking tables (331 rows), with live health and risk per pick |
+| `find_tool` | Ranked first, second and third picks for a job, from the guides' ranking tables, with live health and risk per pick |
 | `check_dependencies` | `ok` / `caution` / `avoid` for up to 100 dependencies: pass a `package.json` / `requirements.txt` / `pyproject.toml`, package names or repos. Names are resolved via npm or PyPI (only the names are sent there); curated repos get full metrics and alternatives, others registry checks |
 | `get_repo` | One repo's metrics, risk verdict, most similar repos and the guides that cover it |
 | `search_repos` | Keyword search with lifecycle, language and min-health filters |
@@ -203,10 +212,10 @@ scripts/precompute.mjs   # kNN graph + Louvain communities + PageRank
                          # + 300-tick force simulation → frozen positions
     ↓
 public/data/
-  graph.json             # ~1.8 MB — nodes/links ready for the browser
+  graph.json             # ~4 MB — nodes/links ready for the browser
   graph-context.json     # compact community summary for LLM grounding
     ↓
-scripts/reports/*.py     # 29 generators → reports/*.md + meta sidecars
+scripts/reports/*.py     # one generator per guide → reports/*.md + meta sidecars
 scripts/reports/build_index.py
                          # snapshots the vintage, regenerates every report,
                          # injects chart SVGs, writes public/reports/index.json
@@ -226,15 +235,30 @@ and the momentum-based *Trending Now* report.
 
 ## Quick start
 
+Needs Node 20.19 or newer.
+
 ```bash
+git clone https://github.com/kaiser-data/star-astrolab && cd star-astrolab
 npm install
-cp .env.example .env          # add GITHUB_TOKEN
-npm run refresh               # fetch → classify → precompute
-npm run dev                   # → http://localhost:5173
+npm run dev                   # → http://localhost:5173/lab
 ```
 
-The repo ships with committed data, so `npm run dev` works before you ever run
-`refresh` — you'll just be looking at someone else's stars.
+The repo ships with committed data, so this shows the same collection as the live app.
+
+### Map your own stars
+
+```bash
+cp .env.example .env          # set GITHUB_TOKEN and STARS_USER=<any GitHub username>
+npm run refresh               # fetch → classify → build the map
+npm run dev
+```
+
+The token needs no scopes, because only public data is read. Plan about 20 minutes per
+1,000 stars; if GitHub throttles the run, start it again and it resumes from its cache.
+
+Map, Topics, Quick answers, Health, Browse and Compare then show your stars. The guides
+and recipes stay the ones from this collection: they are curated by hand
+([how to write one](#writing-a-report)).
 
 ---
 
@@ -243,16 +267,17 @@ The repo ships with committed data, so `npm run dev` works before you ever run
 ```bash
 npm run refresh               # full chain: sample → ingest → classify → precompute
 npm run precompute            # rebuild graph.json from existing classified.json
-npm run reports               # regenerate all 29 reports + index
+npm run reports               # regenerate all guides + index
 ```
 
 `refresh` needs `GITHUB_TOKEN` in `.env` (a classic PAT with no scopes is enough —
-it reads public data; the token exists for the 5,000/hr rate limit). Everything
+it reads public data; the token exists for the 5,000/hr rate limit). `STARS_USER`
+picks the account; empty means the collection this repo ships with. Everything
 downstream of `ingest` runs entirely offline.
 
 | Script | Input | Output |
 |--------|-------|--------|
-| `scripts/sample.mjs` | GitHub username | `src/data/sample-all.json` (star list) |
+| `scripts/sample.mjs` | GitHub username (`STARS_USER`) | `src/data/sample-all.json` (star list) |
 | `scripts/ingest.mjs` | sample + `--max-age` | `src/data/raw-all.json` (full repo data) |
 | `scripts/classify.mjs` | raw JSON | `classified-all.json` (lifecycle + health) |
 | `scripts/precompute.mjs` | classified JSON | `graph.json` + `graph-context.json` |
@@ -390,7 +415,7 @@ scripts/
     lib.py            shared formatting + snapshot/trend helpers
     build_index.py    orchestrator: snapshot → generate → charts → index
     render_html.py    markdown report → standalone HTML page
-    *.py              29 report generators (one per landscape)
+    *.py              report generators (one per landscape)
 
 data/
   classified.json     classified dataset (committed)

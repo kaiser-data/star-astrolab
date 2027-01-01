@@ -1,12 +1,14 @@
 // Stratified sample of starred repos: 40 top-by-stars + 30 most-recent + 30 random middle.
-// Usage: node --env-file=.env scripts/sample.mjs <username> [--total 100]
+// Usage: node --env-file=.env scripts/sample.mjs [username] [--all | --total=100]
+// Without a username it reads STARS_USER (see .env.example).
 
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { rest, logRate } from './lib/github.mjs';
 import { loadIgnored } from './lib/ignore.mjs';
+import { starsUser } from './lib/stars-user.mjs';
 
 const args = process.argv.slice(2);
-const username = args.find((a) => !a.startsWith('--')) ?? 'kaiser-data';
+const username = starsUser(args);
 const totalArg = args.find((a) => a.startsWith('--total='));
 const ALL = args.includes('--all');
 const TOTAL = ALL ? Infinity : (totalArg ? Number(totalArg.split('=')[1]) : 100);

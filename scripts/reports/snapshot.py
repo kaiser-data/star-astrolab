@@ -25,6 +25,7 @@ def main():
     snap = {
         "date": date,
         "generatedAt": cl.get("generatedAt"),
+        "username": cl.get("username"),
         "total": cl.get("total"),
         "repos": {
             r["full_name"]: {k: r.get(k) for k in SNAPSHOT_FIELDS}

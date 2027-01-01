@@ -21,6 +21,7 @@ import path from 'node:path';
 
 import { rest, sleep } from './lib/github.mjs';
 import { loadIgnored } from './lib/ignore.mjs';
+import { looksFarmed } from './lib/star-farm.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DAY = 86_400_000;
@@ -197,9 +198,7 @@ for (const r of rows) {
   const kindPenalty = r.kind === 'project' ? 1 : 0.75;
   r.speed = Math.round(v * 100);
   r.fit = Math.round(r.affinity * 100);
-  // Star farms show up as huge star counts nobody forks or files issues on.
-  const forkRatio = r.forks / Math.max(1, r.stars);
-  r.suspect = r.stars >= 3000 && forkRatio < 0.02;
+  r.suspect = looksFarmed(r);
   const suspectPenalty = r.suspect ? 0.6 : 1;
   r.score = Math.round((0.55 * v + 0.45 * r.affinity) * stalePenalty * kindPenalty * suspectPenalty * 100);
 }
@@ -216,7 +215,7 @@ const lines = [
     `${found.size} search hits, ${rows.length} unstarred, top ${top.length} shown.`,
   '',
   '`Score` = 55% speed (log stars/day) + 45% fit (overlap with your topics and description vocabulary), ' +
-    'x0.7 if no push in 30 days, x0.75 for lists and prompt dumps, x0.6 and ⚠ when forks are under 2% of stars at 3k+ (likely star-farmed). Overrule it when `speed` and `fit` disagree.',
+    'x0.7 if no push in 30 days, x0.75 for lists and prompt dumps, x0.6 and ⚠ when forks are under 0.5% of stars at 300+, or under 2% at 3k+ (likely star-farmed). Overrule it when `speed` and `fit` disagree.',
   '',
   '| # | Repo | Score | speed/fit | ★ | ★/day | Age | Kind | Matches | What it is |',
   '|---|---|---|---|---|---|---|---|---|---|',

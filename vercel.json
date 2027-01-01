@@ -16,7 +16,7 @@
     }
   },
   "rewrites": [
-    { "source": "/((?!api/|assets/|data/|reports/|prompts/).*)", "destination": "/app.html" }
+    { "source": "/((?!api/|assets/|data/|reports/|prompts/|_vercel/).*)", "destination": "/app.html" }
   ],
   "headers": [
     {

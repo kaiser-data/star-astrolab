@@ -24,6 +24,13 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- Works without the bundle: shown when a stuck download keeps the app from
+         starting. GraphProvider removes it once the app is running. -->
+    <div id="slow-start" hidden style="position:fixed;left:16px;right:16px;bottom:24px;z-index:50;text-align:center;color:#f2eee4;font:16px/1.5 system-ui,sans-serif">
+      <p style="margin:0 0 12px">This is taking longer than usual.</p>
+      <button onclick="location.reload()" style="padding:10px 18px;border:0;border-radius:6px;background:#fff;color:#000;font:500 15px system-ui,sans-serif;cursor:pointer">Try again</button>
+    </div>
+    <script>setTimeout(function () { var e = document.getElementById('slow-start'); if (e) e.hidden = false; }, 12000);</script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

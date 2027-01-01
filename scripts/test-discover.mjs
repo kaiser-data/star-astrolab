@@ -284,5 +284,22 @@ console.log('\n== Task 7: render ==');
   ok('markdown states the relevance source', renderMarkdown(result).includes('keyword only (spawn uv ENOENT)'));
 }
 
+console.log('\n== Rising: bought stars ==');
+{
+  const { looksFarmed } = await import('./lib/star-farm.mjs');
+  // Real cases from the scan of 2027-01-01.
+  ok('a copycat with 637 stars and no fork is flagged', looksFarmed({ stars: 637, forks: 0 }));
+  ok('996 stars and one fork is flagged', looksFarmed({ stars: 996, forks: 1 }));
+  ok('a big repo under 2% forks is flagged', looksFarmed({ stars: 104036, forks: 1500 }));
+  ok('a young repo with normal forks is not', !looksFarmed({ stars: 1013, forks: 45 }));
+  ok('a small repo nobody forked yet is not', !looksFarmed({ stars: 277, forks: 0 }));
+
+  const { fitScore } = await import('./lib/discover/score.mjs');
+  const repo = { stars: 645, forks: 0, age_days: 10, health_score: 50, days_since_push: 1, kind: 'tool', description: 'agents' };
+  const score = (r) => fitScore({ ...repo, ...r }, ['agents']).total;
+  ok('discover ranks a farmed young repo lower', score({}) < score({ forks: 60 }), `${score({})} vs ${score({ forks: 60 })}`);
+  ok('discover leaves an old repo with few forks alone', score({ age_days: 900 }) === score({ age_days: 900, forks: 60 }));
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail > 0 ? 1 : 0);

@@ -1,12 +1,21 @@
 // Pre-computes the knowledge graph so the browser does zero math.
 // Outputs:
 //   public/data/graph.json        — nodes+links ready for react-force-graph-3d
+//   public/data/sky.json          — names, places and colours only: the map's fast start
 //   public/data/graph-context.json — compact summary for LLM question answering
 //
 // Run: node scripts/precompute.mjs
 // (automatically called by npm run refresh)
+//
+//   --in=FILE     classified data to read      (default data/classified.json)
+//   --out=DIR     where to write both files    (default public/data)
+//   --fresh-map   lay the map out from scratch. Without it, every project that is
+//                 already in DIR/graph.json keeps its place and only new ones are added.
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { isAnon } from './lib/author-key.mjs';
+import { buildSky } from './lib/sky.mjs';
+import { sameUser } from './lib/stars-user.mjs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -14,15 +23,19 @@ import { createRequire } from 'node:module';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 const require = createRequire(import.meta.url);
+const flag = (name) => process.argv.find((a) => a.startsWith(`--${name}=`))?.slice(name.length + 3);
+const input = flag('in') ?? join(root, 'data/classified.json');
+const outDir = flag('out') ?? join(root, 'public/data');
 
 // ── deps (same ones used in the browser) ───────────────────────────────────
 const { default: Graph } = await import('graphology');
 const { default: louvain } = await import('graphology-communities-louvain');
 const pagerank = await import('graphology-metrics/centrality/pagerank.js');
 const { forceSimulation, forceLink, forceManyBody, forceCenter } = await import('d3-force-3d');
+const { seededRandom, seatStars, nameFields, nameFieldsByTopic } = await import('./lib/map-layout.mjs');
 
 // ── load classified data ────────────────────────────────────────────────────
-const classified = JSON.parse(readFileSync(join(root, 'data/classified.json'), 'utf8'));
+const classified = JSON.parse(readFileSync(input, 'utf8'));
 const repos = classified.repos;
 console.log(`⚙  Pre-computing graph for ${repos.length} repos…`);
 
@@ -48,7 +61,7 @@ for (const r of repos) {
     lifecycle_stage: r.lifecycle_stage, health_score: r.health_score,
     bus_factor: r.bus_factor, age_days: r.age_days, days_since_push: r.days_since_push,
     commits_90d: r.commits_90d, unique_authors_90d: r.unique_authors_90d,
-    open_issues: r.open_issues, releases_total: r.releases_total,
+    open_issues: r.open_issues, closed_issues: r.closed_issues, releases_total: r.releases_total,
     momentum: r.momentum, stratum: r.stratum, url: r.url, owner: r.owner,
   });
 }
@@ -114,7 +127,8 @@ for (const r of repos) {
 }
 
 // Louvain + PageRank
-const louvainDetail = louvain.detailed(g, { getEdgeWeight: 'weight' });
+// (seeded: with Math.random the same data gave different clusters on every run)
+const louvainDetail = louvain.detailed(g, { getEdgeWeight: 'weight', rng: seededRandom(1) });
 g.forEachNode((n) => g.setNodeAttribute(n, 'community', louvainDetail.communities[n]));
 const communityCount = new Set(Object.values(louvainDetail.communities)).size;
 pagerank.default.assign(g, { getEdgeWeight: 'weight', alpha: 0.85, maxIterations: 100, tolerance: 1e-6 });
@@ -173,7 +187,7 @@ const nodes = fgNodes.map(n => {
     stars: a.stars, primary_language: a.primary_language, topics: a.topics,
     lifecycle_stage: a.lifecycle_stage, health_score: a.health_score,
     bus_factor: a.bus_factor, unique_authors_90d: a.unique_authors_90d,
-    commits_90d: a.commits_90d, open_issues: a.open_issues,
+    commits_90d: a.commits_90d, open_issues: a.open_issues, closed_issues: a.closed_issues,
     releases_total: a.releases_total,
     // full-precision floats bloat graph.json (~90KB in momentum alone) — 3dp is plenty
     momentum: a.momentum && {
@@ -194,8 +208,29 @@ const links = fgLinks.map(l => ({
   source: l.source, target: l.target,
   weight: +l.weight.toFixed(3),
   shared_topics: l.shared_topics,
-  shared_authors: l.shared_authors,
+  // named people first; the others count, but there is nothing to show about them
+  shared_authors: [...l.shared_authors.filter((a) => !isAnon(a)), ...l.shared_authors.filter(isAnon).map(() => 'an unnamed person')],
 }));
+
+// ── the flat map: a place for every project, a name for every field ─────────
+const graphPath = join(outDir, 'graph.json');
+let prior = null;
+if (!process.argv.includes('--fresh-map') && existsSync(graphPath)) {
+  const last = JSON.parse(readFileSync(graphPath, 'utf8'));
+  // Places belong to one collection: somebody mapping their own stars gets a map of their own.
+  if (last.map && sameUser(last.username, classified.username)) prior = { seats: new Map(last.nodes.filter((n) => n.map).map((n) => [n.id, { at: n.map, field: n.field }])), fields: last.map.fields, scale: last.map.scale };
+}
+const { seats, fields, scale } = seatStars(nodes, links, { prior });
+for (const n of nodes) { const s = seats.get(n.id); n.map = s.at; n.field = s.field; }
+const { fields: fieldDefs } = JSON.parse(readFileSync(join(root, 'data/map-fields.json'), 'utf8'));
+const ours = sameUser(undefined, classified.username);
+const { names, warnings } = ours
+  ? nameFields(new Map(nodes.map((n) => [n.full_name, n.field])), fieldDefs)
+  : { names: nameFieldsByTopic(nodes), warnings: [] };
+for (const w of warnings) console.log(`   ⚠ map: ${w}`);
+const map = { scale, fields: fields.map((f) => ({ ...f, name: names.get(f.id) ?? '' })) };
+const kept = prior ? nodes.filter((n) => prior.seats.has(n.id)).length : 0;
+console.log(prior ? `   map: ${kept} projects kept their place, ${nodes.length - kept} are new` : '   map: laid out from scratch');
 
 // Community metadata
 const communityMeta = {};
@@ -221,9 +256,15 @@ for (const [cid, meta] of Object.entries(communityMeta)) {
 
 const stats = { nodeCount: nodes.length, edgeCount: links.length, communityCount };
 
-const graphJson = { nodes, links, stats, communities, computed_at: new Date().toISOString() };
-writeFileSync(join(root, 'public/data/graph.json'), JSON.stringify(graphJson));
+// The date of the data, not of this run: same input, same files.
+const computed_at = classified.generatedAt ?? new Date().toISOString();
+const graphJson = { username: classified.username, nodes, links, stats, communities, map, computed_at };
+writeFileSync(graphPath, JSON.stringify(graphJson));
 console.log(`   ✓ wrote public/data/graph.json (${(JSON.stringify(graphJson).length / 1e6).toFixed(1)} MB)`);
+
+const sky = JSON.stringify(buildSky(graphJson));
+writeFileSync(join(outDir, 'sky.json'), sky);
+console.log(`   ✓ wrote public/data/sky.json (${Math.round(sky.length / 1e3)} KB)`);
 
 // ── assemble graph-context.json (compact LLM context) ───────────────────────
 const lifecycleDist = {};
@@ -255,9 +296,9 @@ const graphContext = {
   },
   most_influential: topByPagerank,
   communities: communityContext,
-  computed_at: new Date().toISOString(),
+  computed_at,
 };
 
-writeFileSync(join(root, 'public/data/graph-context.json'), JSON.stringify(graphContext));
+writeFileSync(join(outDir, 'graph-context.json'), JSON.stringify(graphContext));
 console.log(`   ✓ wrote public/data/graph-context.json`);
 console.log('Done.');

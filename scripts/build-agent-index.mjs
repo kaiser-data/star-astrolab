@@ -3,7 +3,7 @@
 //
 // Inputs:  public/data/graph.json, public/reports/index.json, public/reports/*.md,
 //          data/classified.json (optional: adds license, archived, top_author_share)
-// Outputs: public/data/agent-index.json, public/llms.txt
+// Outputs: public/data/agent-index.json, public/data/jobs.json (the map's jobs), public/llms.txt
 //
 // Runs in `prebuild` after the reports are built. Usage: node scripts/build-agent-index.mjs
 
@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseTaskRankings } from './lib/agent-tools.mjs';
+import { buildJobs } from './lib/jobs.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = (process.env.SITE_URL || 'https://star-astrolab.vercel.app').replace(/\/+$/, '');
@@ -121,6 +122,10 @@ const index = {
 const out = JSON.stringify(index);
 writeFileSync(join(root, 'public/data/agent-index.json'), out);
 console.log(`   ✓ wrote public/data/agent-index.json (${(out.length / 1e6).toFixed(2)} MB): ${repos.length} repos, ${guides.length} guides, ${tasks.length} task rows`);
+
+const jobs = JSON.stringify(buildJobs(index));
+writeFileSync(join(root, 'public/data/jobs.json'), jobs);
+console.log(`   ✓ wrote public/data/jobs.json (${(jobs.length / 1e3).toFixed(0)} KB)`);
 
 // ---- llms.txt --------------------------------------------------------------
 const approx = (n) => (n >= 1000 ? `~${(Math.floor(n / 100) * 100).toLocaleString('en-US')}` : String(n));

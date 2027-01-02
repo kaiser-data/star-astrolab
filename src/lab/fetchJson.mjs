@@ -7,10 +7,10 @@
 
 const OWN_CONNECTION = { cache: 'reload', credentials: 'omit' };
 
-export async function fetchJson(url, { idleMs = 8000, attempts = 3, onRetry = () => {} } = {}) {
+export async function fetchJson(url, { idleMs = 8000, attempts = 3, fresh = false, onRetry = () => {} } = {}) {
   for (let attempt = 1; ; attempt += 1) {
     try {
-      return await download(url, attempt > 1 ? OWN_CONNECTION : {}, idleMs);
+      return await download(url, fresh || attempt > 1 ? OWN_CONNECTION : {}, idleMs);
     } catch (err) {
       // 4xx: the file is missing, and asking again will not help.
       if (attempt >= attempts || err.status < 500) throw err;

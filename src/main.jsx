@@ -1,6 +1,7 @@
 import React, { Suspense, lazy } from 'react'
 import ReactDOM from 'react-dom/client'
-import { BrowserRouter, Routes, Route, Navigate, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, Link, useLocation } from 'react-router-dom'
+import { hasWebGL } from './lab/NoWebGL'
 import './index.css'
 
 const LabApp = lazy(() => import('./lab/LabApp'))
@@ -56,21 +57,35 @@ class PageErrorBoundary extends React.Component {
   }
 }
 
+// The map fills the window and brings its own navigation. Every other tab, and the
+// list shown when a browser can't draw the map, keeps the bar on top and the footer.
+function Page() {
+  const { pathname, search } = useLocation()
+  const [mapFailed, setMapFailed] = React.useState(false)
+  const onMap = pathname.startsWith('/lab') && (new URLSearchParams(search).get('tab') ?? 'map') === 'map'
+  const fullScreen = onMap && !mapFailed && hasWebGL()
+  return (
+    <>
+      {!fullScreen && <NavBar />}
+      <PageErrorBoundary>
+        <Routes>
+          <Route path="/" element={<Navigate to="/lab?tab=map" replace />} />
+          <Route path="/lab/*" element={
+            <Suspense fallback={<div className="min-h-screen bg-black text-gray-400 flex items-center justify-center">Loading…</div>}>
+              <LabApp fullScreen={fullScreen} onMapFailed={() => setMapFailed(true)} />
+            </Suspense>
+          } />
+        </Routes>
+      </PageErrorBoundary>
+      {!fullScreen && <Footer />}
+    </>
+  )
+}
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>
-      <NavBar />
-      <PageErrorBoundary>
-      <Routes>
-        <Route path="/" element={<Navigate to="/lab?tab=map" replace />} />
-        <Route path="/lab/*" element={
-          <Suspense fallback={<div className="min-h-screen bg-black text-gray-400 flex items-center justify-center">Loading…</div>}>
-            <LabApp />
-          </Suspense>
-        } />
-      </Routes>
-      </PageErrorBoundary>
-      <Footer />
+      <Page />
     </BrowserRouter>
   </React.StrictMode>,
 )

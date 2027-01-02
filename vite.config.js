@@ -41,15 +41,17 @@ function preloadThreeChunk() {
       order: 'post',
       handler(html, ctx) {
         if (!ctx.bundle) return html;
-        const three = Object.keys(ctx.bundle).find((k) => /^assets\/three-.*\.js$/.test(k));
-        if (!three) return html;
-        // Preload the ~1.35 MB 3D chunk only when the page opens on a 3D tab (map is the
+        const chunk = (name) => Object.keys(ctx.bundle).find((k) => new RegExp(`^assets/${name}-.*\\.js$`).test(k));
+        const files = { map: ['three', 'LabApp', 'MapPage'], topics: ['three', 'LabApp'] };
+        const list = Object.fromEntries(Object.entries(files).map(([tab, names]) => [tab, names.map(chunk).filter(Boolean)]));
+        if (!chunk('three')) return html;
+        // Preload the 3D chunk only when the page opens on a 3D tab (map is the
         // default). Reports, Ask, Risk… no longer pay for it up front; the chunk still
         // loads lazily if the user switches to Map later.
         const snippet =
           `<script>(function(){var t=new URLSearchParams(location.search).get('tab');` +
-          `if(!t||t==='map'||t==='topics'){var l=document.createElement('link');` +
-          `l.rel='modulepreload';l.crossOrigin='';l.href='/${three}';document.head.appendChild(l);}})();</script>`;
+          `(${JSON.stringify(list)}[t||'map']||[]).forEach(function(f){var l=document.createElement('link');` +
+          `l.rel='modulepreload';l.crossOrigin='';l.href='/'+f;document.head.appendChild(l);});})();</script>`;
         return html.replace('</head>', `  ${snippet}\n  </head>`);
       },
     },
@@ -131,10 +133,10 @@ function siteMeta() {
   }
 }
 
-// Heavy 3D / force-graph deps split off LabApp so the initial route can
-// stream + parse the React shell first; the 3D chunk loads in parallel.
-const THREE_CHUNK = new Set([
-  'three',
+// three.js draws the map and gets a chunk of its own, so the React shell can stream
+// and parse first while it loads in parallel. The force-graph library is only used by
+// the Topics tab; it brings three's WebGPU build along, which the map does not need.
+const FORCE_GRAPH_CHUNK = new Set([
   'three-spritetext',
   'three-forcegraph',
   'three-render-objects',
@@ -180,7 +182,8 @@ export default defineConfig({
           const m = id.match(/node_modules\/(?:(@[^/]+)\/)?([^/]+)/);
           if (!m) return;
           const pkg = m[1] ? `${m[1]}/${m[2]}` : m[2];
-          if (THREE_CHUNK.has(pkg)) return 'three';
+          if (pkg === 'three') return /three\.(webgpu|tsl)|\/nodes\/|\/renderers\/(common|webgpu)/.test(id) ? 'forcegraph' : 'three';
+          if (FORCE_GRAPH_CHUNK.has(pkg)) return 'forcegraph';
           if (REACT_CHUNK.has(pkg)) return 'react';
         },
       },

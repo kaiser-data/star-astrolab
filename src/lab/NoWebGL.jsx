@@ -30,7 +30,7 @@ export function NoWebGLNotice({ what = 'map', onGo }) {
   ];
   return (
     <div role="status" className="bg-gray-900 border border-gray-700 rounded-lg p-5 md:p-6 mb-6">
-      <div className="text-white font-medium mb-1">The 3D {what} can't be drawn in this browser</div>
+      <div className="text-white font-medium mb-1">The {what} can't be drawn in this browser</div>
       <p className="text-gray-400 text-sm max-w-prose">
         It needs WebGL, which is switched off or unavailable here (hardware acceleration may be disabled).
         Every project is still in the list below. You can search it, sort it and open any project.
@@ -63,6 +63,7 @@ export class GraphErrorBoundary extends React.Component {
 
   componentDidCatch(err) {
     console.warn('[astrolab] 3D view failed, showing fallback:', err?.message ?? err);
+    this.props.onFail?.();
   }
 
   render() {

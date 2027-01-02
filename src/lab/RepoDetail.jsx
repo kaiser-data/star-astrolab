@@ -49,7 +49,7 @@ function findNeighbors(nodes, links, nodeId, limit = 8) {
   return neighbors.sort((a, b) => b.weight - a.weight).slice(0, limit);
 }
 
-export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
+export default function RepoDetail({ repoFullName, onClose, onSelect, onCompareWith }) {
   const { nodes = [], links = [] } = useGraph();
   const [compareTarget, setCompareTarget] = React.useState('');
   const closeRef = React.useRef(null);
@@ -127,10 +127,10 @@ export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
           <MetricCell label="Constellation" hint="Which cluster of related projects it belongs to (community number)" value={attrs.community ?? 0} />
         </div>
 
-        {attrs.language && (
+        {attrs.primary_language && (
           <div>
             <div className="text-xs uppercase tracking-wider text-gray-500 mb-1">Written in</div>
-            <div className="text-gray-200 text-sm">{attrs.language}</div>
+            <div className="text-gray-200 text-sm">{attrs.primary_language}</div>
           </div>
         )}
 
@@ -179,7 +179,7 @@ export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
             <div className="text-xs uppercase tracking-wider text-gray-500 mb-1">Related projects on the map</div>
             <div className="space-y-2">
               {neighbors.map((n) => (
-                <div key={n.full_name} className="bg-gray-800 rounded p-2">
+                <button key={n.full_name} type="button" onClick={() => onSelect?.(n.full_name)} className="block w-full text-left bg-gray-800 hover:bg-gray-700 rounded p-2">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-sm text-blue-300 truncate">{n.full_name}</span>
                     <StageBadge stage={n.lifecycle_stage} />
@@ -195,7 +195,7 @@ export default function RepoDetail({ repoFullName, onClose, onCompareWith }) {
                   {n.shared_topics.length > 0 && (
                     <div className="text-xs text-cyan-400 mt-1 truncate">{n.shared_topics.slice(0, 4).join(', ')}</div>
                   )}
-                </div>
+                </button>
               ))}
             </div>
           </div>

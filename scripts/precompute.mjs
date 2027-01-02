@@ -1,6 +1,7 @@
 // Pre-computes the knowledge graph so the browser does zero math.
 // Outputs:
 //   public/data/graph.json        — nodes+links ready for react-force-graph-3d
+//   public/data/sky.json          — names, places and colours only: the map's fast start
 //   public/data/graph-context.json — compact summary for LLM question answering
 //
 // Run: node scripts/precompute.mjs
@@ -12,6 +13,7 @@
 //                 already in DIR/graph.json keeps its place and only new ones are added.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { buildSky } from './lib/sky.mjs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -252,6 +254,10 @@ const computed_at = classified.generatedAt ?? new Date().toISOString();
 const graphJson = { nodes, links, stats, communities, map, computed_at };
 writeFileSync(graphPath, JSON.stringify(graphJson));
 console.log(`   ✓ wrote public/data/graph.json (${(JSON.stringify(graphJson).length / 1e6).toFixed(1)} MB)`);
+
+const sky = JSON.stringify(buildSky(graphJson));
+writeFileSync(join(outDir, 'sky.json'), sky);
+console.log(`   ✓ wrote public/data/sky.json (${Math.round(sky.length / 1e3)} KB)`);
 
 // ── assemble graph-context.json (compact LLM context) ───────────────────────
 const lifecycleDist = {};

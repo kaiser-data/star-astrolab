@@ -41,6 +41,16 @@ const SETS = [
 const sizeOf = (val) => 1.6 + Math.max(0, val - 1) ** 1.35 * 0.42;
 const endId = (e) => (e && typeof e === 'object' ? e.id : e); // the Topics tab swaps link ends for objects
 
+/** sky.json (scripts/lib/sky.mjs) in the shape buildModel takes: the stars without their details. */
+export const skyNodes = (sky) => ({
+  nodes: sky.name.map((full_name, i) => ({
+    full_name, val: sky.val[i], map: [sky.x[i], sky.y[i], sky.z[i]], lifecycle_stage: sky.stages[sky.stage[i]], stars: sky.stars[i],
+  })),
+  links: null,
+  map: sky.map,
+  computed_at: sky.computed_at,
+});
+
 export function buildModel({ nodes, links, map, computed_at }) {
   const shared = new Map();
   const shortKey = (n) => n.full_name.split('/')[1].toLowerCase();
@@ -56,17 +66,6 @@ export function buildModel({ nodes, links, map, computed_at }) {
     near: [],
     marks: [],
   }));
-  const at = new Map(nodes.map((n, i) => [n.id, i]));
-  for (const l of links) {
-    const a = at.get(endId(l.source)), b = at.get(endId(l.target));
-    if (a == null || b == null) continue;
-    const tie = { weight: l.weight, topics: l.shared_topics ?? [], people: (l.shared_authors ?? []).length };
-    stars[a].near.push({ i: b, ...tie });
-    stars[b].near.push({ i: a, ...tie });
-  }
-  const linkCount = stars.map((s) => s.near.length);
-  for (const s of stars) s.near = s.near.sort((x, y) => y.weight - x.weight).slice(0, 7);
-
   const byName = new Map(stars.map((s) => [s.name.toLowerCase(), s.i]));
   const picked = new Map(); // star → [{ job, rank }]
   const setMarks = () => {
@@ -75,22 +74,41 @@ export function buildModel({ nodes, links, map, computed_at }) {
       s.marks = Object.keys(MARKS).filter((k) => (k === 'first' ? first : EARNED[k](s.node)));
     }
   };
-  setMarks();
 
-  const today = starOfDay(nodes.map((n, i) => ({ ...n, links: linkCount[i], i })), new Date().toISOString().slice(0, 10))?.i ?? null;
-
-  return {
+  const model = {
     stars,
     byName,
-    today,
+    detailed: false,
+    today: null,
     fields: map?.fields ?? [],
     date: String(computed_at ?? '').slice(0, 10),
-    sets: SETS.map(([id, name, rule]) => ({
-      id, name,
-      ids: stars.filter((s) => s.node.lifecycle_stage !== 'Abandoned' && rule(s))
-        .sort((a, b) => b.node.stars - a.node.stars).map((s) => s.i),
-    })),
+    sets: SETS.map(([id, name]) => ({ id, name, ids: [] })),
     jobs: [],
+    /**
+     * Everything beyond the plain sky: descriptions, topics, links and what follows from them.
+     * @returns false if the two files don't belong together, for example right after a refresh
+     */
+    addDetails(graph) {
+      if (graph.computed_at !== computed_at || graph.nodes.length !== stars.length || graph.nodes.some((n, i) => n.full_name !== stars[i].name)) return false;
+      const at = new Map(graph.nodes.map((n, i) => [n.id, i]));
+      for (const s of stars) { s.node = graph.nodes[s.i]; s.near = []; delete s.hay; }
+      for (const l of graph.links) {
+        const a = at.get(endId(l.source)), b = at.get(endId(l.target));
+        if (a == null || b == null) continue;
+        const tie = { weight: l.weight, topics: l.shared_topics ?? [], people: (l.shared_authors ?? []).length };
+        stars[a].near.push({ i: b, ...tie });
+        stars[b].near.push({ i: a, ...tie });
+      }
+      this.today = starOfDay(stars.map((s) => ({ ...s.node, links: s.near.length, i: s.i })), new Date().toISOString().slice(0, 10))?.i ?? null;
+      for (const s of stars) s.near = s.near.sort((x, y) => y.weight - x.weight).slice(0, 7);
+      SETS.forEach(([, , rule], k) => {
+        this.sets[k].ids = stars.filter((s) => s.node.lifecycle_stage !== 'Abandoned' && rule(s))
+          .sort((a, b) => b.node.stars - a.node.stars).map((s) => s.i);
+      });
+      setMarks();
+      this.detailed = true;
+      return true;
+    },
     /** The jobs arrive in their own file, after the map is on screen. */
     addJobs(jobs) {
       this.jobs = jobs;
@@ -101,10 +119,12 @@ export function buildModel({ nodes, links, map, computed_at }) {
           if (i != null) picked.set(i, [...(picked.get(i) ?? []), { job, rank }]);
         });
       }
-      setMarks();
+      if (this.detailed) setMarks();
     },
     jobsOf: (i) => [...(picked.get(i) ?? [])].sort((a, b) => a.rank - b.rank),
   };
+  if (links) model.addDetails({ nodes, links, computed_at });
+  return model;
 }
 
 function hash(str) {

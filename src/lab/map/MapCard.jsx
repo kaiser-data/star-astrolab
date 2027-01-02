@@ -33,13 +33,13 @@ function whyRelated({ topics, people }) {
   return '';
 }
 
-export function RepoHead({ star, titleRef }) {
+export function RepoHead({ star, detailed, titleRef }) {
   const [owner, name] = star.name.split('/');
   return (
     <>
       <p className="am-owner">{owner}</p>
       <h2 ref={titleRef} tabIndex={-1}>{name}</h2>
-      <p className="am-line">{star.node.description || 'No description on GitHub.'}</p>
+      <p className="am-line">{star.node.description || (detailed ? 'No description on GitHub.' : `${num(star.node.stars)} stars on GitHub`)}</p>
     </>
   );
 }
@@ -102,8 +102,8 @@ export function JobBody({ job, model, onOpen }) {
   );
 }
 
-export const SetHead = ({ set, titleRef }) => (
-  <><h2 ref={titleRef} tabIndex={-1}>{set.name}</h2><p className="am-line">{count(set.ids.length)} projects, lit up on the map. Most stars first.</p></>
+export const SetHead = ({ set, detailed, titleRef }) => (
+  <><h2 ref={titleRef} tabIndex={-1}>{set.name}</h2>{detailed && <p className="am-line">{count(set.ids.length)} projects, lit up on the map. Most stars first.</p>}</>
 );
 
 export function SetBody({ set, model, onOpen }) {

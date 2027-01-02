@@ -64,7 +64,8 @@ export function useSheet({ card, active, onClose, onRest }) {
       if (e.target.closest('[data-close]')) return;
       const dragged = performance.now() - draggedAt < 80;
       const handle = e.target.closest('[data-handle]');
-      if (!dragged && !handle && stop.current !== 'peek') return;
+      // A tap on a peeking sheet pulls it up, except on a button meant to work right there.
+      if (!dragged && !handle && (stop.current !== 'peek' || e.target.closest('[data-tap]'))) return;
       e.preventDefault(); e.stopPropagation();
       if (dragged) return;
       snap(stop.current === 'full' ? 'half' : STOPS[STOPS.indexOf(stop.current) + 1]);

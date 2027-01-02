@@ -46,7 +46,7 @@ const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 export class MapScene {
   /**
    * @param host   element to draw into
-   * @param on     { star(i), nothing(), touch() }: a star was tapped, empty sky was tapped, first contact
+   * @param on     { star(i), nothing(), touch(), drawn() }: a star was tapped, empty sky was tapped, first contact, first picture
    * @param calm   true for people who prefer reduced motion
    */
   constructor(host, model, { on, calm, label }) {
@@ -71,13 +71,14 @@ export class MapScene {
     this.sx = new Float32Array(n); this.sy = new Float32Array(n); this.sz = new Float32Array(n);
     this.view = { free: { x: 0, y: 0, w: 1, h: 1 }, phone: false, blocked: [] };
     this.open = { focus: null, keep: null };
-    this.layers = { quiet: false, lines: false };
+    this.layers = { quiet: false, lines: false, today: true, full: true };
     this.special = new Set();
     this.hover = null;
     this.off = [0, 0]; this.offTo = [0, 0]; // shifts the picture so its subject stays beside the card
     this.fly = null;
     this.dirty = 2;
 
+    this.glow = []; // what only full quality shows
     this.#stars();
     this.#plate();
     this.#fields();
@@ -95,7 +96,7 @@ export class MapScene {
       last = now;
       if (document.hidden) return;
       this.#move(now, dt);
-      const twinkle = !calm && !this.view.phone && now - drawnAt > 42;
+      const twinkle = !calm && this.layers.full && !this.view.phone && now - drawnAt > 42;
       if (!this.dirty && !twinkle) return;
       drawnAt = now;
       this.#draw(now, dt);
@@ -122,13 +123,14 @@ export class MapScene {
   setView({ free, phone, blocked }) {
     this.view = { free, phone, blocked };
     const w = this.host.clientWidth, h = this.host.clientHeight;
-    const ratio = Math.min(devicePixelRatio || 1, phone ? 2 : 1.75);
+    // Light: fewer pixels and no glow. Names stay sharp either way, they cost little.
+    const dpr = devicePixelRatio || 1, ratio = Math.min(dpr, this.layers.full ? (phone ? 3 : 2) : 1.5);
     const first = !this.w;
     if (w && h && (w !== this.w || h !== this.h || ratio !== this.ratio)) {
       Object.assign(this, { w, h, ratio });
       this.gl.setPixelRatio(ratio);
       this.gl.setSize(w, h, false);
-      this.names.resize(w, h, ratio);
+      this.names.resize(w, h, Math.min(dpr, 2));
       this.cam.aspect = w / h;
       this.px = h / (2 * Math.tan((this.cam.fov * Math.PI) / 360)); // css pixels per unit at distance 1
       this.starUniforms.px.value = this.px * ratio;
@@ -150,6 +152,14 @@ export class MapScene {
     this.layers = layers;
     this.web.visible = layers.lines;
     if (layers.lines && !this.web.geometry.attributes.position.count) this.#connect(this.web, this.#allPairs());
+    for (const o of this.glow) o.visible = layers.full;
+    if (this.w) this.setView(this.view); // another quality means another number of pixels
+    this.#light();
+  }
+
+  /** The descriptions, links and today's star have arrived: same stars, more to show. */
+  addDetails() {
+    if (this.layers.lines) this.#connect(this.web, this.#allPairs());
     this.#light();
   }
 
@@ -243,12 +253,13 @@ export class MapScene {
     this.cam.setViewOffset(this.w, this.h, this.off[0], this.off[1], this.w, this.h);
     this.cam.updateMatrixWorld();
     this.gl.render(this.scene, this.cam);
+    if (!this.shown) { this.shown = true; this.on.drawn?.(); }
     if (!moved) return; // twinkling moves no names
     this.#project();
     const v = new Vector3();
     const fading = this.names.draw({
       sx: this.sx, sy: this.sy, sz: this.sz, lit: this.lit, px: this.px, dist: this.cam.position.distanceTo(this.ctl.target),
-      focus: this.open.focus, keep: this.open.keep, special: this.special, hover: this.hover, phone: this.view.phone, blocked: this.view.blocked,
+      focus: this.open.focus, keep: this.open.keep, special: this.special, hover: this.hover, today: this.layers.today ? this.model.today : null, phone: this.view.phone, blocked: this.view.blocked,
       locate: (f) => { v.set(f.x, 0, f.y).project(this.cam); return v.z > 1 ? null : { x: ((v.x + 1) * this.w) / 2, y: ((1 - v.y) * this.h) / 2 }; },
     }, dt);
     if (fading) this.dirty = Math.max(this.dirty, 1);
@@ -332,8 +343,10 @@ export class MapScene {
       const u = rnd() * 2 - 1, t = rnd() * 6.283, q = Math.sqrt(1 - u * u) * 4200;
       back.push(q * Math.cos(t), u * 4200, q * Math.sin(t));
     }
-    this.scene.add(new Points(new BufferGeometry().setAttribute('position', new Float32BufferAttribute(back, 3)),
-      new PointsMaterial({ color: '#8d9ac4', size: 1.4, sizeAttenuation: false, transparent: true, opacity: 0.5, depthWrite: false })));
+    const far = new Points(new BufferGeometry().setAttribute('position', new Float32BufferAttribute(back, 3)),
+      new PointsMaterial({ color: '#8d9ac4', size: 1.4, sizeAttenuation: false, transparent: true, opacity: 0.5, depthWrite: false }));
+    this.glow.push(far);
+    this.scene.add(far);
   }
 
   // The plate: a graduated brass rim and two fine circles, as on an astrolabe.
@@ -365,6 +378,7 @@ export class MapScene {
       m.position.set(f.x, -18, f.y);
       m.scale.setScalar(f.r * 1.45);
       m.renderOrder = -1;
+      this.glow.push(m);
       this.scene.add(m);
     });
   }

@@ -2,7 +2,8 @@ import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useSta
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { BookOpen, Layers, List, LocateFixed, Map as MapIcon, MessageCircle, Minus, Plus, X } from 'lucide-react';
 import { useGraph } from '../GraphProvider';
-import { STAGE_TINT, buildModel, day } from './model';
+import { STAGE_TINT, buildModel, day, skyNodes } from './model';
+import { readPrefs, savePref } from './prefs';
 import { MapScene } from './scene';
 import { readSelection, writeSelection } from './selection';
 import { useSheet } from './useSheet';
@@ -63,35 +64,54 @@ function Rail({ onMap }) {
 export default function MapPage() {
   useFullScreen();
   const graph = useGraph();
-  if (graph.status === 'ready') return <Sky graph={graph} />;
+  // The small file opens the map. Should the full data not belong to it (a refresh came in
+  // between), the map is built again from the full data alone.
+  const first = useRef(null);
+  const [whole, setWhole] = useState(false);
+  if (!first.current && (graph.status === 'sky' || graph.status === 'ready')) first.current = graph.status === 'sky' ? skyNodes(graph.sky) : graph;
+  const base = whole && graph.status === 'ready' ? graph : first.current;
+  if (base) return <Sky base={base} graph={graph} onMismatch={() => setWhole(true)} />;
   return (
     <div className="am">
       <Rail />
       <div className="am-wait" role="status">
         {graph.status === 'error'
-          ? <><p>The map could not be loaded.</p><button type="button" className="am-also" onClick={() => window.location.reload()}>Try again</button></>
-          : <p>Loading the map…</p>}
+          ? <><p>The map could not be loaded.</p><button type="button" className="am-also" onClick={graph.retry}>Try again</button></>
+          : <p>{graph.retrying ? 'The download got stuck. Trying again…' : 'Loading the map…'}</p>}
       </div>
     </div>
   );
 }
 
-function Sky({ graph }) {
-  const model = useMemo(() => buildModel(graph), [graph.nodes]);
+function Sky({ base, graph, onMismatch }) {
+  const model = useMemo(() => buildModel(base), [base]);
+  const [detailed, setDetailed] = useState(model.detailed);
   const phone = useMedia('(max-width: 767px)');
   const calm = useMedia('(prefers-reduced-motion: reduce)');
   const [jobsReady, setJobsReady] = useState(false);
   const [allChips, setAllChips] = useState(false);
   const [layersOpen, setLayersOpen] = useState(false);
-  const [layers, setLayers] = useState({ quiet: false, lines: false });
+  const [layers, setLayers] = useState(() => ({ quiet: false, lines: false, ...readPrefs(phone) }));
+  const keep = (name) => (e) => { savePref(name, e.target.checked); setLayers((l) => ({ ...l, [name]: e.target.checked })); };
   const [searching, setSearching] = useState(false);
   const [hint, setHint] = useState(true);
 
   const root = useRef(null), host = useRef(null), card = useRef(null), title = useRef(null), find = useRef(null);
   const scene = useRef(null), cameFrom = useRef(null);
 
-  // The jobs come after the map: it can be used without them.
+  // Descriptions, topics and links join the stars that are already on screen.
+  useLayoutEffect(() => {
+    if (model.detailed) { setDetailed(true); return; }
+    setDetailed(false);
+    if (graph.status !== 'ready') return;
+    if (!model.addDetails(graph)) { onMismatch(); return; }
+    scene.current?.addDetails();
+    setDetailed(true);
+  }, [model, graph]);
+
+  // The jobs come last: the map can be used without them.
   useEffect(() => {
+    if (!detailed) return undefined;
     let gone = false;
     fetch('/data/jobs.json').then((r) => (r.ok ? r.json() : []), () => []).then((jobs) => {
       if (gone) return;
@@ -99,7 +119,7 @@ function Sky({ graph }) {
       setJobsReady(true);
     });
     return () => { gone = true; };
-  }, [model]);
+  }, [model, detailed]);
 
   // ── What is open lives in the address ─────────────────────────────────────
   const [params] = useSearchParams();
@@ -108,7 +128,7 @@ function Sky({ graph }) {
   // How many cards lie on top of the plain map in the browser's history. 0 for a card
   // that came from a shared link: there is no plain map below it to go back to.
   const depth = location.state?.depth ?? 0;
-  const sel = useMemo(() => readSelection(params, model), [params, model, jobsReady]);
+  const sel = useMemo(() => readSelection(params, model), [params, model, detailed, jobsReady]);
   const key = sel ? `${sel.kind}:${sel.i ?? sel.id}` : '';
 
   const go = useCallback((next, { swap = false } = {}) => {
@@ -152,6 +172,7 @@ function Sky({ graph }) {
   // ── The scene ─────────────────────────────────────────────────────────────
   const on = useRef({});
   on.current = {
+    drawn: () => graph.onDrawn(),
     star: (i) => { find.current?.clear(); pick({ kind: 'repo', i }); },
     nothing: () => { if (sel) close(); },
     touch: () => { setHint(false); setLayersOpen(false); find.current?.hide(); if (document.activeElement?.matches('input')) document.activeElement.blur(); },
@@ -160,7 +181,7 @@ function Sky({ graph }) {
     const s = new MapScene(host.current, model, {
       calm,
       label: `Map of ${model.stars.length.toLocaleString('en-US')} open-source projects. Arrow keys move it, plus and minus zoom. Press slash to search.`,
-      on: { star: (i) => on.current.star(i), nothing: () => on.current.nothing(), touch: () => on.current.touch() },
+      on: { star: (i) => on.current.star(i), nothing: () => on.current.nothing(), touch: () => on.current.touch(), drawn: () => on.current.drawn() },
     });
     scene.current = s;
     if (import.meta.env.DEV) window.__astrolabMap = s; // for checks in the browser
@@ -173,9 +194,11 @@ function Sky({ graph }) {
   useEffect(() => { scene.current?.setLayers(layers); }, [layers, model, calm]);
   useEffect(() => { layout.current(); }, [phone, allChips, searching, layersOpen]);
 
-  const wasOpen = useRef(false);
+  const wasOpen = useRef(false), shown = useRef('');
   useLayoutEffect(() => {
     const s = scene.current;
+    const again = Boolean(sel) && shown.current === key; // same thing open, its details just arrived
+    shown.current = key;
     const fresh = !wasOpen.current;
     wasOpen.current = Boolean(sel);
     if (!sel) {
@@ -189,22 +212,22 @@ function Sky({ graph }) {
       return;
     }
     setHint(false);
-    if (card.current) card.current.querySelector('[data-body]').scrollTop = 0;
+    if (card.current && !again) card.current.querySelector('[data-body]').scrollTop = 0;
     if (phone) {
       if (fresh) void card.current.offsetHeight; // start below the edge, then glide up
       sheet.snap(fresh ? (sel.kind === 'repo' ? 'peek' : 'half') : sheet.stop.current === 'full' ? 'half' : sheet.stop.current);
     } else {
       layout.current();
     }
-    if (sel.kind === 'repo') { s.setOpen({ focus: sel.i }); s.flyToStar(sel.i); }
+    if (sel.kind === 'repo') { s.setOpen({ focus: sel.i }); if (!again) s.flyToStar(sel.i); }
     else {
       const ids = sel.kind === 'set' ? model.sets.find((x) => x.id === sel.id).ids
         : model.jobs.find((j) => j.id === sel.id).picks.map((p) => p.repo && model.byName.get(p.repo.toLowerCase())).filter((i) => i != null);
       s.setOpen({ ids });
-      if (sel.kind === 'set') s.showAll(); else s.flyToStars(ids);
+      if (again) { /* stay where the visitor is */ } else if (sel.kind === 'set') s.showAll(); else s.flyToStars(ids);
     }
-    title.current?.focus({ preventScroll: true });
-  }, [key, model, calm, phone]);
+    if (!again) title.current?.focus({ preventScroll: true });
+  }, [key, model, calm, phone, detailed]);
 
   // ── Keys ──────────────────────────────────────────────────────────────────
   useEffect(() => {
@@ -246,15 +269,16 @@ function Sky({ graph }) {
         <section ref={card} className="am-card" data-over data-stop="peek" aria-label="Details">
           <button type="button" className="am-grab" data-grab data-handle aria-label="Show more or less"><span /></button>
           <div className="am-head" data-grab>
-            {star && <RepoHead star={star} titleRef={title} />}
+            {star && <RepoHead star={star} detailed={detailed} titleRef={title} />}
             {job && <JobHead job={job} titleRef={title} />}
-            {set && <SetHead set={set} titleRef={title} />}
+            {set && <SetHead set={set} detailed={detailed} titleRef={title} />}
           </div>
           <button type="button" className="am-close" data-close aria-label="Close" title="Close (Esc)" onClick={close}><X {...icon} /></button>
           <div className="am-body" data-body key={key}>
-            {star && <RepoBody star={star} model={model} onOpen={pick} />}
+            {!detailed && !job && <p className="am-note" role="status">{graph.error ? <>The details did not arrive. <button type="button" className="am-also" data-tap onClick={graph.retry}>Try again</button></> : 'The details are on their way…'}</p>}
+            {star && detailed && <RepoBody star={star} model={model} onOpen={pick} />}
             {job && <JobBody job={job} model={model} onOpen={pick} />}
-            {set && <SetBody set={set} model={model} onOpen={pick} />}
+            {set && detailed && <SetBody set={set} model={model} onOpen={pick} />}
           </div>
         </section>
       )}
@@ -269,6 +293,8 @@ function Sky({ graph }) {
         <button type="button" aria-expanded={layersOpen} aria-controls="am-layerbox" aria-label="Layers" onClick={() => setLayersOpen((v) => !v)}><Layers {...icon} /><span>Layers</span></button>
         {layersOpen && (
           <div id="am-layerbox" className="am-layerbox" data-over>
+            <label><input type="checkbox" checked={layers.full} onChange={keep('full')} /> Full quality: glow and finer stars</label>
+            <label><input type="checkbox" checked={layers.today} onChange={keep('today')} /> Show today's star</label>
             <label><input type="checkbox" checked={layers.quiet} onChange={(e) => setLayers((l) => ({ ...l, quiet: e.target.checked }))} /> Show abandoned projects</label>
             <label><input type="checkbox" checked={layers.lines} onChange={(e) => setLayers((l) => ({ ...l, lines: e.target.checked }))} /> Show all links</label>
             <dl>{Object.entries(STAGE_TINT).map(([stage, tint]) => <div key={stage}><i style={{ background: tint }} />{stage}</div>)}</dl>

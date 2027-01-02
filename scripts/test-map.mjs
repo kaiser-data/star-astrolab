@@ -4,10 +4,12 @@
 
 import { readFileSync } from 'node:fs';
 import { buildJobs } from './lib/jobs.mjs';
-import { buildModel, ago, day, mood, starOfDay } from '../src/lab/map/model.js';
+import { buildSky } from './lib/sky.mjs';
+import { buildModel, skyNodes, ago, day, mood, starOfDay } from '../src/lab/map/model.js';
 import { search } from '../src/lab/map/search.js';
 import { readSelection, writeSelection } from '../src/lab/map/selection.js';
 import { nextStop } from '../src/lab/map/sheet.js';
+import { readPrefs, savePref } from '../src/lab/map/prefs.js';
 
 let pass = 0;
 let fail = 0;
@@ -70,6 +72,23 @@ ok('a card can list the jobs a project is picked for', same(model.jobsOf(star('c
 ok('the first jobs load does not double up when it comes twice', (model.addJobs(jobs), model.jobsOf(star('cat/whisper').i).length === 1));
 ok('abandoned projects are in no collection', model.sets.every((s) => !s.ids.includes(star('dan/old-thing').i)));
 
+console.log('\n== Fast start: the sky first, the details later ==');
+{
+  const graph = { nodes, links, map: { fields: [{ id: 1, name: 'Tools', x: 0, y: 0, r: 50, n: 5 }] }, computed_at: '2026-12-21T13:48:17Z' };
+  const sky = JSON.parse(JSON.stringify(buildSky(graph)));
+  const early = buildModel(skyNodes(sky));
+  const full = buildModel(graph);
+  ok('the sky alone draws the same stars in the same places', same(early.stars.map((s) => [s.i, s.name, s.short, s.at, s.size, s.node.lifecycle_stage]), full.stars.map((s) => [s.i, s.name, s.short, s.at, s.size, s.node.lifecycle_stage])) && same(early.fields, full.fields));
+  ok('it says that details are missing', early.detailed === false && full.detailed === true && early.today === null);
+  ok('a project can be found by name right away', search(early, 'whisper').stars.length === 1 && search(early, 'pdf tables').stars.length === 0);
+  const before = early.stars[0];
+  ok('details join the same stars', early.addDetails(graph) === true && early.stars[0] === before && early.detailed === true);
+  ok('then it knows all a full model knows', same(early.stars.map((s) => [s.near, s.marks, s.node]), full.stars.map((s) => [s.near, s.marks, s.node])) && same(early.sets, full.sets) && early.today === full.today);
+  ok('words from a description are found after that', search(early, 'pdf tables').stars.length === 1);
+  const other = buildModel(skyNodes(sky));
+  ok('details of another day are refused, so no star gets a wrong name', other.addDetails({ ...graph, computed_at: '2026-12-28T00:00:00Z' }) === false && other.addDetails({ ...graph, nodes: [...nodes].reverse() }) === false && other.detailed === false);
+}
+
 console.log('\n== Words ==');
 ok('last change', same([0, 1, 12, 90, 800, null].map(ago), ['today', 'yesterday', '12 days ago', '3 months ago', '2 years ago', 'not known']));
 ok('a date people can read', day('2026-12-21') === '21 December 2026' && day('') === 'an unknown date');
@@ -103,6 +122,16 @@ const wrote = writeSelection(new URLSearchParams('tab=map&set=voice&a=1'), { kin
 ok('opening one thing replaces the other in the address', wrote.get('repo') === 'cat/whisper' && !wrote.has('set') && wrote.get('tab') === 'map' && wrote.get('a') === '1');
 ok('closing cleans the address', !writeSelection(wrote, null, model).has('repo'));
 ok('what is written can be read back', ['repo=cat/whisper', 'job=speech/write-a-skill', 'set=voice'].every((s) => { const sel = read(s); return same(read(writeSelection(new URLSearchParams(), sel, model).toString()), sel); }));
+
+console.log('\n== Layers that are remembered ==');
+{
+  const box = new Map(), store = { getItem: (k) => box.get(k) ?? null, setItem: (k, v) => box.set(k, v) };
+  ok('a phone starts light, a laptop in full quality', same(readPrefs(true, store), { full: false, today: true }) && readPrefs(false, store).full === true);
+  savePref('full', true, store); savePref('today', false, store);
+  ok('a choice is kept', same(readPrefs(true, store), { full: true, today: false }));
+  box.set('astrolab-map', '{broken');
+  ok('a broken or blocked store falls back to the defaults', same(readPrefs(true, store), { full: false, today: true }) && same(readPrefs(true, { getItem() { throw new Error('blocked'); } }), { full: false, today: true }));
+}
 
 console.log('\n== Phone sheet ==');
 const h = { peek: 160, half: 380, full: 690 };

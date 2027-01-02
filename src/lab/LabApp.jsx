@@ -503,7 +503,7 @@ function LabContent({ fullScreen, onMapFailed }) {
 export default function LabApp({ fullScreen, onMapFailed }) {
   // One provider for all tabs, at the same place in the tree: the data is loaded once.
   return (
-    <GraphProvider>
+    <GraphProvider sky={Boolean(fullScreen)}>
       {fullScreen ? <LabContent fullScreen onMapFailed={onMapFailed} /> : <LabPage />}
     </GraphProvider>
   );

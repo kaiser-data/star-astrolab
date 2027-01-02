@@ -1,6 +1,7 @@
 // Headless test of the graph build + key queries — runs the same logic as the browser.
 // Usage: node scripts/test-graph.mjs
 
+import { gzipSync } from 'node:zlib';
 import { readFileSync } from 'node:fs';
 import Graph from 'graphology';
 import louvain from 'graphology-communities-louvain';
@@ -216,6 +217,11 @@ console.log('\n== The map in public/data/graph.json ==');
   ok('every project lies on the plate', graph.nodes.every((n) => Math.hypot(n.map?.[0], n.map?.[1]) <= PLATE * 1.15));
   ok('most fields have a name', [...fields.values()].filter((f) => f.name).length >= 20, `${[...fields.values()].filter((f) => f.name).length} of ${fields.size}`);
   ok('field sizes add up', [...fields.values()].reduce((s, f) => s + f.n, 0) === graph.nodes.length);
+  const skyText = readFileSync('public/data/sky.json', 'utf8');
+  const sky = JSON.parse(skyText);
+  ok('sky.json has the same projects in the same order', sky.computed_at === graph.computed_at && JSON.stringify(sky.name) === JSON.stringify(graph.nodes.map((n) => n.full_name)));
+  ok('sky.json has the same places', graph.nodes.every((n, i) => Math.abs(sky.x[i] - n.map[0]) <= 0.5 && Math.abs(sky.y[i] - n.map[1]) <= 0.5));
+  ok('sky.json stays small enough for a weak phone', gzipSync(skyText).length < 90_000, `${Math.round(gzipSync(skyText).length / 1024)} KB zipped`);
   ok('solved requests are there', graph.nodes.every((n) => Number.isFinite(n.closed_issues)) && graph.nodes.some((n) => n.closed_issues > 0));
 }
 

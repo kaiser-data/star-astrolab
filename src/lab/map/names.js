@@ -32,7 +32,7 @@ export class Names {
   }
 
   /**
-   * @param v { sx, sy, sz, lit, px, dist, focus, special, keep, hover, phone, blocked, locate }
+   * @param v { sx, sy, sz, lit, px, dist, focus, special, keep, hover, today, phone, blocked, locate }
    *   sx/sy/sz: star positions on screen; px: pixels a unit covers at distance 1;
    *   special: stars that are named first; keep: the lit collection or null;
    *   blocked: rectangles of the controls; locate(field): its place on screen or null
@@ -40,7 +40,7 @@ export class Names {
    */
   draw(v, dt) {
     const { ink, model } = this;
-    const { stars, today } = model;
+    const { stars } = model, { today } = v;
     ink.clearRect(0, 0, this.w, this.h);
     this.taken = v.blocked.map((r) => ({ x: r.x - 4, y: r.y - 4, w: r.width + 8, h: r.height + 8 }));
     this.drawn = [];

@@ -204,6 +204,10 @@ console.log('\n== The map: same input, same map; known stars never move ==');
   const large = nameFields(new Map([['a/1', 1], ['a/2', 1], ['a/3', 1]]), [], { warnFrom: 3 });
   ok('a large field without a name prints a warning', large.warnings.length === 1 && large.warnings[0].includes('a/1'));
 
+  const { nameFieldsByTopic } = await import('./lib/map-layout.mjs');
+  const own = nameFieldsByTopic([...Array(4)].flatMap(() => [{ field: 1, topics: ['rust', 'machine-learning'] }, { field: 2, topics: ['rust', 'terminal'] }, { field: 3, topics: [] }]));
+  ok("somebody else's fields are named after the topic that sets them apart", own.get(1) === 'Machine learning' && own.get(2) === 'Terminal' && !own.has(3));
+
   const one = louvain(g, { getEdgeWeight: 'weight', rng: seededRandom(1) });
   const two = louvain(g, { getEdgeWeight: 'weight', rng: seededRandom(1) });
   ok('clusters are the same for the same data', JSON.stringify(one) === JSON.stringify(two));

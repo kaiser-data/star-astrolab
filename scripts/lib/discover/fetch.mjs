@@ -3,6 +3,7 @@
 
 import { graphqlWithRetry, sleep } from '../github.mjs';
 import { classifyRepo } from '../classify-core.mjs';
+import { authorKey } from '../author-key.mjs';
 
 // Pace floor matching ingest.mjs. The 2026-08-12 incident was caused by request
 // *rate*, not budget, so discovery holds the same line.
@@ -76,7 +77,7 @@ export function projectCandidate(repo) {
   const commits = repo.defaultBranchRef?.target?.historySince?.nodes ?? [];
   const tallies = new Map();
   for (const c of commits) {
-    const login = c.author?.user?.login ?? c.author?.email ?? c.author?.name ?? 'unknown';
+    const login = authorKey(c.author);
     tallies.set(login, (tallies.get(login) ?? 0) + 1);
   }
   const authors90d = [...tallies.entries()]

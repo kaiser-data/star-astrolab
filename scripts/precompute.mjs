@@ -13,7 +13,9 @@
 //                 already in DIR/graph.json keeps its place and only new ones are added.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { isAnon } from './lib/author-key.mjs';
 import { buildSky } from './lib/sky.mjs';
+import { sameUser } from './lib/stars-user.mjs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -30,7 +32,7 @@ const { default: Graph } = await import('graphology');
 const { default: louvain } = await import('graphology-communities-louvain');
 const pagerank = await import('graphology-metrics/centrality/pagerank.js');
 const { forceSimulation, forceLink, forceManyBody, forceCenter } = await import('d3-force-3d');
-const { seededRandom, seatStars, nameFields } = await import('./lib/map-layout.mjs');
+const { seededRandom, seatStars, nameFields, nameFieldsByTopic } = await import('./lib/map-layout.mjs');
 
 // ── load classified data ────────────────────────────────────────────────────
 const classified = JSON.parse(readFileSync(input, 'utf8'));
@@ -206,7 +208,8 @@ const links = fgLinks.map(l => ({
   source: l.source, target: l.target,
   weight: +l.weight.toFixed(3),
   shared_topics: l.shared_topics,
-  shared_authors: l.shared_authors,
+  // named people first; the others count, but there is nothing to show about them
+  shared_authors: [...l.shared_authors.filter((a) => !isAnon(a)), ...l.shared_authors.filter(isAnon).map(() => 'an unnamed person')],
 }));
 
 // ── the flat map: a place for every project, a name for every field ─────────
@@ -214,12 +217,16 @@ const graphPath = join(outDir, 'graph.json');
 let prior = null;
 if (!process.argv.includes('--fresh-map') && existsSync(graphPath)) {
   const last = JSON.parse(readFileSync(graphPath, 'utf8'));
-  if (last.map) prior = { seats: new Map(last.nodes.filter((n) => n.map).map((n) => [n.id, { at: n.map, field: n.field }])), fields: last.map.fields, scale: last.map.scale };
+  // Places belong to one collection: somebody mapping their own stars gets a map of their own.
+  if (last.map && sameUser(last.username, classified.username)) prior = { seats: new Map(last.nodes.filter((n) => n.map).map((n) => [n.id, { at: n.map, field: n.field }])), fields: last.map.fields, scale: last.map.scale };
 }
 const { seats, fields, scale } = seatStars(nodes, links, { prior });
 for (const n of nodes) { const s = seats.get(n.id); n.map = s.at; n.field = s.field; }
 const { fields: fieldDefs } = JSON.parse(readFileSync(join(root, 'data/map-fields.json'), 'utf8'));
-const { names, warnings } = nameFields(new Map(nodes.map((n) => [n.full_name, n.field])), fieldDefs);
+const ours = sameUser(undefined, classified.username);
+const { names, warnings } = ours
+  ? nameFields(new Map(nodes.map((n) => [n.full_name, n.field])), fieldDefs)
+  : { names: nameFieldsByTopic(nodes), warnings: [] };
 for (const w of warnings) console.log(`   ⚠ map: ${w}`);
 const map = { scale, fields: fields.map((f) => ({ ...f, name: names.get(f.id) ?? '' })) };
 const kept = prior ? nodes.filter((n) => prior.seats.has(n.id)).length : 0;
@@ -251,7 +258,7 @@ const stats = { nodeCount: nodes.length, edgeCount: links.length, communityCount
 
 // The date of the data, not of this run: same input, same files.
 const computed_at = classified.generatedAt ?? new Date().toISOString();
-const graphJson = { nodes, links, stats, communities, map, computed_at };
+const graphJson = { username: classified.username, nodes, links, stats, communities, map, computed_at };
 writeFileSync(graphPath, JSON.stringify(graphJson));
 console.log(`   ✓ wrote public/data/graph.json (${(JSON.stringify(graphJson).length / 1e6).toFixed(1)} MB)`);
 

@@ -4,6 +4,7 @@
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { graphqlWithRetry, logRate, sleep } from './lib/github.mjs';
+import { authorKey } from './lib/author-key.mjs';
 
 const args = process.argv.slice(2);
 const sampleArg = args.find((a) => a.startsWith('--sample='));
@@ -117,7 +118,7 @@ function projectRepo(repo, sampleEntry) {
   const totalCommits90d = repo.defaultBranchRef?.target?.historySince?.totalCount ?? 0;
   const authorTallies = new Map();
   for (const c of commits) {
-    const login = c.author?.user?.login ?? c.author?.email ?? c.author?.name ?? 'unknown';
+    const login = authorKey(c.author);
     authorTallies.set(login, (authorTallies.get(login) ?? 0) + 1);
   }
   const authors90d = [...authorTallies.entries()]
@@ -189,6 +190,8 @@ for (let i = 0; i < sample.repos.length; i += 1) {
 
   if (existsSync(cachePath)) {
     const cached = JSON.parse(readFileSync(cachePath, 'utf8'));
+    // Cache files written before 2027-01 may still hold commit addresses.
+    for (const a of cached.authors_90d ?? []) if (a.login.includes('@')) a.login = authorKey({ email: a.login });
     const ageDays = cached.fetched_at
       ? (Date.now() - Date.parse(cached.fetched_at)) / DAY_MS
       : Infinity;

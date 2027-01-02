@@ -176,3 +176,28 @@ export function nameFields(fieldOf, defs, { warnFrom = 60 } = {}) {
   }
   return { names, warnings };
 }
+
+/**
+ * Names for a collection nobody has named by hand: the topic that sets a field apart.
+ * @param nodes [{ field, topics }]
+ * @returns Map<field id, name>, each name used once
+ */
+export function nameFieldsByTopic(nodes, { least = 3 } = {}) {
+  const total = new Map(), inField = new Map();
+  for (const { field, topics } of nodes) {
+    if (!inField.has(field)) inField.set(field, new Map());
+    for (const t of topics ?? []) {
+      total.set(t, (total.get(t) ?? 0) + 1);
+      inField.get(field).set(t, (inField.get(field).get(t) ?? 0) + 1);
+    }
+  }
+  const claims = [...inField].flatMap(([field, topics]) => [...topics].filter(([, n]) => n >= least)
+    .map(([topic, n]) => ({ field, topic, score: (n * n) / total.get(topic) })));
+  const names = new Map(), used = new Set();
+  for (const { field, topic } of claims.sort((a, b) => b.score - a.score || (a.topic < b.topic ? -1 : 1))) {
+    if (names.has(field) || used.has(topic)) continue;
+    used.add(topic);
+    names.set(field, topic[0].toUpperCase() + topic.slice(1).replaceAll('-', ' '));
+  }
+  return names;
+}

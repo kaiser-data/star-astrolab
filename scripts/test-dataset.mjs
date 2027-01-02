@@ -62,6 +62,22 @@ console.log('\n== Whose stars ==');
   ok('npm run refresh:sample does not read USERNAME', !/\bUSERNAME\b/.test(script), script);
 }
 
+console.log('\n== People in the data ==');
+{
+  const { authorKey } = await import('./lib/author-key.mjs');
+  ok('a GitHub account is named', authorKey({ user: { login: 'ann' }, email: 'ann@example.org' }) === 'ann');
+  const key = authorKey({ user: null, email: 'Ann@Example.org', name: 'Ann Lee' });
+  ok('without an account neither address nor name is kept', /^anon-[0-9a-f]{12}$/.test(key), key);
+  ok('the same person still gets the same key', key === authorKey({ email: 'ann@example.org' }) && key !== authorKey({ email: 'bob@example.org' }));
+  ok('no author at all', authorKey(null) === 'unknown');
+  const address = /^[^@\s]+@[^@\s]+\.[a-z]+$/i;
+  const { repos: all } = JSON.parse(readFileSync(path.join(ROOT, 'data/classified.json'), 'utf8'));
+  const found = all.flatMap((r) => r.authors_90d ?? []).filter((a) => address.test(a.login)).length;
+  ok('the published dataset holds no address of a commit author', found === 0, `${found} found`);
+  const graph = JSON.parse(readFileSync(path.join(ROOT, 'public/data/graph.json'), 'utf8'));
+  ok('the published graph holds none either', !graph.links.some((l) => (l.shared_authors ?? []).some((a) => address.test(a))));
+}
+
 rmSync(dir, { recursive: true, force: true });
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

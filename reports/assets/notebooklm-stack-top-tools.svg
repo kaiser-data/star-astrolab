@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">yt-dlp/yt-dlp</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">217,215</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">219,068</text>
 <text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">microsoft/markitdown</text>
-<path d="M244,67 h317.9 q4,0 4,4 v10 q0,4 -4,4 h-317.9 z" class="bar"/>
-<text x="571.9" y="76.0" class="val" dominant-baseline="central">203,253</text>
+<path d="M244,67 h318.0 q4,0 4,4 v10 q0,4 -4,4 h-318.0 z" class="bar"/>
+<text x="572.0" y="76.0" class="val" dominant-baseline="central">205,035</text>
 <text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">openai/whisper</text>
-<path d="M244,94 h178.5 q4,0 4,4 v10 q0,4 -4,4 h-178.5 z" class="bar"/>
-<text x="432.5" y="103.0" class="val" dominant-baseline="central">115,249</text>
-<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">bytedance/deer-flow</text>
-<path d="M244,121 h133.3 q4,0 4,4 v10 q0,4 -4,4 h-133.3 z" class="bar"/>
-<text x="387.3" y="130.0" class="val" dominant-baseline="central">86,671</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">opendatalab/MinerU</text>
-<path d="M244,148 h131.4 q4,0 4,4 v10 q0,4 -4,4 h-131.4 z" class="bar"/>
-<text x="385.4" y="157.0" class="val" dominant-baseline="central">85,505</text>
+<path d="M244,94 h179.2 q4,0 4,4 v10 q0,4 -4,4 h-179.2 z" class="bar"/>
+<text x="433.2" y="103.0" class="val" dominant-baseline="central">116,635</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">opendatalab/MinerU</text>
+<path d="M244,121 h134.1 q4,0 4,4 v10 q0,4 -4,4 h-134.1 z" class="bar"/>
+<text x="388.1" y="130.0" class="val" dominant-baseline="central">87,947</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">bytedance/deer-flow</text>
+<path d="M244,148 h132.6 q4,0 4,4 v10 q0,4 -4,4 h-132.6 z" class="bar"/>
+<text x="386.6" y="157.0" class="val" dominant-baseline="central">86,981</text>
 </svg>

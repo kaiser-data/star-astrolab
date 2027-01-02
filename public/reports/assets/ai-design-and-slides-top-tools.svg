@@ -13,17 +13,17 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Top tools by stars</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">VoltAgent/awesome-design-md</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">143,588</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">nexu-io/open-design</text>
-<path d="M244,67 h266.7 q4,0 4,4 v10 q0,4 -4,4 h-266.7 z" class="bar"/>
-<text x="520.7" y="76.0" class="val" dominant-baseline="central">112,985</text>
-<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">tt-a1i/archify</text>
-<path d="M244,94 h266.5 q4,0 4,4 v10 q0,4 -4,4 h-266.5 z" class="bar"/>
-<text x="520.5" y="103.0" class="val" dominant-baseline="central">112,897</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">147,638</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">tt-a1i/archify</text>
+<path d="M244,67 h263.7 q4,0 4,4 v10 q0,4 -4,4 h-263.7 z" class="bar"/>
+<text x="517.7" y="76.0" class="val" dominant-baseline="central">114,886</text>
+<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">nexu-io/open-design</text>
+<path d="M244,94 h261.2 q4,0 4,4 v10 q0,4 -4,4 h-261.2 z" class="bar"/>
+<text x="515.2" y="103.0" class="val" dominant-baseline="central">113,811</text>
 <text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">cathrynlavery/diagram-design</text>
-<path d="M244,121 h195.6 q4,0 4,4 v10 q0,4 -4,4 h-195.6 z" class="bar"/>
-<text x="449.6" y="130.0" class="val" dominant-baseline="central">83,335</text>
+<path d="M244,121 h192.7 q4,0 4,4 v10 q0,4 -4,4 h-192.7 z" class="bar"/>
+<text x="446.7" y="130.0" class="val" dominant-baseline="central">84,441</text>
 <text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">CopilotKit/CopilotKit</text>
-<path d="M244,148 h90.3 q4,0 4,4 v10 q0,4 -4,4 h-90.3 z" class="bar"/>
-<text x="344.3" y="157.0" class="val" dominant-baseline="central">39,355</text>
+<path d="M244,148 h87.9 q4,0 4,4 v10 q0,4 -4,4 h-87.9 z" class="bar"/>
+<text x="341.9" y="157.0" class="val" dominant-baseline="central">39,440</text>
 </svg>

@@ -5,7 +5,7 @@
   "category": "AI / Comparison",
   "summary": "Which claw is best for blockchain/web3/DeFi (eliza = crypto-native; openclaw = MCP + on-chain-payments analysis hub) plus a skills-by-purpose map \u2014 on-chain data (blockscout), valuation (OpenBB), trading (TradingAgents), payments (ClawRouter/x402) \u2014 and ready-made stacks for analyzing DeFi positions.",
   "tool_count": 17,
-  "total_stars": 1301607,
+  "total_stars": 1306016,
   "categories": {
     "On-chain data & explorer": 1,
     "Valuation, market data & quant": 1,
@@ -17,27 +17,27 @@
   "top_tools": [
     {
       "name": "openclaw/openclaw",
-      "stars": 396555
+      "stars": 396967
     },
     {
       "name": "NousResearch/hermes-agent",
-      "stars": 275071
+      "stars": 276869
     },
     {
       "name": "TauricResearch/TradingAgents",
-      "stars": 126944
+      "stars": 127656
     },
     {
       "name": "punkpeye/awesome-mcp-servers",
-      "stars": 99437
+      "stars": 99680
     },
     {
       "name": "modelcontextprotocol/servers",
-      "stars": 93065
+      "stars": 93267
     }
   ],
-  "snapshot": "2026-12-21T13:48:02.367Z",
-  "generated": "2026-12-21",
+  "snapshot": "2026-12-28T15:12:51.972Z",
+  "generated": "2026-12-28",
   "generator": "scripts/reports/blockchain_claws.py",
-  "created": "2026-12-18"
+  "created": "2026-06-03"
 }

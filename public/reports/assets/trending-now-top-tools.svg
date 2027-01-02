@@ -13,26 +13,26 @@ text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
 <text x="14" y="25" class="ttl">Biggest star gains (7d)</text>
 <text x="236" y="49.0" class="lbl" text-anchor="end" dominant-baseline="central">stablyai/orca</text>
 <path d="M244,40 h340.0 q4,0 4,4 v10 q0,4 -4,4 h-340.0 z" class="bar"/>
-<text x="594.0" y="49.0" class="val" dominant-baseline="central">18,380</text>
-<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">wrong-nebula/sculta</text>
-<path d="M244,67 h159.6 q4,0 4,4 v10 q0,4 -4,4 h-159.6 z" class="bar"/>
-<text x="413.6" y="76.0" class="val" dominant-baseline="central">8,743</text>
-<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">BitterSecurity/Decepticon</text>
-<path d="M244,94 h139.5 q4,0 4,4 v10 q0,4 -4,4 h-139.5 z" class="bar"/>
-<text x="393.5" y="103.0" class="val" dominant-baseline="central">7,669</text>
-<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">heygen-com/hyperframes</text>
-<path d="M244,121 h133.9 q4,0 4,4 v10 q0,4 -4,4 h-133.9 z" class="bar"/>
-<text x="387.9" y="130.0" class="val" dominant-baseline="central">7,367</text>
-<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">mattpocock/skills</text>
-<path d="M244,148 h130.1 q4,0 4,4 v10 q0,4 -4,4 h-130.1 z" class="bar"/>
-<text x="384.1" y="157.0" class="val" dominant-baseline="central">7,166</text>
+<text x="594.0" y="49.0" class="val" dominant-baseline="central">18,099</text>
+<text x="236" y="76.0" class="lbl" text-anchor="end" dominant-baseline="central">NVIDIA/NOCA</text>
+<path d="M244,67 h168.5 q4,0 4,4 v10 q0,4 -4,4 h-168.5 z" class="bar"/>
+<text x="422.5" y="76.0" class="val" dominant-baseline="central">9,075</text>
+<text x="236" y="103.0" class="lbl" text-anchor="end" dominant-baseline="central">walidboulanouar/freefall</text>
+<path d="M244,94 h155.0 q4,0 4,4 v10 q0,4 -4,4 h-155.0 z" class="bar"/>
+<text x="409.0" y="103.0" class="val" dominant-baseline="central">8,365</text>
+<text x="236" y="130.0" class="lbl" text-anchor="end" dominant-baseline="central">nextlevelbuilder/ui-ux-pro-max-…</text>
+<path d="M244,121 h150.4 q4,0 4,4 v10 q0,4 -4,4 h-150.4 z" class="bar"/>
+<text x="404.4" y="130.0" class="val" dominant-baseline="central">8,121</text>
+<text x="236" y="157.0" class="lbl" text-anchor="end" dominant-baseline="central">pingdotgg/t3code</text>
+<path d="M244,148 h144.5 q4,0 4,4 v10 q0,4 -4,4 h-144.5 z" class="bar"/>
+<text x="398.5" y="157.0" class="val" dominant-baseline="central">7,815</text>
 <text x="236" y="184.0" class="lbl" text-anchor="end" dominant-baseline="central">morluto/rea</text>
-<path d="M244,175 h123.6 q4,0 4,4 v10 q0,4 -4,4 h-123.6 z" class="bar"/>
-<text x="377.6" y="184.0" class="val" dominant-baseline="central">6,818</text>
-<text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">pingdotgg/t3code</text>
-<path d="M244,202 h119.6 q4,0 4,4 v10 q0,4 -4,4 h-119.6 z" class="bar"/>
-<text x="373.6" y="211.0" class="val" dominant-baseline="central">6,606</text>
-<text x="236" y="238.0" class="lbl" text-anchor="end" dominant-baseline="central">shanraisshan/claude-code-best-p…</text>
-<path d="M244,229 h84.8 q4,0 4,4 v10 q0,4 -4,4 h-84.8 z" class="bar"/>
-<text x="338.8" y="238.0" class="val" dominant-baseline="central">4,743</text>
+<path d="M244,175 h134.7 q4,0 4,4 v10 q0,4 -4,4 h-134.7 z" class="bar"/>
+<text x="388.7" y="184.0" class="val" dominant-baseline="central">7,299</text>
+<text x="236" y="211.0" class="lbl" text-anchor="end" dominant-baseline="central">wrong-nebula/sculta</text>
+<path d="M244,202 h113.2 q4,0 4,4 v10 q0,4 -4,4 h-113.2 z" class="bar"/>
+<text x="367.2" y="211.0" class="val" dominant-baseline="central">6,168</text>
+<text x="236" y="238.0" class="lbl" text-anchor="end" dominant-baseline="central">anthropics/rattle</text>
+<path d="M244,229 h109.7 q4,0 4,4 v10 q0,4 -4,4 h-109.7 z" class="bar"/>
+<text x="363.7" y="238.0" class="val" dominant-baseline="central">5,982</text>
 </svg>

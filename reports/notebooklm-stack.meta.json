@@ -3,9 +3,9 @@
   "title": "Build Your Own NotebookLM \u2014 The Repo Stack for a Source-Grounded Notebook Clone",
   "file": "notebooklm-stack.md",
   "category": "AI / Apps",
-  "summary": "33 repos (1,545,465\u2605) to build a NotebookLM clone \u2014 reference apps, source ingestion, cited retrieval, Audio Overview TTS, live voice mode, mind maps \u2014 plus a free-vs-paid managed-service menu (LLM/embeddings/vector/STT/TTS/hosting) and three low-cost payable stacks (from $0 to a ~$15\u201325/mo commercial build).",
+  "summary": "33 repos (1,558,531\u2605) to build a NotebookLM clone \u2014 reference apps, source ingestion, cited retrieval, Audio Overview TTS, live voice mode, mind maps \u2014 plus a free-vs-paid managed-service menu (LLM/embeddings/vector/STT/TTS/hosting) and three low-cost payable stacks (from $0 to a ~$15\u201325/mo commercial build).",
   "tool_count": 33,
-  "total_stars": 1545465,
+  "total_stars": 1558531,
   "categories": {
     "Clone / reference app": 5,
     "Source ingestion & parsing": 6,
@@ -19,27 +19,27 @@
   "top_tools": [
     {
       "name": "yt-dlp/yt-dlp",
-      "stars": 217215
+      "stars": 219068
     },
     {
       "name": "microsoft/markitdown",
-      "stars": 203253
+      "stars": 205035
     },
     {
       "name": "openai/whisper",
-      "stars": 115249
-    },
-    {
-      "name": "bytedance/deer-flow",
-      "stars": 86671
+      "stars": 116635
     },
     {
       "name": "opendatalab/MinerU",
-      "stars": 85505
+      "stars": 87947
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "stars": 86981
     }
   ],
-  "snapshot": "2026-12-21T13:48:02.367Z",
-  "generated": "2026-12-21",
+  "snapshot": "2026-12-28T15:12:51.972Z",
+  "generated": "2026-12-28",
   "generator": "scripts/reports/notebooklm_stack.py",
-  "created": "2026-12-18"
+  "created": "2026-07-19"
 }

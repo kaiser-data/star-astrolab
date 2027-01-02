@@ -3,75 +3,75 @@
   "title": "Trending Now \u2014 What's Actually Moving in Your Stars",
   "file": "trending-now.md",
   "category": "AI / Trends",
-  "summary": "Measured star momentum across 37 data vintages: the 7-day movers, relative breakouts, sustained climbers, 88 new entrants, and what has gone flat.",
-  "tool_count": 105,
-  "total_stars": 8839524,
+  "summary": "Measured star momentum across 38 data vintages: the 7-day movers, relative breakouts, sustained climbers, 288 new entrants, and what has gone flat.",
+  "tool_count": 103,
+  "total_stars": 8968209,
   "categories": {
-    "Risers": 2270,
-    "Breakouts": 2129,
-    "New entrants": 88,
-    "Cooling": 176
+    "Risers": 2330,
+    "Breakouts": 2185,
+    "New entrants": 288,
+    "Cooling": 144
   },
   "top_tools": [
     {
       "name": "stablyai/orca",
-      "stars": 201168
+      "stars": 219267
     },
     {
-      "name": "wrong-nebula/sculta",
-      "stars": 34801
+      "name": "NVIDIA/NOCA",
+      "stars": 13899
     },
     {
-      "name": "BitterSecurity/Decepticon",
-      "stars": 21456
+      "name": "walidboulanouar/freefall",
+      "stars": 45977
     },
     {
-      "name": "heygen-com/hyperframes",
-      "stars": 111372
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 174430
     },
     {
-      "name": "mattpocock/skills",
-      "stars": 354312
+      "name": "pingdotgg/t3code",
+      "stars": 115009
     }
   ],
   "chart_top_series": [
     {
       "name": "stablyai/orca",
-      "value": 18380
+      "value": 18099
     },
     {
-      "name": "wrong-nebula/sculta",
-      "value": 8743
+      "name": "NVIDIA/NOCA",
+      "value": 9075
     },
     {
-      "name": "BitterSecurity/Decepticon",
-      "value": 7669
+      "name": "walidboulanouar/freefall",
+      "value": 8365
     },
     {
-      "name": "heygen-com/hyperframes",
-      "value": 7367
-    },
-    {
-      "name": "mattpocock/skills",
-      "value": 7166
-    },
-    {
-      "name": "morluto/rea",
-      "value": 6818
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "value": 8121
     },
     {
       "name": "pingdotgg/t3code",
-      "value": 6606
+      "value": 7815
     },
     {
-      "name": "shanraisshan/claude-code-best-practice",
-      "value": 4743
+      "name": "morluto/rea",
+      "value": 7299
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "value": 6168
+    },
+    {
+      "name": "anthropics/rattle",
+      "value": 5982
     }
   ],
   "chart_top_title": "Biggest star gains (7d)",
   "chart_cat_title": "Repos by movement type",
-  "snapshot": "2026-12-21T13:48:02.367Z",
-  "generated": "2026-12-21",
+  "snapshot": "2026-12-28T15:12:51.972Z",
+  "generated": "2026-12-28",
   "generator": "scripts/reports/trending_now.py",
-  "created": "2026-12-18"
+  "created": "2026-08-08"
 }

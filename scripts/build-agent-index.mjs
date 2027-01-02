@@ -132,13 +132,13 @@ const approx = (n) => (n >= 1000 ? `~${(Math.floor(n / 100) * 100).toLocaleStrin
 const exampleGuides = ['agent-skills', 'rag-tooling'].map((s) => guides.find((g) => g.slug === s)).filter(Boolean);
 const llms = `# GitHub Astrolab
 
-> A hand-curated map of ${approx(repos.length)} open-source GitHub projects, each scored for health and
+> A map of ${approx(repos.length)} open-source GitHub projects one developer starred, each scored for health and
 > lifecycle (Hot, Rising, Classic, Mature, Declining, Abandoned), linked by similarity,
-> and summarised in ${guides.length} field guides that rank the best project for each job.
+> and summarised in ${guides.length} hand-curated field guides that rank the best project for each job.
 > Everything below is free to use, needs no key, and is refreshed weekly.
 
 Use it when you need to pick a library or tool, check whether a dependency is still
-maintained, or ground a recommendation in projects a human has already vetted,
+maintained, or ground a recommendation in real projects with current health data
 instead of guessing repo names.
 
 ## Connector (MCP), the easiest way in
@@ -164,7 +164,7 @@ ${exampleGuides.map((g) => `- Example: [${g.title}](${g.url})`).join('\n')}
 
 ## Build recipes (Markdown)
 
-- [Recipe index](${SITE}/prompts/index.json): step-by-step prompts you can follow to build a new project from vetted repos.
+- [Recipe index](${SITE}/prompts/index.json): step-by-step prompts you can follow to build a new project from repos in the guides.
 - Each recipe: \`${SITE}/prompts/<slug>.md\`
 
 ## How to use it
@@ -172,7 +172,7 @@ ${exampleGuides.map((g) => `- Example: [${g.title}](${g.url})`).join('\n')}
 1. To pick a tool for a task: call \`find_tool\`, or read \`reports/index.json\`, open the guide whose title matches the field and read its "Task rankings" table.
 2. Before adding a dependency: call \`check_dependencies\` with the project's manifest, or look up its \`full_name\` in the agent index. Treat \`Declining\` / \`Abandoned\`, \`archived\`, or a low health score as a warning to report to the user. Mention \`bus_factor\` 1, but it is common and not a warning by itself.
 3. To find alternatives: use \`related\` in the agent index (or \`links[]\` in graph.json); a higher weight means more similar.
-4. Cite the guide or repo URL you used. Numbers inside guides are point-in-time and partly quoted from each project's own README. A repo missing from Astrolab is not vetted, which says nothing about its quality.
+4. Cite the guide or repo URL you used. Numbers inside guides are point-in-time and partly quoted from each project's own README. A repo missing from Astrolab was not looked at, which says nothing about its quality.
 
 ## Source
 

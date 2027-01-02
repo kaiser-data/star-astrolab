@@ -6,11 +6,17 @@
 // from reaching production. This compares the freshly classified dataset with
 // the most recent snapshot and exits non-zero if it shrank implausibly.
 //
-// Usage: node scripts/check-dataset.mjs [--max-drop=0.1] [--min-repos=50]
+// Only snapshots of the same account count: the repo ships with one developer's
+// history, and somebody mapping their own 80 stars has not "lost" 3,400 repos.
+// A throttled first run is caught earlier, by the failure limit in ingest.mjs.
+//
+// Usage: node scripts/check-dataset.mjs [--max-drop=0.1] [--min-repos=1]
 //                                       [--classified=data/classified.json]
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
+
+import { sameUser } from './lib/stars-user.mjs';
 
 const args = process.argv.slice(2);
 const arg = (name, fallback) => {
@@ -23,7 +29,7 @@ const SNAPSHOT_DIR = arg('snapshots', 'data/snapshots');
 // Stars come and go, so a small drop is normal; 10% of a ~1,600-repo dataset is
 // 160 repos, far more than anyone unstars in a week.
 const MAX_DROP = Number(arg('max-drop', 0.1));
-const MIN_REPOS = Number(arg('min-repos', 50));
+const MIN_REPOS = Number(arg('min-repos', 1));
 
 function fail(msg, detail = []) {
   console.error(`✗ Dataset check failed: ${msg}`);
@@ -50,14 +56,18 @@ const snapshots = existsSync(SNAPSHOT_DIR)
 // re-running the pipeline on unchanged data would otherwise compare against
 // itself and mask a drop. Skip any snapshot that shares our generatedAt date.
 const currentDate = (current.generatedAt ?? '').slice(0, 10);
-const baselineFile = [...snapshots].reverse().find((f) => f.slice(0, 10) !== currentDate);
+let baseline;
+const baselineFile = [...snapshots].reverse().find((f) => {
+  if (f.slice(0, 10) === currentDate) return false;
+  baseline = JSON.parse(readFileSync(path.join(SNAPSHOT_DIR, f), 'utf8'));
+  return sameUser(baseline.username, current.username);
+});
 
 if (!baselineFile) {
-  console.error(`✓ Dataset check: ${count} repos, no earlier snapshot to compare against.`);
+  console.error(`✓ Dataset check: ${count} repos, no earlier snapshot of this account to compare against.`);
   process.exit(0);
 }
 
-const baseline = JSON.parse(readFileSync(path.join(SNAPSHOT_DIR, baselineFile), 'utf8'));
 const baseCount = Object.keys(baseline.repos ?? {}).length;
 const drop = baseCount ? (baseCount - count) / baseCount : 0;
 

@@ -330,12 +330,17 @@ function AskView() {
 }
 
 function StatusBanner() {
-  const { status, stats, hasEnrichment, error } = useGraph();
+  const { status, stats, hasEnrichment, error, retrying, retry } = useGraph();
   if (status === 'loading') {
-    return <div className="bg-blue-900/30 border border-blue-500/50 text-blue-200 px-4 py-2 rounded-lg text-sm mb-4">Loading classified data and building graph…</div>;
+    return <div className="bg-blue-900/30 border border-blue-500/50 text-blue-200 px-4 py-2 rounded-lg text-sm mb-4">{retrying ? 'The download got stuck. Trying again…' : 'Loading classified data and building graph…'}</div>;
   }
   if (status === 'error') {
-    return <div className="bg-red-900/30 border border-red-500/50 text-red-200 px-4 py-2 rounded-lg text-sm mb-4">Error: {error}</div>;
+    return (
+      <div className="bg-red-900/30 border border-red-500/50 text-red-200 px-4 py-2 rounded-lg text-sm mb-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span>{error}</span>
+        <button onClick={retry} className="px-4 py-2 bg-white hover:bg-gray-200 rounded-md text-sm font-medium text-black">Try again</button>
+      </div>
+    );
   }
   return (
     <div className="md:bg-gray-800/50 md:border md:border-gray-700 md:px-4 py-1 md:py-2 md:rounded-lg text-xs md:text-sm mb-3 md:mb-4 flex flex-wrap items-center justify-between gap-x-4">

@@ -3,9 +3,9 @@
   "title": "The AI Engineer's Stack \u2014 What's Fundamental, Must-Have, and Trending",
   "file": "ai-engineer-stack.md",
   "category": "AI / Engineering",
-  "summary": "57 repos every AI engineer should know (4,829,392\u2605), sorted into Fundamental / Must-have / Trending \u2014 plus a map of what's already solved (integrate, don't build) vs. still frontier, and 9 buildable project ideas.",
+  "summary": "57 repos every AI engineer should know (4,853,987\u2605), sorted into Fundamental / Must-have / Trending \u2014 plus a map of what's already solved (integrate, don't build) vs. still frontier, and 9 buildable project ideas.",
   "tool_count": 57,
-  "total_stars": 4829392,
+  "total_stars": 4853987,
   "categories": {
     "Fundamental": 13,
     "Must-have": 20,
@@ -14,27 +14,27 @@
   "top_tools": [
     {
       "name": "obra/superpowers",
-      "stars": 341602
+      "stars": 344827
     },
     {
       "name": "firecrawl/firecrawl",
-      "stars": 222561
+      "stars": 224866
     },
     {
       "name": "anthropics/skills",
-      "stars": 210429
+      "stars": 213026
     },
     {
       "name": "ollama/ollama",
-      "stars": 190934
+      "stars": 191703
     },
     {
       "name": "huggingface/transformers",
-      "stars": 170089
+      "stars": 170458
     }
   ],
-  "snapshot": "2026-12-21T13:48:02.367Z",
-  "generated": "2026-12-21",
+  "snapshot": "2026-12-28T15:12:51.972Z",
+  "generated": "2026-12-28",
   "generator": "scripts/reports/ai_engineer_stack.py",
-  "created": "2026-12-18"
+  "created": "2026-06-29"
 }

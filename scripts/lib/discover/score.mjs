@@ -2,6 +2,8 @@
 // classifier (lib/classify-core.mjs); everything here is about *relevance to
 // this report*, which health cannot express.
 
+import { looksFarmed } from '../star-farm.mjs';
+
 const LIST_RE = /\b(awesome|curated|collection of|list of|resources)\b/i;
 const TUTORIAL_RE = /\b(tutorial|course|examples?|learning|book|roadmap|interview|cheat ?sheet|handbook|workshop)\b/i;
 const DOC_RE = /\b(specification|rfc|documentation|whitepaper|proposal)\b/i;
@@ -67,11 +69,13 @@ export function fitScore(repo, vocabulary, { state = 'new', model = null } = {})
   };
   const base = Object.entries(WEIGHTS).reduce((s, [k, w]) => s + w * parts[k], 0);
   const kindMultiplier = KIND_MULTIPLIER[repo.kind] ?? 1;
+  // Young repos only: plenty of mature tools are starred far more than forked.
+  const farmMultiplier = repo.age_days <= 180 && looksFarmed(repo) ? 0.6 : 1;
   const bonus = state === 'known-gap' ? KNOWN_GAP_BONUS : 0;
   return {
     parts,
     relevance_inputs: { keyword, model },
     kind_multiplier: kindMultiplier,
-    total: Math.round(Math.min(1, base * kindMultiplier + bonus) * 100),
+    total: Math.round(Math.min(1, base * kindMultiplier * farmMultiplier + bonus) * 100),
   };
 }

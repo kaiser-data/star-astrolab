@@ -1,0 +1,32 @@
+{
+  "about": "Names of the fields on the map. A field gets the name whose anchor projects mostly sit in it, so names survive when cluster numbers change. Large fields without a match stay unnamed and print a warning in `npm run precompute`.",
+  "fields": [
+    { "name": "Agent workflows", "anchors": ["github/spec-kit", "thedotmack/claude-mem", "paperclipai/paperclip", "multica-ai/multica", "usestrix/strix"] },
+    { "name": "AI agents", "anchors": ["Significant-Gravitas/AutoGPT", "langgenius/dify", "crewAIInc/crewAI", "agno-agi/agno", "aaif-goose/goose"] },
+    { "name": "Algorithms", "anchors": ["TheAlgorithms/Python", "TheAlgorithms/Java", "TheAlgorithms/Rust", "trekhleb/javascript-algorithms", "jwasham/coding-interview-university"] },
+    { "name": "Awesome lists", "anchors": ["sindresorhus/awesome", "public-apis/public-apis", "awesome-selfhosted/awesome-selfhosted", "codecrafters-io/build-your-own-x", "ossu/computer-science"] },
+    { "name": "Browser automation", "anchors": ["browser-use/browser-use", "browser-use/web-ui", "browserbase/stagehand", "lightpanda-io/browser", "nanobrowser/nanobrowser"] },
+    { "name": "Charts", "anchors": ["d3/d3", "apache/echarts", "chartjs/Chart.js", "plotly/plotly.js", "bokeh/bokeh"] },
+    { "name": "Chat models", "anchors": ["openai/openai-cookbook", "f/prompts.chat", "asgeirtj/system_prompts_leaks", "elder-plinius/CL4R1T4S", "NousResearch/hermes-agent"] },
+    { "name": "Claude skills", "anchors": ["travisvn/awesome-claude-skills", "Orchestra-Research/AI-Research-SKILLs", "davidondrej/skills", "centminmod/my-claude-code-setup"] },
+    { "name": "Coding agents", "anchors": ["affaan-m/ECC", "pingdotgg/t3code", "ruvnet/ruflo", "farion1231/cc-switch", "sickn33/agentic-awesome-skills"] },
+    { "name": "Databases & chains", "anchors": ["supabase/supabase", "typeorm/typeorm", "PostgREST/postgrest", "ethereum/go-ethereum", "argotorg/solidity"] },
+    { "name": "Documents", "anchors": ["docling-project/docling", "datalab-to/marker", "Unstructured-IO/unstructured", "pymupdf/PyMuPDF", "bytedance/Dolphin"] },
+    { "name": "Evaluation", "anchors": ["langfuse/langfuse", "comet-ml/opik", "Arize-ai/phoenix", "mlflow/mlflow", "Helicone/helicone"] },
+    { "name": "Everyday tools", "anchors": ["Stirling-Tools/Stirling-PDF", "metabase/metabase", "nushell/nushell", "meta/docusaurus", "aquasecurity/trivy"] },
+    { "name": "Finance", "anchors": ["HKUDS/Vibe-Trading", "HKUDS/AI-Trader", "paperswithbacktest/awesome-systematic-trading", "timercrack/trader"] },
+    { "name": "Graphics & mobile", "anchors": ["google/filament", "raysan5/raylib", "libgdx/libgdx", "google/material-design-icons", "aseprite/aseprite"] },
+    { "name": "Languages & testing", "anchors": ["microsoft/TypeScript", "microsoft/playwright", "microsoft/vscode", "cypress-io/cypress"] },
+    { "name": "Machine learning", "anchors": ["opencv/opencv", "ultralytics/yolov5", "deepspeedai/DeepSpeed", "facebookresearch/detectron2", "facebookresearch/faiss"] },
+    { "name": "MCP servers", "anchors": ["upstash/context7", "github/github-mcp-server", "modelcontextprotocol/python-sdk", "ChromeDevTools/chrome-devtools-mcp", "czlonkowski/n8n-mcp"] },
+    { "name": "Monitoring", "anchors": ["grafana/grafana", "grafana/loki", "prometheus/prometheus", "jaegertracing/jaeger", "openobserve/openobserve"] },
+    { "name": "Odds & ends", "anchors": ["python-poetry/poetry", "blender/blender", "hyprwm/Hyprland", "ssloy/tinyrenderer", "bendlang/bend"] },
+    { "name": "RAG & knowledge", "anchors": ["NirDiamant/RAG_Techniques", "deepset-ai/haystack", "Cinnamon/kotaemon", "getzep/graphiti", "neuml/txtai"] },
+    { "name": "Running models", "anchors": ["ollama/ollama", "vllm-project/vllm", "sgl-project/sglang", "unslothai/unsloth", "LMCache/LMCache"] },
+    { "name": "Skills & design", "anchors": ["anthropics/skills", "pbakaus/impeccable", "agentskills/agentskills", "phuryn/pm-skills", "anthropics/claude-plugins-official"] },
+    { "name": "Speech", "anchors": ["ggml-org/whisper.cpp", "SYSTRAN/faster-whisper", "m-bain/whisperX", "fishaudio/fish-speech", "SWivid/F5-TTS"] },
+    { "name": "Terminal", "anchors": ["ohmyzsh/ohmyzsh", "alacritty/alacritty", "sharkdp/bat", "starship/starship", "zellij-org/zellij"] },
+    { "name": "Transformers", "anchors": ["huggingface/transformers", "huggingface/diffusers", "huggingface/peft", "huggingface/trl", "huggingface/tokenizers"] },
+    { "name": "Web interfaces", "anchors": ["react/react", "ant-design/ant-design", "saadeghi/daisyui", "TanStack/query", "vuetifyjs/vuetify"] }
+  ]
+}

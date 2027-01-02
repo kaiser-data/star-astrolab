@@ -7,12 +7,11 @@ import RepoDetail from './RepoDetail';
 import AllRepos from './AllRepos';
 import HealthHistogram from './HealthHistogram';
 import RiskQuadrant from './RiskQuadrant';
-import StarOfTheDay from './StarOfTheDay';
 import { hasWebGL, NoWebGLNotice, GraphErrorBoundary } from './NoWebGL';
 
-// Lazy: both pull in react-force-graph-3d + three (~1.36 MB chunk).
+// Lazy: both draw with three.js, and Topics also pulls in react-force-graph-3d.
 // Loaded only when the user actually opens the Map or Topics tab.
-const MapView = lazy(() => import('./MapView'));
+const MapPage = lazy(() => import('./map/MapPage'));
 const TopicMap = lazy(() => import('./TopicMap'));
 // Lazy: pulls in react-markdown + remark-gfm; only loaded on the Reports tab.
 const ReportsView = lazy(() => import('./ReportsView'));
@@ -39,7 +38,7 @@ function TabFallback({ label = 'content' }) {
 }
 
 const TABS = [
-  { key: 'map', label: 'Map', hint: 'Each dot is a software project. Related projects cluster into constellations; bigger stars are the ones others rely on. Drag to turn, click a star to open it.' },
+  { key: 'map', label: 'Map', hint: 'Each star is a software project. Projects that share topics or people sit close together, and bigger stars have more stars on GitHub.' },
   { key: 'topics', label: 'Topics', hint: 'The subjects projects are tagged with, and which subjects tend to go together.' },
   { key: 'insights', label: 'Quick answers', hint: 'Ready-made answers: where people are working now, the classics, and projects that hang on one person.' },
   { key: 'risk', label: 'Health', hint: 'Same stars, different futures: which projects are thriving and which are quietly fading.' },
@@ -355,7 +354,7 @@ function StatusBanner() {
   );
 }
 
-function LabContent() {
+function LabContent({ fullScreen, onMapFailed }) {
   const [params, setParams] = useSearchParams();
   const tab = params.get('tab') ?? 'map';
   const selected = params.get('repo');
@@ -423,6 +422,25 @@ function LabContent() {
     });
   }, [setParams]);
 
+  // Without WebGL, say so and put the searchable list right here, so a visitor
+  // arriving from "Enter the map" can still find and open a project.
+  const listInstead = (what) => (
+    <>
+      <NoWebGLNotice what={what} onGo={setTab} />
+      <AllRepos onSelect={select} />
+    </>
+  );
+
+  if (fullScreen) {
+    return (
+      <GraphErrorBoundary fallback={null} onFail={onMapFailed}>
+        <Suspense fallback={<div className="fixed inset-0 bg-[#070b18] text-gray-400 flex items-center justify-center">Loading the map…</div>}>
+          <MapPage />
+        </Suspense>
+      </GraphErrorBoundary>
+    );
+  }
+
   return (
     <div>
       <StatusBanner />
@@ -449,31 +467,17 @@ function LabContent() {
       </div>
       </div>
       <p className="-mt-3 mb-4 md:mb-5 text-sm text-gray-400">{TABS.find((t) => t.key === tab)?.hint}</p>
-      {tab === 'map' && <StarOfTheDay onSelect={select} />}
       {tab === 'insights' && <InsightFeed onSelect={select} />}
       {tab === 'risk' && <RiskQuadrant onSelect={select} />}
       {tab === 'all' && <AllRepos onSelect={select} />}
-      {(tab === 'map' || tab === 'topics') && (() => {
-        const what = tab === 'map' ? 'map' : 'topic graph';
-        // Without WebGL, say so and put the searchable list right here, so a
-        // visitor arriving from "Enter the map" can still find and open a project.
-        const fallback = (
-          <>
-            <NoWebGLNotice what={what} onGo={setTab} />
-            <AllRepos onSelect={select} />
-          </>
-        );
-        if (!webgl) return fallback;
-        return (
-          <GraphErrorBoundary key={tab} fallback={fallback}>
-            <Suspense fallback={<GraphTabFallback label={what} />}>
-              {tab === 'map'
-                ? <MapView onSelectNode={(n) => select(n ? n.full_name : null)} focusedRepoName={selected} />
-                : <TopicMap onSelect={select} />}
-            </Suspense>
-          </GraphErrorBoundary>
-        );
-      })()}
+      {tab === 'map' && listInstead('map')}
+      {tab === 'topics' && (webgl ? (
+        <GraphErrorBoundary key={tab} fallback={listInstead('topic graph')}>
+          <Suspense fallback={<GraphTabFallback label="topic graph" />}>
+            <TopicMap onSelect={select} />
+          </Suspense>
+        </GraphErrorBoundary>
+      ) : listInstead('topic graph'))}
       {tab === 'compare' && <Comparator initialA={compareA} initialB={compareB} onPairChange={setPair} />}
       {tab === 'reports' && (
         <Suspense fallback={<TabFallback label="reports" />}>
@@ -486,12 +490,21 @@ function LabContent() {
         </Suspense>
       )}
       {tab === 'ask' && <AskView />}
-      {selected && <RepoDetail repoFullName={selected} onClose={closeDetail} onCompareWith={goCompare} />}
+      {selected && <RepoDetail key={selected} repoFullName={selected} onClose={closeDetail} onSelect={select} onCompareWith={goCompare} />}
     </div>
   );
 }
 
-export default function LabApp() {
+export default function LabApp({ fullScreen, onMapFailed }) {
+  // One provider for all tabs, at the same place in the tree: the data is loaded once.
+  return (
+    <GraphProvider>
+      {fullScreen ? <LabContent fullScreen onMapFailed={onMapFailed} /> : <LabPage />}
+    </GraphProvider>
+  );
+}
+
+function LabPage() {
   return (
     <div className="min-h-screen text-white py-4 md:py-8 px-4">
       <div className="max-w-[1920px] mx-auto">
@@ -501,9 +514,7 @@ export default function LabApp() {
           <p className="font-display italic text-blue-300 text-[15px] md:text-lg mt-0.5 md:mt-1">Don't rebuild what already shines. Build on it.</p>
           <p className="hidden sm:block text-gray-400 text-sm mt-1">Every project here is free software one developer starred and kept. See how they connect, which are thriving, and which one to reach for.</p>
         </div>
-        <GraphProvider>
-          <LabContent />
-        </GraphProvider>
+        <LabContent />
       </div>
     </div>
   );

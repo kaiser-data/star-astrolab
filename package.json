@@ -33,6 +33,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test:graph": "node scripts/test-graph.mjs",
+    "test:map": "node scripts/test-map.mjs",
     "test:discover": "node scripts/test-discover.mjs",
     "discover": "node scripts/discover.mjs",
     "discover:summary": "node scripts/discover-summary.mjs",

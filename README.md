@@ -1,7 +1,7 @@
 # GitHub Astrolab
 
 **Your GitHub stars, turned into a decision tool.** Astrolab maps every repo you
-have starred into a 3D knowledge graph and scores each one's health and life stage,
+have starred onto a star map and scores each one's health and life stage,
 so you see which projects belong together, which are thriving and which are fading.
 
 **[→ Open the live app](https://star-astrolab.vercel.app)** · no sign-up, no install ·
@@ -11,18 +11,13 @@ The live app shows one developer's collection: over 3,400 starred repos, refresh
 weekly, plus hand-curated field guides that answer *"which tool should I use for X?"*.
 A star is not a seal of approval, so abandoned projects stay on the map and are marked as such.
 
-![The map in Deep Sky: every project is a star. Related projects cluster into constellations; colour shows each project's life stage, twinkle shows recent commits.](docs/screenshots/01-map.jpg)
+![The map: every star is a project. Related projects sit close together in named fields; colour shows a project's life stage.](docs/screenshots/01-map.jpg)
 
-### Three ways to see the sky
+| Tap a star: what it is, how alive it is, what sits next to it | Tap a collection: its projects light up |
+|---|---|
+| ![A project card next to its star and its closest relatives](docs/screenshots/01b-card.jpg) | ![The Voice collection lit up on the map, with its list](docs/screenshots/01c-collection.jpg) |
 
-Switch looks at the top of the map, or open one directly with `?look=deepsky`, `?look=holo` or `?look=classic`.
-
-| **Holo**: a calm, futuristic star chart | **Time-lapse**: stars ignite in the order the projects were created | **Tour**: a slow drift through the largest constellations |
-|---|---|---|
-| ![Holo look](docs/screenshots/01b-holo.jpg) | ![Time-lapse](docs/screenshots/01c-timelapse.jpg) | ![Tour](docs/screenshots/01d-tour.jpg) |
-
-In **Deep Sky** and **Holo**, colour is life stage (hot blue for fast-rising projects, fading red for abandoned ones),
-twinkle speed is commits in the last 90 days, and a ring marks the fastest-growing tenth.
+<img src="docs/screenshots/01d-phone.jpg" width="560" alt="The map and a project card on a phone">
 
 ---
 
@@ -48,13 +43,20 @@ search box you can ask.
 
 ## Features
 
-### Map — the 3D knowledge graph
+### Map — every star in its place
 
-Every star as a node, positioned by a force simulation that runs at build time, not
-in your browser. Color is community, size is stars + PageRank. Click to focus, drag
-to orbit.
+The map fills the screen and works like a road map: drag to move, pinch or scroll to
+zoom, tap a star for its card. Search finds a project by name or by the job you need
+done. Every place is worked out at build time and kept, so a project stays where you
+found it after a weekly refresh.
 
-![Map](docs/screenshots/01-map.jpg)
+Colour is life stage (blue for hot projects, dark red for abandoned ones), size is stars
+on GitHub and links to other projects. What is open is part of the address, so every card
+can be shared as a link.
+
+It opens from a small file (about 80 KB) and loads the details once the map is on screen.
+Phones start with a light picture; **Layers** has full quality, all links, abandoned
+projects and today's star.
 
 ### Topics — what your stars are *about*
 
@@ -210,8 +212,10 @@ scripts/ingest.mjs       # fetch full repo + author data
 scripts/classify.mjs     # lifecycle stage + health score (no LLM)
 scripts/precompute.mjs   # kNN graph + Louvain communities + PageRank
                          # + 300-tick force simulation → frozen positions
+                         # + a fixed place on the flat map for every project
     ↓
 public/data/
+  sky.json               # ~80 KB zipped — names and places, opens the map
   graph.json             # ~4 MB — nodes/links ready for the browser
   graph-context.json     # compact community summary for LLM grounding
     ↓
@@ -221,7 +225,7 @@ scripts/reports/build_index.py
                          # injects chart SVGs, writes public/reports/index.json
 
 Browser (React + Three.js)
-  → loads graph.json and renders immediately (zero graph math in the browser)
+  → the map loads sky.json first, then graph.json (zero graph math in the browser)
 
 Vercel Function /api/ask
   → loads graph-context.json, asks free models first and one paid model last,
@@ -280,7 +284,7 @@ downstream of `ingest` runs entirely offline.
 | `scripts/sample.mjs` | GitHub username (`STARS_USER`) | `src/data/sample-all.json` (star list) |
 | `scripts/ingest.mjs` | sample + `--max-age` | `src/data/raw-all.json` (full repo data) |
 | `scripts/classify.mjs` | raw JSON | `classified-all.json` (lifecycle + health) |
-| `scripts/precompute.mjs` | classified JSON | `graph.json` + `graph-context.json` |
+| `scripts/precompute.mjs` | classified JSON | `sky.json` + `graph.json` + `graph-context.json` |
 | `scripts/reports/build_index.py` | classified + graph | `reports/*.md` + `public/reports/index.json` |
 
 A GitHub Action (`.github/workflows/refresh-data.yml`) runs the whole chain weekly
@@ -394,7 +398,7 @@ running the pipeline.
 | Layer | Libraries |
 |-------|-----------|
 | UI | React 18, Tailwind CSS, Lucide |
-| 3D graph | react-force-graph-3d, Three.js, d3-force-3d |
+| Map and topic graph | Three.js, react-force-graph-3d, d3-force-3d |
 | Graph algorithms | graphology, graphology-communities-louvain, graphology-metrics |
 | Data pipeline | Node.js ESM scripts, GitHub REST API |
 | Reports | Python 3.12 (stdlib only — no dependencies) |
@@ -422,12 +426,13 @@ data/
   snapshots/          one per vintage — powers trend deltas
 
 public/data/
+  sky.json            names and places, the map's fast start (committed)
   graph.json          pre-computed graph (committed)
   graph-context.json  LLM grounding context (committed)
 
 src/lab/
   GraphProvider.jsx   loads graph.json, provides nodes/links via context
-  MapView.jsx         3D force graph
+  map/                the full-screen map: page, scene, search, card
   TopicMap.jsx        topic co-occurrence graph
   InsightFeed.jsx     named analytical queries
   AllRepos.jsx        searchable repo list

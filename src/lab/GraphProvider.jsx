@@ -20,8 +20,9 @@ export function GraphProvider({ sky: skyFirst = false, children }) {
   // Memoised: a new object on every render would redraw the whole map.
   const value = useMemo(() => ({
     ...state,
-    // Only the map can work with the sky alone; for every other page that is still loading.
-    status: state.status === 'sky' && !skyFirst ? 'loading' : state.status,
+    // Only the map can work with the sky alone. For every other page that is still loading,
+    // or an error if the full data failed.
+    status: state.status === 'sky' && !skyFirst ? (state.error ? 'error' : 'loading') : state.status,
     retry: () => { setState({ status: 'loading', error: null }); setRound((n) => n + 1); },
     onDrawn: () => setDrawn(true),
   }), [state, skyFirst]);

@@ -70,6 +70,11 @@ ok('emblems follow their rules', same(star('ann/skills').marks, ['sun', 'hands']
 ok('under 1,000 stars, healthy and changed this month is a hidden gem', star('bob/skills').marks.includes('gem'));
 ok('a card can list the jobs a project is picked for', same(model.jobsOf(star('cat/whisper').i).map((j) => [j.job.task, j.rank]), [['Turn a recording into text', 0]]));
 ok('the first jobs load does not double up when it comes twice', (model.addJobs(jobs), model.jobsOf(star('cat/whisper').i).length === 1));
+{
+  const other = buildModel({ nodes, links, map: { fields: [] }, computed_at: '' });
+  other.addJobs([...jobs, { id: 'x/lost', guide: 'x', guideTitle: 'X', task: 'Lost', picks: [{ repo: 'gone/away', name: 'away', why: '' }], note: '' }]);
+  ok('a job without any project on this map is left out', same(other.jobs.map((j) => j.id), jobs.map((j) => j.id)));
+}
 ok('abandoned projects are in no collection', model.sets.every((s) => !s.ids.includes(star('dan/old-thing').i)));
 
 console.log('\n== Fast start: the sky first, the details later ==');
@@ -112,6 +117,7 @@ ok("words from a job's note, reasons or guide find it too", find('speech').jobs.
 ok('a job that says it itself comes before one that only mentions it', find('write speech').jobs[0] === 'Write a skill');
 ok('nothing typed, nothing found', same(find('   '), { stars: [], jobs: [] }) && same(find('the'), { stars: [], jobs: [] }));
 ok('no match says so', same(find('zzzqqq'), { stars: [], jobs: [] }));
+ok('short words are taken as they are', same(['js', 's', 'css', 'os'].map((q) => find(q).jobs.length), [0, 0, 0, 0]) && find('recordings').jobs[0] === 'Turn a recording into text', JSON.stringify(['js', 's', 'css', 'os'].map((q) => find(q).jobs)));
 
 console.log('\n== Address ==');
 const read = (s) => readSelection(new URLSearchParams(s), model);

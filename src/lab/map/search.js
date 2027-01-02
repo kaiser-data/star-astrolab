@@ -1,7 +1,12 @@
 // Search on the map: a project by name or by what it does, or a job from the guides.
 
 const SMALL_WORDS = new Set('a an the for to of and or in into on with my from your best good tool what which is are how do i can use'.split(' '));
-const root = (w) => w.replace(/(ing|s)$/, '');
+// "recordings" finds "recording", but "css" and "js" stay what they are
+const root = (w) => w.replace(/^(.{4,})(ing|s)$/, '$1');
+
+// Short words have to be words ("os" is not in "close"), longer ones may sit inside one.
+const says = (text, w) => (w.length > 3 ? text.includes(w)
+  : text.split(/[^a-z0-9+#]+/).some((t) => (w.length < 3 ? t === w : t.startsWith(w))));
 
 /** @returns {{ stars: number[], jobs: object[], lead: 'stars' | 'jobs' }} lead: which group to show first */
 export function search(model, query) {
@@ -25,7 +30,7 @@ export function search(model, query) {
   const jobs = [];
   for (const job of model.jobs) {
     job.hay ??= [job.task, `${job.guideTitle} ${job.note} ${job.picks.map((p) => `${p.name} ${p.why}`).join(' ')}`].map((t) => t.toLowerCase());
-    const share = words.reduce((s, w) => s + (job.hay[0].includes(root(w)) ? 1 : job.hay[1].includes(root(w)) ? 0.5 : 0), 0) / words.length;
+    const share = words.reduce((s, w) => s + (says(job.hay[0], root(w)) ? 1 : says(job.hay[1], root(w)) ? 0.5 : 0), 0) / words.length;
     if (share >= 0.5) jobs.push([share, job]);
   }
 

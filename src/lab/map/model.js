@@ -111,9 +111,10 @@ export function buildModel({ nodes, links, map, computed_at }) {
     },
     /** The jobs arrive in their own file, after the map is on screen. */
     addJobs(jobs) {
-      this.jobs = jobs;
+      // The two files can come from different refreshes: a job nobody here can do is left out.
+      this.jobs = jobs.filter((job) => job.picks.some((p) => p.repo && byName.has(p.repo.toLowerCase())));
       picked.clear();
-      for (const job of jobs) {
+      for (const job of this.jobs) {
         job.picks.forEach((p, rank) => {
           const i = p.repo && byName.get(p.repo.toLowerCase());
           if (i != null) picked.set(i, [...(picked.get(i) ?? []), { job, rank }]);

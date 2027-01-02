@@ -88,6 +88,9 @@ export class MapScene {
     this.#controls();
     this.#pointer();
     this.#light();
+    // Phones take the graphics memory back while another app is in front. three.js rebuilds
+    // everything on return, but draws nothing until it is asked to.
+    this.sky.addEventListener('webglcontextrestored', () => this.wake(), { signal: this.gone.signal });
 
     let last = performance.now(), drawnAt = 0;
     const frame = (now) => {
@@ -179,6 +182,7 @@ export class MapScene {
   }
 
   flyToStars(ids) {
+    if (!ids.length) return; // nowhere to go, and dividing by zero would lose the camera for good
     const at = ids.map((i) => new Vector3(...this.model.stars[i].at));
     const mid = at.reduce((s, p) => s.add(p), new Vector3()).divideScalar(at.length);
     const r = Math.max(70, ...at.map((p) => p.distanceTo(mid)));

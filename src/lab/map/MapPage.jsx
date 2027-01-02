@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { BookOpen, Layers, List, LocateFixed, Map as MapIcon, MessageCircle, Minus, Plus, X } from 'lucide-react';
+import { fetchJson } from '../fetchJson.mjs';
 import { useGraph } from '../GraphProvider';
 import { STAGE_TINT, buildModel, day, skyNodes } from './model';
 import { readPrefs, savePref } from './prefs';
@@ -113,7 +114,7 @@ function Sky({ base, graph, onMismatch }) {
   useEffect(() => {
     if (!detailed) return undefined;
     let gone = false;
-    fetch('/data/jobs.json').then((r) => (r.ok ? r.json() : []), () => []).then((jobs) => {
+    fetchJson('/data/jobs.json').catch(() => []).then((jobs) => {
       if (gone) return;
       model.addJobs(Array.isArray(jobs) ? jobs : []);
       setJobsReady(true);
@@ -131,11 +132,13 @@ function Sky({ base, graph, onMismatch }) {
   const sel = useMemo(() => readSelection(params, model), [params, model, detailed, jobsReady]);
   const key = sel ? `${sel.kind}:${sel.i ?? sel.id}` : '';
 
+  // Not the same as "nothing is open": what the address names may still be loading.
+  const plain = !['repo', 'job', 'set'].some((k) => params.has(k));
   const go = useCallback((next, { swap = false } = {}) => {
     const to = writeSelection(params, next, model);
     if (to.toString() === params.toString()) return;
-    navigate({ search: `?${to}` }, { replace: swap, state: { depth: swap ? depth : depth || !sel ? depth + 1 : 0 } });
-  }, [params, model, depth, sel, navigate]);
+    navigate({ search: `?${to}` }, { replace: swap, state: { depth: swap ? depth : depth || plain ? depth + 1 : 0 } });
+  }, [params, model, depth, plain, navigate]);
   // Closing goes back to the plain map, so Back afterwards leaves the map instead of reopening cards.
   const close = useCallback(() => {
     if (depth > 0) navigate(-depth);
@@ -169,7 +172,12 @@ function Sky({ base, graph, onMismatch }) {
     settle.current = setTimeout(apply, 380);
   };
 
+  // Turning the phone changes the height of the sheet, so it has to find its place again.
+  const resized = useRef(() => {});
+  resized.current = () => { if (phone && sel) sheet.snap(sheet.stop.current); else layout.current(); };
+
   // ── The scene ─────────────────────────────────────────────────────────────
+  const wasOpen = useRef(false), shown = useRef('');
   const on = useRef({});
   on.current = {
     drawn: () => graph.onDrawn(),
@@ -186,7 +194,8 @@ function Sky({ base, graph, onMismatch }) {
     scene.current = s;
     if (import.meta.env.DEV) window.__astrolabMap = s; // for checks in the browser
     layout.current();
-    const ro = new ResizeObserver(() => { layout.current(); });
+    shown.current = ''; // a new scene starts with the whole plate: fly to what is open once more
+    const ro = new ResizeObserver(() => { resized.current(); });
     ro.observe(root.current);
     return () => { ro.disconnect(); clearTimeout(settle.current); scene.current = null; s.dispose(); };
   }, [model, calm]);
@@ -194,7 +203,6 @@ function Sky({ base, graph, onMismatch }) {
   useEffect(() => { scene.current?.setLayers(layers); }, [layers, model, calm]);
   useEffect(() => { layout.current(); }, [phone, allChips, searching, layersOpen]);
 
-  const wasOpen = useRef(false), shown = useRef('');
   useLayoutEffect(() => {
     const s = scene.current;
     const again = Boolean(sel) && shown.current === key; // same thing open, its details just arrived
@@ -245,6 +253,7 @@ function Sky({ base, graph, onMismatch }) {
 
   const whole = () => { if (sel) close(); setTimeout(() => scene.current?.showAll(), sel ? 40 : 0); };
   const chips = allChips || (sel?.kind === 'set' && model.sets.findIndex((s) => s.id === sel.id) >= CHIPS_AT_REST) ? model.sets : model.sets.slice(0, CHIPS_AT_REST);
+  const lost = jobsReady && !sel && params.has('job');
   const set = sel?.kind === 'set' && model.sets.find((s) => s.id === sel.id);
   const job = sel?.kind === 'job' && model.jobs.find((j) => j.id === sel.id);
   const star = sel?.kind === 'repo' && model.stars[sel.i];
@@ -303,7 +312,7 @@ function Sky({ base, graph, onMismatch }) {
         )}
       </div>
 
-      <p className="am-hint" data-shown={hint && !sel ? '' : undefined}>{phone ? 'Drag to move, pinch to zoom, tap a star' : 'Drag to move, scroll to zoom, right-drag to tilt'}</p>
+      <p className="am-hint" role="status" data-shown={(hint || lost) && !sel ? '' : undefined}>{lost ? 'This link names a job that is not on the map right now.' : phone ? 'Drag to move, pinch to zoom, tap a star' : 'Drag to move, scroll to zoom, right-drag to tilt'}</p>
     </div>
   );
 }

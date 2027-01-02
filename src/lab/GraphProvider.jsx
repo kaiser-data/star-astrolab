@@ -1,4 +1,5 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { fetchJson } from './fetchJson.mjs';
 
 const GraphContext = createContext(null);
 
@@ -9,6 +10,15 @@ export const STAGE_COLOR = {
 
 export function GraphProvider({ children }) {
   const [state, setState] = useState({ status: 'loading', graph: null, stats: null, error: null });
+  const [round, setRound] = useState(0);
+  // Memoised: a new object on every render would redraw the whole map.
+  const value = useMemo(() => ({
+    ...state,
+    retry: () => { setState({ status: 'loading', error: null }); setRound((n) => n + 1); },
+  }), [state]);
+
+  // The app has started, so the "taking longer than usual" note in index.html can go.
+  useEffect(() => { document.getElementById('slow-start')?.remove(); }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -16,21 +26,24 @@ export function GraphProvider({ children }) {
       try {
         // graph.json is pre-computed by scripts/precompute.mjs — nodes already have
         // community assignments, PageRank, and force-simulation positions baked in.
-        const r = await fetch('/data/graph.json');
-        if (!r.ok) throw new Error(`graph.json not found (${r.status}) — run npm run precompute`);
-        const { nodes, links, stats, communities, computed_at } = await r.json();
+        const { nodes, links, stats, communities, computed_at } = await fetchJson('/data/graph.json', {
+          onRetry: () => { if (!cancelled) setState({ status: 'loading', retrying: true, error: null }); },
+        });
 
         if (!cancelled) {
           setState({ status: 'ready', nodes, links, stats, communities, computed_at, error: null });
         }
       } catch (err) {
-        if (!cancelled) setState({ status: 'error', error: err.message });
+        const error = err.status === 404
+          ? 'graph.json not found (404) — run npm run precompute'
+          : `The map data did not arrive (${err.message}).`;
+        if (!cancelled) setState({ status: 'error', error });
       }
     })();
     return () => { cancelled = true; };
-  }, []);
+  }, [round]);
 
-  return <GraphContext.Provider value={state}>{children}</GraphContext.Provider>;
+  return <GraphContext.Provider value={value}>{children}</GraphContext.Provider>;
 }
 
 export function useGraph() {

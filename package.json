@@ -47,6 +47,7 @@
     "precompute:questions": "node --env-file=.env scripts/precompute-questions.mjs",
     "reports": "python3 scripts/reports/build_index.py && node scripts/build-agent-index.mjs",
     "agent-index": "node scripts/build-agent-index.mjs",
+    "test:load": "node scripts/test-load.mjs",
     "test:mcp": "node scripts/test-mcp.mjs",
     "test:ask": "node scripts/test-ask.mjs",
     "prebuild": "python3 scripts/reports/build_index.py && node scripts/build-agent-index.mjs",
